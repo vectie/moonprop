@@ -1,0 +1,14 @@
+{
+  "id": "moonprop.water-data",
+  "kind": "book-owned-tool",
+  "owner": "moonbook",
+  "runtime": "node",
+  "entrypoint": "tools/water-data/run.sh",
+  "moonclaw_profile": "moonprop_water_tool_controller",
+  "commands": ["validate", "summary", "query", "sync-app", "materialize"],
+  "canonical_dataset": "raw/domains/water/beijing-sixth-ring/v1/data.json",
+  "authority": {
+    "read_only": ["validate", "summary", "query"],
+    "workspace_mutation": ["sync-app", "materialize"]
+  }
+}

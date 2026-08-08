@@ -1,0 +1,14 @@
+{
+  "dataset_id": "moonprop.water.beijing-sixth-ring",
+  "version": "1.0.0",
+  "domain": "water",
+  "region": "Beijing, China, within and adjoining the Sixth Ring Road",
+  "canonical_path": "raw/domains/water/beijing-sixth-ring/v1/data.json",
+  "schema_path": "schemas/water-system.v1.schema.json",
+  "sha256": "347e52d3d1e33aad2b12e685e817477e20cb3f094be0bcacc3abbfef227efccb",
+  "coordinate_reference_system": "WGS84",
+  "coordinate_order": "latitude,longitude",
+  "entity_counts": {"systems": 39, "lakes": 16, "total": 55},
+  "application_projections": ["public/waterdata.json"],
+  "review_status": "needs_source_level_review"
+}

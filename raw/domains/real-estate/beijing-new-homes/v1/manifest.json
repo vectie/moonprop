@@ -1,0 +1,26 @@
+{
+  "dataset_id": "moonprop.real-estate.beijing-new-homes",
+  "version": "1.4.0",
+  "domain": "real-estate",
+  "region": "Beijing, China",
+  "canonical_path": "raw/domains/real-estate/beijing-new-homes/v1/data.json",
+  "schema_path": "schemas/real-estate-project.v1.schema.json",
+  "sha256": "ffcac48684219633e2fe3a61dd938bd4bcef3006b92eb47476c9e6676921be2c",
+  "coordinate_reference_system": "WGS84",
+  "coordinate_order": "latitude,longitude",
+  "location_precision": "per-record Baidu POI-derived WGS84",
+  "entity_counts": {
+    "projects": 34
+  },
+  "application_projections": [
+    "public/propertydata.json"
+  ],
+  "review_status": "attributed_claims_require_live_verification",
+  "location_source": "Baidu selected UID result coordinate",
+  "coordinate_conversion": "BD09MC → BD-09 → GCJ-02 → WGS84",
+  "cover_precision": "visual-radius-not-parcel-boundary",
+  "location_source_files": [
+    "raw/domains/real-estate/beijing-new-homes/v1/baidu-poi-verification.json",
+    "raw/domains/real-estate/beijing-new-homes/v1/baidu-uid-coordinates.json"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "moonprop.water-map",
+  "kind": "book-owned-app-tool",
+  "owner": "moonbook",
+  "runtime": "shell",
+  "entrypoint": "tools/water-map/run.sh",
+  "source_roots": ["main", "public"],
+  "artifact_root": "dist",
+  "commands": ["check", "test", "build", "dev", "data"]
+}

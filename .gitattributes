@@ -1,0 +1,4 @@
+public/vendor/** whitespace=-trailing-space
+dist/vendor/** whitespace=-trailing-space
+raw/bootstrap/** whitespace=-trailing-space
+wiki/history/debug-journal.md whitespace=-blank-at-eof

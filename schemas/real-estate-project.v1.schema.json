@@ -1,0 +1,382 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "moonprop.real-estate-project.v1",
+  "title": "MoonProp Beijing new-home candidate dataset",
+  "type": "object",
+  "$defs": {
+    "dossierFact": {
+      "type": "object",
+      "required": [
+        "label",
+        "value",
+        "evidence"
+      ],
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence": {
+          "enum": [
+            "submitted",
+            "derived",
+            "map-verified",
+            "unverified",
+            "conflicted"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "dossierMilestone": {
+      "type": "object",
+      "required": [
+        "date",
+        "event",
+        "detail",
+        "evidence"
+      ],
+      "properties": {
+        "date": {
+          "type": "string",
+          "minLength": 1
+        },
+        "event": {
+          "type": "string",
+          "minLength": 1
+        },
+        "detail": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence": {
+          "enum": [
+            "submitted",
+            "derived",
+            "map-verified",
+            "unverified",
+            "conflicted"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "propertyDossier": {
+      "type": "object",
+      "required": [
+        "format_version",
+        "overview",
+        "project_facts",
+        "land_planning",
+        "location_access",
+        "product",
+        "timeline",
+        "strengths",
+        "risks",
+        "next_checks"
+      ],
+      "properties": {
+        "format_version": {
+          "const": "1.0"
+        },
+        "overview": {
+          "type": "string",
+          "minLength": 1
+        },
+        "project_facts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/dossierFact"
+          }
+        },
+        "land_planning": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/dossierFact"
+          }
+        },
+        "location_access": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/dossierFact"
+          }
+        },
+        "product": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/dossierFact"
+          }
+        },
+        "timeline": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/dossierMilestone"
+          }
+        },
+        "strengths": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "risks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "next_checks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "dataset_id",
+    "version",
+    "captured_at",
+    "currency",
+    "projects"
+  ],
+  "properties": {
+    "dataset_id": {
+      "const": "moonprop.real-estate.beijing-new-homes"
+    },
+    "version": {
+      "const": "1.4.0"
+    },
+    "captured_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "currency": {
+      "const": "CNY"
+    },
+    "projects": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "developer",
+          "display_name",
+          "district",
+          "submarket",
+          "location",
+          "location_precision",
+          "price_min_wan_sqm",
+          "price_max_wan_sqm",
+          "area_min_sqm",
+          "area_max_sqm",
+          "total_min_wan",
+          "total_max_wan",
+          "claimed_launch",
+          "claimed_status",
+          "layout_claim",
+          "summary",
+          "source_sections",
+          "verification_status",
+          "verification_note",
+          "address",
+          "location_match",
+          "location_source",
+          "location_checked_at",
+          "baidu_uid",
+          "baidu_url",
+          "baidu_bd09mc",
+          "coordinate_conversion",
+          "cover_radius_m",
+          "cover_precision",
+          "dossier"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "developer": {
+            "type": "string",
+            "minLength": 1
+          },
+          "display_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "district": {
+            "type": "string",
+            "minLength": 1
+          },
+          "submarket": {
+            "type": "string",
+            "minLength": 1
+          },
+          "location": {
+            "type": "array",
+            "prefixItems": [
+              {
+                "type": "number",
+                "minimum": 39.4,
+                "maximum": 41.1
+              },
+              {
+                "type": "number",
+                "minimum": 115.4,
+                "maximum": 117.6
+              }
+            ],
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "location_precision": {
+            "enum": [
+              "baidu-poi-center-converted-wgs84",
+              "baidu-sales-center-converted-wgs84",
+              "baidu-ambiguous-poi-converted-wgs84"
+            ]
+          },
+          "address": {
+            "type": "string",
+            "minLength": 1
+          },
+          "location_match": {
+            "enum": [
+              "exact-name",
+              "normalized-name",
+              "sales-center",
+              "conflicting-address",
+              "related-name"
+            ]
+          },
+          "location_source": {
+            "const": "Baidu Maps POI"
+          },
+          "location_checked_at": {
+            "type": "string",
+            "format": "date"
+          },
+          "baidu_uid": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{24}$"
+          },
+          "baidu_url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://map\\.baidu\\.com/poi/"
+          },
+          "baidu_bd09mc": {
+            "type": "array",
+            "prefixItems": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ],
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "coordinate_conversion": {
+            "const": "BD09MC → BD-09 → GCJ-02 → WGS84"
+          },
+          "cover_radius_m": {
+            "type": "integer",
+            "minimum": 50,
+            "maximum": 500
+          },
+          "cover_precision": {
+            "const": "visual-radius-not-parcel-boundary"
+          },
+          "price_min_wan_sqm": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "price_max_wan_sqm": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "area_min_sqm": {
+            "type": "integer",
+            "exclusiveMinimum": 0
+          },
+          "area_max_sqm": {
+            "type": "integer",
+            "exclusiveMinimum": 0
+          },
+          "total_min_wan": {
+            "type": "integer",
+            "exclusiveMinimum": 0
+          },
+          "total_max_wan": {
+            "type": "integer",
+            "exclusiveMinimum": 0
+          },
+          "claimed_launch": {
+            "type": "string",
+            "minLength": 4
+          },
+          "claimed_status": {
+            "type": "string",
+            "minLength": 1
+          },
+          "layout_claim": {
+            "type": "string",
+            "minLength": 1
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_sections": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "verification_status": {
+            "enum": [
+              "partially-verified",
+              "unverified",
+              "conflicted"
+            ]
+          },
+          "verification_note": {
+            "type": "string",
+            "minLength": 1
+          },
+          "dossier": {
+            "$ref": "#/$defs/propertyDossier"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

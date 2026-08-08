@@ -1,0 +1,6 @@
+{
+  "name": "moonprop-property-data",
+  "description": "Validate, geocode, query, project, and materialize the review-gated Beijing new-home candidate dataset.",
+  "entrypoint": "run.sh",
+  "commands": ["validate", "summary", "query", "sync-app", "materialize", "enrich-locations"]
+}

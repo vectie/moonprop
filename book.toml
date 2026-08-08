@@ -1,0 +1,6 @@
+[book]
+title = "MoonProp Water and Property Knowledge Book"
+src = "wiki"
+
+[build]
+build-dir = "book"

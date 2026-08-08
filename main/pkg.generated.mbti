@@ -1,0 +1,257 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "local/app/main"
+
+import {
+  "moonbitlang/core/json",
+}
+
+// Values
+pub fn chain_bounds(WaterData, Array[String]) -> (Double, Double, Double, Double)?
+
+pub fn chain_json(Array[String]) -> String
+
+pub fn dossier_evidence_label(String) -> String
+
+pub fn downstream_of(WaterData, String) -> Array[String]
+
+pub fn evidence_label(String) -> String
+
+pub fn glue_clear() -> Unit
+
+pub fn glue_clear_property() -> Unit
+
+pub fn glue_filter_properties(String) -> Unit
+
+pub fn glue_fit(Double, Double, Double, Double) -> Unit
+
+pub fn glue_init_map(String) -> Unit
+
+pub fn glue_panel_transition(String) -> Unit
+
+pub fn glue_route_district() -> String
+
+pub fn glue_route_evidence() -> String
+
+pub fn glue_route_max_total() -> String
+
+pub fn glue_route_min_area() -> String
+
+pub fn glue_route_mode() -> String
+
+pub fn glue_route_property_query() -> String
+
+pub fn glue_route_property_selected() -> String
+
+pub fn glue_route_query() -> String
+
+pub fn glue_route_selected() -> String
+
+pub fn glue_select(String, String, Double, Double, Bool) -> Unit
+
+pub fn glue_select_property(String) -> Unit
+
+pub fn glue_set_data(String) -> Unit
+
+pub fn glue_set_mode(String) -> Unit
+
+pub fn glue_set_property_data(String) -> Unit
+
+pub fn glue_update_route(String, String, String, String, String, String, String, String, String, Bool) -> Unit
+
+pub fn location_match_label(String) -> String
+
+pub fn matches_property_query(PropertyProject, String) -> Bool
+
+pub fn matches_water_query(String, String) -> Bool
+
+pub fn nearest_water(WaterData, Double, Double) -> (String, Double, Double, Double)?
+
+pub fn off_map_click() -> Unit
+
+pub fn off_property_click() -> Unit
+
+pub fn off_route_change() -> Unit
+
+pub fn on_map_click((Double, Double) -> Unit) -> Unit
+
+pub fn on_property_click((String) -> Unit) -> Unit
+
+pub fn on_route_change((String, String, String, String, String, String, String, String, String) -> Unit) -> Unit
+
+pub fn property_matches(PropertyProject, String, String, Int, Int, String) -> Bool
+
+pub fn property_result_ids(PropertyData, String, String, Int, Int, String) -> Array[String]
+
+pub fn search_result_count(WaterData, String) -> Int
+
+pub fn search_result_ids(WaterData, String) -> Array[String]
+
+pub fn string_array_json(Array[String]) -> String
+
+pub fn upstream_chain(WaterData, String) -> Array[String]
+
+// Errors
+type ClickKey
+
+type InitKey
+
+type PropertyClickKey
+
+type RouteKey
+
+// Types and methods
+pub struct CatInfo {
+  label : String
+  color : String
+  weight : Double
+  dash : String
+} derive(@json.FromJson)
+
+pub struct Entity {
+  id : String
+  name : String
+  cat : String
+  km : Double
+  desc : String
+  outflow : String
+  inflows : Array[String]
+  sources : Array[Mark]
+  recharges : Array[Mark]
+  notes : String
+  approx : Bool
+  is_lake : Bool
+}
+
+type ExplorerMode
+
+pub struct Lake {
+  id : String
+  name : String
+  polys : Array[Array[Array[Double]]]
+  label : Array[Double]
+  cat : String
+  inflows : Array[String]
+  desc : String
+  sources : Array[Mark]
+  recharges : Array[Mark]
+  outflow : String
+  notes : String
+  approx : Bool
+} derive(@json.FromJson)
+
+type LoadPhase
+
+pub struct Mark {
+  name : String
+  loc : Array[Double]
+  note : String
+  external : Bool
+  virt : Bool
+} derive(@json.FromJson)
+
+type Model
+
+type Msg
+
+pub struct PropertyData {
+  dataset_id : String
+  version : String
+  captured_at : String
+  currency : String
+  projects : Array[PropertyProject]
+} derive(@json.FromJson)
+pub fn PropertyData::find_project(Self, String) -> PropertyProject?
+
+pub struct PropertyDossier {
+  format_version : String
+  overview : String
+  project_facts : Array[PropertyDossierFact]
+  land_planning : Array[PropertyDossierFact]
+  location_access : Array[PropertyDossierFact]
+  product : Array[PropertyDossierFact]
+  timeline : Array[PropertyDossierMilestone]
+  strengths : Array[String]
+  risks : Array[String]
+  next_checks : Array[String]
+} derive(@json.FromJson)
+
+pub struct PropertyDossierFact {
+  label : String
+  value : String
+  evidence : String
+} derive(@json.FromJson)
+
+pub struct PropertyDossierMilestone {
+  date : String
+  event : String
+  detail : String
+  evidence : String
+} derive(@json.FromJson)
+
+pub struct PropertyProject {
+  id : String
+  name : String
+  developer : String
+  display_name : String
+  district : String
+  submarket : String
+  location : Array[Double]
+  location_precision : String
+  address : String
+  location_match : String
+  location_source : String
+  location_checked_at : String
+  baidu_uid : String
+  baidu_url : String
+  baidu_bd09mc : Array[Double]
+  coordinate_conversion : String
+  cover_radius_m : Int
+  cover_precision : String
+  price_min_wan_sqm : Double
+  price_max_wan_sqm : Double
+  area_min_sqm : Int
+  area_max_sqm : Int
+  total_min_wan : Int
+  total_max_wan : Int
+  claimed_launch : String
+  claimed_status : String
+  layout_claim : String
+  summary : String
+  source_sections : Array[String]
+  verification_status : String
+  verification_note : String
+  dossier : PropertyDossier?
+} derive(@json.FromJson)
+
+pub struct WaterData {
+  ring6 : Array[Array[Double]]
+  ring5 : Array[Array[Array[Double]]]
+  categories : Map[String, CatInfo]
+  systems : Array[WaterSystem]
+  lakes : Array[Lake]
+} derive(@json.FromJson)
+pub fn WaterData::cat_info(Self, String) -> CatInfo
+pub fn WaterData::cat_label(Self, String) -> String
+pub fn WaterData::entity(Self, String) -> Entity?
+pub fn WaterData::find_lake(Self, String) -> Lake?
+pub fn WaterData::find_system(Self, String) -> WaterSystem?
+
+pub struct WaterSystem {
+  id : String
+  name : String
+  cat : String
+  km : Double
+  paths : Array[Array[Array[Double]]]
+  label : Array[Double]
+  desc : String
+  outflow : String
+  inflows : Array[String]
+  sources : Array[Mark]
+  recharges : Array[Mark]
+  notes : String
+  approx : Bool
+} derive(@json.FromJson)
+
+// Type aliases
+
+// Traits

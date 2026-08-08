@@ -1,0 +1,282 @@
+{
+  "protocol": "moonprop.baidu-uid-coordinates.v1",
+  "retrieved_at": "2026-08-08",
+  "provider": "Baidu Maps",
+  "coordinate_system": "BD09MC",
+  "coordinate_origin": "lat/lng query parameters in each selected UID result's correction link",
+  "records": [
+    {
+      "id": "jiahua-tianjun",
+      "baidu_uid": "9a1101b90682f81954bfff4d",
+      "bd09mc": [
+        12939500,
+        4851630
+      ]
+    },
+    {
+      "id": "haichen-yuanjing",
+      "baidu_uid": "0dfe580e97505fc41e5800ed",
+      "bd09mc": [
+        12938500,
+        4828560
+      ]
+    },
+    {
+      "id": "qihai-yunsong",
+      "baidu_uid": "d5af7e71c761799f45e27435",
+      "bd09mc": [
+        12941300,
+        4852070
+      ]
+    },
+    {
+      "id": "shiguang-zhijing",
+      "baidu_uid": "e78a4109e9ef13566e20b941",
+      "bd09mc": [
+        12964900,
+        4816310
+      ]
+    },
+    {
+      "id": "jinmao-manyao",
+      "baidu_uid": "f31a9613677881b69c82ea51",
+      "bd09mc": [
+        12974800,
+        4828100
+      ]
+    },
+    {
+      "id": "beijing-runfu",
+      "baidu_uid": "61efafd306a7a9f2a11de9b9",
+      "bd09mc": [
+        12975700,
+        4813310
+      ]
+    },
+    {
+      "id": "zhaoshang-zhenyuan",
+      "baidu_uid": "5709a94bf2eb9e5dfbdc858f",
+      "bd09mc": [
+        12947800,
+        4808410
+      ]
+    },
+    {
+      "id": "xiyue-qingcui",
+      "baidu_uid": "6ef09baf181318a86240a9cc",
+      "bd09mc": [
+        12934500,
+        4819360
+      ]
+    },
+    {
+      "id": "xishan-jinmaofu",
+      "baidu_uid": "58fb3a843a79803ccd06a4a2",
+      "bd09mc": [
+        12933800,
+        4814610
+      ]
+    },
+    {
+      "id": "beijing-yu-xisong",
+      "baidu_uid": "18976a5261865010a8175a6f",
+      "bd09mc": [
+        12948900,
+        4813880
+      ]
+    },
+    {
+      "id": "jiatang-jingyue",
+      "baidu_uid": "ba03528773abef3994ec8411",
+      "bd09mc": [
+        12945600,
+        4823070
+      ]
+    },
+    {
+      "id": "zhonghai-herui-san",
+      "baidu_uid": "a6c6ae7f79d364c5d13ce34b",
+      "bd09mc": [
+        12958000,
+        4815490
+      ]
+    },
+    {
+      "id": "guoyu-song",
+      "baidu_uid": "2c4fe318bef108847f29bdd0",
+      "bd09mc": [
+        12993800,
+        4835650
+      ]
+    },
+    {
+      "id": "huayu-jingyun",
+      "baidu_uid": "75e90aeee9b144145abbbc01",
+      "bd09mc": [
+        12988200,
+        4821640
+      ]
+    },
+    {
+      "id": "yunhe-jiuyuan",
+      "baidu_uid": "a723d8ca9bc05cb488b98868",
+      "bd09mc": [
+        12992200,
+        4824540
+      ]
+    },
+    {
+      "id": "zijin-shuyuan",
+      "baidu_uid": "acd9cc1e2efaf4b5cac3db84",
+      "bd09mc": [
+        12955700,
+        4850290
+      ]
+    },
+    {
+      "id": "beijing-guoxianfu",
+      "baidu_uid": "f9519751c642b9b41ce999ef",
+      "bd09mc": [
+        12963100,
+        4856820
+      ]
+    },
+    {
+      "id": "yuexiu-xingyue",
+      "baidu_uid": "c286b1e556621acc95ca07fb",
+      "bd09mc": [
+        12948143,
+        4855151
+      ]
+    },
+    {
+      "id": "jingyue-changan",
+      "baidu_uid": "f37efdeb07513b588d772705",
+      "bd09mc": [
+        12936400,
+        4824420
+      ]
+    },
+    {
+      "id": "zhonghai-ruiwenli",
+      "baidu_uid": "6fdcac8abcb820403362127a",
+      "bd09mc": [
+        12936200,
+        4829400
+      ]
+    },
+    {
+      "id": "fangshan-guoxianfu",
+      "baidu_uid": "acf73b4da91e5bfb04026ffe",
+      "bd09mc": [
+        12933300,
+        4798900
+      ]
+    },
+    {
+      "id": "shuian-yihao",
+      "baidu_uid": "4e55263ea497a5c09e82eac5",
+      "bd09mc": [
+        12931300,
+        4797872
+      ]
+    },
+    {
+      "id": "yihai-yunsong",
+      "baidu_uid": "2ae00a1bb5a14546cc06a4f8",
+      "bd09mc": [
+        12941100,
+        4848530
+      ]
+    },
+    {
+      "id": "beijing-yu-haiyue",
+      "baidu_uid": "0a76bd1ac1b23552a0acc4c3",
+      "bd09mc": [
+        12938900,
+        4828460
+      ]
+    },
+    {
+      "id": "huaxi-yunjin",
+      "baidu_uid": "60f1a7ed50f1ace54bcc4a63",
+      "bd09mc": [
+        12986600,
+        4823070
+      ]
+    },
+    {
+      "id": "chaotang-lanyue",
+      "baidu_uid": "12299d7a5ab00bc508a8d46e",
+      "bd09mc": [
+        12984900,
+        4826300
+      ]
+    },
+    {
+      "id": "jingxi-runfu",
+      "baidu_uid": "4fbbabd7f2686730a21de953",
+      "bd09mc": [
+        12932300,
+        4799760
+      ]
+    },
+    {
+      "id": "longyue-haixu",
+      "baidu_uid": "77c4c25c74cc84dc4bcc4a0b",
+      "bd09mc": [
+        12955645,
+        4847400
+      ]
+    },
+    {
+      "id": "changan-huaxifu-jinan",
+      "baidu_uid": "907e93e6e693fc170c0a70ac",
+      "bd09mc": [
+        12929100,
+        4826730
+      ]
+    },
+    {
+      "id": "longhu-chenhan",
+      "baidu_uid": "ae7588f847dfbbcb9ee32105",
+      "bd09mc": [
+        12986600,
+        4858290
+      ]
+    },
+    {
+      "id": "longhu-chenyu",
+      "baidu_uid": "9a8ad4a83adbb363e81e9721",
+      "bd09mc": [
+        12987000,
+        4858240
+      ]
+    },
+    {
+      "id": "langyue-hefeng",
+      "baidu_uid": "42e12d51aa16b4a27f29bd2b",
+      "bd09mc": [
+        12949100,
+        4801630
+      ]
+    },
+    {
+      "id": "xihongmen-xiangshuwan",
+      "baidu_uid": "81f22c88e2e3de9c0a1cc794",
+      "bd09mc": [
+        12953400,
+        4808250
+      ]
+    },
+    {
+      "id": "guoyue-tiansong",
+      "baidu_uid": "562c9bbbbe2e69c6c9c3db5e",
+      "bd09mc": [
+        13007900,
+        4891550
+      ]
+    }
+  ],
+  "use_boundary": "Coordinates belong to selected Baidu UID results. Exact/normalized project matches are POI centers; sales-center and ambiguous-name results retain their lower match quality."
+}

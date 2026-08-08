@@ -1,0 +1,21 @@
+{
+  "dataset_id": "moonprop.water.beijing-sixth-ring",
+  "version": "1.0.0",
+  "preserved_from": "public/waterdata.json",
+  "preserved_at": "2026-08-08",
+  "original_file_modified_at": "2026-07-17T11:55:08+08:00",
+  "declared_sources": [
+    "OpenStreetMap for water geometry",
+    "government public information",
+    "news reporting",
+    "local gazetteer material"
+  ],
+  "known_limits": [
+    "The original dataset does not carry claim-level source URLs or publication dates.",
+    "Twenty-six of fifty-five entities are marked approximate.",
+    "Some source and recharge marks are descriptive and have no coordinates.",
+    "The map is illustrative and is not engineering survey data."
+  ],
+  "authority": "user-provided project data",
+  "review_required": true
+}

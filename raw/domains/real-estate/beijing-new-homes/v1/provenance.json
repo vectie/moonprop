@@ -1,0 +1,125 @@
+{
+  "dataset_id": "moonprop.real-estate.beijing-new-homes",
+  "version": "1.4.0",
+  "preserved_from": "user-provided shortlist in Codex task",
+  "preserved_at": "2026-08-08",
+  "source_packet": "raw/bootstrap/property-candidates-2026-08-08.md",
+  "source_packets": [
+    "raw/bootstrap/property-candidates-2026-08-08.md",
+    "raw/bootstrap/property-candidates-expansion-2026-08-08.md"
+  ],
+  "authority": "user-provided market claims with external screening",
+  "review_required": true,
+  "sources": [
+    {
+      "id": "beijing-housing-project-query",
+      "title": "北京市住房和城乡建设委员会：新建商品房项目查询",
+      "url": "https://bjjs.zjw.beijing.gov.cn/eportal/ui?isTrue=1&pageId=307670",
+      "type": "official registry entry",
+      "use": "Required next-hop authority for project, permit, building and unit status"
+    },
+    {
+      "id": "baidu-map-poi-verification",
+      "title": "百度地图楼盘 POI 查询",
+      "url": "https://map.baidu.com/",
+      "type": "map POI search",
+      "use": "Provides searched POI UID, address and BD09MC point preserved in baidu-poi-verification.json; converted to WGS84 for Leaflet display"
+    },
+    {
+      "id": "cscec-qihai-opening",
+      "title": "中建三局开发的壹品海开·栖海澐颂项目在京开盘销售75亿元",
+      "url": "https://www.cscec.com/xwzx_new/zqydt_new/202303/3642350.html",
+      "type": "developer group disclosure",
+      "use": "Supports 2023-03-18 opening-date conflict"
+    },
+    {
+      "id": "jinmao-project-disclosure",
+      "title": "中国金茂 project disclosure",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0325/2025032500308_c.pdf",
+      "type": "listed-company disclosure",
+      "use": "Supports West Hills Jinmao project identity and 2023 completion"
+    },
+    {
+      "id": "poly-project-disclosure",
+      "title": "保利发展 2026 corporate-bond prospectus",
+      "url": "https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2026-03-24/244849_20260324_BI2E.pdf",
+      "type": "listed-company disclosure",
+      "use": "Supports Jiahua Tianjun and Manyao project identity and sales context"
+    },
+    {
+      "id": "cohl-sales-disclosure",
+      "title": "中海企业发展集团有限公司 2026 disclosure",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-07-09/1225416916.PDF",
+      "type": "company disclosure",
+      "use": "Supports Ruiwenli project identity and contracted-sales balance context"
+    },
+    {
+      "id": "tianheng-2026-rating",
+      "title": "北京天恒置业集团有限公司 2026 rating report",
+      "url": "https://www.lhratings.com/reports/B1514-P71307-2023-GZ2026.pdf",
+      "type": "credit-rating report",
+      "use": "Supports Water Bank No. 1 project identity, sales progress, and earlier-opening characterization"
+    },
+    {
+      "id": "shoukai-xiyue-project",
+      "title": "首开股份：熙悦晴翠项目信息",
+      "url": "https://www.shoukaigufen.com/projectInfo_57.html",
+      "type": "developer project page",
+      "use": "Supports the 首开、卓越、北京建工 joint developer label"
+    },
+    {
+      "id": "beijing-investment-guoxianfu",
+      "title": "北京市投资促进服务局：国贤府PARK发布",
+      "url": "https://invest.beijing.gov.cn/zwgk/sqgzdt/202603/t20260318_4560418.html",
+      "type": "government project report",
+      "use": "Supports the 中建智地 developer brand for 北京国贤府"
+    },
+    {
+      "id": "jinyu-xisong",
+      "title": "首都建设报：北京隅·西颂项目启幕",
+      "url": "https://paper.bdcn-media.com/html/2025-04/09/content_4_3515.htm",
+      "type": "industry newspaper project report",
+      "use": "Supports the 金隅地产 developer brand for 北京隅·西颂"
+    },
+    {
+      "id": "powerchina-huaxifu-jinan",
+      "title": "中国电建地产：长安华曦府·金安",
+      "url": "https://fdc.powerchina.cn/col/col4722/art/2025/art_974fa2b9e717432fbe44e268a573fb68.html",
+      "type": "developer project page",
+      "use": "Supports project identity, developer brand, and 门头沟 location"
+    },
+    {
+      "id": "beijing-urban-construction-longyue",
+      "title": "北京城建集团好房子体系暨龍樾海序发布",
+      "url": "https://xinwen.bjd.com.cn/content/s69cdf8f6e4b0687a28936941.html",
+      "type": "municipal-news project report",
+      "use": "Supports 北京城建 developer brand and 龍樾海序 project identity"
+    },
+    {
+      "id": "jinyu-2026-project-disclosure",
+      "title": "金隅集团 2026 project disclosure",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033004026_c.pdf",
+      "type": "listed-company disclosure",
+      "use": "Supports 北京隅·海岄 and 花溪云锦 project identity"
+    },
+    {
+      "id": "portal-screening",
+      "title": "Dated project pages from Fang, Anjuke, 58, Leju and Loupan",
+      "type": "commercial aggregator screening",
+      "use": "Used only to find conflicts and candidate fields; not authoritative for live inventory"
+    }
+  ],
+  "known_limits": [
+    "All price, availability, sell-through, and layout values are dated claims and may already be stale.",
+    "The first packet contains 23 rows but only 22 unique projects because Beijing Runfu was duplicated across districts; the second packet adds 12 candidates and revises five existing records.",
+    "First-project opening dates and later-phase opening dates are mixed in the source.",
+    "Twenty-seven locations match exact or normalized project names, two are sales centers, and five remain ambiguous; no point is a cadastral boundary.",
+    "The colored 180m covers are visual search aids and must never be interpreted as parcel polygons.",
+    "Developer labels are presentation-level brand attributions, not substitutes for the exact legal development entity on a permit.",
+    "The expansion packet misfiles 京熙润府 under 通州; it is normalized to 房山 and retains the conflict.",
+    "朗月和风 is described with a land-acquisition date and contradictory sale status, so it is treated as not yet opened until verified.",
+    "No project has a complete permit-to-building-to-unit evidence chain in version 1.4.0.",
+    "North-south ventilation and square-layout claims require floorplan- and stack-level review.",
+    "Version 1.4 dossier fields marked 待补/待核 are explicit research gaps, not missing values to infer."
+  ]
+}

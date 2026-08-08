@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "moonprop.water-system.v1",
+  "title": "MoonProp Beijing water-system dataset",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["ring6", "ring5", "categories", "systems", "lakes"],
+  "$defs": {
+    "coordinate": {
+      "type": "array",
+      "prefixItems": [{"type": "number"}, {"type": "number"}],
+      "items": false,
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "optionalCoordinate": {
+      "oneOf": [
+        {"type": "array", "maxItems": 0},
+        {"$ref": "#/$defs/coordinate"}
+      ]
+    },
+    "path": {
+      "type": "array",
+      "minItems": 2,
+      "items": {"$ref": "#/$defs/coordinate"}
+    },
+    "mark": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "loc", "note", "external", "virt"],
+      "properties": {
+        "name": {"type": "string", "minLength": 1},
+        "loc": {"$ref": "#/$defs/optionalCoordinate"},
+        "note": {"type": "string"},
+        "external": {"type": "boolean"},
+        "virt": {"type": "boolean"}
+      }
+    },
+    "category": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["label", "color", "weight", "dash"],
+      "properties": {
+        "label": {"type": "string", "minLength": 1},
+        "color": {"type": "string", "pattern": "^#[0-9A-Fa-f]{6}$"},
+        "weight": {"type": "number", "exclusiveMinimum": 0},
+        "dash": {"type": "string"}
+      }
+    },
+    "system": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "cat", "km", "paths", "label", "desc", "outflow", "inflows", "sources", "recharges", "notes", "approx"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[A-Za-z0-9_-]+$"},
+        "name": {"type": "string", "minLength": 1},
+        "cat": {"type": "string", "minLength": 1},
+        "km": {"type": "number", "minimum": 0},
+        "paths": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/path"}},
+        "label": {"$ref": "#/$defs/coordinate"},
+        "desc": {"type": "string", "minLength": 1},
+        "outflow": {"type": "string", "minLength": 1},
+        "inflows": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+        "sources": {"type": "array", "items": {"$ref": "#/$defs/mark"}},
+        "recharges": {"type": "array", "items": {"$ref": "#/$defs/mark"}},
+        "notes": {"type": "string"},
+        "approx": {"type": "boolean"}
+      }
+    },
+    "lake": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "polys", "label", "cat", "inflows", "desc", "sources", "recharges", "outflow", "notes", "approx"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[A-Za-z0-9_-]+$"},
+        "name": {"type": "string", "minLength": 1},
+        "polys": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/path"}},
+        "label": {"$ref": "#/$defs/coordinate"},
+        "cat": {"const": "lake"},
+        "inflows": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+        "desc": {"type": "string", "minLength": 1},
+        "sources": {"type": "array", "items": {"$ref": "#/$defs/mark"}},
+        "recharges": {"type": "array", "items": {"$ref": "#/$defs/mark"}},
+        "outflow": {"type": "string", "minLength": 1},
+        "notes": {"type": "string"},
+        "approx": {"type": "boolean"}
+      }
+    }
+  },
+  "properties": {
+    "ring6": {"$ref": "#/$defs/path"},
+    "ring5": {"type": "array", "items": {"$ref": "#/$defs/path"}},
+    "categories": {"type": "object", "minProperties": 1, "additionalProperties": {"$ref": "#/$defs/category"}},
+    "systems": {"type": "array", "items": {"$ref": "#/$defs/system"}},
+    "lakes": {"type": "array", "items": {"$ref": "#/$defs/lake"}}
+  }
+}

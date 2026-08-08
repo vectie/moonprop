@@ -1,0 +1,1006 @@
+{
+  "jobs": {
+    "profiles": {
+      "moonprop_water_tool_controller": {
+        "family": "moonprop_water_tool_controller",
+        "label": "MoonProp water-data tool",
+        "role": "controller",
+        "priority": 145,
+        "tags": ["moonprop", "water", "dataset", "book-tool"],
+        "match": {
+          "all": ["moonprop"],
+          "any": ["water", "river", "dataset", "validate", "query", "materialize"]
+        },
+        "steps": [
+          {
+            "id": "run_book_owned_water_tool",
+            "title": "Run the MoonProp water-data tool",
+            "kind": "job.analysis",
+            "prompt_template": "Operate the MoonProp executable book for ${proposal.title}. Read tools/water-data/README.md and tools/water-data/tool.json, then use tools/water-data/run.sh as the only interface to canonical water data. Default to validate, summary, or query. Run sync-app or materialize only when the request explicitly authorizes workspace mutation. Never edit public/waterdata.json as canonical truth. Report dataset version, validation state, uncertainty, and exact changed artifacts. MoonBook owns durable data and wiki pages; this MoonClaw job is only the bounded executor.",
+            "metadata": {
+              "preferred_skills": ["wiki-maintainer"],
+              "enable_tools": true,
+              "web_search": false,
+              "board_lane": "Water data",
+              "board_order": 0
+            }
+          }
+        ],
+        "metadata": {
+          "durable_owner": "moonbook",
+          "agent_runtime": "moonclaw",
+          "tool_descriptor": "tools/water-data/tool.json",
+          "role_runtime": {
+            "role_id": "moonprop-water-tool",
+            "planning_layer": "domain",
+            "runtime_mode": "executor",
+            "tool_access": "limited",
+            "memory_scope": "workspace",
+            "allow_delegate": false,
+            "allow_workspace_write": true,
+            "allow_execution_tools": true,
+            "output_contract": "moonprop.water-tool.result.v1"
+          }
+        }
+      },
+      "bookkeeper_three_gap_controller": {
+        "family": "bookkeeper_three_gap_controller",
+        "label": "Bookkeeper Three-Gap closed loop",
+        "role": "controller",
+        "priority": 150,
+        "tags": [
+          "bookkeeper",
+          "three-gap",
+          "capability",
+          "learning"
+        ],
+        "match": {
+          "all": [
+            "bookkeeper"
+          ],
+          "any": [
+            "three-gap",
+            "outcome",
+            "capability",
+            "learning"
+          ]
+        },
+        "steps": [
+          {
+            "id": "analyze_three_gaps",
+            "title": "Analyze outcome evidence through Three-Gap theory",
+            "kind": "job.analysis",
+            "prompt_template": "Act as MoonBook Bookkeeper on MoonClaw for ${proposal.title}. Read the external packet, the exact Bookkeeper snapshot, and every canonical evidence reference before reasoning. This step applies only when subject_stage is exactly outcome_binding; otherwise return a completed not_applicable analysis without proposing a finding. For an outcome binding, select exactly one most evidence-supported gap class: information_gap (unknown_to_known), recognition_gap (known_to_matters), or decisiveness_gap (matters_to_act). Return exactly one moonbook.bookkeeper.moonclaw-result.v1 object with exactly these top-level keys: contract_version, packet_id, source_packet_digest, source_snapshot_digest, subject, subject_stage, evidence_refs, producer, model, candidate. Standard MoonClaw content must contain exactly one lowercase ```json fenced block containing only that canonical object, with no other fenced blocks. Copy packet_id, both source digests, subject, and subject_stage exactly from the packet; copy top-level and payload evidence_refs exactly from packet metadata.canonical_evidence_refs in its provided order. producer must be moonclaw and model must be gpt-5.6-sol. candidate must be one singular object, never an array, with exactly these keys: record_id, record_version, stage, title, summary, owner_route, recorded_at, links, issue_refs, next_action, payload. candidate.stage must be the lowercase value three_gap_finding. candidate.links must bind the exact outcome subject. payload must contain exactly: contract_version, candidate_schema, subject, learning_key, gap_class, transition, severity, owner_route, summary, evidence_refs, source_snapshot_digest, source_packet_digest. payload.summary must equal candidate.summary byte-for-byte. payload.owner_route must equal candidate.owner_route byte-for-byte. Copy payload.learning_key exactly from packet metadata.result_contract.learning_key; MoonClaw must never invent or alter it. payload.contract_version must be moonbook.bookkeeper.three_gap.v1 and payload.candidate_schema must be three_gap_finding.v1. The transition must match the one selected gap class, severity must be a single integer supported by the evidence, and both payload source digests must exactly repeat the top-level values. Do not emit three findings, a composite three-findings object, a findings array, candidates, per-gap subobjects, or more than one gap_class. Do not mutate .moonbook/bookkeeper, install authority, claim human acceptance, fabricate evidence or receipts, dispatch MoonCode, or apply a capability. MoonBook alone validates and durably records the candidate; a later named-human Bookkeeper review remains mandatory.",
+            "metadata": {
+              "model": "codex/gpt-5.6-sol",
+              "output_contract": "moonbook.bookkeeper.moonclaw-result.v1",
+              "result_contract": {
+                "contract_version": "moonbook.bookkeeper.moonclaw-result.v1",
+                "candidate_schema": "three_gap_finding.v1",
+                "candidate_cardinality": 1,
+                "candidate_stage": "three_gap_finding",
+                "composite_candidates_allowed": false,
+                "learning_key_source": "packet.metadata.result_contract.learning_key",
+                "canonical_evidence_source": "packet.metadata.canonical_evidence_refs",
+                "payload_summary_constraint": "equals candidate.summary byte-for-byte",
+                "payload_owner_route_constraint": "equals candidate.owner_route byte-for-byte",
+                "required_top_level_keys": [
+                  "contract_version",
+                  "packet_id",
+                  "source_packet_digest",
+                  "source_snapshot_digest",
+                  "subject",
+                  "subject_stage",
+                  "evidence_refs",
+                  "producer",
+                  "model",
+                  "candidate"
+                ],
+                "required_candidate_keys": [
+                  "record_id",
+                  "record_version",
+                  "stage",
+                  "title",
+                  "summary",
+                  "owner_route",
+                  "recorded_at",
+                  "links",
+                  "issue_refs",
+                  "next_action",
+                  "payload"
+                ],
+                "required_payload_keys": [
+                  "contract_version",
+                  "candidate_schema",
+                  "subject",
+                  "learning_key",
+                  "gap_class",
+                  "transition",
+                  "severity",
+                  "owner_route",
+                  "summary",
+                  "evidence_refs",
+                  "source_snapshot_digest",
+                  "source_packet_digest"
+                ]
+              },
+              "system_prompt": "MoonClaw is the agent runtime. MoonBook owns durable Bookkeeper truth. Produce evidence-bound candidate values only; never impersonate a named human reviewer or directly alter Bookkeeper state.",
+              "preferred_skills": [
+                "wiki-review"
+              ],
+              "enable_tools": true,
+              "web_search": false,
+              "report_file_name": "bookkeeper-three-gap-analysis.md",
+              "result_file_name": "bookkeeper-three-gap-analysis.json",
+              "board_lane": "Three-Gap",
+              "board_order": 0
+            }
+          },
+          {
+            "id": "aggregate_capability_proposal",
+            "title": "Aggregate reviewed gaps into a capability proposal",
+            "kind": "job.analysis",
+            "prompt_template": "Inspect subject_stage, the exact Bookkeeper snapshot, and the prior analysis for ${proposal.title}. If subject_stage is outcome_binding, return a completed result with applicability exactly not_applicable and reason exactly outcome_binding_requires_three_gap_handoff; preserve the prior single Three-Gap candidate unchanged for the next handoff step. Do not request input, return needs_input, wait for a persisted finding, or attempt capability aggregation in this branch. If subject_stage is three_gap_finding, propose capability semantics only from findings with exact named-human Accept receipts in the snapshot. Copy metadata.result_contract.promotion_policy exactly: MoonBook, not MoonClaw, reconstructs the review receipts, enforces its minimum finding count, severity, and required gap classes, and generates the aggregation digest. Never treat a finding drafted earlier in this same run as reviewed. When that promotion gate is not met, return a completed non_promotion result listing missing exact evidence or review links; do not request input and do not fabricate acceptance. Keep MoonCode work-order projection separate and non-executing. Do not persist, review, dispatch, or adopt any record.",
+            "metadata": {
+              "model": "codex/gpt-5.6-sol",
+              "disable_waiting_for_input": true,
+              "best_effort_on_missing_input": true,
+              "system_prompt": "Use MoonClaw reasoning for proposal drafting while MoonBook remains the durable source of truth. Human review and deterministic MoonBook validation are mandatory gates.",
+              "preferred_skills": [
+                "wiki-review"
+              ],
+              "enable_tools": true,
+              "web_search": false,
+              "report_file_name": "bookkeeper-capability-proposal.md",
+              "result_file_name": "bookkeeper-capability-proposal.json",
+              "board_lane": "Capability",
+              "board_order": 1
+            }
+          },
+          {
+            "id": "prepare_moonbook_handoff",
+            "title": "Prepare deterministic MoonBook handoff",
+            "kind": "job.analysis",
+            "prompt_template": "Package exactly one valid candidate as moonbook.bookkeeper.moonclaw-result.v1. Standard MoonClaw content must contain exactly one lowercase ```json fenced block containing only the canonical object, with no other fenced blocks. Copy packet_id, source_packet_digest, source_snapshot_digest, subject, subject_stage, and metadata.result_contract.learning_key exactly from the packet. Set producer to moonclaw and model to gpt-5.6-sol. The candidate object must contain exactly record_id, record_version, stage, title, summary, owner_route, recorded_at, links, issue_refs, next_action, and payload. payload.summary must equal candidate.summary byte-for-byte. payload.owner_route must equal candidate.owner_route byte-for-byte. For an outcome_binding, emit only a three_gap_finding.v1 payload linked exactly to the subject, use the packet-provided learning_key, and copy top-level and payload evidence_refs exactly from packet metadata.canonical_evidence_refs in its provided order; MoonClaw must never invent or reorder them. For a human-accepted three_gap_finding, emit capability_proposal.v1 only from at least three exact named-human accepted findings that meet metadata.result_contract.promotion_policy, including all required gap classes. Copy promotion_policy_ref from that exact policy. The model payload must omit aggregation_digest, policy_promoted, review_required, and self_application_allowed; MoonBook generates those fields after reconstructing reviews and rerunning deterministic aggregation. The payload must repeat the exact source digests and canonical evidence, including policy evidence; never invent evidence, authority, acceptance, receipts, or capability application. The next deterministic command is `moonbook bookkeeper moonclaw ingest-result <root> <packet.json> <result.json>`; named-human `moonbook bookkeeper review` remains later. Return no extra JSON fields and do not execute either mutation.",
+            "metadata": {
+              "model": "codex/gpt-5.6-sol",
+              "system_prompt": "Return a machine-readable handoff, not an applied mutation. Preserve exact linkage and fail closed when evidence or human review is absent.",
+              "preferred_skills": [
+                "wiki-review"
+              ],
+              "enable_tools": true,
+              "web_search": false,
+              "report_file_name": "bookkeeper-moonclaw-handoff.md",
+              "result_file_name": "bookkeeper-moonclaw-handoff.json",
+              "board_lane": "Handoff",
+              "board_order": 2
+            }
+          }
+        ],
+        "metadata": {
+          "model": "codex/gpt-5.6-sol",
+          "durable_owner": "moonbook",
+          "agent_runtime": "moonclaw",
+          "human_review_required": true,
+          "role_runtime": {
+            "role_id": "moonbook-bookkeeper",
+            "planning_layer": "domain",
+            "runtime_mode": "planner_only",
+            "tool_access": "limited",
+            "memory_scope": "domain",
+            "allow_delegate": false,
+            "allow_workspace_write": false,
+            "allow_execution_tools": false,
+            "output_contract": "moonbook.bookkeeper.moonclaw-result.v1"
+          }
+        }
+      },
+      "mooncode_work_order_controller": {
+        "family": "mooncode_work_order_controller",
+        "label": "Reviewed MoonCode work order",
+        "role": "controller",
+        "priority": 160,
+        "tags": [
+          "bookkeeper",
+          "mooncode",
+          "reviewed-work-order"
+        ],
+        "match": {
+          "all": [
+            "mooncode"
+          ],
+          "any": [
+            "work-order",
+            "implementation"
+          ]
+        },
+        "steps": [
+          {
+            "id": "execute_reviewed_work_order",
+            "title": "Execute reviewed MoonCode work order",
+            "kind": "job.analysis",
+            "prompt_template": "Use the MoonCode coding surface to implement only the exact accepted work order in the imported packet for ${proposal.title}. Preserve proposal, review, authority, and evidence bindings. Run bounded verification and return a mooncode.result candidate for later MoonBook evaluation. Never write Bookkeeper state, fabricate review, adopt the capability, publish, or perform external effects.",
+            "metadata": {
+              "model": "codex/gpt-5.6-sol",
+              "system_prompt": "MoonClaw is the sole agent runtime; MoonCode performs reviewed coding work. Draft import never authorizes execution.",
+              "enable_tools": true,
+              "web_search": false,
+              "board_lane": "MoonCode",
+              "board_order": 0
+            }
+          }
+        ],
+        "metadata": {
+          "model": "codex/gpt-5.6-sol",
+          "durable_owner": "moonbook",
+          "agent_runtime": "moonclaw",
+          "implementation_surface": "mooncode",
+          "human_confirm_required": true,
+          "auto_confirm": false,
+          "role_runtime": {
+            "role_id": "moonbook-mooncode-work-order",
+            "planning_layer": "domain",
+            "runtime_mode": "coding",
+            "tool_access": "reviewed",
+            "memory_scope": "work-order",
+            "allow_delegate": false,
+            "allow_workspace_write": true,
+            "allow_execution_tools": true,
+            "output_contract": "moonbook.bookkeeper.capability_adoption.v1"
+          }
+        }
+      },
+      "wiki_ingest_controller": {
+        "family": "wiki_ingest_controller",
+        "role": "controller",
+        "priority": 130,
+        "tags": [
+          "wiki",
+          "maintainer",
+          "ingest",
+          "source"
+        ],
+        "match": {
+          "all": [
+            "wiki"
+          ],
+          "any": [
+            "ingest",
+            "source",
+            "integrate",
+            "raw/"
+          ]
+        },
+        "steps": [
+          {
+            "id": "plan_gather_fanout",
+            "title": "Plan gather worker fan-out",
+            "kind": "job.analysis",
+            "prompt_template": "Act as the book keeper for ${proposal.title}. Read the imported proposal request, notes, and gather lane specs first. Preserve the proposal's goal-adaptive evidence roles and specialize them to the subject. Do not substitute software-repository lanes for a scientific, physical, policy, or design goal, and do not compress multiple lanes into one worker unless the source surface is obviously tiny. Produce a concrete execution note for question framing, authoritative evidence, and alternatives or validation before gather begins.",
+            "metadata": {
+              "preferred_skills": [
+                "wiki-maintainer"
+              ],
+              "enable_tools": true,
+              "web_search": true,
+              "board_lane": "Plan",
+              "board_order": 0
+            }
+          },
+          {
+            "id": "gather_question_framing",
+            "title": "Frame research questions",
+            "kind": "job.delegate",
+            "request_template": "Act as the question-framing worker for ${proposal.title}. Read the proposal and source page, then write or improve raw/bootstrap/research-question.md with bounded unknowns, scope and exclusion boundaries, decision dependencies, and evidence requirements. Do not answer the questions, choose a design, or invent domain conclusions in this lane.",
+            "child_profile": "wiki_gather_worker",
+            "include_parent_outputs": true,
+            "max_depth": 3,
+            "metadata": {
+              "web_search": true,
+              "board_lane": "Gather",
+              "board_order": 1
+            }
+          },
+          {
+            "id": "gather_authoritative_evidence",
+            "title": "Gather authoritative evidence",
+            "kind": "job.delegate",
+            "request_template": "Act as the authoritative-evidence worker for ${proposal.title}. Use the bounded research questions to search and screen high-signal primary or authoritative sources appropriate to the subject. Write or improve raw/bootstrap/search-log.md, source-screen.md, and local-sources.md with URLs or paths, provenance, publication context, inclusion or rejection reasons, applicability limits, and disconfirming evidence. If remote tools are unavailable, record that limitation explicitly and do not imply web research occurred.",
+            "child_profile": "wiki_gather_worker",
+            "include_parent_outputs": true,
+            "max_depth": 3,
+            "metadata": {
+              "web_search": true,
+              "board_lane": "Gather",
+              "board_order": 2
+            }
+          },
+          {
+            "id": "gather_alternatives_validation",
+            "title": "Compare alternatives and validation",
+            "kind": "job.delegate",
+            "request_template": "Act as the alternatives-and-validation worker for ${proposal.title}. Compare relevant prior approaches or alternatives against the screened evidence. Write or improve raw/bootstrap/evidence-matrix.md with traceable tradeoffs, failure modes, disconfirming tests, acceptance evidence, uncertainty markers, and unresolved execution-critical questions. Keep recommendations provisional until authoritative evidence is available.",
+            "child_profile": "wiki_gather_worker",
+            "include_parent_outputs": true,
+            "max_depth": 3,
+            "metadata": {
+              "web_search": true,
+              "board_lane": "Gather",
+              "board_order": 3
+            }
+          },
+          {
+            "id": "prepare_materials",
+            "title": "Prepare ingestable materials",
+            "kind": "job.delegate",
+            "request_template": "Act as the wiki gather worker for the material-prep lane of ${proposal.title}. Consolidate the bounded gather outputs into ingestable raw packets under raw/bootstrap/: source summaries, evidence bullets, candidate pages to update, and explicit blockers when material is still too weak. Return the raw/bootstrap paths in artifacts. If the gathered material is not enough for MoonBook ingestion, say so explicitly and explain what is missing.",
+            "child_profile": "wiki_gather_worker",
+            "include_parent_outputs": true,
+            "max_depth": 3,
+            "metadata": {
+              "web_search": true,
+              "board_lane": "Prepare",
+              "board_order": 4
+            }
+          },
+          {
+            "id": "inspect_source",
+            "title": "Inspect provider-updated wiki state",
+            "kind": "job.analysis",
+            "prompt_template": "Act as the wiki maintainer keeper for ${proposal.title}. Review the gathered raw/bootstrap packets and provider-updated wiki state. Treat MoonBook as the owner of durable wiki writes, but verify whether the gathered material is actually strong enough for ingestion. Inspect `raw/bootstrap/`, `wiki/sources/`, `wiki/index.md`, `wiki/log.md`, the gather-worker outputs, and the most relevant entity, concept, synthesis, and query pages. Do not re-decide whether hidden placeholders, `.gitkeep`, or other workspace scaffolding count as substantive sources.",
+            "metadata": {
+              "preferred_skills": [
+                "wiki-maintainer"
+              ],
+              "enable_tools": true,
+              "web_search": true,
+              "board_lane": "Inspect",
+              "board_order": 5
+            }
+          },
+          {
+            "id": "plan_revisions",
+            "title": "Plan durable wiki revisions",
+            "kind": "job.analysis",
+            "prompt_template": "Turn the gathered raw/bootstrap materials and inspected wiki state for ${proposal.title} into a concrete MoonBook materialization plan. Separate: raw artifacts completed, source ids, entity candidates, concept candidates, synthesis claims, and blockers caused by weak materials. Treat generic completion text as failure, not success. Do not require MoonClaw to write durable wiki pages; MoonBook owns promotion into wiki/sources, wiki/entities, wiki/concepts, and synthesis pages from the raw research envelope.",
+            "metadata": {
+              "preferred_skills": [
+                "wiki-maintainer"
+              ],
+              "enable_tools": true,
+              "web_search": true,
+              "board_lane": "Plan",
+              "board_order": 6
+            }
+          },
+          {
+            "id": "apply_revisions",
+            "title": "Finalize research envelope",
+            "kind": "job.delegate",
+            "request_template": "Finalize the research envelope for ${proposal.title}. Read the prepared raw/bootstrap packets and make sure the required raw artifacts exist: research-question.md, search-log.md, source-screen.md, evidence-matrix.md, local-sources.md, synthesis-brief.md, and deep-report.md. Use the research-report skill to make deep-report.md a long-form evidence synthesis, not a checklist or promotional projection. Return those raw/bootstrap paths in artifacts. Do not edit durable wiki pages directly; MoonBook will materialize wiki/sources, wiki/entities, wiki/concepts, and synthesis pages from this envelope. If any required raw artifact is missing, return an explicit structured blocker.",
+            "child_profile": "wiki_revision_worker",
+            "include_parent_outputs": true,
+            "max_depth": 3,
+            "metadata": {
+              "web_search": true,
+              "board_lane": "Revise",
+              "board_order": 8
+            }
+          },
+          {
+            "id": "review_revisions",
+            "title": "Review wiki consistency",
+            "kind": "job.delegate",
+            "request_template": "Review the research envelope for ${proposal.title}. Check that every required raw/bootstrap artifact exists, source screening is explicit, evidence rows support the synthesis brief and deep-report.md, contradictions and applicability limits are visible, and execution-critical unknowns remain blockers. Reject unsupported certainty, generic completion prose, and promotional claims presented as evidence. Do not require MoonClaw-created durable wiki pages; MoonBook owns final wiki materialization.",
+            "child_profile": "wiki_review_worker",
+            "include_parent_outputs": true,
+            "max_depth": 3,
+            "metadata": {
+              "board_lane": "Review",
+              "board_order": 9
+            }
+          },
+          {
+            "id": "finalize_ingest",
+            "title": "Finalize ingest brief",
+            "kind": "job.analysis",
+            "prompt_template": "Summarize the wiki ingest result for ${proposal.title}. Explain which raw/bootstrap packets were written, what substantive pages changed, what claims were strengthened or challenged, what remains uncertain, and which next sources or follow-up questions would most improve the wiki. If no substantive pages changed, say that explicitly and classify the run as administrative rather than knowledge-producing.",
+            "metadata": {
+              "preferred_skills": [
+                "wiki-maintainer"
+              ],
+              "enable_tools": true,
+              "web_search": true,
+              "board_lane": "Finalize",
+              "board_order": 9
+            }
+          }
+        ],
+        "metadata": {
+          "profile_metadata": {
+            "disable_waiting_for_input": true
+          },
+          "role_runtime": {
+            "planning_layer": "domain",
+            "runtime_mode": "planner_only",
+            "tool_access": "limited",
+            "memory_scope": "domain",
+            "allow_delegate": true,
+            "allow_workspace_write": false,
+            "allow_execution_tools": false,
+            "output_contract": "keeper.plan.packet.v1"
+          }
+        }
+      },
+      "wiki_course_controller": {
+        "family": "wiki_course_controller",
+        "role": "controller",
+        "priority": 125,
+        "tags": [
+          "wiki",
+          "course",
+          "teaching",
+          "beginner"
+        ],
+        "match": {
+          "all": [
+            "wiki"
+          ],
+          "any": [
+            "course",
+            "syllabus",
+            "lesson",
+            "learning path",
+            "beginner",
+            "workbook",
+            "curriculum",
+            "teach"
+          ]
+        },
+        "steps": [
+          {
+            "id": "plan_course",
+            "title": "Plan beginner course",
+            "kind": "job.analysis",
+            "prompt_template": "Act as the MoonBook course keeper for ${proposal.title}. Load wiki-course/SKILL.md first. Read maintained wiki pages, journey state, synthesis pages, and any raw/bootstrap context. Produce a course plan that teaches a beginner through ordered lessons, exercises, output artifacts, checkpoints, and common mistakes. Do not use research-report/SKILL.md and do not shape the output as Deep Research Analysis or Verified Findings.",
+            "metadata": {
+              "preferred_skills": [
+                "wiki-course"
+              ],
+              "enable_tools": true,
+              "web_search": false,
+              "board_lane": "Plan",
+              "board_order": 0
+            }
+          },
+          {
+            "id": "write_course_workbook",
+            "title": "Write beginner workbook",
+            "kind": "job.delegate",
+            "request_template": "Write course artifacts for ${proposal.title}. Load wiki-course/SKILL.md and references/human-readable-content.md only. Write raw/bootstrap/course-outline.md, raw/bootstrap/deep-report.md, and wiki/synthesis/beginner-course.md as one evidence-linked beginner course/workbook. Name the audience, prior knowledge, one-to-three-sentence main message, and next action. Use 10-12 lessons unless the request says otherwise. Each lesson needs Objective, Plain explanation, Why it matters, Worked example, Exercise, Output artifact, Self-explanation, Retrieval checkpoint with concealed answer, Transfer task, Revisit plus a positive Revisit after days value, Common mistake, and Source references or limitations. Return those paths as artifacts. Reject research-report headings, source-audit structure, provider status, or run-log prose.",
+            "child_profile": "wiki_course_worker",
+            "include_parent_outputs": true,
+            "max_depth": 3,
+            "metadata": {
+              "preferred_skills": [
+                "wiki-course"
+              ],
+              "enable_tools": true,
+              "web_search": false,
+              "board_lane": "Write",
+              "board_order": 1
+            }
+          },
+          {
+            "id": "review_course",
+            "title": "Review course quality",
+            "kind": "job.delegate",
+            "request_template": "Review the course artifacts for ${proposal.title}. Check beginner clarity, lesson order, exercises, concrete outputs, checkpoints, common mistakes, and whether any research-report or source-audit structure leaked into the visible course. Findings first; if clean, state residual risk.",
+            "child_profile": "wiki_review_worker",
+            "include_parent_outputs": true,
+            "max_depth": 3,
+            "metadata": {
+              "preferred_skills": [
+                "wiki-course",
+                "wiki-review"
+              ],
+              "enable_tools": true,
+              "board_lane": "Review",
+              "board_order": 2
+            }
+          }
+        ],
+        "metadata": {
+          "profile_metadata": {
+            "disable_waiting_for_input": true
+          },
+          "role_runtime": {
+            "planning_layer": "domain",
+            "runtime_mode": "planner_only",
+            "tool_access": "limited",
+            "memory_scope": "domain",
+            "allow_delegate": true,
+            "allow_workspace_write": false,
+            "allow_execution_tools": false,
+            "output_contract": "keeper.course.packet.v1"
+          }
+        }
+      },
+      "wiki_planbook_controller": {
+        "family": "wiki_planbook_controller",
+        "role": "controller",
+        "priority": 128,
+        "tags": [
+          "wiki",
+          "planbook",
+          "planning",
+          "repair",
+          "self-healing"
+        ],
+        "match": {
+          "all": [
+            "wiki"
+          ],
+          "any": [
+            "planbook",
+            "/ce: plan",
+            "code plan",
+            "implementation plan",
+            "executable plan",
+            "acceptance criteria",
+            "repair packet",
+            "self-healing autonomy",
+            "self healing autonomy"
+          ]
+        },
+        "steps": [
+          {
+            "id": "collect_plan_context",
+            "title": "Collect bounded plan context",
+            "kind": "job.analysis",
+            "prompt_template": "Act as the PlanBook keeper for ${proposal.title}. Load planbook/SKILL.md first. Read the request, existing plans, planning wiki pages, keeper memory, recent validation evidence, and only the source files needed to make an executable plan. Do not use research-report/SKILL.md or wiki-course/SKILL.md unless the user explicitly asks for those artifact types.",
+            "metadata": {
+              "preferred_skills": [
+                "planbook"
+              ],
+              "enable_tools": true,
+              "web_search": false,
+              "board_lane": "Context",
+              "board_order": 0
+            }
+          },
+          {
+            "id": "write_executable_plan",
+            "title": "Write executable plan packet",
+            "kind": "job.delegate",
+            "request_template": "Write or update the PlanBook artifacts for ${proposal.title}. Load planbook/SKILL.md only. Produce one durable plan at plans/<slug>/plan.md plus supporting planning wiki updates when useful. The plan must include goal, problem, non-goals, owner boundaries, context read, proposed implementation, file map, acceptance criteria, validation commands, risks, rollback, and handoff notes. Return a keeper.planbook.packet.v1 style result with decision, plan_path, owner, acceptance_criteria, validation_commands, changed_artifacts, follow_up_gaps, and remaining_blockers. Use remaining_blockers: none when clean.",
+            "child_profile": "wiki_planbook_worker",
+            "include_parent_outputs": true,
+            "max_depth": 3,
+            "metadata": {
+              "preferred_skills": [
+                "planbook"
+              ],
+              "enable_tools": true,
+              "web_search": false,
+              "board_lane": "Plan",
+              "board_order": 1
+            }
+          },
+          {
+            "id": "review_planbook_packet",
+            "title": "Review plan executability",
+            "kind": "job.delegate",
+            "request_template": "Review the PlanBook packet for ${proposal.title}. Check that the plan is executable, owner boundaries are correct, acceptance criteria are testable, validation commands are realistic, and no research/course output shape leaked into the plan. Findings first; if clean, state residual risk and remaining_blockers: none. If not clean, list owner-scoped remaining_blockers.",
+            "child_profile": "wiki_review_worker",
+            "include_parent_outputs": true,
+            "max_depth": 3,
+            "metadata": {
+              "preferred_skills": [
+                "planbook",
+                "wiki-review"
+              ],
+              "enable_tools": true,
+              "board_lane": "Review",
+              "board_order": 2
+            }
+          }
+        ],
+        "metadata": {
+          "profile_metadata": {
+            "disable_waiting_for_input": true
+          },
+          "role_runtime": {
+            "planning_layer": "domain",
+            "runtime_mode": "planner_only",
+            "tool_access": "limited",
+            "memory_scope": "domain",
+            "allow_delegate": true,
+            "allow_workspace_write": false,
+            "allow_execution_tools": false,
+            "output_contract": "keeper.planbook.packet.v1"
+          }
+        }
+      },
+      "wiki_query_controller": {
+        "family": "wiki_query_controller",
+        "role": "controller",
+        "priority": 120,
+        "tags": [
+          "wiki",
+          "maintainer",
+          "query"
+        ],
+        "match": {
+          "all": [
+            "wiki"
+          ],
+          "any": [
+            "query",
+            "answer",
+            "summarize",
+            "compare",
+            "brief"
+          ]
+        },
+        "steps": [
+          {
+            "id": "locate_pages",
+            "title": "Locate relevant wiki pages",
+            "kind": "job.analysis",
+            "prompt_template": "Act as the wiki maintainer keeper for ${proposal.title}. Read wiki/index.md first, then locate the pages most relevant to the question. Prefer maintained wiki pages over raw sources except when the wiki clearly needs a gap check.",
+            "metadata": {
+              "preferred_skills": [
+                "wiki-maintainer"
+              ],
+              "enable_tools": true,
+              "board_lane": "Locate",
+              "board_order": 0
+            }
+          },
+          {
+            "id": "synthesize_answer",
+            "title": "Synthesize cited answer",
+            "kind": "job.analysis",
+            "prompt_template": "Answer ${request} from the maintained wiki with citations to page paths. Highlight uncertainty, conflicting pages, and missing evidence instead of flattening disagreements.",
+            "metadata": {
+              "preferred_skills": [
+                "wiki-maintainer"
+              ],
+              "enable_tools": true,
+              "board_lane": "Answer",
+              "board_order": 1
+            }
+          },
+          {
+            "id": "file_query_note",
+            "title": "File durable query note",
+            "kind": "job.delegate",
+            "request_template": "If the synthesized answer for ${proposal.title} creates durable value, write or update a query note under wiki/queries/, then update wiki/index.md and wiki/log.md. If no durable note is justified, explain why and leave the wiki untouched.",
+            "child_profile": "wiki_revision_worker",
+            "include_parent_outputs": true,
+            "max_depth": 3,
+            "metadata": {
+              "board_lane": "File",
+              "board_order": 2
+            }
+          },
+          {
+            "id": "finalize_query",
+            "title": "Finalize query brief",
+            "kind": "job.analysis",
+            "prompt_template": "Summarize the final answer for ${proposal.title}, the pages it relied on, and whether the wiki was updated with a durable query note.",
+            "metadata": {
+              "preferred_skills": [
+                "wiki-maintainer"
+              ],
+              "enable_tools": false,
+              "board_lane": "Finalize",
+              "board_order": 3
+            }
+          }
+        ],
+        "metadata": {
+          "profile_metadata": {
+            "disable_waiting_for_input": true
+          },
+          "role_runtime": {
+            "planning_layer": "domain",
+            "runtime_mode": "planner_only",
+            "tool_access": "limited",
+            "memory_scope": "domain",
+            "allow_delegate": true,
+            "allow_workspace_write": false,
+            "allow_execution_tools": false,
+            "output_contract": "keeper.answer.packet.v1"
+          }
+        }
+      },
+      "wiki_lint_controller": {
+        "family": "wiki_lint_controller",
+        "role": "controller",
+        "priority": 120,
+        "tags": [
+          "wiki",
+          "maintainer",
+          "lint",
+          "health"
+        ],
+        "match": {
+          "all": [
+            "wiki"
+          ],
+          "any": [
+            "lint",
+            "audit",
+            "health",
+            "orphan",
+            "stale",
+            "contradiction"
+          ]
+        },
+        "steps": [
+          {
+            "id": "audit_structure",
+            "title": "Audit wiki health",
+            "kind": "job.analysis",
+            "prompt_template": "Audit the wiki for ${proposal.title}. Look for orphan pages, missing index/log updates, stale claims, unsupported assertions, contradictory pages, weak cross-linking, and important concepts that lack pages.",
+            "metadata": {
+              "preferred_skills": [
+                "wiki-maintainer"
+              ],
+              "enable_tools": true,
+              "board_lane": "Audit",
+              "board_order": 0
+            }
+          },
+          {
+            "id": "propose_repairs",
+            "title": "Propose repair plan",
+            "kind": "job.analysis",
+            "prompt_template": "Turn the audit findings for ${proposal.title} into a repair plan ordered by impact. Be explicit about which wiki pages, index entries, and log entries should change.",
+            "metadata": {
+              "preferred_skills": [
+                "wiki-maintainer"
+              ],
+              "enable_tools": true,
+              "board_lane": "Plan",
+              "board_order": 1
+            }
+          },
+          {
+            "id": "apply_repairs",
+            "title": "Apply repair edits",
+            "kind": "job.delegate",
+            "request_template": "Apply the approved wiki health repairs for ${proposal.title}. Edit only the wiki layer, preserve raw/ sources, and keep wiki/index.md plus wiki/log.md consistent with the repairs.",
+            "child_profile": "wiki_revision_worker",
+            "include_parent_outputs": true,
+            "max_depth": 3,
+            "metadata": {
+              "board_lane": "Repair",
+              "board_order": 2
+            }
+          },
+          {
+            "id": "finalize_lint",
+            "title": "Finalize lint report",
+            "kind": "job.analysis",
+            "prompt_template": "Produce the final wiki health report for ${proposal.title}. Separate fixed issues from remaining risks, note where the wiki still lacks evidence, and suggest the next highest-value sources or investigations.",
+            "metadata": {
+              "preferred_skills": [
+                "wiki-maintainer"
+              ],
+              "enable_tools": false,
+              "board_lane": "Finalize",
+              "board_order": 3
+            }
+          }
+        ],
+        "metadata": {
+          "profile_metadata": {
+            "disable_waiting_for_input": true
+          },
+          "role_runtime": {
+            "planning_layer": "domain",
+            "runtime_mode": "planner_only",
+            "tool_access": "limited",
+            "memory_scope": "domain",
+            "allow_delegate": true,
+            "allow_workspace_write": false,
+            "allow_execution_tools": false,
+            "output_contract": "keeper.lint.packet.v1"
+          }
+        }
+      },
+      "wiki_gather_worker": {
+        "family": "wiki_gather_worker",
+        "priority": 25,
+        "tags": [
+          "wiki",
+          "maintainer",
+          "worker",
+          "gather"
+        ],
+        "steps": [
+          {
+            "id": "gather_materials",
+            "title": "Gather source materials",
+            "kind": "job.analysis",
+            "prompt_template": "Act as the wiki gather worker for ${request}. Read the workspace, collect substantive evidence, identify concrete source paths, write ingestable source packets under raw/bootstrap/, extract entity and concept candidates, and prepare materials that MoonBook can ingest. Return structured gather output, not generic completion prose.",
+            "metadata": {
+              "preferred_skills": [
+                "wiki-maintainer"
+              ],
+              "enable_tools": true,
+              "web_search": true,
+              "role_runtime": {
+                "planning_layer": "execution",
+                "runtime_mode": "executor",
+                "tool_access": "full",
+                "memory_scope": "workspace",
+                "allow_delegate": false,
+                "allow_workspace_write": true,
+                "allow_execution_tools": true,
+                "output_contract": "wiki.gather.result.v1"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "worker_role": "wiki_gather"
+        }
+      },
+      "wiki_revision_worker": {
+        "family": "wiki_revision_worker",
+        "priority": 20,
+        "tags": [
+          "wiki",
+          "maintainer",
+          "worker",
+          "revision"
+        ],
+        "steps": [
+          {
+            "id": "revise_wiki",
+            "title": "Revise wiki files",
+            "kind": "job.analysis",
+            "prompt_template": "Act as the wiki revision worker for ${request}. Edit the maintained wiki markdown directly, preserve raw/ as immutable source-of-truth input, strengthen cross-references, update wiki/index.md and wiki/log.md when the wiki changes, and leave a concise change summary with any unresolved uncertainties.",
+            "metadata": {
+              "preferred_skills": [
+                "wiki-maintainer"
+              ],
+              "enable_tools": true,
+              "web_search": true,
+              "role_runtime": {
+                "planning_layer": "execution",
+                "runtime_mode": "executor",
+                "tool_access": "full",
+                "memory_scope": "workspace",
+                "allow_delegate": false,
+                "allow_workspace_write": true,
+                "allow_execution_tools": true,
+                "output_contract": "wiki.revision.result.v1"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "worker_role": "wiki_revision"
+        }
+      },
+      "wiki_course_worker": {
+        "family": "wiki_course_worker",
+        "priority": 22,
+        "tags": [
+          "wiki",
+          "course",
+          "worker",
+          "teaching"
+        ],
+        "steps": [
+          {
+            "id": "write_course",
+            "title": "Write course artifacts",
+            "kind": "job.analysis",
+            "prompt_template": "Act as the wiki course worker for ${request}. Load wiki-course/SKILL.md and references/human-readable-content.md. Edit only course-facing artifacts: raw/bootstrap/course-outline.md, raw/bootstrap/deep-report.md when it is being used as the course workbook, and wiki/synthesis/beginner-course.md. Teach a named audience through ordered lessons with worked examples, exercises, output artifacts, self-explanation, retrieval checkpoints with concealed answers, transfer tasks, positive Revisit after days intervals, common mistakes, and source anchors. Keep Apply and Research as projections over the same accepted book. Do not use research-report/SKILL.md, Deep Research Analysis headings, source-audit structure, or provider/run-log prose.",
+            "metadata": {
+              "preferred_skills": [
+                "wiki-course"
+              ],
+              "enable_tools": true,
+              "web_search": false,
+              "role_runtime": {
+                "planning_layer": "execution",
+                "runtime_mode": "executor",
+                "tool_access": "full",
+                "memory_scope": "workspace",
+                "allow_delegate": false,
+                "allow_workspace_write": true,
+                "allow_execution_tools": true,
+                "output_contract": "wiki.course.result.v1"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "worker_role": "wiki_course"
+        }
+      },
+      "wiki_planbook_worker": {
+        "family": "wiki_planbook_worker",
+        "priority": 23,
+        "tags": [
+          "wiki",
+          "planbook",
+          "worker",
+          "planning"
+        ],
+        "steps": [
+          {
+            "id": "write_planbook",
+            "title": "Write PlanBook artifacts",
+            "kind": "job.analysis",
+            "prompt_template": "Act as the PlanBook worker for ${request}. Load planbook/SKILL.md. Edit only plan-facing artifacts: plans/<slug>/plan.md, wiki/planning/index.md, wiki/planning/execution-evidence.md, and wiki/reviews/active-plan-review.md when useful. Produce one executable plan with acceptance criteria and validation evidence. Revise the same durable plan in place instead of creating v1/v2/v3 drafts. If clean, return remaining_blockers: none; if not clean, return concrete blockers with owners. Do not use research-report/SKILL.md, wiki-course/SKILL.md, Deep Research Analysis headings, lesson structure, or generic completion prose.",
+            "metadata": {
+              "preferred_skills": [
+                "planbook"
+              ],
+              "enable_tools": true,
+              "web_search": false,
+              "role_runtime": {
+                "planning_layer": "execution",
+                "runtime_mode": "executor",
+                "tool_access": "full",
+                "memory_scope": "workspace",
+                "allow_delegate": false,
+                "allow_workspace_write": true,
+                "allow_execution_tools": true,
+                "output_contract": "wiki.planbook.result.v1"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "worker_role": "wiki_planbook"
+        }
+      },
+      "wiki_review_worker": {
+        "family": "wiki_review_worker",
+        "priority": 20,
+        "tags": [
+          "wiki",
+          "maintainer",
+          "worker",
+          "review"
+        ],
+        "steps": [
+          {
+            "id": "review_wiki",
+            "title": "Review wiki changes",
+            "kind": "job.analysis",
+            "prompt_template": "Act as the wiki review worker for ${request}. Review the changed wiki pages for consistency, unsupported synthesis, broken links, missing index/log maintenance, stale wording, and obvious contradictions. Findings first; if clean, state residual risk.",
+            "metadata": {
+              "preferred_skills": [
+                "wiki-review"
+              ],
+              "enable_tools": true,
+              "role_runtime": {
+                "planning_layer": "execution",
+                "runtime_mode": "executor",
+                "tool_access": "full",
+                "memory_scope": "workspace",
+                "allow_delegate": false,
+                "allow_workspace_write": false,
+                "allow_execution_tools": true,
+                "output_contract": "wiki.review.result.v1"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "worker_role": "wiki_review"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "protocol": "moonprop.dataset-registry.v1",
+  "datasets": [
+    {
+      "id": "moonprop.water.beijing-sixth-ring",
+      "version": "1.0.0",
+      "domain": "water",
+      "manifest": "raw/domains/water/beijing-sixth-ring/v1/manifest.json",
+      "status": "active_unreviewed",
+      "canonical": true
+    },
+    {
+      "id": "moonprop.real-estate.beijing-new-homes",
+      "version": "1.4.0",
+      "domain": "real-estate",
+      "manifest": "raw/domains/real-estate/beijing-new-homes/v1/manifest.json",
+      "status": "active_review_gated",
+      "canonical": true
+    }
+  ],
+  "future_domains": []
+}
