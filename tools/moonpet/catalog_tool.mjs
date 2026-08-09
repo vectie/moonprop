@@ -4,6 +4,8 @@ const catalogScopes = new Set(["catalog", "map"]);
 const entityKinds = new Set(["lake", "system"]);
 const maxFilterLength = 80;
 
+export const catalogToolContractVersion = "moonprop-catalog-query.v1";
+
 function plainObject(value) {
   return value !== null && typeof value === "object" &&
     !Array.isArray(value) && Object.getPrototypeOf(value) === Object.prototype;

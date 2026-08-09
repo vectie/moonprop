@@ -16,6 +16,7 @@ import {
 } from "../moonbook-db/query.mjs";
 import { KeeperPool } from "./keeper_pool.mjs";
 import {
+  catalogToolContractVersion,
   catalogToolPrompt,
   parseCatalogToolDecision,
   queryFromCatalogToolDecision,
@@ -136,6 +137,7 @@ export function moonbookQueryPrompt(
 }
 
 export function structuredKeeperPrompt(question, context, evidence, skillText) {
+  void context;
   return [
     "You are 小爪, MoonProp's customized read-only MoonBook keeper courier.",
     "Follow the ACTIVE KEEPER SKILL below. The AI-selected read-only catalog tool has returned a complete deterministic evidence packet for this question.",
@@ -145,8 +147,10 @@ export function structuredKeeperPrompt(question, context, evidence, skillText) {
     "ACTIVE KEEPER SKILL",
     String(skillText || "").slice(0, 12_000),
     "",
-    "VISIBLE UI CONTEXT",
-    publicVisibleContext(context),
+    "AI-SELECTED QUERY SCOPE",
+    JSON.stringify({
+      surface: evidence?.query?.visible_map_only ? "map" : "catalog",
+    }),
     "",
     "SANITIZED MOONBOOK PET EVIDENCE",
     JSON.stringify(
@@ -551,7 +555,7 @@ async function answerStructuredQuestion(message, context, sessionId, query) {
     fingerprint,
     query,
     language,
-    policyVersion: skill.version,
+    policyVersion: `${skill.version}:${catalogToolContractVersion}`,
   });
   const cached = await getCachedAnswer(pool, cacheKey);
   if (cached) {
@@ -593,7 +597,7 @@ async function answerStructuredQuestion(message, context, sessionId, query) {
     await putCachedAnswer(pool, {
       cacheKey,
       fingerprint,
-      policyVersion: skill.version,
+      policyVersion: `${skill.version}:${catalogToolContractVersion}`,
       query,
       evidence,
       answer: reply,

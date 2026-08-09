@@ -29,7 +29,9 @@ The second command builds the app and supervises the complete local chain:
 ```
 
 Equivalent structured questions share a canonical cache key containing the
-dataset fingerprint, normalized query, language, and keeper-skill hash. A
+dataset fingerprint, normalized query, language, keeper-skill hash, and typed
+tool-contract version. Cached answers use only the AI-selected catalog/map
+scope, never transient UI selection text. A
 single-flight guard coalesces simultaneous misses, while a stateless keeper pool
 bounds concurrent MoonClaw work without sharing user conversation history.
 
