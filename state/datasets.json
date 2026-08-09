@@ -16,6 +16,14 @@
       "manifest": "raw/domains/real-estate/beijing-new-homes/v1/manifest.json",
       "status": "active_review_gated",
       "canonical": true
+    },
+    {
+      "id": "moonprop.real-estate.beijing-resale-communities",
+      "version": "1.2.0",
+      "domain": "real-estate",
+      "manifest": "raw/domains/real-estate/beijing-resale-communities/v1/manifest.json",
+      "status": "active_review_gated",
+      "canonical": true
     }
   ],
   "future_domains": []

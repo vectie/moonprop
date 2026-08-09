@@ -1,0 +1,1158 @@
+{
+  "protocol": "moonprop.resale-community-map-locations.v1",
+  "captured_at": "2026-08-09",
+  "coordinate_system": "WGS84",
+  "use_boundary": "Points orient the community on the map. Address, street, and submarket points are not parcel, entrance, building, or qualifying-cohort boundaries.",
+  "locations": [
+    {
+      "id": "changping-greenland-central-plaza",
+      "location": [
+        40.13651,
+        116.47005
+      ],
+      "location_precision": "address-point",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "英才北三街16号"
+    },
+    {
+      "id": "liuliqiao-jiayuan",
+      "location": [
+        39.87938,
+        116.29886
+      ],
+      "location_precision": "address-point",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "广安路280号"
+    },
+    {
+      "id": "jinri-caoqiao",
+      "location": [
+        39.84592,
+        116.35555
+      ],
+      "location_precision": "street-approximate",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "镇国寺北街"
+    },
+    {
+      "id": "yihe-shijia",
+      "location": [
+        39.83691,
+        116.42497
+      ],
+      "location_precision": "address-point",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "金桥东街9号附近"
+    },
+    {
+      "id": "changxin-yuan",
+      "location": [
+        39.83405,
+        116.19337
+      ],
+      "location_precision": "community-area-centroid",
+      "location_source": "OpenStreetMap via Mapcarta",
+      "location_evidence_name": "长馨园西区"
+    },
+    {
+      "id": "tongxin-jiayuan-d",
+      "location": [
+        39.72538,
+        116.31787
+      ],
+      "location_precision": "street-approximate",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "佟家场东巷"
+    },
+    {
+      "id": "poly-zijing-xianggu-south",
+      "location": [
+        40.12165,
+        116.26521
+      ],
+      "location_precision": "address-point",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "沙阳路22号"
+    },
+    {
+      "id": "zichen-yuan",
+      "location": [
+        39.88171,
+        116.27819
+      ],
+      "location_precision": "address-point",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "西四环中路112号"
+    },
+    {
+      "id": "yunxi-miyun",
+      "location": [
+        40.46087,
+        116.83472
+      ],
+      "location_precision": "related-community-centroid",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "弗农小镇（密溪路21号院）"
+    },
+    {
+      "id": "chaoqing-zhizhu",
+      "location": [
+        39.92441,
+        116.577
+      ],
+      "location_precision": "street-approximate",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "朝阳北路定福庄段"
+    },
+    {
+      "id": "guorui-xishu-area-1",
+      "location": [
+        40.11492,
+        116.45712
+      ],
+      "location_precision": "street-approximate",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "沟自头街"
+    },
+    {
+      "id": "tangsong-jinglu",
+      "location": [
+        39.768823,
+        116.494154
+      ],
+      "location_precision": "street-approximate",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "鹿四路"
+    },
+    {
+      "id": "zhonghai-wangjing-fu",
+      "location": [
+        40.03032,
+        116.50659
+      ],
+      "location_precision": "community-area-centroid",
+      "location_source": "OpenStreetMap via Mapcarta",
+      "location_evidence_name": "中海望京府"
+    },
+    {
+      "id": "crland-xiangshu-longwan",
+      "location": [
+        40.171078,
+        116.65465
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "马坡地区"
+    },
+    {
+      "id": "jinchen-fu-jiayuan",
+      "location": [
+        40.11677,
+        116.38484
+      ],
+      "location_precision": "street-approximate",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "定泗路"
+    },
+    {
+      "id": "tianrui-chenzhang",
+      "location": [
+        40.058258,
+        116.49722
+      ],
+      "location_precision": "street-approximate",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "顺黄路"
+    },
+    {
+      "id": "agile-jinghua-yajun",
+      "location": [
+        39.75562,
+        116.49031
+      ],
+      "location_precision": "street-approximate",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "博兴十路"
+    },
+    {
+      "id": "xincheng-xihongyin",
+      "location": [
+        39.790501,
+        116.350513
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "西红门镇"
+    },
+    {
+      "id": "zhonghai-huanyu-shijie",
+      "location": [
+        39.79827,
+        116.21783
+      ],
+      "location_precision": "street-approximate",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "独义三路"
+    },
+    {
+      "id": "hengda-shanghe-fu-1",
+      "location": [
+        40.160946,
+        116.650385
+      ],
+      "location_precision": "village-centroid",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "东马坡村"
+    },
+    {
+      "id": "xirui-xuefu",
+      "location": [
+        39.92998,
+        116.23709
+      ],
+      "location_precision": "street-approximate",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "田村路"
+    },
+    {
+      "id": "crcc-nuode-yueshu",
+      "location": [
+        40.11434,
+        116.49529
+      ],
+      "location_precision": "street-approximate",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "高白路"
+    },
+    {
+      "id": "cifi-yihexiang",
+      "location": [
+        39.76354,
+        116.44989
+      ],
+      "location_precision": "address-nearby",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "瀛吉街1号附近"
+    },
+    {
+      "id": "liujing-xiuyuan",
+      "location": [
+        39.84496,
+        116.42236
+      ],
+      "location_precision": "address-nearby",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "榴乡路84号附近"
+    },
+    {
+      "id": "feicuicheng-phase-5-kanglong-villas",
+      "location": [
+        39.75194,
+        116.3227
+      ],
+      "location_precision": "street-approximate",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "兴业大街"
+    },
+    {
+      "id": "zexin-gongguan",
+      "location": [
+        39.83886,
+        116.28131
+      ],
+      "location_precision": "community-poi",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "泽信公馆停车场"
+    },
+    {
+      "id": "qingheli-chenfeng-phase-2",
+      "location": [
+        39.87319,
+        116.572549
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "豆各庄乡"
+    },
+    {
+      "id": "crland-future-city-phase-1",
+      "location": [
+        40.11808,
+        116.47324
+      ],
+      "location_precision": "submarket-landmark",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "未来科学城"
+    },
+    {
+      "id": "crland-future-city-phase-2",
+      "location": [
+        40.125446,
+        116.459222
+      ],
+      "location_precision": "submarket-landmark",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "未来科学城滨水公园"
+    },
+    {
+      "id": "vanke-feicui-gongyuan",
+      "location": [
+        40.117922,
+        116.424551
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "北七家镇"
+    },
+    {
+      "id": "jinyu-wanghe-yuan",
+      "location": [
+        40.246675,
+        116.135011
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "南口地区"
+    },
+    {
+      "id": "dongfang-ruiping-jiayuan",
+      "location": [
+        40.027261,
+        116.504815
+      ],
+      "location_precision": "related-developer-poi",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "北京东方瑞平房地产开发有限公司"
+    },
+    {
+      "id": "shouchuang-lanyinshan",
+      "location": [
+        40.416504,
+        116.84243
+      ],
+      "location_precision": "community-poi",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "首创·澜茵山"
+    },
+    {
+      "id": "chengjian-vanke-city",
+      "location": [
+        40.4588,
+        115.98456
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "延庆镇"
+    },
+    {
+      "id": "shoukai-vanke-city-light",
+      "location": [
+        39.81591,
+        116.58918
+      ],
+      "location_precision": "community-poi",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "首开万科城市之光停车场"
+    },
+    {
+      "id": "taihu-yinhewan",
+      "location": [
+        39.82835,
+        116.64342
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Google Maps search",
+      "location_evidence_name": "台湖"
+    },
+    {
+      "id": "haidian-yifeng-zhuangyuan-east",
+      "location": [
+        40.08129,
+        116.2265
+      ],
+      "location_precision": "related-community-centroid",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "颐丰庄园范围内东侧近似点"
+    },
+    {
+      "id": "haidian-yifeng-zhuangyuan-west",
+      "location": [
+        40.08129,
+        116.2235
+      ],
+      "location_precision": "related-community-centroid",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "颐丰庄园范围内西侧近似点"
+    },
+    {
+      "id": "haidian-anhe-jiayuan-1",
+      "location": [
+        40.06927,
+        116.1248
+      ],
+      "location_precision": "related-community-centroid",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "安河家园范围内一里近似点"
+    },
+    {
+      "id": "haidian-anhe-jiayuan-2",
+      "location": [
+        40.06927,
+        116.1274
+      ],
+      "location_precision": "related-community-centroid",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "安河家园范围内二里近似点"
+    },
+    {
+      "id": "haidian-jinyu-fu",
+      "location": [
+        39.91988,
+        116.23925
+      ],
+      "location_precision": "street-approximate",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "田村山南路"
+    },
+    {
+      "id": "haidian-fengyi-jiayuan-6",
+      "location": [
+        40.09829,
+        116.14239
+      ],
+      "location_precision": "community-area-centroid",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "凤仪佳苑六里"
+    },
+    {
+      "id": "haidian-fangyi-yuan",
+      "location": [
+        40.04467,
+        116.25744
+      ],
+      "location_precision": "community-area-centroid",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "芳怡园"
+    },
+    {
+      "id": "haidian-hejing-yingyuetai",
+      "location": [
+        40.03693,
+        116.31726
+      ],
+      "location_precision": "street-approximate",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "安宁庄西路"
+    },
+    {
+      "id": "haidian-xingfuli",
+      "location": [
+        40.08079,
+        116.25677
+      ],
+      "location_precision": "community-area-centroid",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "海淀·幸福里南区"
+    },
+    {
+      "id": "haidian-shangjun",
+      "location": [
+        40.122,
+        116.23748
+      ],
+      "location_precision": "community-area-centroid",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "海淀上郡"
+    },
+    {
+      "id": "haidian-fuxue-shangyuan",
+      "location": [
+        40.0275,
+        116.33996
+      ],
+      "location_precision": "related-community-centroid",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "强佑·清河新城"
+    },
+    {
+      "id": "haidian-kunyu-fu",
+      "location": [
+        39.93256,
+        116.28446
+      ],
+      "location_precision": "community-area-centroid",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "琨御府"
+    },
+    {
+      "id": "haidian-tianyue-xishan",
+      "location": [
+        40.07686,
+        116.23902
+      ],
+      "location_precision": "community-area-centroid",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "首创天阅西山"
+    },
+    {
+      "id": "haidian-xishan-longyin",
+      "location": [
+        40.09961,
+        116.19641
+      ],
+      "location_precision": "community-area-centroid",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "世茂·西山龙胤"
+    },
+    {
+      "id": "haidian-shanyu-xishanzhu",
+      "location": [
+        40.04687,
+        116.20468
+      ],
+      "location_precision": "community-area-centroid",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "山屿·西山著"
+    },
+    {
+      "id": "dongcheng-laku-hutong",
+      "location": [
+        39.9147,
+        116.411
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "王府井板块近似点"
+    },
+    {
+      "id": "dongcheng-embassy-no1",
+      "location": [
+        39.944,
+        116.443
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "东直门外板块近似点"
+    },
+    {
+      "id": "xicheng-zhongxin-guoanfu",
+      "location": [
+        39.8995,
+        116.374
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "宣武门板块近似点"
+    },
+    {
+      "id": "mentougou-feicui-changan",
+      "location": [
+        39.9026289,
+        116.1290586
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "翡翠长安"
+    },
+    {
+      "id": "mentougou-zhongtie-xicheng-south",
+      "location": [
+        39.8964941,
+        116.1433285
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "中铁西城南区"
+    },
+    {
+      "id": "mentougou-zhongjun-xishan-tianjing",
+      "location": [
+        39.9481369,
+        116.0944541
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "中骏西山天璟"
+    },
+    {
+      "id": "mentougou-longyue-changan-jianqiao",
+      "location": [
+        39.8955,
+        116.134
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "永定板块近似点"
+    },
+    {
+      "id": "mentougou-xishan-yuyuan",
+      "location": [
+        39.95,
+        116.095
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "城子街道板块近似点"
+    },
+    {
+      "id": "huairou-fuqian-longyue-11",
+      "location": [
+        40.316,
+        116.626
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "怀柔城区近似点"
+    },
+    {
+      "id": "pinggu-you-shan-you-gu-19",
+      "location": [
+        40.1187125,
+        117.1761934
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "中弘由山由谷"
+    },
+    {
+      "id": "pinggu-fuyueju",
+      "location": [
+        40.139,
+        117.112
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "平谷城区滨河路近似点"
+    },
+    {
+      "id": "shijingshan-zhonghai-changan-yayuan",
+      "location": [
+        39.910461,
+        116.1719164
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "中海长安雅苑"
+    },
+    {
+      "id": "shijingshan-zhonghai-tianzuan",
+      "location": [
+        39.9035015,
+        116.1849949
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "中海天钻"
+    },
+    {
+      "id": "shijingshan-zhonghai-jinxi",
+      "location": [
+        39.908699,
+        116.1718831
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "中海金玺公馆"
+    },
+    {
+      "id": "shijingshan-changan-jiuli-east",
+      "location": [
+        39.9014962,
+        116.1869753
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "长安九里东区"
+    },
+    {
+      "id": "shijingshan-changan-hexi",
+      "location": [
+        39.9037616,
+        116.1868476
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "长安和玺"
+    },
+    {
+      "id": "shijingshan-jinyu-binheyuan-7",
+      "location": [
+        39.918,
+        116.157
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "古城板块近似点"
+    },
+    {
+      "id": "fangshan-cofco-jingxi-xiangyun",
+      "location": [
+        39.8000179,
+        116.2136829
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "中粮京西祥云"
+    },
+    {
+      "id": "fangshan-vanke-changyang-tiandi",
+      "location": [
+        39.76,
+        116.185
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "长阳板块近似点"
+    },
+    {
+      "id": "fangshan-shimao-weila",
+      "location": [
+        39.7422711,
+        116.1713812
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "世茂维拉"
+    },
+    {
+      "id": "fangshan-changjing-xinyuan",
+      "location": [
+        39.796144,
+        116.2143482
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "长景新园"
+    },
+    {
+      "id": "fangshan-guangyangjun-no9",
+      "location": [
+        39.784,
+        116.188
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "长阳板块近似点"
+    },
+    {
+      "id": "shunyi-dangdai-beichen-yue-moma",
+      "location": [
+        40.1360857,
+        116.6304616
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "当代北辰悦MOMA"
+    },
+    {
+      "id": "shunyi-longquanyuan",
+      "location": [
+        40.136,
+        116.633
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "石门板块近似点"
+    },
+    {
+      "id": "shunyi-longhu-yuhujing-1",
+      "location": [
+        40.120469,
+        116.6298675
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "龙湖御湖境"
+    },
+    {
+      "id": "shunyi-guancheng-villa",
+      "location": [
+        40.1243749,
+        116.4892198
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "观承别墅"
+    },
+    {
+      "id": "shunyi-cofco-xiangyun-north",
+      "location": [
+        40.091908,
+        116.5299013
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "中粮祥云国际生活区北区"
+    },
+    {
+      "id": "shunyi-qingjinyuan",
+      "location": [
+        40.0905448,
+        116.4902277
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "清锦源"
+    },
+    {
+      "id": "miyun-guantang-yunding-villa",
+      "location": [
+        40.474,
+        116.9
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "密云水库板块近似点"
+    },
+    {
+      "id": "miyun-yuanda-meiyu",
+      "location": [
+        40.383,
+        116.835
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "密云水库板块近似点"
+    },
+    {
+      "id": "miyun-yangguangcheng-xishanyue",
+      "location": [
+        40.421,
+        116.85
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "密云水库板块近似点"
+    },
+    {
+      "id": "miyun-vanke-vernon-town",
+      "location": [
+        40.491,
+        116.836
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "密云水库板块近似点"
+    },
+    {
+      "id": "miyun-aoyuan-beijing-yuanshu",
+      "location": [
+        40.372,
+        116.833
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "密云水库板块近似点"
+    },
+    {
+      "id": "daxing-shuanghenanli-shangcheng-north",
+      "location": [
+        39.725,
+        116.34
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "黄村板块近似点"
+    },
+    {
+      "id": "daxing-shouchuang-meilanwan-c",
+      "location": [
+        39.7343071,
+        116.3642194
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "首创美澜湾C区"
+    },
+    {
+      "id": "daxing-sanhe-jiayuan",
+      "location": [
+        39.741,
+        116.329
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "黄村板块近似点"
+    },
+    {
+      "id": "daxing-sanhe-beixiang-2",
+      "location": [
+        39.741,
+        116.331
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "黄村板块近似点"
+    },
+    {
+      "id": "daxing-chengjian-xingyueju",
+      "location": [
+        39.76,
+        116.448
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "瀛海板块近似点"
+    },
+    {
+      "id": "daxing-zhonghai-huanyu-shidai-1",
+      "location": [
+        39.7571052,
+        116.432733
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "中海寰宇时代一期"
+    },
+    {
+      "id": "daxing-yinghai-langyuan",
+      "location": [
+        39.762,
+        116.447
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "瀛海板块近似点"
+    },
+    {
+      "id": "daxing-wanhe-feili",
+      "location": [
+        39.757,
+        116.44
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "瀛海板块近似点"
+    },
+    {
+      "id": "changping-yutangshan-xiyuan",
+      "location": [
+        40.1823218,
+        116.3774305
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "御汤山熙园"
+    },
+    {
+      "id": "changping-capitaland-luyu",
+      "location": [
+        40.2393922,
+        116.4728574
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "凯德麓语"
+    },
+    {
+      "id": "changping-beijie-jiayuan-6",
+      "location": [
+        40.1576958,
+        116.2525995
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "北街家园六区"
+    },
+    {
+      "id": "changping-poly-zijing-xianggu-north",
+      "location": [
+        40.1179454,
+        116.2576399
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "保利紫荆香谷北区"
+    },
+    {
+      "id": "changping-lichunhu-courtyard",
+      "location": [
+        40.154,
+        116.292
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "丽春湖板块近似点"
+    },
+    {
+      "id": "changping-zhongjun-siji-jiayuan",
+      "location": [
+        40.1667899,
+        116.3187499
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "中骏四季家园"
+    },
+    {
+      "id": "changping-chengjian-changyueju",
+      "location": [
+        40.11,
+        116.295
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "回龙观板块近似点"
+    },
+    {
+      "id": "changping-gongyuan-yuefu-1",
+      "location": [
+        40.111,
+        116.303
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "回龙观板块近似点"
+    },
+    {
+      "id": "chaoyang-qingheli-chenfeng-1",
+      "location": [
+        39.8604575,
+        116.5592397
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "青荷里晨风园一期"
+    },
+    {
+      "id": "chaoyang-hengda-yujingwan-east",
+      "location": [
+        39.862,
+        116.575
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "豆各庄板块近似点"
+    },
+    {
+      "id": "chaoyang-qingheli-chenxinyuan",
+      "location": [
+        39.8632809,
+        116.5625599
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "青荷里宸欣园"
+    },
+    {
+      "id": "chaoyang-fanhai-shijia-west",
+      "location": [
+        39.939,
+        116.491
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "朝阳公园板块近似点"
+    },
+    {
+      "id": "chaoyang-beijing-no1",
+      "location": [
+        39.943,
+        116.481
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "朝阳公园板块近似点"
+    },
+    {
+      "id": "chaoyang-beijing-shuyuan",
+      "location": [
+        39.991,
+        116.421
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "惠新里板块近似点"
+    },
+    {
+      "id": "fengtai-yicheng-yanxi-villa",
+      "location": [
+        39.7961936,
+        116.1054935
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "亿城燕西华府"
+    },
+    {
+      "id": "fengtai-lingxiu-feicuishan",
+      "location": [
+        39.7990001,
+        116.1607597
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "领秀翡翠山"
+    },
+    {
+      "id": "fengtai-zhuguang-yujing-west",
+      "location": [
+        39.816,
+        116.091
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "王佐板块近似点"
+    },
+    {
+      "id": "fengtai-xishanhu-jiayuan",
+      "location": [
+        39.8109118,
+        116.0889761
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "西山湖嘉苑"
+    },
+    {
+      "id": "fengtai-zhonghai-jiasan",
+      "location": [
+        39.84,
+        116.29
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "看丹桥板块近似点"
+    },
+    {
+      "id": "tongzhou-taihe-shijingyuan",
+      "location": [
+        39.827015,
+        116.5493518
+      ],
+      "location_precision": "community-poi",
+      "location_source": "OpenStreetMap Nominatim",
+      "location_evidence_name": "泰禾拾景园"
+    },
+    {
+      "id": "tongzhou-jingkai-tingtang",
+      "location": [
+        39.804,
+        116.607
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "台湖板块近似点"
+    },
+    {
+      "id": "tongzhou-shoukai-tixiangjun-2",
+      "location": [
+        39.716,
+        116.677
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "于家务板块近似点"
+    },
+    {
+      "id": "tongzhou-k2-shilichunfeng-west",
+      "location": [
+        39.742,
+        116.738
+      ],
+      "location_precision": "submarket-centroid",
+      "location_source": "Portal submarket approximation",
+      "location_evidence_name": "通州东南部板块近似点"
+    }
+  ]
+}

@@ -10,6 +10,14 @@ The first separate property domain is the
 which preserves 34 deduplicated projects across 11 districts as attributed,
 review-gated claims from two submitted packets.
 
+A second real-estate dataset now keeps resale discovery separate from new-home
+projects. The [Beijing Resale Community Build-Year Candidates](../sources/beijing-resale-community-candidates.md)
+contains 115 community or named-phase candidates across all 16 Beijing districts
+after district-scoped Haidian and citywide coverage passes.
+Its only eligibility rule is physical building completion in 2016 or later.
+Twenty-five mixed-year communities retain their older excluded cohorts explicitly;
+none of the portal-reported years is promoted to official building proof.
+
 The book provides a schema, provenance record, dataset registry, deterministic
 validation/query/materialization tool, 55 generated entity pages, and an app
 tool wrapper for the MoonBit/Rabbita explorer. The explorer now has live search,

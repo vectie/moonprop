@@ -4,6 +4,7 @@
 
 - [Beijing Sixth Ring water dataset](./sources/beijing-sixth-ring-water-dataset.md)
 - [Beijing new-home candidate dataset](./sources/beijing-new-home-candidate-dataset.md)
+- [Beijing resale community build-year candidates](./sources/beijing-resale-community-candidates.md): 115 review-gated candidates across all 16 Beijing districts
 
 ## Entity hubs
 

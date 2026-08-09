@@ -83,3 +83,14 @@
   values when sources disagree, and attach source URLs at field or milestone
   level. The current dossier is a complete information architecture, not a
   claim that every project already has 松榆里-level research depth.
+
+## PROPERTY-R008 — Resale completion-year building map
+
+- Priority: critical before selecting individual resale units.
+- Scope: all 115 resale-community candidates, especially the 25 mixed-year
+  communities and 59 listing-observed community candidates. Every Beijing
+  district is represented, but no district is asserted to be complete.
+- Need: map each qualifying 2016-or-later cohort to exact building numbers and
+  confirm the physical completion year from building, planning, archival, or
+  other authoritative records. Do not use decoration, opening, handover,
+  listing, or property-certificate dates as substitutes.

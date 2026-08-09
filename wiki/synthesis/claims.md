@@ -114,3 +114,26 @@ and [Beijing New-Home Candidate Dataset](../sources/beijing-new-home-candidate-d
 - Confidence: high for structural coverage; factual completeness remains low
   where individual fields are explicitly marked `待补` or `待核`.
 - Status: accepted structural claim with research-completeness gate.
+
+## PROPERTY-009 — Resale build-year candidate collection
+
+- Claim: version 1.2.0 contains 115 Beijing resale community or named-phase
+  candidates across all 16 districts, including 64 candidates from a
+  district- and submarket-scoped citywide expansion, with at least one portal-reported building
+  completion year of 2016 or later.
+- Support: canonical JSON, checksum-bound manifest, JSON Schema validation,
+  Anjuke community pages, 5i5j listing indexes, and one 楼盘网 community page
+  inspected on 2026-08-09.
+- Confidence: high for the preserved dataset structure and threshold
+  derivation; provisional for the commercial portals' reported years.
+- Status: accepted structural claim with building-level verification gate.
+
+## PROPERTY-010 — Mixed-year resale scope
+
+- Claim: 25 resale candidates contain both pre-2016 and qualifying reported
+  years; only the 2016-or-later cohorts are admitted by the dataset.
+- Support: deterministic comparison of every reported year against the
+  inclusive 2016 threshold.
+- Confidence: high for the derivation; low for exact building-number scope
+  because the inspected pages do not map year cohorts to buildings.
+- Status: accepted derivation with unresolved building map.

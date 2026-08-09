@@ -27,3 +27,8 @@
    and lifecycle rules for future listing snapshots.
 5. Version spatial-join and recommendation algorithms independently, with
    evaluation fixtures that preserve missing and contradictory evidence.
+6. Resolve resale mixed-year communities to exact building numbers before
+   admitting individual units; retain the inclusive 2016 completion threshold.
+7. Continue district-by-district portal and authoritative-record audits; all 16
+   districts are represented, but sparse districts and submarket-centroid map
+   points remain discovery gaps rather than evidence of low stock.

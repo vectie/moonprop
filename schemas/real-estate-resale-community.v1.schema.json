@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "moonprop.real-estate-resale-community.v1",
+  "title": "MoonProp Beijing resale community build-year candidates",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "version",
+    "captured_at",
+    "city",
+    "selection_rule",
+    "communities"
+  ],
+  "properties": {
+    "dataset_id": { "const": "moonprop.real-estate.beijing-resale-communities" },
+    "version": { "const": "1.1.0" },
+    "captured_at": { "type": "string", "format": "date" },
+    "city": { "const": "北京市" },
+    "selection_rule": {
+      "type": "object",
+      "required": ["field", "minimum_year", "inclusive", "mixed_year_rule", "excluded_date_types"],
+      "properties": {
+        "field": { "const": "building_completion_year" },
+        "minimum_year": { "const": 2016 },
+        "inclusive": { "const": true },
+        "mixed_year_rule": { "type": "string", "minLength": 1 },
+        "excluded_date_types": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 }
+        }
+      },
+      "additionalProperties": false
+    },
+    "collection_scope": { "type": "string", "minLength": 1 },
+    "communities": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "district",
+          "submarket",
+          "address",
+          "property_type",
+          "reported_completion_years",
+          "qualifying_completion_years",
+          "excluded_completion_years",
+          "qualifying_scope_note",
+          "scope_resolution",
+          "evidence_status",
+          "location",
+          "location_precision",
+          "location_source",
+          "location_evidence_name",
+          "location_checked_at",
+          "coordinate_system",
+          "sources"
+        ],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "name": { "type": "string", "minLength": 1 },
+          "district": { "type": "string", "minLength": 1 },
+          "submarket": { "type": "string", "minLength": 1 },
+          "address": { "type": ["string", "null"] },
+          "property_type": { "enum": ["residential", "villa"] },
+          "reported_completion_years": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": { "type": "integer", "minimum": 1900, "maximum": 2026 }
+          },
+          "qualifying_completion_years": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": { "type": "integer", "minimum": 2016, "maximum": 2026 }
+          },
+          "excluded_completion_years": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": { "type": "integer", "minimum": 1900, "maximum": 2015 }
+          },
+          "qualifying_scope_note": { "type": "string", "minLength": 1 },
+          "scope_resolution": {
+            "enum": [
+              "all-reported-years-qualify",
+              "mixed-years-building-map-unresolved",
+              "named-phase-all-years-qualify",
+              "listing-observed-building-year"
+            ]
+          },
+          "evidence_status": { "enum": ["portal-reported", "cross-portal-supported"] },
+          "location": {
+            "type": "array",
+            "prefixItems": [
+              { "type": "number", "minimum": 39.4, "maximum": 41.1 },
+              { "type": "number", "minimum": 115.4, "maximum": 117.6 }
+            ],
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "location_precision": {
+            "enum": [
+              "address-point",
+              "address-nearby",
+              "street-approximate",
+              "community-poi",
+              "community-area-centroid",
+              "related-community-centroid",
+              "village-centroid",
+              "submarket-centroid",
+              "submarket-landmark",
+              "related-developer-poi"
+            ]
+          },
+          "location_source": { "enum": ["Google Maps search", "OpenStreetMap via Mapcarta", "OpenStreetMap Nominatim"] },
+          "location_evidence_name": { "type": "string", "minLength": 1 },
+          "location_checked_at": { "type": "string", "format": "date" },
+          "coordinate_system": { "const": "WGS84" },
+          "sources": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["provider", "url", "evidence_granularity", "observed_build_years", "retrieved_at"],
+              "properties": {
+                "provider": { "enum": ["anjuke", "5i5j", "loupan"] },
+                "url": { "type": "string", "format": "uri" },
+                "evidence_granularity": { "enum": ["community", "listing-index"] },
+                "observed_build_years": {
+                  "type": "array",
+                  "minItems": 1,
+                  "uniqueItems": true,
+                  "items": { "type": "integer", "minimum": 1900, "maximum": 2026 }
+                },
+                "retrieved_at": { "type": "string", "format": "date" }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

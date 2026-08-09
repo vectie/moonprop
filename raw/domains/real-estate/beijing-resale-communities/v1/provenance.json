@@ -1,0 +1,80 @@
+{
+  "dataset_id": "moonprop.real-estate.beijing-resale-communities",
+  "version": "1.2.0",
+  "preserved_at": "2026-08-09",
+  "source_packet": "raw/bootstrap/beijing-resale-community-source-scan-2026-08-09.md",
+  "correction_packet": "raw/bootstrap/beijing-resale-haidian-correction-2026-08-09.md",
+  "citywide_expansion_packet": "raw/bootstrap/beijing-resale-citywide-expansion-2026-08-09.md",
+  "authority": "commercial property portal completion-year fields used for candidate discovery",
+  "review_required": true,
+  "sources": [
+    {
+      "id": "anjuke-beijing-community-pages",
+      "title": "安居客北京小区详情页",
+      "url": "https://beijing.anjuke.com/community/",
+      "type": "commercial property portal",
+      "use": "Community-level reported 竣工时间, district, submarket, address, and property type"
+    },
+    {
+      "id": "anjuke-beijing-district-resale-indexes",
+      "title": "安居客北京各区及板块二手房索引",
+      "url": "https://www.anjuke.com/beijing/ershoufang/",
+      "type": "commercial property portal",
+      "use": "District-scoped listing build-year observations for the citywide coverage expansion"
+    },
+    {
+      "id": "5i5j-beijing-resale-indexes",
+      "title": "我爱我家北京二手房索引页",
+      "url": "https://bj.5i5j.com/ershou/",
+      "type": "commercial brokerage portal",
+      "use": "Listing-index build-year observations and one cross-portal confirmation"
+    },
+    {
+      "id": "loupan-beijing-resale-community",
+      "title": "楼盘网北京二手小区页",
+      "url": "https://bj.loupan.com/community/",
+      "type": "commercial property portal",
+      "use": "One Haidian community-level completion-year observation"
+    },
+    {
+      "id": "google-maps-search-location-points",
+      "title": "Google Maps search results",
+      "url": "https://www.google.com/maps/",
+      "type": "commercial map search",
+      "use": "Address, street, community, landmark, and submarket orientation points; precision is stored per record"
+    },
+    {
+      "id": "openstreetmap-mapcarta-location-points",
+      "title": "OpenStreetMap features surfaced by Mapcarta",
+      "url": "https://www.openstreetmap.org/",
+      "type": "open geospatial database",
+      "use": "Community-area centroids for two named communities"
+    },
+    {
+      "id": "openstreetmap-nominatim-location-points",
+      "title": "OpenStreetMap Nominatim search",
+      "url": "https://nominatim.openstreetmap.org/",
+      "type": "open geospatial search",
+      "use": "Haidian community-area, related-community, and street orientation points"
+    }
+  ],
+  "collection_method": [
+    "Search indexed public pages for Beijing communities and listings with 2016-2024 build or completion-year signals.",
+    "After the citywide pass omitted Haidian, run a district-scoped Haidian audit across community pages, resale indexes, and exact-name searches.",
+    "Repeat district- and submarket-scoped resale-index searches across all 16 Beijing districts and preserve the resulting source URL on every candidate.",
+    "Reject results explicitly labeled 北京周边 or located outside Beijing municipality.",
+    "Reject office-only and commercial-only communities from the canonical candidate set.",
+    "Preserve every reported completion year and derive qualifying versus excluded cohorts at the inclusive 2016 threshold.",
+    "Do not preserve individual house identifiers, prices, decoration status, or availability in this version."
+    ,"Resolve one WGS84 orientation point per community and preserve whether it is an address, street, community, landmark, or submarket-level match."
+  ],
+  "known_limits": [
+    "This is a district-complete but still non-exhaustive indexed-source collection, not a complete inventory of all Beijing resale communities built since 2016.",
+    "Commercial portal completion years are discovery evidence, not permit-level or building-archive proof.",
+    "Twenty-five mixed-year communities identify qualifying year cohorts but the inspected pages do not map those cohorts to exact building numbers.",
+    "Fifty-nine candidates are supported by a qualifying building year observed in a listing index; this does not prove every building in that community has the same year.",
+    "No individual house is represented and no claim of current sale availability is made.",
+    "Decoration, renovation, opening, handover, listing, and property-certificate dates are excluded from eligibility."
+    ,"Sixty-seven of 115 map points are approximate address, road, related-place, landmark, village, or submarket matches; no point represents a parcel, entrance, building, or qualifying-year cohort boundary."
+  ]
+}

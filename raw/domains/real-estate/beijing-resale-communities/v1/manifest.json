@@ -1,0 +1,37 @@
+{
+  "dataset_id": "moonprop.real-estate.beijing-resale-communities",
+  "version": "1.2.0",
+  "domain": "real-estate",
+  "region": "Beijing, China",
+  "canonical_path": "raw/domains/real-estate/beijing-resale-communities/v1/data.json",
+  "schema_path": "schemas/real-estate-resale-community.v1.schema.json",
+  "sha256": "b3306da0fead2bf37de3e4b55e204c745f86cc5ccbd3480a40d00826ac82d255",
+  "entity_counts": {
+    "communities": 115,
+    "districts": 16,
+    "mixed_year_communities": 25,
+    "listing_observed_candidates": 59,
+    "haidian_communities": 15
+  },
+  "year_rule": "building completion year >= 2016, inclusive",
+  "year_coverage": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "application_projections": [
+    "public/resaledata.json"
+  ],
+  "review_status": "commercial_portal_build_years_require_building_level_confirmation",
+  "location_coverage": {
+    "mapped_communities": 115,
+    "approximate_points": 67,
+    "coordinate_system": "WGS84",
+    "boundary": "Points orient the community on the map. Address, street, and submarket points are not parcel, entrance, building, or qualifying-cohort boundaries."
+  }
+}
