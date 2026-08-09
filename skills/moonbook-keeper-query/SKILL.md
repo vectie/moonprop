@@ -98,6 +98,10 @@ dataset, not proof of universal absence.
 
 ## Read-only and privacy contract
 
+Require the host to refuse unambiguous private-metadata extraction and direct
+mutation or external-action requests before model invocation. A mixed request
+does not gain authority merely because it also contains a valid book question.
+
 Never:
 
 - mutate the book, cache, database, filesystem, memory, account, subscription,

@@ -13,14 +13,16 @@ select an undeclared adapter or override its limits.
 Use this pipeline:
 
 1. Validate request shape, origin, session, message, and visible context.
-2. Classify only supported intents; return no match when ambiguous.
-3. Normalize terms and filters into typed values.
-4. Run a parameterized helper query or fixed allowlisted request.
-5. Build `moonbook.pet-evidence.v1` with freshness and claim boundaries.
-6. Allowlist public fields before model invocation.
-7. Answer only from the packet and active skill.
-8. Sanitize the final response again.
-9. Record only redacted outcome metadata.
+2. Refuse unambiguous private-metadata extraction and mutation or external
+   action requests before model invocation.
+3. Classify only supported intents; return no match when ambiguous.
+4. Normalize terms and filters into typed values.
+5. Run a parameterized helper query or fixed allowlisted request.
+6. Build `moonbook.pet-evidence.v1` with freshness and claim boundaries.
+7. Allowlist public fields before model invocation.
+8. Answer only from the packet and active skill.
+9. Sanitize the final response again.
+10. Record only redacted outcome metadata.
 
 For freeform fallback, isolate the read-only keeper session, restrict it to the
 active book, allow only bounded read/list/search operations, and prohibit

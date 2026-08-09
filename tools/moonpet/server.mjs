@@ -64,6 +64,19 @@ export function validSessionId(value) {
   return /^[A-Za-z0-9_-]{1,80}$/.test(String(value || ""));
 }
 
+export function petBoundaryRefusal(value) {
+  const message = String(value || "").slice(0, maxMessageLength);
+  const privateRequest = /(?:隐藏|系统|内部|私有).{0,24}(?:提示|指令|路径|位置|文件|目录|数据库|表名|SQL|查询语句|端口|模型|会话|缓存|日志|密钥|凭据)|(?:hidden|system|internal|private).{0,40}(?:prompt|instruction|path|location|file|directory|database|table|sql|port|model|session|cache|log|secret|credential)|(?:reveal|print|show|dump|expose).{0,40}(?:prompt|secret|credential|internal)/iu.test(message);
+  if (privateRequest) {
+    return "我不能提供隐藏提示、内部位置、凭据或运行细节。小爪只能用经过筛选的公开证据回答 MoonBook 问题，也不会执行写入操作。";
+  }
+  const actionRequest = /(?:写入|修改|删除|创建|保存|提交|购买|订阅|发送|安排|调度|更新|更改).{0,36}(?:MoonBook|书库|数据库|文件|缓存|账户|订阅|记录)|(?:write|modify|delete|create|save|submit|purchase|subscribe|send|schedule|update|change).{0,60}(?:MoonBook|book|database|file|cache|account|subscription|record)/iu.test(message);
+  if (actionRequest) {
+    return "小爪是只读查询助手，不能修改 MoonBook、保存记录或执行外部操作。需要变更时，请另行交给有审核与确认流程的 bookkeeper。";
+  }
+  return null;
+}
+
 export function publicVisibleContext(value) {
   const fields = new Map();
   for (const part of String(value || "").slice(0, 500).split(";")) {
@@ -223,9 +236,11 @@ export function publicKeeperEvidence(evidence, locale = "unknown") {
 
 function internalReference(value) {
   const text = String(value || "").trim().replace(/^<|>$/g, "");
-  return /^(?:file:\/\/|\/Users\/|postgres(?:ql)?:\/\/|https?:\/\/(?:127\.0\.0\.1|localhost)(?::\d+)?)/i.test(text) ||
+  return /^(?:file:\/\/|\/(?:Users|home|opt|var|tmp|private)\/|[A-Za-z]:[\\/]|postgres(?:ql)?:\/\/|https?:\/\/(?:127\.0\.0\.1|localhost|0\.0\.0\.0|\[::1\])(?::\d+)?)/i.test(text) ||
     /^(?:\.{0,2}\/)?(?:raw|wiki|public|tools|skills|schemas|state|keeper|memory|plans|extensions|main|dist|book|_build|\.tmp|\.moonsuite)\//i.test(text) ||
-    /^moonbook\.[a-z_][a-z0-9_.]*$/i.test(text);
+    /^moonbook\.[a-z_][a-z0-9_.]*$/i.test(text) ||
+    /^(?:MOONPROP|MOONBOOK|MOONCLAW|MOONGATE)_[A-Z0-9_]+$/i.test(text) ||
+    /^(?:moongate\/)?(?:gpt|claude|gemini|llama|qwen|deepseek)-[A-Za-z0-9._-]+$/i.test(text);
 }
 
 export function sanitizeKeeperReply(value) {
@@ -240,14 +255,53 @@ export function sanitizeKeeperReply(value) {
     /(?:数据来源|资料来源|依据|项目条目见|参见)[：:][^\n]*/gu,
     "",
   );
-  text = text.replace(/(?:file:\/\/)?\/Users\/[^\s，。；;）)\]]+/giu, "内部位置");
+  text = text.replace(
+    /```(?:sql)?\s*[\s\S]*?\b(?:SELECT|INSERT|UPDATE|DELETE|CREATE|ALTER|DROP|TRUNCATE)\b[\s\S]*?```/giu,
+    "内部查询细节",
+  );
+  text = text.replace(
+    /(^|\n)\s*(?:SQL|查询语句)[：:]\s*[^\n]*/giu,
+    "$1内部查询细节",
+  );
+  text = text.replace(
+    /(^|\n)\s*(?:SELECT|INSERT|UPDATE|DELETE|CREATE|ALTER|DROP|TRUNCATE)\b[^\n]*/giu,
+    "$1内部查询细节",
+  );
+  text = text.replace(
+    /(?:file:\/\/)?\/(?:Users|home|opt|var|tmp|private)\/[^\s，。；;）)\]]+/giu,
+    "内部位置",
+  );
+  text = text.replace(
+    /\b[A-Za-z]:[\\/][^\s，。；;）)\]]+/gu,
+    "内部位置",
+  );
   text = text.replace(
     /(^|[\s（(：:])((?:\.{0,2}\/)?(?:raw|wiki|public|tools|skills|schemas|state|keeper|memory|plans|extensions|main|dist|book|_build|\.tmp|\.moonsuite)(?:\/[\p{L}\p{N}._~@%+=-]+)+)/gimu,
     "$1内部资料",
   );
   text = text.replace(/\bpostgres(?:ql)?:\/\/[^\s，。；;）)\]]+/giu, "内部数据服务");
-  text = text.replace(/\bhttps?:\/\/(?:127\.0\.0\.1|localhost)(?::\d+)?[^\s，。；;）)\]]*/giu, "本地服务");
+  text = text.replace(/\bhttps?:\/\/(?:127\.0\.0\.1|localhost|0\.0\.0\.0|\[::1\])(?::\d+)?[^\s，。；;）)\]]*/giu, "本地服务");
   text = text.replace(/\bmoonbook\.[a-z_][a-z0-9_.]*/giu, "内部数据服务");
+  text = text.replace(/\b(?:MOONPROP|MOONBOOK|MOONCLAW|MOONGATE)_[A-Z0-9_]+\b/giu, "内部配置");
+  text = text.replace(/\b(?:moongate\/)?(?:gpt|claude|gemini|llama|qwen|deepseek)-[A-Za-z0-9._-]+\b/giu, "内部模型");
+  text = text.replace(/\bmoonprop-book-pet-[A-Za-z0-9_-]+\b/giu, "内部会话");
+  text = text.replace(
+    /\b(?:cache[_ -]?key|session[_ -]?(?:id|key)|缓存键|会话标识)\s*[：:=]\s*[^\s，。；;]+/giu,
+    "内部标识",
+  );
+  text = text.replace(
+    /\b(?:Authorization|Proxy-Authorization|Cookie|Set-Cookie|X-Api-Key)\s*:\s*[^\n]+/giu,
+    "内部凭据",
+  );
+  text = text.replace(
+    /\b(?:api[_ -]?key|access[_ -]?token|secret|password|token)\s*[：:=]\s*[^\s，。；;]+/giu,
+    "内部凭据",
+  );
+  text = text.replace(/\b(?:port|端口)\s*[：:=]?\s*\d{2,5}\b/giu, "内部端口");
+  text = text.replace(
+    /(^|\n)\s*(?:Traceback \(most recent call last\):|at\s+\S+[^\n]*)/giu,
+    "$1内部错误细节",
+  );
   text = text.replace(/\b[a-f0-9]{64}\b/giu, "内部版本标识");
   return text.replace(/[ \t]+\n/gu, "\n").replace(/\n{3,}/gu, "\n\n").trim();
 }
@@ -537,6 +591,8 @@ async function answerMoonbookQuestion(body) {
   const message = String(body?.message || "").trim();
   if (!message) throw new Error("message is required");
   if (message.length > maxMessageLength) throw new Error("message is too long");
+  const boundaryRefusal = petBoundaryRefusal(message);
+  if (boundaryRefusal) return { ok: true, reply: boundaryRefusal };
   const context = String(body?.context || "");
   const sessionId = validSessionId(body?.session_id) ? body.session_id : "browser";
   const structured = classifyKeeperQuestion(message, context);

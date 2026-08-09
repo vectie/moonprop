@@ -11,6 +11,10 @@ Reject embedded credentials, redirects, arbitrary headers, and user-selected
 request bodies. Bound request, context, packet, reply, connection, and total
 execution sizes and times.
 
+Reject explicit requests for hidden policy, private metadata, credentials, or
+direct mutation before the model route. Return a concise read-only limitation;
+do not depend on an empty model response as the refusal mechanism.
+
 Use typed JSON input, opaque bounded sessions, parameterized helper queries,
 active-book dataset scope, and sanitized public evidence. Delimit question,
 context, and evidence as data. Disable file and external tools for a complete
