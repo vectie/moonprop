@@ -11,7 +11,7 @@ window.WaterGlue = (function () {
   var arrowLayer, srcLayer, recLayer, hlGroup, snapLayer, labelZoomLayer;
   var propertyLayer, propertyCoverLayer, propertyById = {}, propertyMarkers = {}, propertyCovers = {};
   var resaleLayer, resaleById = {}, resaleMarkers = {};
-  var streetTileLayer, satelliteTileLayer;
+  var baseTileLayer;
   var visiblePropertyIds = new Set();
   var currentSel = null;
   var selectedProperty = null;
@@ -184,31 +184,56 @@ window.WaterGlue = (function () {
   }
 
   function buildMap(el) {
+    var projectionBridge = window.BaiduProjectionBridge;
+    var baiduProjection = {
+      bounds: L.bounds([-20037726.37, -12474104.17], [20037726.37, 12474104.17]),
+      project: function (latlng) {
+        var point = projectionBridge.wgs84ToBd09Mc({ lat: latlng.lat, lng: latlng.lng });
+        return L.point(point.lng, point.lat);
+      },
+      unproject: function (point) {
+        var latlng = projectionBridge.bd09McToWgs84({ lat: point.y, lng: point.x });
+        return L.latLng(latlng.lat, latlng.lng);
+      }
+    };
+    var baiduCrs = L.extend({}, L.CRS.Earth, {
+      code: 'BD:09-WGS84-BRIDGE',
+      projection: baiduProjection,
+      transformation: new L.Transformation(1, 0, -1, 0),
+      scale: function (zoom) { return Math.pow(2, zoom - 18); },
+      zoom: function (scale) { return Math.log(scale) / Math.LN2 + 18; },
+      infinite: true
+    });
+    var BaiduNormalTileLayer = L.TileLayer.extend({
+      getTileUrl: function (coords) {
+        return L.Util.template(this._url, L.extend({}, this.options, {
+          r: L.Browser.retina ? '@2x' : '',
+          s: this._getSubdomain(coords),
+          x: coords.x,
+          y: -coords.y,
+          z: this._getZoomForUrl()
+        }));
+      }
+    });
     map = L.map(el, {
       center: [39.905, 116.42], zoom: 11, minZoom: 10, maxZoom: 16,
-      zoomControl: false, attributionControl: true, preferCanvas: true, fadeAnimation: false
+      crs: baiduCrs, zoomControl: false, attributionControl: true, preferCanvas: true, fadeAnimation: false
     });
     map.attributionControl.setPrefix(false);
-    map.attributionControl.addAttribution('水系几何: OSM | 新房: 百度地图 POI | 二手小区: Google/OSM/板块近似定位线索');
+    map.attributionControl.addAttribution('水系几何: OSM | 新房: 百度地图 POI | 二手小区: Google/OSM/板块近似定位线索 | 底图: © 2026 Baidu');
     L.control.zoom({ position: 'bottomright' }).addTo(map);
-    streetTileLayer = L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-      subdomains: 'abcd', maxZoom: 19, opacity: 0.5, className: 'graytiles',
-      attribution: '© OpenStreetMap contributors © CARTO'
-    });
-    satelliteTileLayer = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
-      maxZoom: 19, opacity: 0.96, className: 'satellite-tiles',
-      attribution: 'Imagery © Esri'
+    baseTileLayer = new BaiduNormalTileLayer('https://maponline{s}.bdimg.com/tile/?qt=vtile&x={x}&y={y}&z={z}&styles=pl&scaler=1&udt=20260809', {
+      subdomains: '0123', minZoom: 3, maxZoom: 18, noWrap: true, opacity: 1,
+      className: 'baidu-normal-tiles', attribution: '© Baidu - GS(2025)4125号'
     });
     var tileWarning = document.createElement('div');
     tileWarning.className = 'tile-warning';
     tileWarning.setAttribute('role', 'status');
     tileWarning.textContent = '底图服务暂时不可用，水系图层仍可浏览。';
     el.appendChild(tileWarning);
-    [streetTileLayer, satelliteTileLayer].forEach(function (layer) {
-      layer.on('tileerror', function () { tileWarning.classList.add('is-visible'); });
-      layer.on('tileload', function () { tileWarning.classList.remove('is-visible'); });
-    });
-    streetTileLayer.addTo(map);
+    baseTileLayer.on('tileerror', function () { tileWarning.classList.add('is-visible'); });
+    baseTileLayer.on('tileload', function () { tileWarning.classList.remove('is-visible'); });
+    baseTileLayer.addTo(map);
 
     ['ringPane', 'waterPane', 'arrowPane', 'markPane', 'hlPane', 'snapPane', 'propertyGlassPane', 'propertyPane'].forEach(function (p, i) {
       map.createPane(p);
@@ -458,8 +483,6 @@ window.WaterGlue = (function () {
     map.getContainer().classList.toggle('mode-property', currentMode === 'property');
     map.getContainer().classList.toggle('mode-resale', currentMode === 'resale');
     if (currentMode === 'property') {
-      if (streetTileLayer && map.hasLayer(streetTileLayer)) map.removeLayer(streetTileLayer);
-      if (satelliteTileLayer && !map.hasLayer(satelliteTileLayer)) satelliteTileLayer.addTo(map);
       var routedProject = selectedProperty ? propertyById[selectedProperty] : null;
       if (routedProject && Array.isArray(routedProject.location)) {
         map.setView(routedProject.location, 15, { animate: false });
@@ -467,8 +490,6 @@ window.WaterGlue = (function () {
         map.setView([39.96, 116.40], 10, { animate: false });
       }
     } else if (currentMode === 'resale') {
-      if (satelliteTileLayer && map.hasLayer(satelliteTileLayer)) map.removeLayer(satelliteTileLayer);
-      if (streetTileLayer && !map.hasLayer(streetTileLayer)) streetTileLayer.addTo(map);
       var routedCommunity = selectedResale ? resaleById[selectedResale] : null;
       if (routedCommunity && Array.isArray(routedCommunity.location)) {
         map.setView(routedCommunity.location, 14, { animate: false });
@@ -476,8 +497,6 @@ window.WaterGlue = (function () {
         map.setView([40.0, 116.43], 10, { animate: false });
       }
     } else {
-      if (satelliteTileLayer && map.hasLayer(satelliteTileLayer)) map.removeLayer(satelliteTileLayer);
-      if (streetTileLayer && !map.hasLayer(streetTileLayer)) streetTileLayer.addTo(map);
       map.setView([39.905, 116.42], 11, { animate: false });
     }
   }

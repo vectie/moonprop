@@ -11,7 +11,8 @@ case "$command" in
     exec moon check --target js --warn-list +73
     ;;
   test)
-    exec moon test --target js -v
+    moon test --target js -v
+    exec node --test "$book_root/tools/water-map/baidu-projection.test.mjs"
     ;;
   build)
     exec warren build

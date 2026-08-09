@@ -88,7 +88,7 @@ The property screen is deliberately a candidate explorer rather than a
 recommendation engine. It presents dated claims with visible evidence status.
 Version 1.4 stores 34 candidates across 11 districts, locates each from a
 preserved Baidu Maps POI result, converts the source coordinate to WGS84, and
-renders a translucent cover on a satellite basemap. Cover color communicates
+renders a translucent cover on the shared Baidu normal-map baselayer. Cover color communicates
 the submitted opening year, with a unique pink state for not-yet-opened
 projects. Covers are 180m visual radii, not parcel boundaries.
 Each project also carries a structured research dossier covering project facts,

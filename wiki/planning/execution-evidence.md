@@ -60,12 +60,12 @@ building, and unit identifiers remain a critical review gate.
 | Baidu POI verification | 22/22 records preserve selected result, address, UID, URL, and UID-result BD09MC coordinate; map-view centers are rejected |
 | Name matching | 18 exact/normalized names, 2 sales centers, 2 ambiguous results |
 | Coordinate conversion | Deterministic `BD09MC → BD-09 → GCJ-02 → WGS84` tool with bounded Beijing validation |
-| Spatial presentation | Satellite property basemap plus evidence-colored 180m translucent covers |
+| Spatial presentation | Shared Baidu normal-map baselayer plus evidence-colored 180m translucent covers |
 | Boundary semantics | Every cover is marked `visual-radius-not-parcel-boundary`; parcel-distance use remains review-gated |
 | Desktop visual QA | Selected deep link opens at zoom 15 with one focused glass cover, readable source detail, and no horizontal overflow |
-| Mobile visual QA | 390×844 property overview keeps 44px mode targets, satellite imagery, clean label hierarchy, and no horizontal overflow |
-| Mode isolation | Water mode removes satellite tiles, property pins, and glass layers and restores the street basemap |
-| Browser diagnostics | Satellite tiles completed without failed images; console contained no warnings or errors |
+| Mobile visual QA | 390×844 property overview keeps 44px mode targets, Baidu normal-map context, clean label hierarchy, and no horizontal overflow |
+| Mode isolation | Water, new-home, and resale modes keep one coordinate-correct Baidu normal basemap while isolating their own overlays |
+| Browser diagnostics | Baidu normal-map tiles completed without failed images; console contained no warnings or errors |
 
 ### 2026-08-08 — Candidate expansion and launch-state upgrade
 
