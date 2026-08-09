@@ -1,9 +1,11 @@
 # MoonProp Pet Adapter Contract
 
-Keep validation, classification, normalization, parameter binding, data access,
-timeouts, freshness, packet construction, redaction, cache keys, concurrency,
-and health checks deterministic. Keep route selection, concise explanation,
-uncertainty, and safe next steps in the skill.
+Keep tool-schema validation, bounds, capability authorization, parameter
+binding, data access, timeouts, freshness, packet construction, redaction,
+cache keys, concurrency, and health checks deterministic. Keep natural-language
+intent and scope interpretation, route selection, concise explanation,
+uncertainty, and safe next steps in the model and skill. The model may propose
+typed arguments, but it may not expand the declared interface.
 
 Declare each adapter with an ID, active book, structured or live mode,
 allowlisted intents, read-only status, input bound, timeout, output protocol,
@@ -15,8 +17,11 @@ Use this pipeline:
 1. Validate request shape, origin, session, message, and visible context.
 2. Refuse unambiguous private-metadata extraction and mutation or external
    action requests before model invocation.
-3. Classify only supported intents; return no match when ambiguous.
-4. Normalize terms and filters into typed values.
+3. Let the model interpret the complete question and select only one declared
+   read-only interface with typed intent, scope, terms, and filters.
+4. Validate the tool-call envelope, exact argument names, enums, lengths, and
+   domain-specific compatibility. Reject extra capabilities; do not infer
+   meaning by stripping keywords from the question.
 5. Run a parameterized helper query or fixed allowlisted request.
 6. Build `moonbook.pet-evidence.v1` with freshness and claim boundaries.
 7. Allowlist public fields before model invocation.

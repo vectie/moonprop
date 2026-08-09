@@ -176,7 +176,8 @@ test("public evidence removes storage provenance and internal record identifiers
   const rendered = JSON.stringify(visible);
   assert.equal(visible.protocol, "moonbook.pet-evidence.v1");
   assert.equal(visible.scope.book_id, "moonprop");
-  assert.equal(visible.query.intent, "property.count");
+  assert.equal(visible.query.domain, "property");
+  assert.equal(visible.query.operation, "count");
   assert.equal(visible.result.count, 1);
   assert.equal(visible.result.items[0].name, "测试盘");
   assert.deepEqual(visible.public_sources, []);
@@ -275,7 +276,8 @@ test("public packets express bounded use-case semantics for every map domain", (
     }, "en");
     assert.equal(packet.protocol, "moonbook.pet-evidence.v1");
     assert.equal(packet.scope.surface, "map");
-    assert.equal(packet.query.intent, `${domain}.count`);
+    assert.equal(packet.query.domain, domain);
+    assert.equal(packet.query.operation, "count");
     assert.equal(packet.query.locale, "en");
     assert.equal(packet.result.count, 0);
     assert.ok(packet.boundary.does_not_prove.includes(excludedClaim));

@@ -129,7 +129,8 @@ case "$command" in
   check)
     "$moonbook_db" check
     node --check "$tool_dir/server.mjs"
-    exec node --test "$tool_dir/server.test.mjs" "$tool_dir/keeper_pool.test.mjs"
+    exec node --test "$tool_dir/server.test.mjs" "$tool_dir/keeper_pool.test.mjs" \
+      "$tool_dir/catalog_tool.test.mjs"
     ;;
   serve)
     if [ ! -f "$book_root/dist/index.html" ]; then

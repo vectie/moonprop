@@ -30,6 +30,14 @@ Read the bundled references conditionally:
 
 ## Route the question
 
+Interpret the complete natural-language question semantically. When the host
+offers typed read-only interfaces, select one interface and express the
+intended domain, operation, scope, and filters as typed arguments. Do not use
+literal keyword stripping as the source of meaning, and do not convert
+conversational or scope wording into a search term. The host remains
+responsible for validating the selected interface and every argument before
+execution.
+
 Use this precedence:
 
 1. **Structured evidence** — Use a complete, fresh packet whose normalized
@@ -84,6 +92,10 @@ dataset, not proof of universal absence.
 
 - A map `count` means records in the active projected dataset after supplied
   visible filters, not live market inventory.
+- A catalog or whole-system `count` means the complete active MoonBook dataset
+  for that domain, without silently narrowing it to the current UI surface.
+- UI mode is a weak contextual hint. Explicit natural-language scope controls
+  whether the request targets the catalog or current map.
 - Developer matching includes direct names and modeled joint-developer parts.
   Report inclusive, directly named, and joint-development counts when they
   differ.

@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 
-export const keeperPolicyVersion = "moonbook-keeper-query.v1";
+export const keeperPolicyVersion = "moonbook-keeper-query.v2-ai-router";
 
 export function stableJson(value) {
   if (Array.isArray(value)) return `[${value.map(stableJson).join(",")}]`;
@@ -9,79 +9,6 @@ export function stableJson(value) {
       `${JSON.stringify(key)}:${stableJson(value[key])}`).join(",")}}`;
   }
   return JSON.stringify(value);
-}
-
-function cleanPropertyTerm(value) {
-  return value
-    .replace(/^[请帮我查一下问看看]+/u, "")
-    .replace(/(?:在)?(?:当前)?地图(?:上|里|中)?/gu, "")
-    .replace(/(?:一共|总共)?(?:有)?(?:几个|多少个?|几处|哪些|哪几个|列出)(?:新房|楼盘|盘|项目|小区)?/gu, "")
-    .replace(/(?:的新房|的楼盘|的盘|的项目)$/u, "")
-    .replace(/[？?！!。,.，\s]+/gu, "")
-    .trim();
-}
-
-function cleanDomainTerm(value, domainWords) {
-  return value
-    .replace(/^[请帮我查一下问看看]+/u, "")
-    .replace(/(?:在)?(?:当前)?地图(?:上|里|中)?/gu, "")
-    .replace(/(?:一共|总共)?(?:有)?(?:几个|多少个?|几处|哪些|哪几个|列出)/gu, "")
-    .replace(domainWords, "")
-    .replace(/[？?！!。,.，\s]+/gu, "")
-    .trim();
-}
-
-export function classifyKeeperQuestion(question, context = "") {
-  const text = String(question || "").trim();
-  const contextText = String(context || "");
-  const propertyMode = /(?:^|;)\s*mode=property(?:;|$)/.test(contextText);
-  const waterMode = /(?:^|;)\s*mode=water(?:;|$)/.test(contextText);
-  const resaleMode = /(?:^|;)\s*mode=resale(?:;|$)/.test(contextText);
-  const count = /几个|多少|几处|how many|count/iu.test(text);
-  const list = /哪些|哪几个|列出|有哪些|show|list/iu.test(text);
-  if (!count && !list) return null;
-  const operation = count ? "count" : "list";
-
-  if (resaleMode || /二手|小区/u.test(text)) {
-    const term = cleanDomainTerm(text, /(?:二手房?|二手小区|小区|社区)/gu);
-    if (term.length > 80) return null;
-    return {
-      domain: "resale",
-      operation,
-      text: term,
-      fields: ["name", "district", "submarket"],
-      visible_map_only: true,
-    };
-  }
-
-  if (waterMode || /河流|河道|湖泊|水系|水体/u.test(text)) {
-    if (/上游|下游|来源|流向|补水/u.test(text)) return null;
-    const entityKind = /湖泊|湖/u.test(text) ? "lake" :
-      /河流|河道/u.test(text) ? "system" : null;
-    const term = cleanDomainTerm(text, /(?:河流|河道|湖泊|湖|水系|水体)/gu);
-    if (term.length > 80) return null;
-    return {
-      domain: "water",
-      operation,
-      text: term,
-      entity_kind: entityKind,
-      fields: ["name", "category"],
-      visible_map_only: true,
-    };
-  }
-
-  const propertyLanguage = /楼盘|新房|开发商|项目|几个盘|多少盘/u.test(text);
-  if (!propertyMode && !propertyLanguage) return null;
-  const term = cleanPropertyTerm(text);
-  if (!term || term.length > 80) return null;
-  return {
-    domain: "property",
-    operation,
-    text: term,
-    fields: ["name", "display_name", "developer", "district", "submarket"],
-    include_joint_developments: true,
-    visible_map_only: true,
-  };
 }
 
 export function queryLanguage(question) {
@@ -134,7 +61,9 @@ export async function queryProperties(client, query) {
     throw new Error("unsupported structured keeper query");
   }
   const term = String(query.text || "").trim();
-  if (!term) throw new Error("structured property query requires text");
+  const district = String(query.district || "").trim();
+  const submarket = String(query.submarket || "").trim();
+  const developer = String(query.developer || "").trim();
   const result = await client.query(`
     SELECT p.project_id, p.name, p.display_name, p.developer,
       p.developer_parts, p.district, p.submarket, p.verification_status,
@@ -150,13 +79,16 @@ export async function queryProperties(client, query) {
       ON d.dataset_id = p.dataset_id
       AND d.version = p.dataset_version
       AND d.is_active
-    WHERE p.name ILIKE '%' || $1 || '%'
+    WHERE ($1 = '' OR p.name ILIKE '%' || $1 || '%'
        OR p.display_name ILIKE '%' || $1 || '%'
        OR p.developer ILIKE '%' || $1 || '%'
        OR p.district ILIKE '%' || $1 || '%'
-       OR p.submarket ILIKE '%' || $1 || '%'
+       OR p.submarket ILIKE '%' || $1 || '%')
+      AND ($2 = '' OR p.district ILIKE '%' || $2 || '%')
+      AND ($3 = '' OR p.submarket ILIKE '%' || $3 || '%')
+      AND ($4 = '' OR p.developer ILIKE '%' || $4 || '%')
     ORDER BY p.district, p.display_name
-  `, [term]);
+  `, [term, district, submarket, developer]);
   const matches = result.rows.map((row) => ({
     id: row.project_id,
     name: row.display_name,
@@ -236,17 +168,21 @@ export async function queryResale(client, query) {
     throw new Error("unsupported structured resale query");
   }
   const term = String(query.text || "").trim();
+  const district = String(query.district || "").trim();
+  const submarket = String(query.submarket || "").trim();
   const result = await client.query(`
     SELECT r.community_id, r.name, r.district, r.submarket,
       r.evidence_status, r.canonical_path, r.wiki_path
     FROM moonbook.resale_community r
     JOIN moonbook.dataset_projection d
       ON d.dataset_id = r.dataset_id AND d.version = r.dataset_version AND d.is_active
-    WHERE $1 = '' OR r.name ILIKE '%' || $1 || '%'
+    WHERE ($1 = '' OR r.name ILIKE '%' || $1 || '%'
       OR r.district ILIKE '%' || $1 || '%'
-      OR r.submarket ILIKE '%' || $1 || '%'
+      OR r.submarket ILIKE '%' || $1 || '%')
+      AND ($2 = '' OR r.district ILIKE '%' || $2 || '%')
+      AND ($3 = '' OR r.submarket ILIKE '%' || $3 || '%')
     ORDER BY r.district, r.name
-  `, [term]);
+  `, [term, district, submarket]);
   const dataset = await activeDataset(client, "moonprop.real-estate.beijing-resale-communities");
   const matches = result.rows.map((row) => ({
     id: row.community_id,

@@ -1,10 +1,12 @@
 # MoonPet query bridge
 
 MoonPet serves the built MoonProp explorer and exposes one same-origin,
-loopback-only chat route. Structured questions are normalized into bounded
-PostgreSQL helper queries and supplied to MoonClaw as versioned evidence under
-`skills/moonbook-keeper-query/SKILL.md`. Freeform questions retain the normal
-read-only Cowork workspace route.
+loopback-only chat route. MoonClaw first interprets the complete natural-language
+question and chooses either a typed `moonprop_catalog_query` call or the bounded
+maintained-knowledge route. MoonPet strictly validates the proposed call and
+executes only parameterized PostgreSQL helpers, then supplies the result to
+MoonClaw as versioned evidence under `skills/moonbook-keeper-query/SKILL.md`.
+No keyword classifier controls the primary route.
 
 The prompt requires MoonClaw to follow the book-owned pet policy, answer from a
 sanitized `moonbook.pet-evidence.v1` packet or bounded maintained knowledge,
@@ -19,9 +21,11 @@ tools/moonpet/run.sh build
 The second command builds the app and supervises the complete local chain:
 
 ```text
-小爪 UI -> MoonPet bridge -> PostgreSQL helper/cache -> MoonClaw -> MoonGate
-                                |
-                                +-> versioned MoonBook projection
+小爪 UI -> MoonPet bridge -> MoonClaw semantic tool choice -> MoonGate
+                |
+                +-> validated read-only query -> PostgreSQL helper/cache
+                                                |
+                                                +-> versioned MoonBook projection
 ```
 
 Equivalent structured questions share a canonical cache key containing the
