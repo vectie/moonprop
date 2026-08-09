@@ -10,6 +10,9 @@ pub extern "js" fn glue_set_data(raw : String) -> Unit = "(raw) => { if (window.
 pub extern "js" fn glue_set_property_data(raw : String) -> Unit = "(raw) => { if (window.WaterGlue) window.WaterGlue.setPropertyData(raw); }"
 
 ///|
+pub extern "js" fn glue_set_resale_data(raw : String) -> Unit = "(raw) => { if (window.WaterGlue) window.WaterGlue.setResaleData(raw); }"
+
+///|
 pub extern "js" fn glue_set_mode(mode : String) -> Unit = "(mode) => { if (window.WaterGlue) window.WaterGlue.setMode(mode); }"
 
 ///|
@@ -20,6 +23,12 @@ pub extern "js" fn glue_select_property(id : String) -> Unit = "(id) => { if (wi
 
 ///|
 pub extern "js" fn glue_clear_property() -> Unit = "() => { if (window.WaterGlue) window.WaterGlue.clearProperty(); }"
+
+///|
+pub extern "js" fn glue_select_resale(id : String) -> Unit = "(id) => { if (window.WaterGlue) window.WaterGlue.selectResale(id); }"
+
+///|
+pub extern "js" fn glue_clear_resale() -> Unit = "() => { if (window.WaterGlue) window.WaterGlue.clearResale(); }"
 
 ///|
 pub extern "js" fn glue_select(
@@ -115,6 +124,22 @@ pub fn on_property_click(f : (String) -> Unit) -> Unit {
 ///|
 pub fn off_property_click() -> Unit {
   unregister_property_click_bridge()
+}
+
+///|
+extern "js" fn register_resale_click_bridge(f : (String) -> Unit) -> Unit = "(f) => { window.__wm_resale_click = function(id) { f(id); }; }"
+
+///|
+extern "js" fn unregister_resale_click_bridge() -> Unit = "() => { window.__wm_resale_click = null; }"
+
+///|
+pub fn on_resale_click(f : (String) -> Unit) -> Unit {
+  register_resale_click_bridge(f)
+}
+
+///|
+pub fn off_resale_click() -> Unit {
+  unregister_resale_click_bridge()
 }
 
 ///|

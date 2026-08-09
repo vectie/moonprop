@@ -4,6 +4,10 @@ This file routes tasks to the right skills and context files.
 
 ## Routes
 
+- intent: structured-query
+  skill: `skills/moonbook-keeper-query/SKILL.md`
+  supporting_skills: `skills/wiki-query/SKILL.md`, `skills/claim-audit/SKILL.md`
+  load_first: supplied `moonbook.keeper-evidence.v1` packet
 - intent: ingest
   skill: `skills/wiki-ingest/SKILL.md`
   supporting_skills: `skills/source-diarize/SKILL.md`, `skills/entity-revise/SKILL.md`, `skills/concept-revise/SKILL.md`, `skills/synthesis-revise/SKILL.md`, `skills/claim-audit/SKILL.md`, `skills/index-maintain/SKILL.md`

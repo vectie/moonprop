@@ -1,0 +1,11 @@
+{
+  "name": "moonprop-moonbook-db",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test *.test.mjs"
+  },
+  "dependencies": {
+    "pg": "^8.16.3"
+  }
+}

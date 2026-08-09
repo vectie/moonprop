@@ -1,0 +1,12 @@
+{
+  "id": "moonprop-moonpet",
+  "owner": "moonbook",
+  "executor": "moonclaw",
+  "dependencies": ["moongate", "moonclaw"],
+  "runtime_chain": ["moongate", "moonclaw", "moonbook-keeper"],
+  "mode": "read-only-query",
+  "entry": "tools/moonpet/run.sh",
+  "commands": ["check", "serve", "build"],
+  "gateway_env": "MOONPROP_MOONCLAW_GATEWAY_URL",
+  "token_env": "MOONPROP_MOONCLAW_GATEWAY_TOKEN"
+}

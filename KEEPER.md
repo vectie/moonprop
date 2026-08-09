@@ -24,3 +24,4 @@ MoonBook is the thin harness. The keeper should load skill files and workspace m
 8. prefer stable domain ontology and synthesis pages over token-derived pages
 9. collapse noisy low-signal pages into stronger maintained pages when necessary
 10. do not treat generic task-completion prose as successful knowledge gathering; require concrete materials or an explicit blocker
+11. answer structured map and dataset questions through `skills/moonbook-keeper-query/SKILL.md` and versioned deterministic evidence before requesting broad file discovery

@@ -919,27 +919,262 @@ fn property_detail_view(
 }
 
 ///|
+fn resale_loading_view(
+  emit : @rabbita.Emit[Msg],
+  phase : LoadPhase,
+) -> @html.Html {
+  match phase {
+    Loading =>
+      div(
+        class="load-state",
+        attrs=@html.Attrs::build().role("status").aria_live("polite"),
+        [
+          strong("正在载入二手小区"),
+          p("仅绘制2016年及以后竣工线索。"),
+        ],
+      )
+    LoadFailed =>
+      div(
+        class="load-state load-error",
+        attrs=@html.Attrs::build().role("alert").aria_live("assertive"),
+        [
+          strong("二手小区资料未能载入"),
+          p("请检查本地资料投影后重试。"),
+          button(
+            class="retry-btn",
+            type_="button",
+            on_click=emit(RetryResale),
+            "重新载入",
+          ),
+        ],
+      )
+    Ready => nothing
+  }
+}
+
+///|
+fn resale_year_legend() -> @html.Html {
+  div(
+    class="resale-year-legend",
+    attrs=@html.Attrs::build().aria_label("竣工年份颜色图例"),
+    [
+      span(class="property-legend-title", "点位颜色 · 合格竣工年"),
+      span(class="resale-year-key resale-year-2016", "2016"),
+      span(class="resale-year-key resale-year-2018", "2018"),
+      span(class="resale-year-key resale-year-2020", "2020"),
+      span(class="resale-year-key resale-year-2022", "2022+"),
+      span(class="resale-mixed-key", "双环＝含2016年前部分"),
+    ],
+  )
+}
+
+///|
+fn resale_card(
+  emit : @rabbita.Emit[Msg],
+  community : ResaleCommunity,
+) -> @html.Html {
+  button(
+    class="property-card resale-card",
+    type_="button",
+    on_click=emit(SelectResale(community.id)),
+    attrs=@html.Attrs::build().aria_label(
+      "查看 \{community.name}，合格竣工年\{completion_years_text(community.qualifying_completion_years)}",
+    ),
+    [
+      div(class="property-card-top", [
+        div(
+          class="property-card-place",
+          "\{community.district} · \{community.submarket}",
+        ),
+        span(
+          class=if community.is_mixed_year() {
+            "evidence-badge resale-mixed-badge"
+          } else {
+            "evidence-badge resale-year-badge"
+          },
+          if community.is_mixed_year() {
+            "部分符合"
+          } else {
+            "全部所报年份符合"
+          },
+        ),
+      ]),
+      div(class="property-card-name", community.name),
+      div(class="resale-card-years", [
+        strong(completion_years_text(community.qualifying_completion_years)),
+        span("年竣工部分"),
+      ]),
+      div(
+        class="property-card-meta",
+        if community.is_mixed_year() {
+          "排除：" +
+          completion_years_text(community.excluded_completion_years) +
+          "年 · 楼栋待对应"
+        } else {
+          resale_location_label(community.location_precision)
+        },
+      ),
+    ],
+  )
+}
+
+///|
+fn resale_index_view(
+  emit : @rabbita.Emit[Msg],
+  model : Model,
+) -> Array[@html.Html] {
+  let output : Array[@html.Html] = [
+    div(class="explorer-intro resale-intro", [
+      strong("只看2016年及以后竣工部分"),
+      p(
+        "当前为已核录候选，不是全北京完整清单。已完成全市16区分区检索补录；若同一小区跨年份，双环点位只代表小区位置，不代表整区合格。",
+      ),
+    ]),
+    resale_year_legend(),
+  ]
+  match model.resale {
+    Some(data) => {
+      output.push(
+        div(
+          class="result-status property-result-status",
+          attrs=@html.Attrs::build().role("status").aria_live("polite"),
+          "已绘制 \{data.communities.length()} 个小区/分期 · \{data.district_count()} 区 · 2016—2023",
+        ),
+      )
+      let cards : Array[@html.Html] = []
+      data.communities.each(fn(community) {
+        cards.push(resale_card(emit, community))
+      })
+      output.push(div(class="property-list resale-list", cards))
+    }
+    None => output.push(resale_loading_view(emit, model.resale_phase))
+  }
+  output
+}
+
+///|
+fn resale_detail_view(
+  emit : @rabbita.Emit[Msg],
+  community : ResaleCommunity,
+) -> Array[@html.Html] {
+  let address = if community.address == "" {
+    "来源未给出详细地址"
+  } else {
+    community.address
+  }
+  [
+    div(class="detail-top property-detail-top", [
+      button(
+        class="back-btn",
+        type_="button",
+        on_click=emit(ClearResale),
+        "返回二手小区",
+      ),
+      span(
+        class=if community.is_mixed_year() {
+          "evidence-badge resale-mixed-badge"
+        } else {
+          "evidence-badge resale-year-badge"
+        },
+        resale_evidence_label(community.evidence_status),
+      ),
+    ]),
+    section(class="detail-summary property-summary resale-summary", [
+      div(class="detail-head", [
+        h2(
+          id="resale-detail-title",
+          class="detail-name",
+          attrs=@html.Attrs::build().tabindex(-1),
+          community.name,
+        ),
+        span(
+          class="detail-cat",
+          "\{community.district} · \{community.submarket}",
+        ),
+      ]),
+      p(
+        class="resale-detail-years",
+        "纳入：" +
+        completion_years_text(community.qualifying_completion_years) +
+        "年竣工部分",
+      ),
+      if community.is_mixed_year() {
+        p(
+          class="approx-note resale-scope-warning",
+          "排除：" +
+          completion_years_text(community.excluded_completion_years) +
+          "年竣工部分。当前来源没有把年份对应到具体楼栋。",
+        )
+      } else {
+        nothing
+      },
+      p(class="detail-desc", community.qualifying_scope_note),
+    ]),
+    resale_year_legend(),
+    div(class="sec-title sec-line", "竣工年份边界"),
+    div(class="claim-table", [
+      claim_row(
+        "来源所报年份",
+        completion_years_text(community.reported_completion_years),
+      ),
+      claim_row(
+        "本平台纳入",
+        completion_years_text(community.qualifying_completion_years),
+      ),
+      claim_row(
+        "明确排除",
+        if community.excluded_completion_years.is_empty() {
+          "无"
+        } else {
+          completion_years_text(community.excluded_completion_years)
+        },
+      ),
+    ]),
+    div(class="sec-title sec-line", "地图定位"),
+    div(class="claim-table location-table", [
+      claim_row("来源地址", address),
+      claim_row(
+        "点位精度",
+        resale_location_label(community.location_precision),
+      ),
+      claim_row("地图匹配", community.location_evidence_name),
+    ]),
+    p(
+      class="approx-note location-boundary-note",
+      "点位只用于在地图上定位小区，不是宗地、入口、楼栋或合格年份建筑边界。道路/板块近似点仍需进一步核准。",
+    ),
+    div(class="sec-title sec-line", "使用边界"),
+    p(
+      class="detail-notes",
+      "这是小区级候选，不是实时在售房源。平台只按竣工年份筛选，不使用装修、翻新、开盘、交付、挂牌或房本日期。进入单套房源前仍需核对所在楼栋的实际竣工年份。",
+    ),
+  ]
+}
+
+///|
 fn map_status(phase : LoadPhase, mode : ExplorerMode) -> @html.Html {
+  let loading_label = match mode {
+    WaterMode => "正在加载水系图层…"
+    PropertyMode => "正在加载新房候选…"
+    ResaleMode => "正在加载二手小区…"
+  }
+  let failure_label = match mode {
+    WaterMode => "水系图层暂不可用"
+    PropertyMode => "新房候选图层暂不可用"
+    ResaleMode => "二手小区图层暂不可用"
+  }
   match phase {
     Loading =>
       div(
         class="map-state",
         attrs=@html.Attrs::build().role("status").aria_live("polite"),
-        if mode is WaterMode {
-          "正在加载水系图层…"
-        } else {
-          "正在加载候选项目…"
-        },
+        loading_label,
       )
     LoadFailed =>
       div(
         class="map-state map-state-error",
         attrs=@html.Attrs::build().role("alert"),
-        if mode is WaterMode {
-          "水系图层暂不可用"
-        } else {
-          "候选项目图层暂不可用"
-        },
+        failure_label,
       )
     Ready => nothing
   }
@@ -972,9 +1207,24 @@ fn view(emit : @rabbita.Emit[Msg], model : Model) -> @html.Html {
           }
         _ => property_index_view(emit, model)
       }
+    ResaleMode =>
+      match (model.resale, model.selected_resale) {
+        (Some(data), Some(id)) =>
+          match data.find_community(id) {
+            Some(community) => resale_detail_view(emit, community)
+            None => resale_index_view(emit, model)
+          }
+        _ => resale_index_view(emit, model)
+      }
   }
   let is_water = model.mode is WaterMode
-  let phase = if is_water { model.water_phase } else { model.property_phase }
+  let is_property = model.mode is PropertyMode
+  let is_resale = model.mode is ResaleMode
+  let phase = match model.mode {
+    WaterMode => model.water_phase
+    PropertyMode => model.property_phase
+    ResaleMode => model.resale_phase
+  }
   div(class="layout", [
     aside(
       id="explorer-panel",
@@ -982,8 +1232,10 @@ fn view(emit : @rabbita.Emit[Msg], model : Model) -> @html.Html {
       attrs=@html.Attrs::build().aria_label(
         if is_water {
           "MoonProp 水体检索与溯源详情"
-        } else {
+        } else if is_property {
           "MoonProp 新房候选筛选与证据详情"
+        } else {
+          "MoonProp 二手小区竣工年份详情"
         },
       ),
       [
@@ -992,24 +1244,30 @@ fn view(emit : @rabbita.Emit[Msg], model : Model) -> @html.Html {
             class="product-line",
             if is_water {
               "MOONPROP / WATER"
+            } else if is_property {
+              "MOONPROP / NEW HOME"
             } else {
-              "MOONPROP / PROPERTY"
+              "MOONPROP / RESALE"
             },
           ),
           h1(
             class="title",
             if is_water {
               "北京水域图谱"
-            } else {
+            } else if is_property {
               "北京新房候选"
+            } else {
+              "北京二手小区"
             },
           ),
           p(
             class="slogan",
             if is_water {
               "搜索水体，理解它的上游与来源"
-            } else {
+            } else if is_property {
               "按预算与面积筛选，再检查每条证据"
+            } else {
+              "只纳入2016年及以后竣工的部分"
             },
           ),
           if phase is Ready {
@@ -1017,8 +1275,14 @@ fn view(emit : @rabbita.Emit[Msg], model : Model) -> @html.Html {
               class="dataset-badge",
               if is_water {
                 "55 条记录 · 52 个可检索水体 · v1.0"
-              } else {
+              } else if is_property {
                 "34 个百度定位项目 · 11 区 · v1.4 档案"
+              } else {
+                match model.resale {
+                  Some(data) =>
+                    "\{data.communities.length()} 个候选 · \{data.district_count()} 区 · 2016+"
+                  None => "二手候选 · 2016+"
+                }
               },
             )
           } else {
@@ -1044,17 +1308,34 @@ fn view(emit : @rabbita.Emit[Msg], model : Model) -> @html.Html {
                 "水域",
               ),
               button(
-                class=if is_water { "mode-btn" } else { "mode-btn is-active" },
+                class=if is_property {
+                  "mode-btn is-active"
+                } else {
+                  "mode-btn"
+                },
                 type_="button",
                 on_click=emit(SwitchMode("property")),
                 attrs=@html.Attrs::build().aria_pressed(
-                  if is_water {
-                    "false"
-                  } else {
+                  if is_property {
                     "true"
+                  } else {
+                    "false"
                   },
                 ),
                 "新房候选",
+              ),
+              button(
+                class=if is_resale { "mode-btn is-active" } else { "mode-btn" },
+                type_="button",
+                on_click=emit(SwitchMode("resale")),
+                attrs=@html.Attrs::build().aria_pressed(
+                  if is_resale {
+                    "true"
+                  } else {
+                    "false"
+                  },
+                ),
+                "二手小区",
               ),
             ],
           ),
@@ -1066,8 +1347,10 @@ fn view(emit : @rabbita.Emit[Msg], model : Model) -> @html.Html {
             class="foot-note",
             if is_water {
               "范围限北京六环内及邻近衔接段。水系几何与来源描述仍含待审查、近似和示意记录；本图不是工程测绘或房产决策依据。"
-            } else {
+            } else if is_property {
               "楼盘数据是2026-08-08来源快照；价格、库存和朝向均需复核。中心点来自百度 POI，彩色范围不是宗地红线。"
+            } else {
+              "二手小区是2026-08-09候选快照；道路/板块近似点不代表楼栋位置。混合年份小区必须继续核对具体楼栋。"
             },
           ),
           p(
@@ -1077,23 +1360,36 @@ fn view(emit : @rabbita.Emit[Msg], model : Model) -> @html.Html {
         ]),
       ],
     ),
-    div(class=if is_water { "mapwrap" } else { "mapwrap property-mode" }, [
-      div(
-        id="water-map",
-        class="mapfill",
-        attrs=@html.Attrs::build()
-          .role("region")
-          .aria_label(
-            if is_water {
-              "北京六环水系交互地图；点击地图可选择最近水体"
-            } else {
-              "北京新房候选地图；项目中心来自百度 POI，彩色范围为视觉示意"
-            },
-          ),
-        "",
-      ),
-      map_status(phase, model.mode),
-    ]),
+    div(
+      class=if is_water {
+        "mapwrap"
+      } else if is_property {
+        "mapwrap property-mode"
+      } else {
+        "mapwrap resale-mode"
+      },
+      [
+        div(
+          id="water-map",
+          class="mapfill",
+          attrs=@html.Attrs::build()
+            .role("region")
+            .aria_label(
+              if is_water {
+                "北京六环水系交互地图；点击地图可选择最近水体"
+              } else if is_property {
+                "北京新房候选地图；项目中心来自百度 POI，彩色范围为视觉示意"
+              } else {
+                "北京2016年及以后竣工二手小区候选地图；双环表示同小区含更早年份部分"
+              },
+            ),
+          "",
+        ),
+        map_status(phase, model.mode),
+      ],
+    ),
+    render_moonpet_button(emit, model),
+    render_moonpet_panel(emit, model),
   ])
 }
 

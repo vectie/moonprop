@@ -1,0 +1,4 @@
+interface:
+  display_name: "MoonBook Keeper Query"
+  short_description: "Answer safely from bounded MoonBook evidence"
+  default_prompt: "Use $moonbook-keeper-query to answer this MoonProp question from bounded evidence without exposing internal details or taking actions."

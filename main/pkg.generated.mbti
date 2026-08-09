@@ -10,6 +10,8 @@ pub fn chain_bounds(WaterData, Array[String]) -> (Double, Double, Double, Double
 
 pub fn chain_json(Array[String]) -> String
 
+pub fn completion_years_text(Array[Int]) -> String
+
 pub fn dossier_evidence_label(String) -> String
 
 pub fn downstream_of(WaterData, String) -> Array[String]
@@ -19,6 +21,8 @@ pub fn evidence_label(String) -> String
 pub fn glue_clear() -> Unit
 
 pub fn glue_clear_property() -> Unit
+
+pub fn glue_clear_resale() -> Unit
 
 pub fn glue_filter_properties(String) -> Unit
 
@@ -50,11 +54,15 @@ pub fn glue_select(String, String, Double, Double, Bool) -> Unit
 
 pub fn glue_select_property(String) -> Unit
 
+pub fn glue_select_resale(String) -> Unit
+
 pub fn glue_set_data(String) -> Unit
 
 pub fn glue_set_mode(String) -> Unit
 
 pub fn glue_set_property_data(String) -> Unit
+
+pub fn glue_set_resale_data(String) -> Unit
 
 pub fn glue_update_route(String, String, String, String, String, String, String, String, String, Bool) -> Unit
 
@@ -70,17 +78,25 @@ pub fn off_map_click() -> Unit
 
 pub fn off_property_click() -> Unit
 
+pub fn off_resale_click() -> Unit
+
 pub fn off_route_change() -> Unit
 
 pub fn on_map_click((Double, Double) -> Unit) -> Unit
 
 pub fn on_property_click((String) -> Unit) -> Unit
 
+pub fn on_resale_click((String) -> Unit) -> Unit
+
 pub fn on_route_change((String, String, String, String, String, String, String, String, String) -> Unit) -> Unit
 
 pub fn property_matches(PropertyProject, String, String, Int, Int, String) -> Bool
 
 pub fn property_result_ids(PropertyData, String, String, Int, Int, String) -> Array[String]
+
+pub fn resale_evidence_label(String) -> String
+
+pub fn resale_location_label(String) -> String
 
 pub fn search_result_count(WaterData, String) -> Int
 
@@ -96,6 +112,8 @@ type ClickKey
 type InitKey
 
 type PropertyClickKey
+
+type ResaleClickKey
 
 type RouteKey
 
@@ -150,6 +168,8 @@ pub struct Mark {
 } derive(@json.FromJson)
 
 type Model
+
+type MoonpetMessage
 
 type Msg
 
@@ -222,6 +242,39 @@ pub struct PropertyProject {
   verification_note : String
   dossier : PropertyDossier?
 } derive(@json.FromJson)
+
+pub struct ResaleCommunity {
+  id : String
+  name : String
+  district : String
+  submarket : String
+  address : String
+  property_type : String
+  reported_completion_years : Array[Int]
+  qualifying_completion_years : Array[Int]
+  excluded_completion_years : Array[Int]
+  qualifying_scope_note : String
+  scope_resolution : String
+  evidence_status : String
+  location : Array[Double]
+  location_precision : String
+  location_source : String
+  location_evidence_name : String
+  location_checked_at : String
+  coordinate_system : String
+} derive(@json.FromJson)
+pub fn ResaleCommunity::is_mixed_year(Self) -> Bool
+
+pub struct ResaleData {
+  dataset_id : String
+  version : String
+  captured_at : String
+  city : String
+  collection_scope : String
+  communities : Array[ResaleCommunity]
+} derive(@json.FromJson)
+pub fn ResaleData::district_count(Self) -> Int
+pub fn ResaleData::find_community(Self, String) -> ResaleCommunity?
 
 pub struct WaterData {
   ring6 : Array[Array[Double]]

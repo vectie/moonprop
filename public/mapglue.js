@@ -5,15 +5,17 @@ window.WaterGlue = (function () {
   var ARROW_MAJOR = new Set(['wenyu', 'beiyun', 'qinghe', 'bahe', 'tonghui', 'liangshui', 'jingmi', 'kunyu', 'yongdingyin', 'xinfeng', 'xiaotaihou', 'lianhua']);
   var EXT_MAP = { jingmi: 'jingmi_ext', wenyu: 'wenyu_ext', yongdingyin: 'yongyin_ext' };
 
-  var map = null, data = null, propertyData = null;
+  var map = null, data = null, propertyData = null, resaleData = null;
   var sysById = {}, lakeById = {};
   var baseLines = {}, baseLakes = {};
   var arrowLayer, srcLayer, recLayer, hlGroup, snapLayer, labelZoomLayer;
   var propertyLayer, propertyCoverLayer, propertyById = {}, propertyMarkers = {}, propertyCovers = {};
+  var resaleLayer, resaleById = {}, resaleMarkers = {};
   var streetTileLayer, satelliteTileLayer;
   var visiblePropertyIds = new Set();
   var currentSel = null;
   var selectedProperty = null;
+  var selectedResale = null;
   var currentMode = 'water';
   var layersBuilt = false;
 
@@ -51,10 +53,19 @@ window.WaterGlue = (function () {
     return { key: year || 'other', label: year ? year + '年开盘' : '开盘年份待核', stroke: palette.stroke, fill: palette.fill };
   }
 
+  function resaleYearColor(year) {
+    if (year <= 2016) return '#d97706';
+    if (year <= 2018) return '#ea580c';
+    if (year <= 2020) return '#c026d3';
+    if (year <= 2021) return '#7c3aed';
+    if (year <= 2022) return '#2563eb';
+    return '#0891b2';
+  }
+
   function routeState() {
     var params = new URL(window.location.href).searchParams;
     return {
-      mode: params.get('mode') === 'property' ? 'property' : 'water',
+      mode: ['property', 'resale'].indexOf(params.get('mode')) >= 0 ? params.get('mode') : 'water',
       query: params.get('q') || '',
       selected: params.get('water') || '',
       propertyQuery: params.get('pq') || '',
@@ -68,7 +79,7 @@ window.WaterGlue = (function () {
 
   function updateRoute(mode, waterQuery, waterSelected, propertyQuery, propertySelected, district, minArea, maxTotal, evidence, push) {
     var url = new URL(window.location.href);
-    if (mode === 'property') url.searchParams.set('mode', 'property'); else url.searchParams.delete('mode');
+    if (mode === 'property' || mode === 'resale') url.searchParams.set('mode', mode); else url.searchParams.delete('mode');
     if (waterQuery) url.searchParams.set('q', waterQuery); else url.searchParams.delete('q');
     if (waterSelected) url.searchParams.set('water', waterSelected); else url.searchParams.delete('water');
     if (propertyQuery) url.searchParams.set('pq', propertyQuery); else url.searchParams.delete('pq');
@@ -178,7 +189,7 @@ window.WaterGlue = (function () {
       zoomControl: false, attributionControl: true, preferCanvas: true, fadeAnimation: false
     });
     map.attributionControl.setPrefix(false);
-    map.attributionControl.addAttribution('水系几何: OSM | 楼盘坐标: 百度地图 POI 转换');
+    map.attributionControl.addAttribution('水系几何: OSM | 新房: 百度地图 POI | 二手小区: Google/OSM/板块近似定位线索');
     L.control.zoom({ position: 'bottomright' }).addTo(map);
     streetTileLayer = L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
       subdomains: 'abcd', maxZoom: 19, opacity: 0.5, className: 'graytiles',
@@ -203,12 +214,16 @@ window.WaterGlue = (function () {
       map.createPane(p);
       map.getPane(p).style.zIndex = String([399, 410, 430, 450, 460, 470, 485, 490][i]);
     });
+    map.createPane('resalePane');
+    map.getPane('resalePane').style.zIndex = '495';
 
     propertyCoverLayer = L.layerGroup().addTo(map);
     propertyLayer = L.layerGroup().addTo(map);
+    resaleLayer = L.layerGroup().addTo(map);
 
     maybeBuildLayers();
     maybeBuildPropertyLayers();
+    maybeBuildResaleLayers();
     setMode(routeState().mode);
 
     map.on('click', function (e) {
@@ -263,6 +278,21 @@ window.WaterGlue = (function () {
       visiblePropertyIds = new Set(parsed.projects.map(function (project) { return project.id; }));
     }
     maybeBuildPropertyLayers();
+  }
+
+  function setResaleData(raw) {
+    var parsed;
+    try {
+      parsed = JSON.parse(raw);
+    } catch (error) {
+      console.error('MoonProp resale data was rejected.', error);
+      return;
+    }
+    if (!parsed || !Array.isArray(parsed.communities)) return;
+    resaleData = parsed;
+    resaleById = {};
+    parsed.communities.forEach(function (community) { resaleById[community.id] = community; });
+    maybeBuildResaleLayers();
   }
 
   function maybeBuildLayers() {
@@ -335,6 +365,49 @@ window.WaterGlue = (function () {
     }
   }
 
+  function maybeBuildResaleLayers() {
+    if (!map || !resaleData || !resaleLayer) return;
+    resaleLayer.clearLayers();
+    resaleMarkers = {};
+    resaleData.communities.forEach(function (community) {
+      if (!Array.isArray(community.location) || community.location.length !== 2) return;
+      var years = Array.isArray(community.qualifying_completion_years) ? community.qualifying_completion_years : [];
+      var excluded = Array.isArray(community.excluded_completion_years) ? community.excluded_completion_years : [];
+      var firstYear = years.length ? years[0] : 2016;
+      var yearLabel = years.join('/');
+      var mixed = excluded.length > 0;
+      var color = resaleYearColor(firstYear);
+      var html = '<div class="resale-pin' + (mixed ? ' is-mixed' : '') + '" style="--resale-color:' + color + '" data-resale-id="' + escapeHtml(community.id) + '">' +
+        '<span class="resale-pin-dot"><b>' + escapeHtml(firstYear) + '</b></span>' +
+        '<span class="resale-pin-label"><b>' + escapeHtml(yearLabel) + '年</b> · ' + escapeHtml(community.name) + (mixed ? ' · 仅部分符合' : '') + '</span>' +
+        '</div>';
+      var marker = L.marker(community.location, {
+        icon: L.divIcon({ className: 'resale-pin-wrap', html: html, iconSize: [174, 34], iconAnchor: [17, 17] }),
+        interactive: true,
+        keyboard: true,
+        title: yearLabel + '年竣工部分；' + community.name + (mixed ? '；更早年份部分已排除' : ''),
+        alt: community.name + '，合格竣工年' + yearLabel,
+        pane: 'resalePane',
+        riseOnHover: true
+      });
+      marker.on('click', function (event) {
+        if (event && event.originalEvent) L.DomEvent.stopPropagation(event.originalEvent);
+        if (window.__wm_resale_click) window.__wm_resale_click(community.id);
+      });
+      resaleMarkers[community.id] = marker;
+      resaleLayer.addLayer(marker);
+    });
+    updateResaleMarkerState();
+    if (selectedResale && currentMode === 'resale') focusResale(selectedResale, false);
+  }
+
+  function updateResaleMarkerState() {
+    Object.keys(resaleMarkers).forEach(function (id) {
+      var element = resaleMarkers[id].getElement();
+      if (element) element.classList.toggle('is-selected', id === selectedResale);
+    });
+  }
+
   function updatePropertyMarkerState() {
     Object.keys(propertyMarkers).forEach(function (id) {
       var marker = propertyMarkers[id];
@@ -380,9 +453,10 @@ window.WaterGlue = (function () {
   }
 
   function setMode(mode) {
-    currentMode = mode === 'property' ? 'property' : 'water';
+    currentMode = mode === 'property' || mode === 'resale' ? mode : 'water';
     if (!map) return;
     map.getContainer().classList.toggle('mode-property', currentMode === 'property');
+    map.getContainer().classList.toggle('mode-resale', currentMode === 'resale');
     if (currentMode === 'property') {
       if (streetTileLayer && map.hasLayer(streetTileLayer)) map.removeLayer(streetTileLayer);
       if (satelliteTileLayer && !map.hasLayer(satelliteTileLayer)) satelliteTileLayer.addTo(map);
@@ -391,6 +465,15 @@ window.WaterGlue = (function () {
         map.setView(routedProject.location, 15, { animate: false });
       } else {
         map.setView([39.96, 116.40], 10, { animate: false });
+      }
+    } else if (currentMode === 'resale') {
+      if (satelliteTileLayer && map.hasLayer(satelliteTileLayer)) map.removeLayer(satelliteTileLayer);
+      if (streetTileLayer && !map.hasLayer(streetTileLayer)) streetTileLayer.addTo(map);
+      var routedCommunity = selectedResale ? resaleById[selectedResale] : null;
+      if (routedCommunity && Array.isArray(routedCommunity.location)) {
+        map.setView(routedCommunity.location, 14, { animate: false });
+      } else {
+        map.setView([40.0, 116.43], 10, { animate: false });
       }
     } else {
       if (satelliteTileLayer && map.hasLayer(satelliteTileLayer)) map.removeLayer(satelliteTileLayer);
@@ -423,6 +506,28 @@ window.WaterGlue = (function () {
   function clearProperty() {
     selectedProperty = null;
     updatePropertyMarkerState();
+  }
+
+  function focusResale(id, animate) {
+    var community = resaleById[id];
+    if (!community || !map) return;
+    updateResaleMarkerState();
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (animate && !reduceMotion) {
+      map.flyTo(community.location, Math.max(map.getZoom(), 14), { animate: true, duration: 0.65 });
+    } else {
+      map.setView(community.location, Math.max(map.getZoom(), 14), { animate: false });
+    }
+  }
+
+  function selectResale(id) {
+    selectedResale = id;
+    focusResale(id, true);
+  }
+
+  function clearResale() {
+    selectedResale = null;
+    updateResaleMarkerState();
   }
 
   function buildLayers() {
@@ -631,10 +736,13 @@ window.WaterGlue = (function () {
     init: init,
     setData: setData,
     setPropertyData: setPropertyData,
+    setResaleData: setResaleData,
     setMode: setMode,
     filterProperties: filterProperties,
     selectProperty: selectProperty,
     clearProperty: clearProperty,
+    selectResale: selectResale,
+    clearResale: clearResale,
     routeQuery: function () { return routeState().query; },
     routeSelected: function () { return routeState().selected; },
     routeMode: function () { return routeState().mode; },
@@ -653,6 +761,7 @@ window.WaterGlue = (function () {
           var target = null;
           if (mode === 'water-detail') target = document.getElementById('detail-title');
           if (mode === 'property-detail') target = document.getElementById('property-detail-title');
+          if (mode === 'resale-detail') target = document.getElementById('resale-detail-title');
           if (mode === 'water-search') target = document.getElementById('water-search');
           if (mode === 'property-search') target = document.getElementById('property-search');
           if (target && mode.indexOf('detail') >= 0) target.focus({ preventScroll: true });

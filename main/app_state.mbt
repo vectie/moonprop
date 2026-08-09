@@ -11,14 +11,17 @@ enum LoadPhase {
 enum ExplorerMode {
   WaterMode
   PropertyMode
+  ResaleMode
 }
 
 ///|
 struct Model {
   water : WaterData?
   properties : PropertyData?
+  resale : ResaleData?
   selected_water : String?
   selected_property : String?
+  selected_resale : String?
   water_query : String
   property_query : String
   district : String
@@ -28,12 +31,19 @@ struct Model {
   mode : ExplorerMode
   water_phase : LoadPhase
   property_phase : LoadPhase
+  resale_phase : LoadPhase
+  moonpet_open : Bool
+  moonpet_draft : String
+  moonpet_pending : Bool
+  moonpet_error : String
+  moonpet_messages : Array[MoonpetMessage]
 }
 
 ///|
 enum Msg {
   LoadedWater(Result[String, Error])
   LoadedProperties(Result[String, Error])
+  LoadedResale(Result[String, Error])
   MapClicked(Double, Double)
   SelectWater(String, Bool)
   FitWaterChain
@@ -43,14 +53,21 @@ enum Msg {
   RetryWater
   SelectProperty(String)
   ClearProperty
+  SelectResale(String)
+  ClearResale
   PropertyQueryChanged(String)
   ClearPropertyQuery
   RetryProperties
+  RetryResale
   DistrictChanged(String)
   MinAreaChanged(String)
   MaxTotalChanged(String)
   EvidenceChanged(String)
   SwitchMode(String)
+  ToggleMoonpet
+  MoonpetDraftChanged(String)
+  MoonpetAsk(String)
+  MoonpetReplied(String)
   RouteChanged(
     String,
     String,
@@ -74,6 +91,9 @@ suberror ClickKey
 suberror PropertyClickKey
 
 ///|
+suberror ResaleClickKey
+
+///|
 suberror RouteKey
 
 ///|
@@ -87,6 +107,15 @@ fn decode_water_data(raw : String) -> WaterData? {
 
 ///|
 fn decode_property_data(raw : String) -> PropertyData? {
+  try @json.from_json(@json.parse(raw)) catch {
+    _ => None
+  } noraise {
+    decoded => Some(decoded)
+  }
+}
+
+///|
+fn decode_resale_data(raw : String) -> ResaleData? {
   try @json.from_json(@json.parse(raw)) catch {
     _ => None
   } noraise {
@@ -116,15 +145,16 @@ fn mode_value(mode : ExplorerMode) -> String {
   match mode {
     WaterMode => "water"
     PropertyMode => "property"
+    ResaleMode => "resale"
   }
 }
 
 ///|
 fn route_mode(value : String) -> ExplorerMode {
-  if value == "property" {
-    PropertyMode
-  } else {
-    WaterMode
+  match value {
+    "property" => PropertyMode
+    "resale" => ResaleMode
+    _ => WaterMode
   }
 }
 
@@ -156,6 +186,13 @@ fn load_water_cmd(emit : @rabbita.Emit[Msg]) -> @rabbita.Cmd {
 fn load_properties_cmd(emit : @rabbita.Emit[Msg]) -> @rabbita.Cmd {
   @http.get("./propertydata.json").expect_text(fn(result) {
     emit(LoadedProperties(result))
+  })
+}
+
+///|
+fn load_resale_cmd(emit : @rabbita.Emit[Msg]) -> @rabbita.Cmd {
+  @http.get("./resaledata.json").expect_text(fn(result) {
+    emit(LoadedResale(result))
   })
 }
 
@@ -233,6 +270,11 @@ fn property_select_cmd(id : String) -> @rabbita.Cmd {
 }
 
 ///|
+fn resale_select_cmd(id : String) -> @rabbita.Cmd {
+  @cmd.custom_cmd(fn(_) { glue_select_resale(id) })
+}
+
+///|
 fn accept_water(raw : String, model : Model) -> (@rabbita.Cmd, Model) {
   match decode_water_data(raw) {
     Some(data) => {
@@ -300,6 +342,41 @@ fn accept_properties(raw : String, model : Model) -> (@rabbita.Cmd, Model) {
     }
     None =>
       (@rabbita.none, { ..model, properties: None, property_phase: LoadFailed })
+  }
+}
+
+///|
+fn accept_resale(raw : String, model : Model) -> (@rabbita.Cmd, Model) {
+  match decode_resale_data(raw) {
+    Some(data) => {
+      let selected = match model.selected_resale {
+        Some(id) =>
+          if data.find_community(id) is Some(_) {
+            Some(id)
+          } else {
+            None
+          }
+        None => None
+      }
+      let next = {
+        ..model,
+        resale: Some(data),
+        selected_resale: selected,
+        resale_phase: Ready,
+      }
+      let commands : Array[@rabbita.Cmd] = [
+        @cmd.custom_cmd(fn(_) { glue_set_resale_data(raw) }),
+        mode_cmd(next.mode),
+      ]
+      if next.mode is ResaleMode {
+        match selected {
+          Some(id) => commands.push(resale_select_cmd(id))
+          None => ()
+        }
+      }
+      (@cmd.batch(commands), next)
+    }
+    None => (@rabbita.none, { ..model, resale: None, resale_phase: LoadFailed })
   }
 }
 
@@ -383,6 +460,20 @@ fn apply_route(
         }
       }
     }
+    ResaleMode => {
+      commands.push(@cmd.custom_cmd(fn(_) { glue_clear() }))
+      commands.push(@cmd.custom_cmd(fn(_) { glue_clear_property() }))
+      match next.selected_resale {
+        Some(id) => {
+          commands.push(resale_select_cmd(id))
+          commands.push(panel_cmd("resale-detail"))
+        }
+        None => {
+          commands.push(@cmd.custom_cmd(fn(_) { glue_clear_resale() }))
+          commands.push(panel_cmd("resale-index"))
+        }
+      }
+    }
   }
   (@cmd.batch(commands), next)
 }
@@ -400,6 +491,9 @@ fn update(
     LoadedProperties(Ok(raw)) => accept_properties(raw, model)
     LoadedProperties(Err(_)) =>
       (@rabbita.none, { ..model, properties: None, property_phase: LoadFailed })
+    LoadedResale(Ok(raw)) => accept_resale(raw, model)
+    LoadedResale(Err(_)) =>
+      (@rabbita.none, { ..model, resale: None, resale_phase: LoadFailed })
     WaterQueryChanged(query) => {
       let next = { ..model, water_query: query }
       (route_cmd(next, false), next)
@@ -434,6 +528,8 @@ fn update(
         load_properties_cmd(emit),
         { ..model, properties: None, property_phase: Loading },
       )
+    RetryResale =>
+      (load_resale_cmd(emit), { ..model, resale: None, resale_phase: Loading })
     DistrictChanged(district) => {
       let next = { ..model, district, selected_property: None }
       let commands : Array[@rabbita.Cmd] = [
@@ -489,12 +585,61 @@ fn update(
           } else {
             "property-index"
           }
+        ResaleMode =>
+          if next.selected_resale is Some(_) {
+            "resale-detail"
+          } else {
+            "resale-index"
+          }
       }
       (
         @cmd.batch([mode_cmd(mode), route_cmd(next, true), panel_cmd(panel)]),
         next,
       )
     }
+    ToggleMoonpet =>
+      (@rabbita.none, { ..model, moonpet_open: !model.moonpet_open })
+    MoonpetDraftChanged(value) =>
+      (@rabbita.none, { ..model, moonpet_draft: value })
+    MoonpetAsk(input) => {
+      let message = input.trim().to_owned()
+      if message.is_empty() || model.moonpet_pending {
+        (@rabbita.none, model)
+      } else {
+        let messages = model.moonpet_messages.copy()
+        messages.push({ from_user: true, text: message })
+        let next = {
+          ..model,
+          moonpet_open: true,
+          moonpet_draft: "",
+          moonpet_pending: true,
+          moonpet_error: "",
+          moonpet_messages: messages,
+        }
+        (moonpet_send_cmd(emit, message, moonpet_context(model)), next)
+      }
+    }
+    MoonpetReplied(raw) =>
+      match moonpet_reply_result(raw) {
+        Ok(reply) => {
+          let messages = model.moonpet_messages.copy()
+          messages.push({ from_user: false, text: reply })
+          (
+            @rabbita.none,
+            {
+              ..model,
+              moonpet_pending: false,
+              moonpet_error: "",
+              moonpet_messages: messages,
+            },
+          )
+        }
+        Err(error) =>
+          (
+            @rabbita.none,
+            { ..model, moonpet_pending: false, moonpet_error: error },
+          )
+      }
     RetryWater =>
       (load_water_cmd(emit), { ..model, water: None, water_phase: Loading })
     ClearWater => {
@@ -538,7 +683,7 @@ fn update(
         None => (@rabbita.none, model)
       }
     MapClicked(lat, lng) =>
-      if model.mode is PropertyMode {
+      if !(model.mode is WaterMode) {
         (@rabbita.none, model)
       } else {
         match model.water {
@@ -590,6 +735,31 @@ fn update(
         next,
       )
     }
+    SelectResale(id) =>
+      match model.resale {
+        Some(data) =>
+          match data.find_community(id) {
+            Some(_) => {
+              let next = { ..model, selected_resale: Some(id) }
+              (
+                @cmd.batch([resale_select_cmd(id), panel_cmd("resale-detail")]),
+                next,
+              )
+            }
+            None => (@rabbita.none, model)
+          }
+        None => (@rabbita.none, model)
+      }
+    ClearResale => {
+      let next = { ..model, selected_resale: None }
+      (
+        @cmd.batch([
+          @cmd.custom_cmd(fn(_) { glue_clear_resale() }),
+          panel_cmd("resale-index"),
+        ]),
+        next,
+      )
+    }
     RouteChanged(mode, wq, ws, pq, ps, district, min_area, max_total, evidence) =>
       apply_route(
         mode, wq, ws, pq, ps, district, min_area, max_total, evidence, model,
@@ -605,7 +775,11 @@ fn subscribe(emit : @rabbita.Emit[Msg], _model : Model) -> @sub.Sub {
     InitKey,
     SubLoader(fn(_, scheduler) {
       scheduler.add(
-        @cmd.batch([load_water_cmd(emit), load_properties_cmd(emit)]),
+        @cmd.batch([
+          load_water_cmd(emit),
+          load_properties_cmd(emit),
+          load_resale_cmd(emit),
+        ]),
       )
       scheduler.add(@cmd.custom_cmd(fn(_) { glue_init_map("water-map") }))
       Some({ unload: fn(_) {  }, update_tagger: fn(_) {  } })
@@ -627,6 +801,15 @@ fn subscribe(emit : @rabbita.Emit[Msg], _model : Model) -> @sub.Sub {
     SubLoader(fn(_, scheduler) {
       on_property_click(fn(id) { scheduler.add(emit(SelectProperty(id))) })
       Some({ unload: fn(_) { off_property_click() }, update_tagger: fn(_) {  } })
+    }),
+  )
+  let resale_click_sub = @sub.custom_sub(
+    "resalemap_click",
+    Global,
+    ResaleClickKey,
+    SubLoader(fn(_, scheduler) {
+      on_resale_click(fn(id) { scheduler.add(emit(SelectResale(id))) })
+      Some({ unload: fn(_) { off_resale_click() }, update_tagger: fn(_) {  } })
     }),
   )
   let route_sub = @sub.custom_sub(
@@ -656,7 +839,9 @@ fn subscribe(emit : @rabbita.Emit[Msg], _model : Model) -> @sub.Sub {
       Some({ unload: fn(_) { off_route_change() }, update_tagger: fn(_) {  } })
     }),
   )
-  @sub.batch([load_sub, click_sub, property_click_sub, route_sub])
+  @sub.batch([
+    load_sub, click_sub, property_click_sub, resale_click_sub, route_sub,
+  ])
 }
 
 ///|
@@ -664,8 +849,10 @@ fn initial_model() -> Model {
   {
     water: None,
     properties: None,
+    resale: None,
     selected_water: route_selected(glue_route_selected()),
     selected_property: route_selected(glue_route_property_selected()),
+    selected_resale: None,
     water_query: glue_route_query(),
     property_query: glue_route_property_query(),
     district: glue_route_district(),
@@ -675,5 +862,11 @@ fn initial_model() -> Model {
     mode: route_mode(glue_route_mode()),
     water_phase: Loading,
     property_phase: Loading,
+    resale_phase: Loading,
+    moonpet_open: false,
+    moonpet_draft: "",
+    moonpet_pending: false,
+    moonpet_error: "",
+    moonpet_messages: [],
   }
 }

@@ -11,6 +11,7 @@ separate from the water dataset.
 - `schemas/`: machine-readable data contracts.
 - `wiki/`: maintained knowledge, provenance, claims, and review state.
 - `tools/`: deterministic interfaces that MoonClaw or a human can run.
+- `tools/moonbook-db/`: rebuildable PostgreSQL query and cache projection.
 - `main/` and `public/`: the MoonBit/Rabbita explorer and its Leaflet adapter.
 - `dist/`: generated application output.
 
@@ -32,6 +33,13 @@ tools/property-data/run.sh summary
 tools/property-data/run.sh query 海淀
 tools/property-data/run.sh sync-app
 tools/property-data/run.sh materialize
+
+tools/resale-data/run.sh validate
+tools/resale-data/run.sh enrich
+tools/resale-data/run.sh sync-app
+
+tools/moonbook-db/run.sh bootstrap
+tools/moonbook-db/run.sh query-properties 北京城建
 ```
 
 The canonical water dataset is
@@ -40,6 +48,9 @@ The canonical water dataset is
 The property equivalent is
 `raw/domains/real-estate/beijing-new-homes/v1/data.json`, projected to
 `public/propertydata.json`.
+Resale community build-year candidates live at
+`raw/domains/real-estate/beijing-resale-communities/v1/data.json` and project to
+`public/resaledata.json`.
 
 ## Application commands
 
@@ -48,7 +59,18 @@ tools/water-map/run.sh check
 tools/water-map/run.sh test
 tools/water-map/run.sh build
 tools/water-map/run.sh dev
+tools/water-map/run.sh pet
 ```
+
+`pet` builds and serves the explorer at `http://127.0.0.1:4178` with 小爪, a
+read-only MoonClaw companion that routes questions through the MoonBook keeper
+query policy. The command starts and supervises the complete local dependency
+chain—PostgreSQL projection, MoonGate model routing, MoonClaw Cowork, then the
+MoonPet bridge. Structured map questions use the customized
+`skills/moonbook-keeper-query/SKILL.md`, versioned result caching, and a bounded
+keeper worker pool; broader questions retain the normal wiki-query route. See
+`tools/moonpet/README.md` for checkout overrides, loopback ports, and optional
+token settings.
 
 The application has one data owner: MoonBit fetches and validates the public
 projection, then passes the accepted JSON to the Leaflet adapter. Search and
@@ -58,6 +80,7 @@ selection are shareable browser state:
 - `?water=qinghe` opens a water detail.
 - both parameters may be combined and work with browser back/forward.
 - `?mode=property` opens the property filter.
+- `?mode=resale` opens the 2016+ resale-community map.
 - `property`, `pq`, `district`, `min_area`, `max_total`, and `evidence` preserve
   a property investigation in the URL.
 
@@ -74,11 +97,18 @@ verification steps. Unknown planning fields remain explicitly marked as pending.
 Live unit ingestion, recommendation evaluation, users, and saved searches are
 later platform domains.
 
+The resale screen draws 115 corrected, still non-exhaustive community or named-phase candidates across all 16 Beijing districts, including 15 from the Haidian district audit. Marker
+color follows the earliest qualifying completion year; a double ring means the
+same community also contains older reported cohorts. Map points are orientation
+evidence only, and the UI distinguishes community/address centers from road,
+related-place, landmark, village, and submarket approximations.
+
 ## Application structure
 
 - `main/app_state.mbt`: load, route, selection, and update/effect state.
 - `main/search.mbt`: normalized searchable-domain rules.
 - `main/property_data.mbt`: property contracts and range-intersection filters.
+- `main/resale_data.mbt`: resale completion-year and mixed-cohort contracts.
 - `main/trace.mbt`: deterministic, cycle-safe network traversal.
 - `main/main.mbt`: accessible Rabbita views.
 - `public/mapglue.js`: Leaflet-only rendering and browser bridges.

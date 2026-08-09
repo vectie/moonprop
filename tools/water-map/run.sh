@@ -19,12 +19,15 @@ case "$command" in
   dev)
     exec warren dev
     ;;
+  pet)
+    exec "$book_root/tools/moonpet/run.sh" build
+    ;;
   data)
     shift
     exec "$book_root/tools/water-data/run.sh" "$@"
     ;;
   *)
-    echo "usage: tools/water-map/run.sh {check|test|build|dev|data ...}" >&2
+    echo "usage: tools/water-map/run.sh {check|test|build|dev|pet|data ...}" >&2
     exit 2
     ;;
 esac

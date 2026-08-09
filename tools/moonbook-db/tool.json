@@ -1,0 +1,7 @@
+{
+  "id": "moonprop-moonbook-db",
+  "description": "Project canonical MoonBook datasets into PostgreSQL and run bounded indexed keeper queries.",
+  "kind": "deterministic",
+  "commands": ["start", "stop", "status", "migrate", "sync", "query-properties", "query-water", "query-resale", "bootstrap", "check"],
+  "entry": "tools/moonbook-db/run.sh"
+}

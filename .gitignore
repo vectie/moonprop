@@ -1,6 +1,8 @@
 book/
 _build/
+.tmp/
 .mooncakes/
 .moonsuite/
+node_modules/
 state/state.json
 .DS_Store
