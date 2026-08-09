@@ -26,12 +26,22 @@ test("gateway URL is restricted to exact loopback HTTP origins", () => {
 });
 
 test("MoonGate readiness accepts its live slug catalog", () => {
-  assert.equal(catalogHasModel({ models: [{ slug: "gpt-5.6-sol" }] }, "gpt-5.6-sol"), true);
-  assert.equal(catalogHasModel({ data: [{ id: "other" }] }, "gpt-5.6-sol"), false);
-  assert.equal(catalogHasModel({}, "gpt-5.6-sol"), false);
+  assert.equal(
+    catalogHasModel(
+      { models: [{ slug: "deepseek-v4-flash" }] },
+      "deepseek-v4-flash",
+    ),
+    true,
+  );
+  assert.equal(
+    catalogHasModel({ data: [{ id: "other" }] }, "deepseek-v4-flash"),
+    false,
+  );
+  assert.equal(catalogHasModel({}, "deepseek-v4-flash"), false);
 });
 
 test("MoonGate model names remain bounded selectors", () => {
+  assert.equal(safeModelName("deepseek-v4-flash"), true);
   assert.equal(safeModelName("gpt-5.6-sol"), true);
   assert.equal(safeModelName("openai/gpt-5.6-sol"), true);
   assert.equal(safeModelName(" model"), false);

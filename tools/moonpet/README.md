@@ -30,7 +30,7 @@ single-flight guard coalesces simultaneous misses, while a stateless keeper pool
 bounds concurrent MoonClaw work without sharing user conversation history.
 
 Sibling checkouts are discovered at `../moongate` and `../moonclaw`. MoonGate
-starts on `http://127.0.0.1:15721` with `gpt-5.6-sol`, publishes live suite
+starts on `http://127.0.0.1:15721` with `deepseek-v4-flash`, publishes live suite
 discovery for this book, and MoonClaw starts on `http://127.0.0.1:18123`.
 The isolated PostgreSQL cluster defaults to `127.0.0.1:15432` with data under
 `.tmp/moonbook-db/`. The bridge is healthy only after PostgreSQL, MoonGate, and
@@ -45,7 +45,7 @@ MOONPROP_PET_PORT=4178 \
 MOONPROP_MOONGATE_ROOT=/path/to/moongate \
 MOONPROP_MOONCLAW_ROOT=/path/to/moonclaw \
 MOONPROP_MOONGATE_PORT=15721 \
-MOONPROP_MOONGATE_MODEL=gpt-5.6-sol \
+MOONPROP_MOONGATE_MODEL=deepseek-v4-flash \
 MOONPROP_MOONCLAW_GATEWAY_PORT=18123 \
 MOONPROP_MOONCLAW_QUERY_TIMEOUT_MS=150000 \
 MOONPROP_MOONCLAW_GATEWAY_URL=http://127.0.0.1:18123 \
