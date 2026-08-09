@@ -210,7 +210,11 @@ window.WaterGlue = (function () {
           r: L.Browser.retina ? '@2x' : '',
           s: this._getSubdomain(coords),
           x: coords.x,
-          y: -coords.y,
+          // Leaflet floors the north-positive Baidu pixel Y after our axis flip.
+          // Negating that row produces ceil(Y); Baidu's grid needs floor(Y),
+          // so move back one row. Without this correction every overlay is
+          // displaced by exactly one 256px tile at every zoom level.
+          y: -coords.y - 1,
           z: this._getZoomForUrl()
         }));
       }

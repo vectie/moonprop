@@ -32,3 +32,14 @@ test("projection agrees with preserved Baidu POI coordinates", async () => {
     assert.ok(distance < 90, `${project.id}: Baidu projection differs by ${distance.toFixed(1)}m`);
   }
 });
+
+test("Baidu tile rows use the north-positive floor, not the negated Leaflet floor", () => {
+  const beijing = { lng: 12945600, lat: 4823070 };
+  for (let zoom = 10; zoom <= 16; zoom += 1) {
+    const tileSpan = Math.pow(2, 18 - zoom) * 256;
+    const leafletRow = Math.floor(-beijing.lat / tileSpan);
+    const baiduRow = -leafletRow - 1;
+    assert.equal(baiduRow, Math.floor(beijing.lat / tileSpan), `zoom ${zoom}`);
+    if (zoom === 15) assert.equal(baiduRow, 2355);
+  }
+});
