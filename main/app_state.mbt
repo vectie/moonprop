@@ -168,7 +168,7 @@ fn normalize_evidence(value : String) -> String {
 
 ///|
 fn parse_positive(value : String, fallback : Int) -> Int {
-  try @strconv.from_str(value) catch {
+  try @string.parse_int(value) catch {
     _ => fallback
   } noraise {
     parsed => if parsed > 0 { parsed } else { fallback }

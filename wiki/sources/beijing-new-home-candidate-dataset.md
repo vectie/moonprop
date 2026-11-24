@@ -5,7 +5,7 @@ summary: "The initial tables contain 23 rows across seven district sections and 
 review_status: pending-review
 source_quality: provisional
 tags: [source, evidence]
-updated_at: 1786193812506
+updated_at: 1790744842241
 ---
 
 # Beijing New-Home Candidate Dataset

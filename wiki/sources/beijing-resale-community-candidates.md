@@ -1,11 +1,11 @@
 ---
 moonbook_type: source
 title: "Beijing Resale Community Build-Year Candidates"
-summary: "A 115-community candidate set covers all 16 Beijing districts and applies only the inclusive 2016 building-completion threshold"
+summary: "Eligibility uses only the physical building completion year:"
 review_status: pending-review
-source_quality: provisional
-tags: [source, evidence, real-estate, resale]
-updated_at: 1786255200000
+source_quality: verified
+tags: [source, evidence]
+updated_at: 1790744842241
 ---
 
 # Beijing Resale Community Build-Year Candidates

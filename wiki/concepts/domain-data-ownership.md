@@ -5,7 +5,7 @@ summary: "MoonProp uses MoonBook as the system of record. Canonical domain data,
 review_status: pending-review
 source_quality: not-source
 tags: [concept]
-updated_at: 1786193812506
+updated_at: 1790744842241
 ---
 
 # Domain Data Ownership

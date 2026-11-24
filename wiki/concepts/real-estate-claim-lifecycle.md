@@ -5,7 +5,7 @@ summary: "A property name is not a live listing. MoonProp keeps four evidence le
 review_status: pending-review
 source_quality: not-source
 tags: [concept]
-updated_at: 1786193812506
+updated_at: 1790744842241
 ---
 
 # Real-Estate Claim Lifecycle

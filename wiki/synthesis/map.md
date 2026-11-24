@@ -4,7 +4,7 @@ Coverage, hub pages, and open maintenance loops for this wiki.
 
 ## Coverage
 
-- Verified source pages: `0`
+- Verified source pages: `1`
 - Candidate source pages: `0`
 - Provisional source pages: `2`
 - Entity pages: `89`
@@ -16,7 +16,7 @@ Coverage, hub pages, and open maintenance loops for this wiki.
 ## Readiness
 
 - Coverage ready: `false`
-- Bootstrap outcome: `incomplete`
+- Bootstrap outcome: `complete`
 
 ## Entity Hubs
 
