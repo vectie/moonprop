@@ -1,23 +1,26 @@
 ///| 数据类型定义：水系、湖泊、来源标记
 
 ///|
+#derive(FromJson)
 pub struct CatInfo {
   label : String
   color : String
   weight : Double
   dash : String
-} derive(FromJson)
+}
 
 ///|
+#derive(FromJson)
 pub struct Mark {
   name : String
   loc : Array[Double]
   note : String
   external : Bool
   virt : Bool
-} derive(FromJson)
+}
 
 ///|
+#derive(FromJson)
 pub struct WaterSystem {
   id : String
   name : String
@@ -32,9 +35,10 @@ pub struct WaterSystem {
   recharges : Array[Mark]
   notes : String
   approx : Bool
-} derive(FromJson)
+}
 
 ///|
+#derive(FromJson)
 pub struct Lake {
   id : String
   name : String
@@ -48,16 +52,17 @@ pub struct Lake {
   outflow : String
   notes : String
   approx : Bool
-} derive(FromJson)
+}
 
 ///|
+#derive(FromJson)
 pub struct WaterData {
   ring6 : Array[Array[Double]]
   ring5 : Array[Array[Array[Double]]]
   categories : Map[String, CatInfo]
   systems : Array[WaterSystem]
   lakes : Array[Lake]
-} derive(FromJson)
+}
 
 ///|
 /// 统一实体视图（河流或湖泊）
@@ -130,7 +135,7 @@ pub fn WaterData::entity(self : WaterData, id : String) -> Entity? {
 pub fn WaterData::cat_info(self : WaterData, cat : String) -> CatInfo {
   match self.categories.get(cat) {
     Some(c) => c
-    None => { label: cat, color: "#2E6C9C", weight: 3.0, dash: "" }
+    None => { label: cat, color: "#2E6C9C", weight: 3.0, dash: "", }
   }
 }
 

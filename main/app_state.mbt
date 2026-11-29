@@ -25,8 +25,8 @@ struct Model {
   water_query : String
   property_query : String
   district : String
-  min_area : Int
-  max_total : Int
+  min_area : Int32
+  max_total : Int32
   evidence : String
   mode : ExplorerMode
   water_phase : LoadPhase
@@ -77,7 +77,7 @@ enum Msg {
     String,
     String,
     String,
-    String
+    String,
   )
 }
 
@@ -167,7 +167,7 @@ fn normalize_evidence(value : String) -> String {
 }
 
 ///|
-fn parse_positive(value : String, fallback : Int) -> Int {
+fn parse_positive(value : String, fallback : Int32) -> Int32 {
   try @string.parse_int(value) catch {
     _ => fallback
   } noraise {
@@ -304,7 +304,7 @@ fn accept_water(raw : String, model : Model) -> (@rabbita.Cmd, Model) {
         },
       )
     }
-    None => (@rabbita.none, { ..model, water: None, water_phase: LoadFailed })
+    None => (@rabbita.none, { ..model, water: None, water_phase: LoadFailed, })
   }
 }
 
@@ -341,7 +341,10 @@ fn accept_properties(raw : String, model : Model) -> (@rabbita.Cmd, Model) {
       (@cmd.batch(commands), next)
     }
     None =>
-      (@rabbita.none, { ..model, properties: None, property_phase: LoadFailed })
+      (
+        @rabbita.none,
+        { ..model, properties: None, property_phase: LoadFailed, },
+      )
   }
 }
 
@@ -376,7 +379,8 @@ fn accept_resale(raw : String, model : Model) -> (@rabbita.Cmd, Model) {
       }
       (@cmd.batch(commands), next)
     }
-    None => (@rabbita.none, { ..model, resale: None, resale_phase: LoadFailed })
+    None =>
+      (@rabbita.none, { ..model, resale: None, resale_phase: LoadFailed, })
   }
 }
 
@@ -487,23 +491,26 @@ fn update(
   match msg {
     LoadedWater(Ok(raw)) => accept_water(raw, model)
     LoadedWater(Err(_)) =>
-      (@rabbita.none, { ..model, water: None, water_phase: LoadFailed })
+      (@rabbita.none, { ..model, water: None, water_phase: LoadFailed, })
     LoadedProperties(Ok(raw)) => accept_properties(raw, model)
     LoadedProperties(Err(_)) =>
-      (@rabbita.none, { ..model, properties: None, property_phase: LoadFailed })
+      (
+        @rabbita.none,
+        { ..model, properties: None, property_phase: LoadFailed, },
+      )
     LoadedResale(Ok(raw)) => accept_resale(raw, model)
     LoadedResale(Err(_)) =>
-      (@rabbita.none, { ..model, resale: None, resale_phase: LoadFailed })
+      (@rabbita.none, { ..model, resale: None, resale_phase: LoadFailed, })
     WaterQueryChanged(query) => {
-      let next = { ..model, water_query: query }
+      let next = { ..model, water_query: query, }
       (route_cmd(next, false), next)
     }
     ClearWaterQuery => {
-      let next = { ..model, water_query: "" }
+      let next = { ..model, water_query: "", }
       (@cmd.batch([route_cmd(next, false), panel_cmd("water-search")]), next)
     }
     PropertyQueryChanged(query) => {
-      let next = { ..model, property_query: query }
+      let next = { ..model, property_query: query, }
       let commands : Array[@rabbita.Cmd] = [route_cmd(next, false)]
       match next.properties {
         Some(data) => commands.push(property_filter_cmd(data, next))
@@ -512,7 +519,7 @@ fn update(
       (@cmd.batch(commands), next)
     }
     ClearPropertyQuery => {
-      let next = { ..model, property_query: "" }
+      let next = { ..model, property_query: "", }
       let commands : Array[@rabbita.Cmd] = [
         route_cmd(next, false),
         panel_cmd("property-search"),
@@ -526,12 +533,12 @@ fn update(
     RetryProperties =>
       (
         load_properties_cmd(emit),
-        { ..model, properties: None, property_phase: Loading },
+        { ..model, properties: None, property_phase: Loading, },
       )
     RetryResale =>
-      (load_resale_cmd(emit), { ..model, resale: None, resale_phase: Loading })
+      (load_resale_cmd(emit), { ..model, resale: None, resale_phase: Loading, })
     DistrictChanged(district) => {
-      let next = { ..model, district, selected_property: None }
+      let next = { ..model, district, selected_property: None, }
       let commands : Array[@rabbita.Cmd] = [
         route_cmd(next, false),
         @cmd.custom_cmd(fn(_) { glue_clear_property() }),
@@ -543,7 +550,7 @@ fn update(
       (@cmd.batch(commands), next)
     }
     MinAreaChanged(value) => {
-      let next = { ..model, min_area: parse_positive(value, model.min_area) }
+      let next = { ..model, min_area: parse_positive(value, model.min_area), }
       let commands : Array[@rabbita.Cmd] = [route_cmd(next, false)]
       match next.properties {
         Some(data) => commands.push(property_filter_cmd(data, next))
@@ -552,7 +559,7 @@ fn update(
       (@cmd.batch(commands), next)
     }
     MaxTotalChanged(value) => {
-      let next = { ..model, max_total: parse_positive(value, model.max_total) }
+      let next = { ..model, max_total: parse_positive(value, model.max_total), }
       let commands : Array[@rabbita.Cmd] = [route_cmd(next, false)]
       match next.properties {
         Some(data) => commands.push(property_filter_cmd(data, next))
@@ -561,7 +568,7 @@ fn update(
       (@cmd.batch(commands), next)
     }
     EvidenceChanged(evidence) => {
-      let next = { ..model, evidence: normalize_evidence(evidence) }
+      let next = { ..model, evidence: normalize_evidence(evidence), }
       let commands : Array[@rabbita.Cmd] = [route_cmd(next, false)]
       match next.properties {
         Some(data) => commands.push(property_filter_cmd(data, next))
@@ -598,16 +605,16 @@ fn update(
       )
     }
     ToggleMoonpet =>
-      (@rabbita.none, { ..model, moonpet_open: !model.moonpet_open })
+      (@rabbita.none, { ..model, moonpet_open: !model.moonpet_open, })
     MoonpetDraftChanged(value) =>
-      (@rabbita.none, { ..model, moonpet_draft: value })
+      (@rabbita.none, { ..model, moonpet_draft: value, })
     MoonpetAsk(input) => {
       let message = input.trim().to_owned()
       if message.is_empty() || model.moonpet_pending {
         (@rabbita.none, model)
       } else {
         let messages = model.moonpet_messages.copy()
-        messages.push({ from_user: true, text: message })
+        messages.push({ from_user: true, text: message, })
         let next = {
           ..model,
           moonpet_open: true,
@@ -623,7 +630,7 @@ fn update(
       match moonpet_reply_result(raw) {
         Ok(reply) => {
           let messages = model.moonpet_messages.copy()
-          messages.push({ from_user: false, text: reply })
+          messages.push({ from_user: false, text: reply, })
           (
             @rabbita.none,
             {
@@ -637,13 +644,13 @@ fn update(
         Err(error) =>
           (
             @rabbita.none,
-            { ..model, moonpet_pending: false, moonpet_error: error },
+            { ..model, moonpet_pending: false, moonpet_error: error, },
           )
       }
     RetryWater =>
-      (load_water_cmd(emit), { ..model, water: None, water_phase: Loading })
+      (load_water_cmd(emit), { ..model, water: None, water_phase: Loading, })
     ClearWater => {
-      let next = { ..model, selected_water: None }
+      let next = { ..model, selected_water: None, }
       (
         @cmd.batch([
           @cmd.custom_cmd(fn(_) { glue_clear() }),
@@ -668,7 +675,7 @@ fn update(
         Some(data) =>
           match data.entity(id) {
             Some(_) => {
-              let next = { ..model, selected_water: Some(id) }
+              let next = { ..model, selected_water: Some(id), }
               (
                 @cmd.batch([
                   water_select_effect(data, id, None, fit),
@@ -690,7 +697,7 @@ fn update(
           Some(data) =>
             match nearest_water(data, lat, lng) {
               Some((id, slat, slng, _)) => {
-                let next = { ..model, selected_water: Some(id) }
+                let next = { ..model, selected_water: Some(id), }
                 (
                   @cmd.batch([
                     water_select_effect(data, id, Some((slat, slng)), false),
@@ -710,7 +717,7 @@ fn update(
         Some(data) =>
           match data.find_project(id) {
             Some(_) => {
-              let next = { ..model, selected_property: Some(id) }
+              let next = { ..model, selected_property: Some(id), }
               (
                 @cmd.batch([
                   property_select_cmd(id),
@@ -725,7 +732,7 @@ fn update(
         None => (@rabbita.none, model)
       }
     ClearProperty => {
-      let next = { ..model, selected_property: None }
+      let next = { ..model, selected_property: None, }
       (
         @cmd.batch([
           @cmd.custom_cmd(fn(_) { glue_clear_property() }),
@@ -740,7 +747,7 @@ fn update(
         Some(data) =>
           match data.find_community(id) {
             Some(_) => {
-              let next = { ..model, selected_resale: Some(id) }
+              let next = { ..model, selected_resale: Some(id), }
               (
                 @cmd.batch([resale_select_cmd(id), panel_cmd("resale-detail")]),
                 next,
@@ -751,7 +758,7 @@ fn update(
         None => (@rabbita.none, model)
       }
     ClearResale => {
-      let next = { ..model, selected_resale: None }
+      let next = { ..model, selected_resale: None, }
       (
         @cmd.batch([
           @cmd.custom_cmd(fn(_) { glue_clear_resale() }),
@@ -782,7 +789,7 @@ fn subscribe(emit : @rabbita.Emit[Msg], _model : Model) -> @sub.Sub {
         ]),
       )
       scheduler.add(@cmd.custom_cmd(fn(_) { glue_init_map("water-map") }))
-      Some({ unload: fn(_) {  }, update_tagger: fn(_) {  } })
+      Some({ unload: fn(_) {  }, update_tagger: fn(_) {  }, })
     }),
   )
   let click_sub = @sub.custom_sub(
@@ -791,7 +798,7 @@ fn subscribe(emit : @rabbita.Emit[Msg], _model : Model) -> @sub.Sub {
     ClickKey,
     SubLoader(fn(_, scheduler) {
       on_map_click(fn(lat, lng) { scheduler.add(emit(MapClicked(lat, lng))) })
-      Some({ unload: fn(_) { off_map_click() }, update_tagger: fn(_) {  } })
+      Some({ unload: fn(_) { off_map_click() }, update_tagger: fn(_) {  }, })
     }),
   )
   let property_click_sub = @sub.custom_sub(
@@ -800,7 +807,10 @@ fn subscribe(emit : @rabbita.Emit[Msg], _model : Model) -> @sub.Sub {
     PropertyClickKey,
     SubLoader(fn(_, scheduler) {
       on_property_click(fn(id) { scheduler.add(emit(SelectProperty(id))) })
-      Some({ unload: fn(_) { off_property_click() }, update_tagger: fn(_) {  } })
+      Some({
+        unload: fn(_) { off_property_click() },
+        update_tagger: fn(_) {  },
+      })
     }),
   )
   let resale_click_sub = @sub.custom_sub(
@@ -809,7 +819,7 @@ fn subscribe(emit : @rabbita.Emit[Msg], _model : Model) -> @sub.Sub {
     ResaleClickKey,
     SubLoader(fn(_, scheduler) {
       on_resale_click(fn(id) { scheduler.add(emit(SelectResale(id))) })
-      Some({ unload: fn(_) { off_resale_click() }, update_tagger: fn(_) {  } })
+      Some({ unload: fn(_) { off_resale_click() }, update_tagger: fn(_) {  }, })
     }),
   )
   let route_sub = @sub.custom_sub(
@@ -836,7 +846,7 @@ fn subscribe(emit : @rabbita.Emit[Msg], _model : Model) -> @sub.Sub {
           ),
         )
       })
-      Some({ unload: fn(_) { off_route_change() }, update_tagger: fn(_) {  } })
+      Some({ unload: fn(_) { off_route_change() }, update_tagger: fn(_) {  }, })
     }),
   )
   @sub.batch([

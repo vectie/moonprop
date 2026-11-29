@@ -232,7 +232,7 @@ pub fn chain_bounds(
 ///|
 /// 溯源链 JSON（供地图胶水层）
 pub fn chain_json(chain : Array[String]) -> String {
-  let buf = StringBuilder::new()
+  let buf = StringBuilder::StringBuilder()
   buf.write_char('[')
   chain.eachi(fn(i, id) {
     if i > 0 {

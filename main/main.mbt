@@ -20,7 +20,7 @@ using @html {
 }
 
 ///|
-using @rabbita {cell, new}
+using @rabbita {new}
 
 ///|
 fn tri_icon(color : String) -> @html.Html {
@@ -1394,14 +1394,24 @@ fn view(emit : @rabbita.Emit[Msg], model : Model) -> @html.Html {
 }
 
 ///|
+priv struct AppModel(Model)
+
+///|
+impl Eq for AppModel with fn equal(_, _) {
+  false
+}
+
+///|
 fn main {
-  let app = new(
-    cell(
-      model=initial_model(),
-      update=fn(emit, msg, model) { update(emit, msg, model) },
-      view=fn(emit, model) { view(emit, model) },
-      subscriptions=fn(emit, model) { subscribe(emit, model) },
-    ),
-  )
-  app.mount("app")
+  new(() => {
+    let (model, emit) = @rabbita.create_state(
+      AppModel(initial_model()),
+      update=(model, message, emit) => {
+        let (command, next) = update(emit, message, model.0)
+        (AppModel(next), command)
+      },
+      subscriptions=(model, emit) => subscribe(emit, model.0),
+    )
+    model.map(model => view(emit, model.0))
+  }).mount("app")
 }

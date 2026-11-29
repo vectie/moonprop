@@ -1,6 +1,7 @@
 ///| Review-gated resale-community build-year candidates for the map.
 
 ///|
+#derive(FromJson)
 pub struct ResaleCommunity {
   id : String
   name : String
@@ -8,9 +9,9 @@ pub struct ResaleCommunity {
   submarket : String
   address : String
   property_type : String
-  reported_completion_years : Array[Int]
-  qualifying_completion_years : Array[Int]
-  excluded_completion_years : Array[Int]
+  reported_completion_years : Array[Int32]
+  qualifying_completion_years : Array[Int32]
+  excluded_completion_years : Array[Int32]
   qualifying_scope_note : String
   scope_resolution : String
   evidence_status : String
@@ -20,9 +21,10 @@ pub struct ResaleCommunity {
   location_evidence_name : String
   location_checked_at : String
   coordinate_system : String
-} derive(FromJson)
+}
 
 ///|
+#derive(FromJson)
 pub struct ResaleData {
   dataset_id : String
   version : String
@@ -30,7 +32,7 @@ pub struct ResaleData {
   city : String
   collection_scope : String
   communities : Array[ResaleCommunity]
-} derive(FromJson)
+}
 
 ///|
 pub fn ResaleData::find_community(
@@ -41,7 +43,7 @@ pub fn ResaleData::find_community(
 }
 
 ///|
-pub fn ResaleData::district_count(self : ResaleData) -> Int {
+pub fn ResaleData::district_count(self : ResaleData) -> Int32 {
   let districts : Array[String] = []
   self.communities.each(fn(community) {
     if !districts.contains(community.district) {
@@ -52,7 +54,7 @@ pub fn ResaleData::district_count(self : ResaleData) -> Int {
 }
 
 ///|
-pub fn completion_years_text(years : Array[Int]) -> String {
+pub fn completion_years_text(years : Array[Int32]) -> String {
   years.map(fn(year) { year.to_string() }).join("、")
 }
 

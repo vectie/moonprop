@@ -1,21 +1,24 @@
 ///| Review-gated real-estate candidate types and filter semantics.
 
 ///|
+#derive(FromJson)
 pub struct PropertyDossierFact {
   label : String
   value : String
   evidence : String
-} derive(FromJson)
+}
 
 ///|
+#derive(FromJson)
 pub struct PropertyDossierMilestone {
   date : String
   event : String
   detail : String
   evidence : String
-} derive(FromJson)
+}
 
 ///|
+#derive(FromJson)
 pub struct PropertyDossier {
   format_version : String
   overview : String
@@ -27,9 +30,10 @@ pub struct PropertyDossier {
   strengths : Array[String]
   risks : Array[String]
   next_checks : Array[String]
-} derive(FromJson)
+}
 
 ///|
+#derive(FromJson)
 pub struct PropertyProject {
   id : String
   name : String
@@ -47,14 +51,14 @@ pub struct PropertyProject {
   baidu_url : String
   baidu_bd09mc : Array[Double]
   coordinate_conversion : String
-  cover_radius_m : Int
+  cover_radius_m : Int32
   cover_precision : String
   price_min_wan_sqm : Double
   price_max_wan_sqm : Double
-  area_min_sqm : Int
-  area_max_sqm : Int
-  total_min_wan : Int
-  total_max_wan : Int
+  area_min_sqm : Int32
+  area_max_sqm : Int32
+  total_min_wan : Int32
+  total_max_wan : Int32
   claimed_launch : String
   claimed_status : String
   layout_claim : String
@@ -63,7 +67,7 @@ pub struct PropertyProject {
   verification_status : String
   verification_note : String
   dossier : PropertyDossier?
-} derive(FromJson)
+}
 
 ///|
 pub fn dossier_evidence_label(evidence : String) -> String {
@@ -77,13 +81,14 @@ pub fn dossier_evidence_label(evidence : String) -> String {
 }
 
 ///|
+#derive(FromJson)
 pub struct PropertyData {
   dataset_id : String
   version : String
   captured_at : String
   currency : String
   projects : Array[PropertyProject]
-} derive(FromJson)
+}
 
 ///|
 pub fn PropertyData::find_project(
@@ -112,8 +117,8 @@ pub fn property_matches(
   project : PropertyProject,
   query : String,
   district : String,
-  min_area : Int,
-  max_total : Int,
+  min_area : Int32,
+  max_total : Int32,
   evidence : String,
 ) -> Bool {
   let evidence_ok = match evidence {
@@ -133,8 +138,8 @@ pub fn property_result_ids(
   data : PropertyData,
   query : String,
   district : String,
-  min_area : Int,
-  max_total : Int,
+  min_area : Int32,
+  max_total : Int32,
   evidence : String,
 ) -> Array[String] {
   let matches = data.projects.filter(fn(project) {

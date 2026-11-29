@@ -7,9 +7,12 @@ import {
   "moonbit-community/rabbita/http",
   "moonbitlang/core/json",
   "moonbitlang/core/math",
-  "moonbitlang/core/strconv",
 }
 
 supported_targets = "js"
 
 pkgtype(kind: "executable")
+
+import {
+  "moonbitlang/core/string",
+}

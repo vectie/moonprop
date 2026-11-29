@@ -30,15 +30,15 @@ fn fixture_data() -> WaterData {
   let categories : Map[String, CatInfo] = Map::from_array([
     (
       "trunk",
-      { label: "主干河流", color: "#16456B", weight: 3.0, dash: "" },
+      { label: "主干河流", color: "#16456B", weight: 3.0, dash: "", },
     ),
     (
       "river",
-      { label: "支流河道", color: "#2E6C9C", weight: 2.0, dash: "" },
+      { label: "支流河道", color: "#2E6C9C", weight: 2.0, dash: "", },
     ),
     (
       "ext",
-      { label: "境外衔接", color: "#6A87A2", weight: 1.0, dash: "3 3" },
+      { label: "境外衔接", color: "#6A87A2", weight: 1.0, dash: "3 3", },
     ),
   ])
   let root = fixture_system("root", "Root River", "trunk", ["upper"], [

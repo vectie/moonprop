@@ -23,6 +23,6 @@ pub fn search_result_ids(data : WaterData, query : String) -> Array[String] {
 }
 
 ///|
-pub fn search_result_count(data : WaterData, query : String) -> Int {
+pub fn search_result_count(data : WaterData, query : String) -> Int32 {
   search_result_ids(data, query).length()
 }

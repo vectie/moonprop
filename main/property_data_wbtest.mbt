@@ -3,9 +3,9 @@ fn fixture_property(
   id : String,
   name : String,
   district : String,
-  min_area : Int,
-  max_area : Int,
-  min_total : Int,
+  min_area : Int32,
+  max_area : Int32,
+  min_total : Int32,
   status : String,
 ) -> PropertyProject {
   {

@@ -28,7 +28,7 @@ extern "js" fn submit_moonpet_json(
   message : String,
   context : String,
   session_id : String,
-) -> @js.Promise =
+) -> @js.Promise[String] =
   #| async (message, context, sessionId) => {
   #|   try {
   #|     const response = await fetch("./api/agent/chat", {
@@ -55,8 +55,8 @@ extern "js" fn submit_moonpet_json(
   #| }
 
 ///|
-async fn wait_moonpet_response(promise : @js.Promise) -> String noraise {
-  promise.wait().cast() catch {
+async fn wait_moonpet_response(promise : @js.Promise[String]) -> String noraise {
+  promise.wait() catch {
     _ => "{\"ok\":false,\"error\":\"请求尚未取得 MoonClaw 响应。\"}"
   }
 }

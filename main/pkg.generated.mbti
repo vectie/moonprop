@@ -10,7 +10,7 @@ pub fn chain_bounds(WaterData, Array[String]) -> (Double, Double, Double, Double
 
 pub fn chain_json(Array[String]) -> String
 
-pub fn completion_years_text(Array[Int]) -> String
+pub fn completion_years_text(Array[Int32]) -> String
 
 pub fn dossier_evidence_label(String) -> String
 
@@ -90,15 +90,15 @@ pub fn on_resale_click((String) -> Unit) -> Unit
 
 pub fn on_route_change((String, String, String, String, String, String, String, String, String) -> Unit) -> Unit
 
-pub fn property_matches(PropertyProject, String, String, Int, Int, String) -> Bool
+pub fn property_matches(PropertyProject, String, String, Int32, Int32, String) -> Bool
 
-pub fn property_result_ids(PropertyData, String, String, Int, Int, String) -> Array[String]
+pub fn property_result_ids(PropertyData, String, String, Int32, Int32, String) -> Array[String]
 
 pub fn resale_evidence_label(String) -> String
 
 pub fn resale_location_label(String) -> String
 
-pub fn search_result_count(WaterData, String) -> Int
+pub fn search_result_count(WaterData, String) -> Int32
 
 pub fn search_result_ids(WaterData, String) -> Array[String]
 
@@ -118,12 +118,13 @@ type ResaleClickKey
 type RouteKey
 
 // Types and methods
+#derive(@json.FromJson)
 pub struct CatInfo {
   label : String
   color : String
   weight : Double
   dash : String
-} derive(@json.FromJson)
+}
 
 pub struct Entity {
   id : String
@@ -142,6 +143,7 @@ pub struct Entity {
 
 type ExplorerMode
 
+#derive(@json.FromJson)
 pub struct Lake {
   id : String
   name : String
@@ -155,17 +157,18 @@ pub struct Lake {
   outflow : String
   notes : String
   approx : Bool
-} derive(@json.FromJson)
+}
 
 type LoadPhase
 
+#derive(@json.FromJson)
 pub struct Mark {
   name : String
   loc : Array[Double]
   note : String
   external : Bool
   virt : Bool
-} derive(@json.FromJson)
+}
 
 type Model
 
@@ -173,15 +176,17 @@ type MoonpetMessage
 
 type Msg
 
+#derive(@json.FromJson)
 pub struct PropertyData {
   dataset_id : String
   version : String
   captured_at : String
   currency : String
   projects : Array[PropertyProject]
-} derive(@json.FromJson)
+}
 pub fn PropertyData::find_project(Self, String) -> PropertyProject?
 
+#derive(@json.FromJson)
 pub struct PropertyDossier {
   format_version : String
   overview : String
@@ -193,21 +198,24 @@ pub struct PropertyDossier {
   strengths : Array[String]
   risks : Array[String]
   next_checks : Array[String]
-} derive(@json.FromJson)
+}
 
+#derive(@json.FromJson)
 pub struct PropertyDossierFact {
   label : String
   value : String
   evidence : String
-} derive(@json.FromJson)
+}
 
+#derive(@json.FromJson)
 pub struct PropertyDossierMilestone {
   date : String
   event : String
   detail : String
   evidence : String
-} derive(@json.FromJson)
+}
 
+#derive(@json.FromJson)
 pub struct PropertyProject {
   id : String
   name : String
@@ -225,14 +233,14 @@ pub struct PropertyProject {
   baidu_url : String
   baidu_bd09mc : Array[Double]
   coordinate_conversion : String
-  cover_radius_m : Int
+  cover_radius_m : Int32
   cover_precision : String
   price_min_wan_sqm : Double
   price_max_wan_sqm : Double
-  area_min_sqm : Int
-  area_max_sqm : Int
-  total_min_wan : Int
-  total_max_wan : Int
+  area_min_sqm : Int32
+  area_max_sqm : Int32
+  total_min_wan : Int32
+  total_max_wan : Int32
   claimed_launch : String
   claimed_status : String
   layout_claim : String
@@ -241,8 +249,9 @@ pub struct PropertyProject {
   verification_status : String
   verification_note : String
   dossier : PropertyDossier?
-} derive(@json.FromJson)
+}
 
+#derive(@json.FromJson)
 pub struct ResaleCommunity {
   id : String
   name : String
@@ -250,9 +259,9 @@ pub struct ResaleCommunity {
   submarket : String
   address : String
   property_type : String
-  reported_completion_years : Array[Int]
-  qualifying_completion_years : Array[Int]
-  excluded_completion_years : Array[Int]
+  reported_completion_years : Array[Int32]
+  qualifying_completion_years : Array[Int32]
+  excluded_completion_years : Array[Int32]
   qualifying_scope_note : String
   scope_resolution : String
   evidence_status : String
@@ -262,9 +271,10 @@ pub struct ResaleCommunity {
   location_evidence_name : String
   location_checked_at : String
   coordinate_system : String
-} derive(@json.FromJson)
+}
 pub fn ResaleCommunity::is_mixed_year(Self) -> Bool
 
+#derive(@json.FromJson)
 pub struct ResaleData {
   dataset_id : String
   version : String
@@ -272,23 +282,25 @@ pub struct ResaleData {
   city : String
   collection_scope : String
   communities : Array[ResaleCommunity]
-} derive(@json.FromJson)
-pub fn ResaleData::district_count(Self) -> Int
+}
+pub fn ResaleData::district_count(Self) -> Int32
 pub fn ResaleData::find_community(Self, String) -> ResaleCommunity?
 
+#derive(@json.FromJson)
 pub struct WaterData {
   ring6 : Array[Array[Double]]
   ring5 : Array[Array[Array[Double]]]
   categories : Map[String, CatInfo]
   systems : Array[WaterSystem]
   lakes : Array[Lake]
-} derive(@json.FromJson)
+}
 pub fn WaterData::cat_info(Self, String) -> CatInfo
 pub fn WaterData::cat_label(Self, String) -> String
 pub fn WaterData::entity(Self, String) -> Entity?
 pub fn WaterData::find_lake(Self, String) -> Lake?
 pub fn WaterData::find_system(Self, String) -> WaterSystem?
 
+#derive(@json.FromJson)
 pub struct WaterSystem {
   id : String
   name : String
@@ -303,7 +315,7 @@ pub struct WaterSystem {
   recharges : Array[Mark]
   notes : String
   approx : Bool
-} derive(@json.FromJson)
+}
 
 // Type aliases
 
