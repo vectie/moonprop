@@ -1,5 +1,7 @@
 # MoonProp Executable Book
 
+[中文文档](README_CN.md) | [Product Contract](docs/PRODUCT_CONTRACT.md)
+
 MoonProp is a MoonBook-owned geospatial knowledge workspace with a MoonBit and
 Rabbita map application. Its domains are Beijing's water network and a
 review-gated Beijing new-home candidate snapshot. Property records remain
