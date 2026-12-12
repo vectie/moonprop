@@ -16,7 +16,7 @@ separate from the water dataset.
 - `dist/`: generated application output.
 
 MoonBook owns durable truth. MoonClaw is enabled as the bounded execution
-runtime. MoonDesk should consume the book or a later presentation pack; it does
+runtime. MoonDesk should consume the book or a later presentation pack. It does
 not own the datasets.
 
 ## Data commands
@@ -64,11 +64,11 @@ tools/water-map/run.sh pet
 
 `pet` builds and serves the explorer at `http://127.0.0.1:4178` with 小爪, a
 read-only MoonClaw companion that routes questions through the MoonBook keeper
-query policy. The command starts and supervises the complete local dependency
-chain—PostgreSQL projection, MoonGate model routing, MoonClaw Cowork, then the
+query policy. The command starts and supervises the full local dependency
+chain: PostgreSQL projection, MoonGate model routing, MoonClaw Cowork, and the
 MoonPet bridge. Structured map questions use the customized
 `skills/moonbook-keeper-query/SKILL.md`, versioned result caching, and a bounded
-keeper worker pool; broader questions retain the normal wiki-query route. See
+keeper worker pool. Broader questions keep the normal wiki-query route. See
 `tools/moonpet/README.md` for checkout overrides, loopback ports, and optional
 token settings.
 
@@ -84,8 +84,8 @@ selection are shareable browser state:
 - `property`, `pq`, `district`, `min_area`, `max_total`, and `evidence` preserve
   a property investigation in the URL.
 
-The property screen is deliberately a candidate explorer rather than a
-recommendation engine. It presents dated claims with visible evidence status.
+The property screen is a candidate explorer, not a recommendation engine. It
+presents dated claims with visible evidence status.
 Version 1.4 stores 34 candidates across 11 districts, locates each from a
 preserved Baidu Maps POI result, converts the source coordinate to WGS84, and
 renders a translucent cover on the shared Baidu normal-map baselayer. Cover color communicates
@@ -98,8 +98,8 @@ Live unit ingestion, recommendation evaluation, users, and saved searches are
 later platform domains.
 
 The resale screen draws 115 corrected, still non-exhaustive community or named-phase candidates across all 16 Beijing districts, including 15 from the Haidian district audit. Marker
-color follows the earliest qualifying completion year; a double ring means the
-same community also contains older reported cohorts. Map points are orientation
+color follows the earliest qualifying completion year, and a double ring means
+the same community also contains older reported cohorts. Map points are orientation
 evidence only, and the UI distinguishes community/address centers from road,
 related-place, landmark, village, and submarket approximations.
 
