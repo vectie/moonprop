@@ -14,7 +14,7 @@ updated_at: 1790744842241
 - Dataset entity ID: `weiming`
 - Entity type: lake
 - Category: `lake`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: yes
 
 ## Description
@@ -33,7 +33,7 @@ updated_at: 1790744842241
 
 ### Declared outflow
 
-—
+无记录
 
 ## Sources
 

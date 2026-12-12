@@ -22,18 +22,18 @@ updated_at: 1790744842241
 
 ## Submitted market claims
 
-- Unit price: 7.85—7.85 万元/㎡
-- Area range: 99—176㎡
-- Total-price range: 778—1382万元
+- Unit price: 7.85-7.85 万元/㎡
+- Area range: 99-176㎡
+- Total-price range: 778-1382万元
 - Claimed launch: 2025
 - Claimed availability: 在售
-- Layout claim: 99—176㎡三至四居；朝向待按户型核验
+- Layout claim: 99-176㎡三至四居，朝向待按户型核验
 
 丰台西三环改善项目，约99㎡产品可能落在千万内。
 
 ## Research dossier overview
 
-北京建工地产×北京城建地产×住总金第·嘉棠璟樾位于丰台区六里桥，当前快照记录的面积段为99—176㎡、参考总价为778—1382万元，项目状态为“在售”。本档案把已提交市场信息、百度位置核验和待补规划字段分开呈现；当前整体证据状态为“存在冲突”。
+北京建工地产×北京城建地产×住总金第·嘉棠璟樾位于丰台区六里桥，当前快照记录的面积段为99-176㎡、参考总价为778-1382万元，项目状态为“在售”。本档案将已提交市场信息、百度位置核验与待补规划字段分开呈现，当前整体证据状态为“存在冲突”。
 
 ## Project facts
 
@@ -69,10 +69,10 @@ updated_at: 1790744842241
 
 ## Product and floorplans
 
-- 主力面积段: 99—176㎡ _[submitted]_
-- 参考单价: 7.85—7.85 万元/㎡ _[submitted]_
-- 参考总价: 778—1382万元 _[submitted]_
-- 户型与朝向: 99—176㎡三至四居；朝向待按户型核验 _[submitted]_
+- 主力面积段: 99-176㎡ _[submitted]_
+- 参考单价: 7.85-7.85 万元/㎡ _[submitted]_
+- 参考总价: 778-1382万元 _[submitted]_
+- 户型与朝向: 99-176㎡三至四居，朝向待按户型核验 _[submitted]_
 - 梯户比: 待补楼栋表 _[unverified]_
 - 层高: 待补报规或交付资料 _[unverified]_
 - 外立面: 待补报规或开发商资料 _[unverified]_
@@ -80,14 +80,14 @@ updated_at: 1790744842241
 
 ## Timeline
 
-- 2025 — **来源所称入市节点**: 在售 _[conflicted]_
-- 2026-08-08 — **百度 POI 核验**: 北京市丰台区六里桥街道靛厂路48号院；exact-name _[map-verified]_
-- 2026-08-08 — **MoonProp 快照**: 写入版本化候选数据；价格、库存、报规与户型仍需逐项复核 _[derived]_
+- 2025 | **来源所称入市节点**: 在售 _[conflicted]_
+- 2026-08-08 | **百度 POI 核验**: 北京市丰台区六里桥街道靛厂路48号院，exact-name _[map-verified]_
+- 2026-08-08 | **MoonProp 快照**: 写入版本化候选数据，价格、库存、报规与户型仍需逐项复核 _[derived]_
 
 ## Initial observations
 
-- 面积与预算观察：99—176㎡、778—1382万元，与当前默认筛选存在区间交集。
-- 产品线索：99—176㎡三至四居；朝向待按户型核验
+- 面积与预算观察：99-176㎡、778-1382万元，与当前默认筛选存在区间交集。
+- 产品线索：99-176㎡三至四居，朝向待按户型核验
 - 地图可定向到丰台区六里桥的百度 POI。
 
 ## Risks and unresolved claims
@@ -98,10 +98,10 @@ updated_at: 1790744842241
 
 ## Next verification steps
 
-- 北京市住建委：核对项目、预售证、楼栋和可售房屋状态。
-- 土地与报规：补齐地块编号、占地、建面、容积率、控高、楼栋和户数。
-- 产品资料：补齐楼栋—户型分布、梯户比、层高、朝向、交付和物业信息。
-- 现场核验：确认入口、周边界面、噪声遮挡、楼间距和真实步行接驳。
+- 北京市住建委：核对项目、预售证、楼栋及可售房屋状态。
+- 土地与报规：补齐地块编号、占地、建面、容积率、控高、楼栋及户数。
+- 产品资料：补齐楼栋-户型分布、梯户比、层高、朝向、交付及物业信息。
+- 现场核验：确认入口、周边界面、噪声遮挡、楼间距及真实步行接驳。
 
 ## Verification state
 
@@ -120,7 +120,7 @@ terms before making a purchase decision.
 - Precision: baidu-poi-center-converted-wgs84
 - Conversion: BD09MC → BD-09 → GCJ-02 → WGS84
 - Glass cover: 180m visual radius, not a cadastral parcel boundary
-- Distance/recommendation use: POI point may support orientation only; parcel, entrance, and route-distance use remain review-gated
+- Distance/recommendation use: Orientation only. Parcel, entrance, and route-distance use remain review-gated.
 
 ## Provenance
 

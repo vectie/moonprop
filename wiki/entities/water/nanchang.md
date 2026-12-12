@@ -14,7 +14,7 @@ updated_at: 1790744842241
 - Dataset entity ID: `nanchang`
 - Entity type: water system
 - Category: `moat`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: no
 
 ## Description

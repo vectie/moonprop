@@ -14,7 +14,7 @@ updated_at: 1790744842241
 - Dataset entity ID: `yuyuantan`
 - Entity type: lake
 - Category: `lake`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: no
 
 ## Description
@@ -43,7 +43,7 @@ updated_at: 1790744842241
 
 ## Recharge points
 
-- **八一湖再生水泵站** (39.914, 116.327): 高碑店再生水经大观园泵站、八一湖泵站加压后，沿永定河引水渠管道输送至京西热电厂——属转输用水，并非湖水水源，如实标注
+- **八一湖再生水泵站** (39.914, 116.327): 高碑店再生水经大观园泵站、八一湖泵站加压后，沿永定河引水渠管道输送至京西热电厂-属转输用水，并非湖水水源，如实标注
 
 ## Geometry
 

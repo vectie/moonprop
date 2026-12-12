@@ -14,7 +14,7 @@ updated_at: 1790744842241
 - Dataset entity ID: `tuanchengLake`
 - Entity type: lake
 - Category: `lake`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: no
 
 ## Description
@@ -37,8 +37,8 @@ updated_at: 1790744842241
 
 ## Sources
 
-- **南水北调·丹江口水库** (39.711, 116.06) — outside Sixth Ring, illustrative location: 南水北调中线终点；方向性示意
-- **密云水库** (40.47, 116.97) — outside Sixth Ring: 正向输水时经京密引水渠注入；位置为示意
+- **南水北调·丹江口水库** (39.711, 116.06, outside Sixth Ring, illustrative location): 南水北调中线终点，方向性示意
+- **密云水库** (40.47, 116.97, outside Sixth Ring): 正向输水时经京密引水渠注入，位置为示意
 
 ## Recharge points
 

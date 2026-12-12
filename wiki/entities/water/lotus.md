@@ -14,7 +14,7 @@ updated_at: 1790744842241
 - Dataset entity ID: `lotus`
 - Entity type: lake
 - Category: `lake`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: no
 
 ## Description
@@ -25,7 +25,7 @@ updated_at: 1790744842241
 
 ### Inflows
 
-- [人民渠—新开渠](./renminqu.md)
+- [人民渠-新开渠](./renminqu.md)
 
 ### Direct downstream entities
 
@@ -37,7 +37,7 @@ updated_at: 1790744842241
 
 ## Sources
 
-- **地下水与新开渠来水** (location not recorded): 古为平地涌泉；今受新开渠补给
+- **地下水与新开渠来水** (location not recorded): 古为平地涌泉，今受新开渠补给
 
 ## Recharge points
 

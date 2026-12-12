@@ -1,6 +1,6 @@
 # Observations
 
-## 2026-08-08 — Bootstrap conversion
+## 2026-08-08, Bootstrap conversion
 
 - The former browser asset is now a projection of a versioned canonical record.
 - The water network is structurally queryable as a directed acyclic graph.

@@ -14,7 +14,7 @@ updated_at: 1790744842241
 - Dataset entity ID: `kunyu`
 - Entity type: water system
 - Category: `canal`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: no
 
 ## Description
@@ -33,7 +33,7 @@ updated_at: 1790744842241
 
 ### Declared outflow
 
-入玉渊潭（八一湖）；于罗道庄与永定河引水渠相会
+入玉渊潭（八一湖），于罗道庄与永定河引水渠相会
 
 ## Sources
 

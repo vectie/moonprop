@@ -14,7 +14,7 @@ updated_at: 1790744842241
 - Dataset entity ID: `beixiao`
 - Entity type: water system
 - Category: `river`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: yes
 
 ## Description
@@ -37,7 +37,7 @@ updated_at: 1790744842241
 
 ## Sources
 
-- **海淀—朝阳交界一带（城区雨洪）** (40.004785, 116.412582): 自然源资料有限，标注为河道西端起点
+- **海淀-朝阳交界一带（城区雨洪）** (40.004785, 116.412582): 自然源资料有限，标注为河道西端起点
 
 ## Recharge points
 

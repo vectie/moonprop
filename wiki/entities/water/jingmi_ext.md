@@ -14,7 +14,7 @@ updated_at: 1790744842241
 - Dataset entity ID: `jingmi_ext`
 - Entity type: water system
 - Category: `ext`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: yes
 
 ## Description

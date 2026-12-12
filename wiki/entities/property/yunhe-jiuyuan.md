@@ -22,18 +22,18 @@ updated_at: 1790744842241
 
 ## Submitted market claims
 
-- Unit price: 6.1—6.75 万元/㎡
-- Area range: 100—140㎡
-- Total-price range: 610—945万元
+- Unit price: 6.1-6.75 万元/㎡
+- Area range: 100-140㎡
+- Total-price range: 610-945万元
 - Claimed launch: 2025-09
-- Claimed availability: 在售；用户称2025年北京成交量冠军
-- Layout claim: 约100—140㎡，用户称得房率较高
+- Claimed availability: 在售，用户称2025年北京成交量冠军
+- Layout claim: 约100-140㎡，用户称得房率较高
 
 通州运河商务区候选，用户资料中的全部面积段在千万内。
 
 ## Research dossier overview
 
-中建·运河玖院位于通州区通运/运河商务区，当前快照记录的面积段为100—140㎡、参考总价为610—945万元，项目状态为“在售；用户称2025年北京成交量冠军”。本档案把已提交市场信息、百度位置核验和待补规划字段分开呈现；当前整体证据状态为“部分核验”。
+中建·运河玖院位于通州区通运/运河商务区，当前快照记录的面积段为100-140㎡、参考总价为610-945万元，项目状态为“在售，用户称2025年北京成交量冠军”。本档案将已提交市场信息、百度位置核验与待补规划字段分开呈现，当前整体证据状态为“部分核验”。
 
 ## Project facts
 
@@ -42,7 +42,7 @@ updated_at: 1790744842241
 - 行政区: 通州区 _[derived]_
 - 板块: 通运/运河商务区 _[submitted]_
 - 声称入市: 2025-09 _[submitted]_
-- 销售状态: 在售；用户称2025年北京成交量冠军 _[submitted]_
+- 销售状态: 在售，用户称2025年北京成交量冠军 _[submitted]_
 - 产权年限: 待补权威资料 _[unverified]_
 - 交付标准: 待补权威资料 _[unverified]_
 - 物业公司: 待补权威资料 _[unverified]_
@@ -69,10 +69,10 @@ updated_at: 1790744842241
 
 ## Product and floorplans
 
-- 主力面积段: 100—140㎡ _[submitted]_
-- 参考单价: 6.1—6.75 万元/㎡ _[submitted]_
-- 参考总价: 610—945万元 _[submitted]_
-- 户型与朝向: 约100—140㎡，用户称得房率较高 _[submitted]_
+- 主力面积段: 100-140㎡ _[submitted]_
+- 参考单价: 6.1-6.75 万元/㎡ _[submitted]_
+- 参考总价: 610-945万元 _[submitted]_
+- 户型与朝向: 约100-140㎡，用户称得房率较高 _[submitted]_
 - 梯户比: 待补楼栋表 _[unverified]_
 - 层高: 待补报规或交付资料 _[unverified]_
 - 外立面: 待补报规或开发商资料 _[unverified]_
@@ -80,32 +80,32 @@ updated_at: 1790744842241
 
 ## Timeline
 
-- 2025-09 — **来源所称入市节点**: 在售；用户称2025年北京成交量冠军 _[submitted]_
-- 2026-08-08 — **百度 POI 核验**: 北京市通州区副中心南街与紫旭西路交叉口；exact-name _[map-verified]_
-- 2026-08-08 — **MoonProp 快照**: 写入版本化候选数据；价格、库存、报规与户型仍需逐项复核 _[derived]_
+- 2025-09 | **来源所称入市节点**: 在售，用户称2025年北京成交量冠军 _[submitted]_
+- 2026-08-08 | **百度 POI 核验**: 北京市通州区副中心南街与紫旭西路交叉口，exact-name _[map-verified]_
+- 2026-08-08 | **MoonProp 快照**: 写入版本化候选数据，价格、库存、报规与户型仍需逐项复核 _[derived]_
 
 ## Initial observations
 
-- 面积与预算观察：100—140㎡、610—945万元，与当前默认筛选存在区间交集。
-- 产品线索：约100—140㎡，用户称得房率较高
+- 面积与预算观察：100-140㎡、610-945万元，与当前默认筛选存在区间交集。
+- 产品线索：约100-140㎡，用户称得房率较高
 - 地图可定向到通州区通运/运河商务区的百度 POI。
 
 ## Risks and unresolved claims
 
-- 公开页面支持2025-09开盘及2026年仍有销售活动；冠军、精确面积价格和库存需按统计口径复核。
+- 公开页面支持2025-09开盘及2026年仍有销售活动，冠军、精确面积价格和库存需按统计口径复核。
 - 项目级价格和面积区间不能证明存在一套同时满足条件的实时可售房源。
 - 百度 POI 中心不是宗地、楼栋或入口边界，通勤与水系距离仍需用核验几何重算。
 
 ## Next verification steps
 
-- 北京市住建委：核对项目、预售证、楼栋和可售房屋状态。
-- 土地与报规：补齐地块编号、占地、建面、容积率、控高、楼栋和户数。
-- 产品资料：补齐楼栋—户型分布、梯户比、层高、朝向、交付和物业信息。
-- 现场核验：确认入口、周边界面、噪声遮挡、楼间距和真实步行接驳。
+- 北京市住建委：核对项目、预售证、楼栋及可售房屋状态。
+- 土地与报规：补齐地块编号、占地、建面、容积率、控高、楼栋及户数。
+- 产品资料：补齐楼栋-户型分布、梯户比、层高、朝向、交付及物业信息。
+- 现场核验：确认入口、周边界面、噪声遮挡、楼间距及真实步行接驳。
 
 ## Verification state
 
-公开页面支持2025-09开盘及2026年仍有销售活动；冠军、精确面积价格和库存需按统计口径复核。
+公开页面支持2025-09开盘及2026年仍有销售活动，冠军、精确面积价格和库存需按统计口径复核。
 
 The market figures above are attributed claims, not a live offer. Confirm the
 project, permit, building, legal unit status, price, orientation, and contract
@@ -120,7 +120,7 @@ terms before making a purchase decision.
 - Precision: baidu-poi-center-converted-wgs84
 - Conversion: BD09MC → BD-09 → GCJ-02 → WGS84
 - Glass cover: 180m visual radius, not a cadastral parcel boundary
-- Distance/recommendation use: POI point may support orientation only; parcel, entrance, and route-distance use remain review-gated
+- Distance/recommendation use: Orientation only. Parcel, entrance, and route-distance use remain review-gated.
 
 ## Provenance
 

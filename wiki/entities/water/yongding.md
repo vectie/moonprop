@@ -14,7 +14,7 @@ updated_at: 1790744842241
 - Dataset entity ID: `yongding`
 - Entity type: water system
 - Category: `river`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: no
 
 ## Description
@@ -37,7 +37,7 @@ updated_at: 1790744842241
 
 ## Sources
 
-- **官厅水库** (40.235, 115.8) — outside Sixth Ring: 1954年建成，改变永定河水文特征；位于六环外，位置为示意
+- **官厅水库** (40.235, 115.8, outside Sixth Ring): 1954年建成，改变永定河水文特征，位于六环外，位置为示意
 
 ## Recharge points
 

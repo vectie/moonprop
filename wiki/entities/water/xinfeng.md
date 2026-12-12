@@ -14,7 +14,7 @@ updated_at: 1790744842241
 - Dataset entity ID: `xinfeng`
 - Entity type: water system
 - Category: `river`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: yes
 
 ## Description
@@ -37,7 +37,7 @@ updated_at: 1790744842241
 
 ## Sources
 
-- **大兴黄村一带** (39.73, 116.33) — outside Sixth Ring: 位于六环外，位置为示意
+- **大兴黄村一带** (39.73, 116.33, outside Sixth Ring): 位于六环外，位置为示意
 
 ## Recharge points
 

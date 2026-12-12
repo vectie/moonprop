@@ -19,7 +19,7 @@ project data through declared tools, but execution receipts are not source data.
 
 MoonDesk is the presentation and orchestration layer. A future MoonDesk pack can
 launch the map and expose curated actions after the app/tool contract is stable.
-It should reference verified outputs rather than becoming another canonical
+It should reference verified outputs instead of becoming another canonical
 database.
 
 ## Decision

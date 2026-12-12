@@ -14,12 +14,12 @@ updated_at: 1790744842241
 - Dataset entity ID: `beihaocheng`
 - Entity type: water system
 - Category: `moat`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: no
 
 ## Description
 
-西起西直门北转河，经德胜门、安定门至东直门；部分水量经德胜门附近入什刹海。
+西起西直门北转河，经德胜门、安定门至东直门，部分水量经德胜门附近入什刹海。
 
 ## Network relationships
 
@@ -38,7 +38,7 @@ updated_at: 1790744842241
 
 ## Sources
 
-- **转河（西直门北）** (39.946421, 116.360391): 承接南长河—转河来水
+- **转河（西直门北）** (39.946421, 116.360391): 承接南长河-转河来水
 
 ## Recharge points
 

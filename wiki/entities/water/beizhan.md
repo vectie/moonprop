@@ -14,12 +14,12 @@ updated_at: 1790744842241
 - Dataset entity ID: `beizhan`
 - Entity type: lake
 - Category: `lake`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: yes
 
 ## Description
 
-北京展览馆后湖，邻南长河—转河水道。
+北京展览馆后湖，邻南长河-转河水道。
 
 ## Network relationships
 
@@ -33,11 +33,11 @@ updated_at: 1790744842241
 
 ### Declared outflow
 
-—
+无记录
 
 ## Sources
 
-- **南长河—转河水系** (location not recorded): 具体补水路径公开资料有限
+- **南长河-转河水系** (location not recorded): 具体补水路径公开资料有限
 
 ## Recharge points
 

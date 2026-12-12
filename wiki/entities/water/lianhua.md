@@ -14,7 +14,7 @@ updated_at: 1790744842241
 - Dataset entity ID: `lianhua`
 - Entity type: water system
 - Category: `river`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: no
 
 ## Description
@@ -25,7 +25,7 @@ updated_at: 1790744842241
 
 ### Inflows
 
-- [人民渠—新开渠](./renminqu.md)
+- [人民渠-新开渠](./renminqu.md)
 
 ### Direct downstream entities
 

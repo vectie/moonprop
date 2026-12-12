@@ -14,7 +14,7 @@ updated_at: 1790744842241
 - Dataset entity ID: `wenyu`
 - Entity type: water system
 - Category: `trunk`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: no
 
 ## Description
@@ -38,7 +38,7 @@ updated_at: 1790744842241
 
 ## Sources
 
-- **沙河水库（南沙河·北沙河·东沙河汇流）** (40.117, 116.296) — outside Sixth Ring: 温榆河干流起点，源于军都山南麓；位于六环外昌平区，位置为示意
+- **沙河水库（南沙河·北沙河·东沙河汇流）** (40.117, 116.296, outside Sixth Ring): 温榆河干流起点，源于军都山南麓，位于六环外昌平区，位置为示意
 
 ## Recharge points
 
@@ -52,7 +52,7 @@ updated_at: 1790744842241
 
 ## Notes
 
-六环内仅为其下游河段；蔺沟河、小中河等支流多在六环外，未收录。
+六环内仅为其下游河段，蔺沟河、小中河等支流多在六环外，未收录。
 
 ## Provenance
 

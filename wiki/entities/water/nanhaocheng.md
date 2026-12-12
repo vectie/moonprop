@@ -14,7 +14,7 @@ updated_at: 1790744842241
 - Dataset entity ID: `nanhaocheng`
 - Entity type: water system
 - Category: `moat`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: no
 
 ## Description
@@ -43,7 +43,7 @@ updated_at: 1790744842241
 
 ## Recharge points
 
-- **西南护城河再生水补水** (39.870241, 116.381588): 西南护城河列入北京排水集团再生水景观补水河道（2013年报道）；补水口精确位置公开资料有限，标记为示意
+- **西南护城河再生水补水** (39.870241, 116.381588): 西南护城河列入北京排水集团再生水景观补水河道（2013年报道），补水口精确位置公开资料有限，标记为示意
 
 ## Geometry
 

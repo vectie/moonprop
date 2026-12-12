@@ -35,14 +35,14 @@ to 22 unique projects because `北京润府` appears twice. The expansion packet
 adds 12 unique candidates, bringing the canonical set to 34 projects across 11
 districts. It also revises price/opening ranges for five existing candidates.
 `京熙润府` was filed under 通州 in the expansion table but its same-name Baidu
-POI is in 房山; the canonical entity is assigned to 房山区 and preserves both
+POI is in 房山. The canonical entity is assigned to 房山区 and preserves both
 source-section labels plus the conflict.
 
 Every record stores the submitted price, area, total-price, launch, availability,
 layout claims, developer brand attribution, and a non-duplicating display name.
 Version 1.4 adds a structured dossier for every project: project facts, land and
 planning, location and access, product and floorplans, timeline, observations,
-risks, and explicit next checks. Unknown fields use `待补` or `待核`; they are not
+risks, and explicit next checks. Unknown fields use `待补` or `待核`. They are not
 silently inferred.
 It also stores a verification status and note. Thirteen records
 are partially verified, seven remain unverified, and fourteen carry an identified
@@ -78,8 +78,8 @@ are preserved before conversion. Coordinates come from the selected result's
 UID correction-link parameters, not the movable map-view center. The deterministic location tool converts
 `BD09MC → BD-09 → GCJ-02 → WGS84` for Leaflet.
 
-- 27 records match the project name exactly or after harmless name normalization;
-- 2 records locate a marketing/sales center rather than a confirmed parcel;
+- 27 records match the project name exactly or after harmless name normalization.
+- 2 records locate a marketing/sales center instead of a confirmed parcel.
 - 5 records remain spatially ambiguous, including 北京润府、水岸壹号、京熙润府、
   龙樾海序 and 西红门橡树湾.
 
@@ -90,13 +90,13 @@ official parcel polygon, building footprint, gate, or cadastral record.
 
 The deterministic tool confirms:
 
-- 34 unique path-safe project IDs and 34 unique names;
-- eleven normalized districts;
-- valid, ordered numeric ranges;
-- 34 checksum-bound Baidu POI-derived WGS84 coordinates within Beijing bounds;
-- explicit POI match quality and address for every record;
-- valid evidence-status values; and
-- a developer attribution and non-duplicating display name for every project; and
+- 34 unique path-safe project IDs and 34 unique names.
+- eleven normalized districts.
+- valid, ordered numeric ranges.
+- 34 checksum-bound Baidu POI-derived WGS84 coordinates within Beijing bounds.
+- explicit POI match quality and address for every record.
+- valid evidence-status values, and
+- a developer attribution and non-duplicating display name for every project, and
 - a checksum-bound browser projection.
 
 All 34 projects intersect the default `100㎡ minimum / 1000万元 maximum` filter
@@ -107,12 +107,12 @@ unit exists.
 
 - Prices, availability, sell-through rates, and layouts can expire immediately.
 - First-opening and later-phase opening dates are mixed in the source.
-- Five older projects were revised to older submitted opening dates; these are
+- Five older projects were revised to older submitted opening dates. These are
   stored as later-source corrections but still require primary evidence.
-- 朗月和风 supplies a 2026-06 land-acquisition date rather than a proved opening
-  date and carries contradictory “待售/在售” wording; the app treats it as unopened.
+- 朗月和风 supplies a 2026-06 land-acquisition date instead of a proved opening
+  date and carries contradictory “待售/在售” wording. The app treats it as unopened.
 - Glass colors encode the submitted opening year, not an independently proven
-  first-opening date; future or explicitly unopened records use a separate color.
+  first-opening date. Future or explicitly unopened records use a separate color.
 - Marketing names are not yet mapped to official project, permit, building, and
   unit identifiers.
 - North-south ventilation requires floorplan and building-stack review.

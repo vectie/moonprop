@@ -96,17 +96,17 @@
 - added a third MoonBit explorer mode with year-colored Leaflet pins and click-through detail
 - used a double-ring marker and explicit notes wherever pre-2016 cohorts remain in the same community
 - kept every point separate from parcel, entrance, building, and qualifying-cohort boundaries
-## 2026-08-09 13:00 CST — Haidian resale coverage correction
+## 2026-08-09 13:00 CST, Haidian resale coverage correction
 
 - Corrected the Beijing resale-community dataset from version 1.0.0 to 1.1.0 after auditing the initial zero-record Haidian omission.
-- Added 15 Haidian community or named-phase candidates with explicit 2016-or-later completion/build-year evidence; total coverage is now 51 candidates across 11 districts.
+- Added 15 Haidian community or named-phase candidates with explicit 2016-or-later completion/build-year evidence. Total coverage is now 51 candidates across 11 districts.
 - Preserved the mixed-year rule for 凤仪佳苑六里: only the 2019 cohort qualifies and exact buildings remain unresolved.
 - Added WGS84 orientation points, updated the public-map projection contract, and retained review-gated status and partial-coverage language.
 
-## 2026-08-09 14:00 CST — Citywide resale district expansion
+## 2026-08-09 14:00 CST, Citywide resale district expansion
 
 - Repeated the build-year screen district by district after the Haidian omission exposed a citywide collection-method gap.
-- Added 64 portal-index candidates and revised two cross-portal year records; version 1.2.0 now contains 115 candidates across all 16 Beijing districts.
+- Added 64 portal-index candidates and revised two cross-portal year records. Version 1.2.0 now contains 115 candidates across all 16 Beijing districts.
 - Preserved 25 mixed-year communities with every pre-2016 cohort excluded and kept 59 listing-observed candidates separate from community-wide claims.
-- Added 64 WGS84 orientation points; unresolved public-map names use explicit submarket-centroid approximations rather than false address precision.
+- Added 64 WGS84 orientation points. Unresolved public-map names use explicit submarket-centroid approximations instead of false address precision.
 - Retained the building-level verification gate and partial-coverage warning before any individual resale unit can be admitted.

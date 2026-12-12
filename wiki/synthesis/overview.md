@@ -2,7 +2,7 @@
 
 MoonProp has been converted from a map-only prototype into an executable
 geospatial knowledge book. The original water JSON is preserved as versioned,
-checksum-bound canonical data; its browser copy is explicitly a projection.
+checksum-bound canonical data. Its browser copy is explicitly a projection.
 The maintained source record is the
 [Beijing Sixth Ring Water Dataset](../sources/beijing-sixth-ring-water-dataset.md).
 The first separate property domain is the
@@ -15,8 +15,8 @@ projects. The [Beijing Resale Community Build-Year Candidates](../sources/beijin
 contains 115 community or named-phase candidates across all 16 Beijing districts
 after district-scoped Haidian and citywide coverage passes.
 Its only eligibility rule is physical building completion in 2016 or later.
-Twenty-five mixed-year communities retain their older excluded cohorts explicitly;
-none of the portal-reported years is promoted to official building proof.
+Twenty-five mixed-year communities retain their older excluded cohorts explicitly.
+None of the portal-reported years is promoted to official building proof.
 
 The book provides a schema, provenance record, dataset registry, deterministic
 validation/query/materialization tool, 55 generated entity pages, and an app
@@ -47,7 +47,7 @@ and query state. Its filters deliberately implement candidate-range
 intersection. They do not claim live unit availability. Project centers now
 come from preserved Baidu POI results converted to WGS84. Satellite mode uses
 translucent opening-year-colored 180m covers for orientation, including a
-distinct unopened state; separate badges retain evidence quality. Those covers
+distinct unopened state. Separate badges retain evidence quality. Those covers
 are not cadastral parcel geometry.
 
 Every property now also has a structured long-form dossier modeled on the
@@ -65,5 +65,5 @@ pack or claim to be a production real-estate platform.
 
 Structural checks pass, but factual source review remains open. The current
 water data is suitable for continued product development with visible
-uncertainty; it should not yet drive high-stakes real-estate claims without
+uncertainty. It should not yet drive high-stakes real-estate claims without
 source-level verification.
