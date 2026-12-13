@@ -7,57 +7,90 @@ struct MoonpetMessage {
 }
 
 ///|
-extern "js" fn browser_moonpet_session_id() -> String =
-  #| () => {
-  #|   const key = "moonprop.moonpet.session.v1";
-  #|   try {
-  #|     const existing = globalThis.localStorage?.getItem(key) || "";
-  #|     if (/^[A-Za-z0-9_-]{1,80}$/.test(existing)) return existing;
-  #|     const random = globalThis.crypto?.randomUUID?.().replaceAll("-", "") ||
-  #|       `${Date.now()}${Math.random().toString(16).slice(2)}`;
-  #|     const value = `browser-${random}`.slice(0, 80);
-  #|     globalThis.localStorage?.setItem(key, value);
-  #|     return value;
-  #|   } catch (_) {
-  #|     return "browser";
-  #|   }
-  #| }
+fn browser_moonpet_session_id() -> String {
+  let key = "moonprop.moonpet.session.v1"
+  @js.Error_::wrap(
+    () => {
+      let storage = global("localStorage")
+      if defined(storage) {
+        let existing = call(storage, "getItem", [web(key)])
+        if existing.is_string() {
+          let s : String = existing.cast()
+          if s.length() > 0 &&
+            s.length() <= 80 &&
+            s
+            .iter()
+            .all(c => c is ('a'..<='z' | 'A'..<='Z' | '0'..<='9' | '_' | '-')) {
+            return existing
+          }
+        }
+      }
+      let crypto = global("crypto")
+      let random = if defined(crypto) && defined(prop(crypto, "randomUUID")) {
+        call(crypto, "randomUUID", []).to_string().replace_all(old="-", new="")
+      } else {
+        call(global("Date"), "now", []).to_string() +
+        call(call(global("Math"), "random", []), "toString", [web(16)])
+        .to_string()
+        .replace_all(old="0.", new="")
+      }
+      let id = web("browser-" + random)
+      if defined(storage) {
+        invoke(storage, "setItem", [web(key), id])
+      }
+      id
+    },
+    map_ok=value => value.cast(),
+  ) catch {
+    _ => "browser"
+  }
+}
 
 ///|
-extern "js" fn submit_moonpet_json(
+async fn submit_moonpet_json(
   message : String,
   context : String,
   session_id : String,
-) -> @js.Promise[String] =
-  #| async (message, context, sessionId) => {
-  #|   try {
-  #|     const response = await fetch("./api/agent/chat", {
-  #|       method: "POST",
-  #|       headers: { "Content-Type": "application/json" },
-  #|       body: JSON.stringify({ message, context, session_id: sessionId }),
-  #|     });
-  #|     const text = await response.text();
-  #|     if (!response.ok) {
-  #|       try {
-  #|         const parsed = JSON.parse(text);
-  #|         return JSON.stringify({ ok: false, error: parsed.error || text });
-  #|       } catch (_) {
-  #|         return JSON.stringify({ ok: false, error: text || response.statusText });
-  #|       }
-  #|     }
-  #|     return text;
-  #|   } catch (error) {
-  #|     return JSON.stringify({
-  #|       ok: false,
-  #|       error: `MoonClaw 暂时不可用：${String(error)}`,
-  #|     });
-  #|   }
-  #| }
-
-///|
-async fn wait_moonpet_response(promise : @js.Promise[String]) -> String noraise {
-  promise.wait() catch {
-    _ => "{\"ok\":false,\"error\":\"请求尚未取得 MoonClaw 响应。\"}"
+) -> String noraise {
+  let data : Json = {
+    "message": message,
+    "context": context,
+    "session_id": session_id,
+  }
+  let request = options({
+    "method": "POST",
+    "headers": { "Content-Type": "application/json" },
+    "body": data.stringify(),
+  })
+  try {
+    let promise : @js.Promise[@js.Value] = call(@js.globalThis, "fetch", [
+      web("./api/agent/chat"),
+      request,
+    ]).cast()
+    let reply = promise.wait()
+    let body : @js.Promise[String] = call(reply, "text", []).cast()
+    let raw = body.wait()
+    if prop(reply, "ok").cast() {
+      return raw
+    }
+    let fallback = if raw.is_empty() {
+      prop(reply, "statusText").to_string()
+    } else {
+      raw
+    }
+    let parsed = @json.parse(raw) catch { _ => @json.null }
+    let reason = match parsed {
+      { "error": String(msg), .. } if !msg.is_empty() => msg
+      _ => fallback
+    }
+    ({ "ok": false, "error": reason } : Json).stringify()
+  } catch {
+    err =>
+      (
+        {
+          "ok": false,
+          "error": "MoonClaw 暂时不可用：" + err.to_string(),
+        } : Json).stringify()
   }
 }
 
@@ -83,9 +116,7 @@ fn moonpet_send_cmd(
   context : String,
 ) -> @rabbita.Cmd {
   @rabbita.perform(fn(raw) { emit(MoonpetReplied(raw)) }, async fn() noraise {
-    wait_moonpet_response(
-      submit_moonpet_json(message, context, browser_moonpet_session_id()),
-    )
+    submit_moonpet_json(message, context, browser_moonpet_session_id())
   })
 }
 

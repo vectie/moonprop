@@ -279,7 +279,7 @@ fn accept_water(raw : String, model : Model) -> (@rabbita.Cmd, Model) {
   match decode_water_data(raw) {
     Some(data) => {
       let commands : Array[@rabbita.Cmd] = [
-        @cmd.custom_cmd(fn(_) { glue_set_data(raw) }),
+        @cmd.custom_cmd(fn(_) { load_water_map(data) }),
       ]
       let selected = match model.selected_water {
         Some(id) =>
@@ -328,7 +328,7 @@ fn accept_properties(raw : String, model : Model) -> (@rabbita.Cmd, Model) {
         property_phase: Ready,
       }
       let commands : Array[@rabbita.Cmd] = [
-        @cmd.custom_cmd(fn(_) { glue_set_property_data(raw) }),
+        @cmd.custom_cmd(fn(_) { load_property_map(data) }),
         property_filter_cmd(data, next),
         mode_cmd(next.mode),
       ]
@@ -368,7 +368,7 @@ fn accept_resale(raw : String, model : Model) -> (@rabbita.Cmd, Model) {
         resale_phase: Ready,
       }
       let commands : Array[@rabbita.Cmd] = [
-        @cmd.custom_cmd(fn(_) { glue_set_resale_data(raw) }),
+        @cmd.custom_cmd(fn(_) { load_resale_map(data) }),
         mode_cmd(next.mode),
       ]
       if next.mode is ResaleMode {

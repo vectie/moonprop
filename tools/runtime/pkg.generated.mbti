@@ -1,0 +1,66 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "local/app/tools/runtime"
+
+import {
+  "moonbit-community/rabbita/js",
+  "moonbitlang/core/json",
+}
+
+// Values
+pub fn args() -> Array[String]
+
+pub fn array(@json.Json, String) -> Array[@json.Json]
+
+pub fn builtin(String) -> @js.Value
+
+pub fn call(@js.Value, String, FixedArray[@js.Value]) -> @js.Value
+
+pub fn checked(@js.Value, String, FixedArray[@js.Value]) -> @js.Value raise
+
+pub fn digest(String) -> String
+
+pub fn error(Error) -> String
+
+pub fn exists(String) -> Bool
+
+pub fn exit_code(Int32) -> Unit
+
+pub fn get(@json.Json, String) -> @json.Json
+
+pub fn global(String) -> @js.Value
+
+pub fn invoke(@js.Value, String, FixedArray[@js.Value]) -> Unit
+
+pub fn[T] js(T) -> @js.Value
+
+pub fn json(@js.Value) -> @json.Json raise
+
+pub fn load(String) -> @json.Json raise
+
+pub fn matches(String, String, flags? : String) -> Bool
+
+pub fn merge(@json.Json, @json.Json) -> @json.Json
+
+pub fn options(@json.Json) -> @js.Value
+
+pub fn prop(@js.Value, String) -> @js.Value
+
+pub fn read(String) -> String raise
+
+pub fn reject(Error) -> Unit
+
+pub fn save(String, @json.Json) -> Unit raise
+
+pub fn text(@json.Json, String) -> String
+
+pub fn value_text(@json.Json) -> String
+
+pub fn write(String, String) -> Unit raise
+
+// Errors
+
+// Types and methods
+
+// Type aliases
+
+// Traits

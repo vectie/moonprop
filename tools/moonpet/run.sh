@@ -29,7 +29,7 @@ check_checkout() {
 }
 
 http_ready() {
-  node -e 'fetch(process.argv[1], { signal: AbortSignal.timeout(1200) }).then(r => { if (!r.ok) process.exit(1) }).catch(() => process.exit(1))' "$1"
+  node "$keeper_js" probe "${1%/health}" ""
 }
 
 wait_for_http() {
@@ -49,17 +49,7 @@ wait_for_http() {
 
 wait_for_model() {
   attempts=0
-  while ! node -e '
-    const [url, expected] = process.argv.slice(1);
-    fetch(url, { signal: AbortSignal.timeout(1200) })
-      .then(r => r.ok ? r.json() : Promise.reject())
-      .then(value => {
-        const rows = Array.isArray(value?.models) ? value.models :
-          Array.isArray(value?.data) ? value.data : [];
-        if (!rows.some(row => String(row?.id || row?.slug || row?.name || "") === expected)) process.exit(1);
-      })
-      .catch(() => process.exit(1));
-  ' "http://127.0.0.1:$moongate_port/openclaw/v1/models" "$moongate_model"; do
+  while ! node "$keeper_js" probe "http://127.0.0.1:$moongate_port" "$moongate_model"; do
     attempts=$((attempts + 1))
     if [ -n "$moongate_pid" ] && ! kill -0 "$moongate_pid" 2>/dev/null; then
       die "MoonGate stopped before publishing model $moongate_model; see $runtime_dir/MoonGate.log"
@@ -125,28 +115,31 @@ start_runtime() {
 }
 
 cd "$book_root"
+keeper_js="$book_root/_build/js/release/build/tools/keeper/keeper.js"
 case "$command" in
   check)
-    "$moonbook_db" check
-    node --check "$tool_dir/server.mjs"
-    exec node --test "$tool_dir/server.test.mjs" "$tool_dir/keeper_pool.test.mjs" \
-      "$tool_dir/catalog_tool.test.mjs"
+    exec "$moonbook_db" check
+    ;;
+  live-eval)
+    exec moon run tools/keeper -- live-eval
     ;;
   serve)
     if [ ! -f "$book_root/dist/index.html" ]; then
       echo "dist/index.html is missing; run tools/moonpet/run.sh build first" >&2
       exit 1
     fi
+    moon build tools/keeper --target js --release
     start_runtime
-    node "$tool_dir/server.mjs"
+    node "$keeper_js" serve
     ;;
   build)
-    warren build
+    "$book_root/tools/water-map/run.sh" build
+    moon build tools/keeper --target js --release
     start_runtime
-    node "$tool_dir/server.mjs"
+    node "$keeper_js" serve
     ;;
   *)
-    echo "usage: tools/moonpet/run.sh {check|serve|build}" >&2
+    echo "usage: tools/moonpet/run.sh {check|serve|build|live-eval}" >&2
     exit 2
     ;;
 esac

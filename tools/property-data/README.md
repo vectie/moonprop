@@ -21,11 +21,11 @@ Pass `--write` only when intentionally rebuilding canonical locations. The
 180m colored map covers are visual radii, never cadastral parcel boundaries.
 
 The version 1.2 → 1.3 expansion is reproducibly captured by
-`node tools/property-data/ingest-expansion.mjs`. It expects the version 1.2
+`tools/property-data/run.sh ingest-expansion`. It expects the version 1.2
 baseline and is retained as a historical ingest recipe, not as a recurring
 mutation command. Use `--write` only when replaying that exact transition.
 
 The version 1.3 → 1.4 dossier migration is preserved in
-`tools/property-data/add-dossiers.mjs`. It creates the shared long-form dossier
+`tools/property-data/run.sh add-dossiers`. It creates the shared long-form dossier
 contract for all 34 projects while keeping unresearched fields explicit. It is
 also a historical one-time migration and expects the exact version 1.3 baseline.

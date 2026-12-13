@@ -3,6 +3,7 @@ name = "local/app"
 version = "0.1.0"
 
 import {
+  "moonbitlang/async@0.22.10",
   "moonbit-community/rabbita@0.17.2",
 }
 

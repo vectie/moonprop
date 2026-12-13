@@ -1,0 +1,9 @@
+import {
+  "local/app/geodesy",
+  "local/app/tools/runtime" @rt,
+  "moonbitlang/core/json",
+}
+
+supported_targets = "js"
+
+pkgtype(kind: "executable")

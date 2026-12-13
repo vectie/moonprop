@@ -1,84 +1,249 @@
-///| Leaflet rendering, property-marker, route, and interaction bridges.
+///|
+/// One app owns one map. Layer groups are created after the DOM is mounted.
+/// Data and selection callbacks can arrive before that point.
+priv struct MapView {
+  mut map : @js.Value
+  mut water : WaterData?
+  mut properties : PropertyData?
+  mut resale : ResaleData?
+  mut mode : String
+  mut selected : String
+  mut chain : Array[String]
+  mut snap : Array[Double]?
+  mut project : String
+  mut community : String
+  mut visible : Set[String]?
+  groups : Map[String, @js.Value]
+  project_pins : Map[String, @js.Value]
+  covers : Map[String, @js.Value]
+  resale_pins : Map[String, @js.Value]
+  lines : Map[String, Array[@js.Value]]
+  lakes : Map[String, Array[@js.Value]]
+  paths : Map[String, Array[Array[Array[Double]]]]
+  mut water_click : ((Double, Double) -> Unit)?
+  mut property_click : ((String) -> Unit)?
+  mut resale_click : ((String) -> Unit)?
+  mut route : ((
+    String,
+    String,
+    String,
+    String,
+    String,
+    String,
+    String,
+    String,
+    String,
+  ) -> Unit)?
+  mut listening : Bool
+}
 
 ///|
-pub extern "js" fn glue_init_map(el : String) -> Unit = "(el) => { if (window.WaterGlue) window.WaterGlue.init(el); }"
+let atlas : MapView = {
+  map: global("undefined"),
+  water: None,
+  properties: None,
+  resale: None,
+  mode: "water",
+  selected: "",
+  chain: [],
+  snap: None,
+  project: "",
+  community: "",
+  visible: None,
+  groups: Map([]),
+  project_pins: Map([]),
+  covers: Map([]),
+  resale_pins: Map([]),
+  lines: Map([]),
+  lakes: Map([]),
+  paths: Map([]),
+  water_click: None,
+  property_click: None,
+  resale_click: None,
+  route: None,
+  listening: false,
+}
 
 ///|
-pub extern "js" fn glue_set_data(raw : String) -> Unit = "(raw) => { if (window.WaterGlue) window.WaterGlue.setData(raw); }"
+fn load_water_map(data : WaterData) -> Unit {
+  atlas.water = Some(data)
+  atlas.paths.clear()
+  if defined(atlas.map) {
+    build_water(data)
+  }
+}
 
 ///|
-pub extern "js" fn glue_set_property_data(raw : String) -> Unit = "(raw) => { if (window.WaterGlue) window.WaterGlue.setPropertyData(raw); }"
+fn load_property_map(data : PropertyData) -> Unit {
+  atlas.properties = Some(data)
+  if defined(atlas.map) {
+    build_properties(data)
+  }
+}
 
 ///|
-pub extern "js" fn glue_set_resale_data(raw : String) -> Unit = "(raw) => { if (window.WaterGlue) window.WaterGlue.setResaleData(raw); }"
+fn load_resale_map(data : ResaleData) -> Unit {
+  atlas.resale = Some(data)
+  if defined(atlas.map) {
+    build_resale(data)
+  }
+}
 
 ///|
-pub extern "js" fn glue_set_mode(mode : String) -> Unit = "(mode) => { if (window.WaterGlue) window.WaterGlue.setMode(mode); }"
+pub fn glue_set_data(raw : String) -> Unit {
+  if decode_water_data(raw) is Some(data) {
+    load_water_map(data)
+  }
+}
 
 ///|
-pub extern "js" fn glue_filter_properties(ids_json : String) -> Unit = "(ids) => { if (window.WaterGlue) window.WaterGlue.filterProperties(ids); }"
+pub fn glue_set_property_data(raw : String) -> Unit {
+  if decode_property_data(raw) is Some(data) {
+    load_property_map(data)
+  }
+}
 
 ///|
-pub extern "js" fn glue_select_property(id : String) -> Unit = "(id) => { if (window.WaterGlue) window.WaterGlue.selectProperty(id); }"
+pub fn glue_set_resale_data(raw : String) -> Unit {
+  if decode_resale_data(raw) is Some(data) {
+    load_resale_map(data)
+  }
+}
 
 ///|
-pub extern "js" fn glue_clear_property() -> Unit = "() => { if (window.WaterGlue) window.WaterGlue.clearProperty(); }"
+pub fn on_map_click(f : (Double, Double) -> Unit) -> Unit {
+  atlas.water_click = Some(f)
+}
 
 ///|
-pub extern "js" fn glue_select_resale(id : String) -> Unit = "(id) => { if (window.WaterGlue) window.WaterGlue.selectResale(id); }"
+pub fn off_map_click() -> Unit {
+  atlas.water_click = None
+}
 
 ///|
-pub extern "js" fn glue_clear_resale() -> Unit = "() => { if (window.WaterGlue) window.WaterGlue.clearResale(); }"
+pub fn on_property_click(f : (String) -> Unit) -> Unit {
+  atlas.property_click = Some(f)
+}
 
 ///|
-pub extern "js" fn glue_select(
-  sel : String,
-  chain_json : String,
-  snap_lat : Double,
-  snap_lng : Double,
-  has_snap : Bool,
-) -> Unit = "(sel, cj, la, ln, hs) => { if (window.WaterGlue) window.WaterGlue.select(sel, cj, la, ln, hs); }"
+pub fn off_property_click() -> Unit {
+  atlas.property_click = None
+}
 
 ///|
-pub extern "js" fn glue_clear() -> Unit = "() => { if (window.WaterGlue) window.WaterGlue.clear(); }"
+pub fn on_resale_click(f : (String) -> Unit) -> Unit {
+  atlas.resale_click = Some(f)
+}
 
 ///|
-pub extern "js" fn glue_fit(
-  min_lat : Double,
-  min_lng : Double,
-  max_lat : Double,
-  max_lng : Double,
-) -> Unit = "(a, b, c, d) => { if (window.WaterGlue) window.WaterGlue.fit(a, b, c, d); }"
+pub fn off_resale_click() -> Unit {
+  atlas.resale_click = None
+}
 
 ///|
-pub extern "js" fn glue_route_query() -> String = "() => window.WaterGlue ? window.WaterGlue.routeQuery() : ''"
+pub fn on_route_change(
+  f : (String, String, String, String, String, String, String, String, String) -> Unit,
+) -> Unit {
+  atlas.route = Some(f)
+  if !atlas.listening && defined(global("window")) {
+    atlas.listening = true
+    event(global("window"), "popstate", _ => {
+      if atlas.route is Some(send) {
+        send(
+          glue_route_mode(),
+          glue_route_query(),
+          glue_route_selected(),
+          glue_route_property_query(),
+          glue_route_property_selected(),
+          glue_route_district(),
+          glue_route_min_area(),
+          glue_route_max_total(),
+          glue_route_evidence(),
+        )
+      }
+    })
+  }
+}
 
 ///|
-pub extern "js" fn glue_route_selected() -> String = "() => window.WaterGlue ? window.WaterGlue.routeSelected() : ''"
+pub fn off_route_change() -> Unit {
+  atlas.route = None
+}
 
 ///|
-pub extern "js" fn glue_route_mode() -> String = "() => window.WaterGlue ? window.WaterGlue.routeMode() : 'water'"
+fn current_url() -> @js.Value {
+  @js.globalThis.new_with_string("URL", [prop(global("location"), "href")])
+}
 
 ///|
-pub extern "js" fn glue_route_property_query() -> String = "() => window.WaterGlue ? window.WaterGlue.routePropertyQuery() : ''"
+fn parameter(key : String, fallback~ : String = "") -> String {
+  if !defined(global("location")) {
+    return fallback
+  }
+  let value = call(prop(current_url(), "searchParams"), "get", [web(key)])
+  if value.is_string() && !value.to_string().is_empty() {
+    value.cast()
+  } else {
+    fallback
+  }
+}
 
 ///|
-pub extern "js" fn glue_route_property_selected() -> String = "() => window.WaterGlue ? window.WaterGlue.routePropertySelected() : ''"
+fn valid_mode(mode : String) -> String {
+  if mode is ("property" | "resale") {
+    mode
+  } else {
+    "water"
+  }
+}
 
 ///|
-pub extern "js" fn glue_route_district() -> String = "() => window.WaterGlue ? window.WaterGlue.routeDistrict() : ''"
+pub fn glue_route_mode() -> String {
+  valid_mode(parameter("mode"))
+}
 
 ///|
-pub extern "js" fn glue_route_min_area() -> String = "() => window.WaterGlue ? window.WaterGlue.routeMinArea() : '100'"
+pub fn glue_route_query() -> String {
+  parameter("q")
+}
 
 ///|
-pub extern "js" fn glue_route_max_total() -> String = "() => window.WaterGlue ? window.WaterGlue.routeMaxTotal() : '1000'"
+pub fn glue_route_selected() -> String {
+  parameter("water")
+}
 
 ///|
-pub extern "js" fn glue_route_evidence() -> String = "() => window.WaterGlue ? window.WaterGlue.routeEvidence() : 'all'"
+pub fn glue_route_property_query() -> String {
+  parameter("pq")
+}
 
 ///|
-pub extern "js" fn glue_update_route(
+pub fn glue_route_property_selected() -> String {
+  parameter("property")
+}
+
+///|
+pub fn glue_route_district() -> String {
+  parameter("district")
+}
+
+///|
+pub fn glue_route_min_area() -> String {
+  parameter("min_area", fallback="100")
+}
+
+///|
+pub fn glue_route_max_total() -> String {
+  parameter("max_total", fallback="1000")
+}
+
+///|
+pub fn glue_route_evidence() -> String {
+  parameter("evidence", fallback="all")
+}
+
+///|
+pub fn glue_update_route(
   mode : String,
   water_query : String,
   water_selected : String,
@@ -89,75 +254,71 @@ pub extern "js" fn glue_update_route(
   max_total : String,
   evidence : String,
   push : Bool,
-) -> Unit = "(m, wq, ws, pq, ps, d, a, t, e, p) => { if (window.WaterGlue) window.WaterGlue.updateRoute(m, wq, ws, pq, ps, d, a, t, e, p); }"
-
-///|
-pub extern "js" fn glue_panel_transition(mode : String) -> Unit = "(mode) => { if (window.WaterGlue) window.WaterGlue.panelTransition(mode); }"
-
-///|
-extern "js" fn register_click_bridge(f : (Double, Double) -> Unit) -> Unit = "(f) => { window.__wm_click = function(lat, lng) { f(lat, lng); }; }"
-
-///|
-extern "js" fn unregister_click_bridge() -> Unit = "() => { window.__wm_click = null; }"
-
-///|
-pub fn on_map_click(f : (Double, Double) -> Unit) -> Unit {
-  register_click_bridge(f)
-}
-
-///|
-pub fn off_map_click() -> Unit {
-  unregister_click_bridge()
-}
-
-///|
-extern "js" fn register_property_click_bridge(f : (String) -> Unit) -> Unit = "(f) => { window.__wm_property_click = function(id) { f(id); }; }"
-
-///|
-extern "js" fn unregister_property_click_bridge() -> Unit = "() => { window.__wm_property_click = null; }"
-
-///|
-pub fn on_property_click(f : (String) -> Unit) -> Unit {
-  register_property_click_bridge(f)
-}
-
-///|
-pub fn off_property_click() -> Unit {
-  unregister_property_click_bridge()
-}
-
-///|
-extern "js" fn register_resale_click_bridge(f : (String) -> Unit) -> Unit = "(f) => { window.__wm_resale_click = function(id) { f(id); }; }"
-
-///|
-extern "js" fn unregister_resale_click_bridge() -> Unit = "() => { window.__wm_resale_click = null; }"
-
-///|
-pub fn on_resale_click(f : (String) -> Unit) -> Unit {
-  register_resale_click_bridge(f)
-}
-
-///|
-pub fn off_resale_click() -> Unit {
-  unregister_resale_click_bridge()
-}
-
-///|
-extern "js" fn register_route_bridge(
-  f : (String, String, String, String, String, String, String, String, String) -> Unit,
-) -> Unit = "(f) => { window.__wm_route = function(m, wq, ws, pq, ps, d, a, t, e) { f(m, wq, ws, pq, ps, d, a, t, e); }; }"
-
-///|
-extern "js" fn unregister_route_bridge() -> Unit = "() => { window.__wm_route = null; }"
-
-///|
-pub fn on_route_change(
-  f : (String, String, String, String, String, String, String, String, String) -> Unit,
 ) -> Unit {
-  register_route_bridge(f)
+  if !defined(global("location")) {
+    return
+  }
+  let url = current_url()
+  let params = prop(url, "searchParams")
+  let fields = [
+    ("mode", valid_mode(mode), "water"),
+    ("q", water_query, ""),
+    ("water", water_selected, ""),
+    ("pq", property_query, ""),
+    ("property", property_selected, ""),
+    ("district", district, ""),
+    ("min_area", min_area, "100"),
+    ("max_total", max_total, "1000"),
+    ("evidence", evidence, "all"),
+  ]
+  for item in fields {
+    let (name, value, default) = item
+    if value.is_empty() || value == default {
+      invoke(params, "delete", [web(name)])
+    } else {
+      invoke(params, "set", [web(name), web(value)])
+    }
+  }
+  let next = prop(url, "pathname").to_string() +
+    prop(url, "search").to_string() +
+    prop(url, "hash").to_string()
+  invoke(global("history"), if push { "pushState" } else { "replaceState" }, [
+    options({}),
+    web(""),
+    web(next),
+  ])
 }
 
 ///|
-pub fn off_route_change() -> Unit {
-  unregister_route_bridge()
+pub fn glue_panel_transition(mode : String) -> Unit {
+  if !defined(global("requestAnimationFrame")) {
+    return
+  }
+  invoke(@js.globalThis, "requestAnimationFrame", [
+    web(() => {
+      let panel = call(global("document"), "querySelector", [web(".side-body")])
+      if defined(panel) {
+        invoke(panel, "scrollTo", [options({ "top": 0, "behavior": "auto" })])
+      }
+      invoke(@js.globalThis, "requestAnimationFrame", [
+        web(() => {
+          let target = match mode {
+            "water-detail" => element("detail-title")
+            "property-detail" => element("property-detail-title")
+            "resale-detail" => element("resale-detail-title")
+            "water-search" | "property-search" => element(mode)
+            _ => global("undefined")
+          }
+          if defined(target) {
+            invoke(target, "focus", [
+              options({ "preventScroll": mode.has_suffix("-detail") }),
+            ])
+          }
+          if defined(atlas.map) {
+            invoke(atlas.map, "invalidateSize", [options({ "pan": false })])
+          }
+        }),
+      ])
+    }),
+  ])
 }

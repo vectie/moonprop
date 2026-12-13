@@ -4,7 +4,7 @@
   "owner": "moonbook",
   "runtime": "shell",
   "entrypoint": "tools/water-map/run.sh",
-  "source_roots": ["main", "public"],
+  "source_roots": ["main", "geodesy", "public", "presentation"],
   "artifact_root": "dist",
-  "commands": ["check", "test", "build", "dev", "data"]
+  "commands": ["check", "test", "build", "verify", "dev", "data"]
 }

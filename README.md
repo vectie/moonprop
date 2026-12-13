@@ -19,6 +19,20 @@ MoonBook owns durable truth. MoonClaw is enabled as the bounded execution
 runtime. MoonDesk should consume the book or a later presentation pack; it does
 not own the datasets.
 
+## Build requirements
+
+Install MoonBit and Node.js 22.13 or later. Run `moon update` and `moon install`
+for the MoonBit packages. The map, site, data commands, and keeper come from
+MoonBit source. The browser bundles in `dist/` and `site/` can be regenerated
+with `tools/water-map/run.sh build` and checked with `tools/water-map/run.sh verify`.
+The map uses the local Leaflet distribution. Only the development server
+command uses Warren.
+
+For database queries and MoonPet, install the PostgreSQL driver with
+`npm ci --prefix tools/moonbook-db`. Run `tools/moonpet/run.sh check` for
+offline tests. The optional `tools/moonpet/run.sh live-eval` requires a running
+local companion and makes model requests.
+
 ## Data commands
 
 ```sh
@@ -58,6 +72,7 @@ Resale community build-year candidates live at
 tools/water-map/run.sh check
 tools/water-map/run.sh test
 tools/water-map/run.sh build
+tools/water-map/run.sh verify
 tools/water-map/run.sh dev
 tools/water-map/run.sh pet
 ```
@@ -111,7 +126,7 @@ related-place, landmark, village, and submarket approximations.
 - `main/resale_data.mbt`: resale completion-year and mixed-cohort contracts.
 - `main/trace.mbt`: deterministic, cycle-safe network traversal.
 - `main/main.mbt`: accessible Rabbita views.
-- `public/mapglue.js`: Leaflet-only rendering and browser bridges.
+- `main/leaflet.mbt`, `geodesy/projection.mbt` and the layer modules render the map via the bundled Leaflet library.
 - `main/*_wbtest.mbt`: domain, decoding, routing, search, and traversal tests.
 
 ## MoonBook commands

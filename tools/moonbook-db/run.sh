@@ -15,6 +15,10 @@ database_name=${MOONPROP_POSTGRES_DATABASE:-moonprop}
 configured_database_url=${MOONPROP_DATABASE_URL:-}
 database_url=${configured_database_url:-"postgresql://127.0.0.1:$postgres_port/$database_name"}
 
+keeper_db() {
+  (cd "$book_root" && moon run tools/keeper -- "$@")
+}
+
 die() {
   echo "moonbook-db: $*" >&2
   exit 1
@@ -80,37 +84,36 @@ case "$command" in
       require_postgres
       ready
     fi
-    node "$tool_dir/index.mjs" status
+    keeper_db status
     ;;
   migrate)
-    node "$tool_dir/index.mjs" migrate
+    keeper_db migrate
     ;;
   sync)
-    node "$tool_dir/index.mjs" sync
+    keeper_db sync
     ;;
   query-properties)
     shift
-    node "$tool_dir/index.mjs" query-properties "$@"
+    keeper_db query-properties "$@"
     ;;
   query-water)
     shift
-    node "$tool_dir/index.mjs" query-water "$@"
+    keeper_db query-water "$@"
     ;;
   query-resale)
     shift
-    node "$tool_dir/index.mjs" query-resale "$@"
+    keeper_db query-resale "$@"
     ;;
   bootstrap)
     if [ -z "$configured_database_url" ]; then
       start_database
     fi
-    node "$tool_dir/index.mjs" sync
+    keeper_db sync
     ;;
   check)
-    node --check "$tool_dir/client.mjs"
-    node --check "$tool_dir/query.mjs"
-    node --check "$tool_dir/index.mjs"
-    node --test "$tool_dir/index.test.mjs"
+    cd "$book_root"
+    moon check tools/keeper --target js
+    exec moon test tools/keeper --target js
     ;;
   url)
     echo "$database_url"

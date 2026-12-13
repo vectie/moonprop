@@ -1,0 +1,21 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "local/app/geodesy"
+
+// Values
+pub fn baidu_row(Int32) -> Int32
+
+pub fn baidu_to_wgs(Coordinate, dataset? : Bool) -> Coordinate
+
+pub fn wgs_to_baidu(Coordinate) -> Coordinate
+
+// Errors
+
+// Types and methods
+pub(all) struct Coordinate {
+  lat : Double
+  lng : Double
+}
+
+// Type aliases
+
+// Traits

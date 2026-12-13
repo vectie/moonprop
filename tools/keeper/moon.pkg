@@ -1,0 +1,11 @@
+import {
+  "local/app/tools/runtime" @rt,
+  "moonbit-community/rabbita/js",
+  "moonbitlang/core/json",
+  "moonbitlang/core/env",
+  "moonbitlang/async",
+}
+
+supported_targets = "js"
+
+pkgtype(kind: "executable")

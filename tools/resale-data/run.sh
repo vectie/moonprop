@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
-set -euo pipefail
+#!/bin/sh
+set -eu
 cd "$(dirname "$0")/../.."
-node tools/resale-data/index.mjs "$@"
+exec moon run tools/datasets -- resale "$@"

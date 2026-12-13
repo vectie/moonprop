@@ -11,11 +11,13 @@ case "$command" in
     exec moon check --target js --warn-list +73
     ;;
   test)
-    moon test --target js -v
-    exec node --test "$book_root/tools/water-map/baidu-projection.test.mjs"
+    exec moon test --target js -v
     ;;
   build)
-    exec warren build
+    exec "$tool_dir/package.sh"
+    ;;
+  verify)
+    exec "$tool_dir/package.sh" --check
     ;;
   dev)
     exec warren dev
@@ -28,7 +30,7 @@ case "$command" in
     exec "$book_root/tools/water-data/run.sh" "$@"
     ;;
   *)
-    echo "usage: tools/water-map/run.sh {check|test|build|dev|pet|data ...}" >&2
+    echo "usage: tools/water-map/run.sh {check|test|build|verify|dev|pet|data ...}" >&2
     exit 2
     ;;
 esac
