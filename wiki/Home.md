@@ -19,7 +19,7 @@ recharge marks without coordinates.
 
 The real-estate version contains 34 unique project candidates from two user
 snapshots dated 2026-08-08. Market values are attributed claims with visible
-verification states; fourteen records have identified conflicts.
+verification states. Fourteen records have identified conflicts.
 
 ## Ownership model
 

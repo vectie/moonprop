@@ -14,7 +14,7 @@ updated_at: 1790744842241
 - Dataset entity ID: `shuangzi`
 - Entity type: water system
 - Category: `canal`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: no
 
 ## Description
@@ -38,7 +38,7 @@ updated_at: 1790744842241
 
 ## Sources
 
-- **五孔桥分水口（永定河引水渠）** (39.938813, 116.293431): 永引渠五孔桥分为南北二支，北支即双紫支渠；位置为示意
+- **五孔桥分水口（永定河引水渠）** (39.938813, 116.293431): 永引渠五孔桥分为南北二支，北支即双紫支渠，位置为示意
 
 ## Recharge points
 

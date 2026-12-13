@@ -4,7 +4,7 @@ Validation commands, outcomes, and handoff evidence for PlanBook-driven work.
 
 ## Evidence
 
-### 2026-08-08 — MoonProp executable-book bootstrap
+### 2026-08-08, MoonProp executable-book bootstrap
 
 | Surface | Command | Outcome |
 | --- | --- | --- |
@@ -20,9 +20,9 @@ Validation commands, outcomes, and handoff evidence for PlanBook-driven work.
 | Desktop layout | In-app browser at 1440×900 | Search-first rail and map rendered without overlap or clipping |
 | Browser diagnostics | In-app browser console | No errors or warnings during search, selection, direct-link, and back navigation checks |
 
-### 2026-08-08 — Explorer stabilization upgrade
+### 2026-08-08, Explorer stabilization upgrade
 
-- Removed the second browser-side JSON fetch; MoonBit now owns load and decode.
+- Removed the second browser-side JSON fetch. MoonBit now owns load and decode.
 - Replaced change-only filtering with live input search and a recoverable empty state.
 - Added shareable `q` and `water` route state with popstate restoration.
 - Added explicit loading, failure/retry, focus, and map-status feedback.
@@ -34,7 +34,7 @@ Residual evidence gap: factual water claims still need claim-level authoritative
 sources. This does not block structural storage or tool execution, but it does
 block treating the map as precise recommendation evidence.
 
-### 2026-08-08 — Beijing new-home candidate ingestion
+### 2026-08-08, Beijing new-home candidate ingestion
 
 | Surface | Command | Outcome |
 | --- | --- | --- |
@@ -53,7 +53,7 @@ match means the ranges intersect the request, not that a particular saleable
 unit has been proved to satisfy both conditions. Official project, permit,
 building, and unit identifiers remain a critical review gate.
 
-### 2026-08-08 — Baidu POI and glass-map upgrade
+### 2026-08-08, Baidu POI and glass-map upgrade
 
 | Surface | Outcome |
 | --- | --- |
@@ -67,7 +67,7 @@ building, and unit identifiers remain a critical review gate.
 | Mode isolation | Water, new-home, and resale modes keep one coordinate-correct Baidu normal basemap while isolating their own overlays |
 | Browser diagnostics | Baidu normal-map tiles completed without failed images; console contained no warnings or errors |
 
-### 2026-08-08 — Candidate expansion and launch-state upgrade
+### 2026-08-08, Candidate expansion and launch-state upgrade
 
 | Surface | Outcome |
 | --- | --- |
@@ -85,7 +85,7 @@ building, and unit identifiers remain a critical review gate.
 | MoonBook | Wiki lint reported no findings; state, knowledge bundle, and book build completed |
 | Browser QA | Production build showed 34 projects / 11 districts / v1.3; selected 朗月和风 rendered one pink cover labeled `尚未开盘`, developer `绿城中国`, and no console warnings or errors |
 
-### 2026-08-08 — Structured property dossier upgrade
+### 2026-08-08, Structured property dossier upgrade
 
 | Surface | Outcome |
 | --- | --- |

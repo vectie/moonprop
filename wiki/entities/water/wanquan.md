@@ -14,7 +14,7 @@ updated_at: 1790744842241
 - Dataset entity ID: `wanquan`
 - Entity type: water system
 - Category: `river`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: no
 
 ## Description
@@ -37,7 +37,7 @@ updated_at: 1790744842241
 
 ## Sources
 
-- **万泉庄泉群（历史）** (39.953, 116.296): 历史上有泉水汇聚；现状天然来水有限，位置为示意
+- **万泉庄泉群（历史）** (39.953, 116.296): 历史上有泉水汇聚，现状天然来水有限，位置为示意
 
 ## Recharge points
 

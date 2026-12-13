@@ -13,10 +13,10 @@ updated_at: 1790744842241
 A property name is not a live listing. MoonProp keeps four evidence levels
 separate:
 
-1. **Submitted candidate** — a named project with attributed range claims.
-2. **Project verified** — marketing name mapped to an official project identity.
-3. **Building verified** — permit, building, product, and delivery claims checked.
-4. **Unit verified** — a specific legal unit is currently saleable at a checked
+1. **Submitted candidate**: a named project with attributed range claims.
+2. **Project verified**: marketing name mapped to an official project identity.
+3. **Building verified**: permit, building, product, and delivery claims checked.
+4. **Unit verified**: a specific legal unit is currently saleable at a checked
    price with known orientation and contract terms.
 
 Version 1.4.0 contains level-one records with partial level-two screening. Its
@@ -33,7 +33,7 @@ Map precision follows the same promotion path. Baidu POI centers are materially
 better than former submarket centroids, but two results are sales centers and
 two remain ambiguous. Parcel, building, or entrance geometry is required before
 computing decision-grade distances to water, transit, schools, or other features.
-The 180m glass covers are explicitly visual radii rather than parcel polygons.
+The 180m glass covers are explicitly visual radii instead of parcel polygons.
 Their colors encode the submitted opening year, while the separate evidence
 badge continues to encode verification state. Developer-prefixed display names
 use brand attribution and do not replace permit-level legal-entity review.

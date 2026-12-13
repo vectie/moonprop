@@ -13,7 +13,7 @@ A compact timeline of major book runs, promoted findings, failures, and open loo
   existing records, expanded coverage to 34 projects in 11 districts, and made
   unopened projects visually distinct from submitted opening years.
 - Evidence: [Execution evidence](../planning/execution-evidence.md)
-- Open loop: five locations remain ambiguous or related-name POIs; live unit
+- Open loop: five locations remain ambiguous or related-name POIs. Live unit
   inventory, exact legal developer entities, and opening/permit evidence remain
   required before recommendation scoring.
 

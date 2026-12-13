@@ -14,7 +14,7 @@ updated_at: 1790744842241
 - Dataset entity ID: `jingmi`
 - Entity type: water system
 - Category: `canal`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: no
 
 ## Description
@@ -38,8 +38,8 @@ updated_at: 1790744842241
 
 ## Sources
 
-- **密云水库** (40.47, 116.97) — outside Sixth Ring: 京密引水渠渠首，经怀柔水库调蓄；位于六环外，位置为示意
-- **南水北调·丹江口水库** (39.711, 116.06) — outside Sixth Ring, illustrative location: 2014年“南水”进京达团城湖；2015年起部分南水经京密引水渠反向存入密云水库；丹江口水库距京约1200公里，标记为方向性示意
+- **密云水库** (40.47, 116.97, outside Sixth Ring): 京密引水渠渠首，经怀柔水库调蓄，位于六环外，位置为示意
+- **南水北调·丹江口水库** (39.711, 116.06, outside Sixth Ring, illustrative location): 2014年“南水”进京达团城湖，2015年起部分南水经京密引水渠反向存入密云水库，丹江口水库距京约1200公里，标记为方向性示意
 
 ## Recharge points
 

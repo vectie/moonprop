@@ -14,7 +14,7 @@ updated_at: 1790744842241
 - Dataset entity ID: `shuiya`
 - Entity type: water system
 - Category: `river`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: yes
 
 ## Description
@@ -37,7 +37,7 @@ updated_at: 1790744842241
 
 ## Sources
 
-- **石景山—丰台城区雨洪** (39.88464, 116.247312): 源头资料有限，标注为河道西端起点
+- **石景山-丰台城区雨洪** (39.88464, 116.247312): 源头资料有限，标注为河道西端起点
 
 ## Recharge points
 

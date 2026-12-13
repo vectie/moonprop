@@ -14,7 +14,7 @@ updated_at: 1790744842241
 - Dataset entity ID: `beiyun`
 - Entity type: water system
 - Category: `trunk`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: no
 
 ## Description
@@ -53,7 +53,7 @@ updated_at: 1790744842241
 
 ## Notes
 
-六环内仅为其起点段（北关闸—榆林庄一带）；凤港减河等支流在六环外，未收录。
+六环内仅为其起点段（北关闸-榆林庄一带），凤港减河等支流在六环外，未收录。
 
 ## Provenance
 

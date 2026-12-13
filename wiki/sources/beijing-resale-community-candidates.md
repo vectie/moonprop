@@ -39,7 +39,7 @@ The initial citywide search contained zero Haidian records. A district-scoped
 correction added 15 Haidian candidates. A second pass then applied the same
 district and submarket search method across the whole municipality, adding 64
 candidates and bringing the five previously empty districts into view. The map
-still says coverage is partial rather than implying these 115 records are every
+still says coverage is partial instead of implying these 115 records are every
 qualifying Beijing resale community.
 
 Fifty-nine records are community candidates established by a qualifying-year
@@ -50,8 +50,8 @@ qualifying years.
 
 Mixed communities preserve both sides of the threshold:
 
-- `qualifying_completion_years` contains only 2016 or later;
-- `excluded_completion_years` contains the older cohorts; and
+- `qualifying_completion_years` contains only 2016 or later.
+- `excluded_completion_years` contains the older cohorts, and
 - `qualifying_scope_note` states exactly which reported year cohorts are in scope.
 
 The source pages did not map the reported year cohorts to building numbers.

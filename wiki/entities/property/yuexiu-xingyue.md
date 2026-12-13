@@ -22,18 +22,18 @@ updated_at: 1790744842241
 
 ## Submitted market claims
 
-- Unit price: 6.5—6.5 万元/㎡
-- Area range: 79—127㎡
-- Total-price range: 514—826万元
+- Unit price: 6.5-6.5 万元/㎡
+- Area range: 79-127㎡
+- Total-price range: 514-826万元
 - Claimed launch: 2025-03
-- Claimed availability: 在售；双地铁口
-- Layout claim: 79—127㎡；100㎡以上户型具体朝向待核
+- Claimed availability: 在售，双地铁口
+- Layout claim: 79-127㎡，100㎡以上户型具体朝向待核
 
 昌平朱辛庄轨道交通候选，用户资料的总价上限低于千万。
 
 ## Research dossier overview
 
-越秀·星樾位于昌平区朱辛庄，当前快照记录的面积段为79—127㎡、参考总价为514—826万元，项目状态为“在售；双地铁口”。本档案把已提交市场信息、百度位置核验和待补规划字段分开呈现；当前整体证据状态为“存在冲突”。
+越秀·星樾位于昌平区朱辛庄，当前快照记录的面积段为79-127㎡、参考总价为514-826万元，项目状态为“在售，双地铁口”。本档案将已提交市场信息、百度位置核验与待补规划字段分开呈现，当前整体证据状态为“存在冲突”。
 
 ## Project facts
 
@@ -42,7 +42,7 @@ updated_at: 1790744842241
 - 行政区: 昌平区 _[derived]_
 - 板块: 朱辛庄 _[submitted]_
 - 声称入市: 2025-03 _[submitted]_
-- 销售状态: 在售；双地铁口 _[conflicted]_
+- 销售状态: 在售，双地铁口 _[conflicted]_
 - 产权年限: 待补权威资料 _[unverified]_
 - 交付标准: 待补权威资料 _[unverified]_
 - 物业公司: 待补权威资料 _[unverified]_
@@ -69,10 +69,10 @@ updated_at: 1790744842241
 
 ## Product and floorplans
 
-- 主力面积段: 79—127㎡ _[submitted]_
-- 参考单价: 6.5—6.5 万元/㎡ _[submitted]_
-- 参考总价: 514—826万元 _[submitted]_
-- 户型与朝向: 79—127㎡；100㎡以上户型具体朝向待核 _[submitted]_
+- 主力面积段: 79-127㎡ _[submitted]_
+- 参考单价: 6.5-6.5 万元/㎡ _[submitted]_
+- 参考总价: 514-826万元 _[submitted]_
+- 户型与朝向: 79-127㎡，100㎡以上户型具体朝向待核 _[submitted]_
 - 梯户比: 待补楼栋表 _[unverified]_
 - 层高: 待补报规或交付资料 _[unverified]_
 - 外立面: 待补报规或开发商资料 _[unverified]_
@@ -80,32 +80,32 @@ updated_at: 1790744842241
 
 ## Timeline
 
-- 2025-03 — **来源所称入市节点**: 在售；双地铁口 _[conflicted]_
-- 2026-08-08 — **百度 POI 核验**: 北京市昌平区胜云路；exact-name _[map-verified]_
-- 2026-08-08 — **MoonProp 快照**: 写入版本化候选数据；价格、库存、报规与户型仍需逐项复核 _[derived]_
+- 2025-03 | **来源所称入市节点**: 在售，双地铁口 _[conflicted]_
+- 2026-08-08 | **百度 POI 核验**: 北京市昌平区胜云路，exact-name _[map-verified]_
+- 2026-08-08 | **MoonProp 快照**: 写入版本化候选数据，价格、库存、报规与户型仍需逐项复核 _[derived]_
 
 ## Initial observations
 
-- 面积与预算观察：79—127㎡、514—826万元，与当前默认筛选存在区间交集。
-- 产品线索：79—127㎡；100㎡以上户型具体朝向待核
+- 面积与预算观察：79-127㎡、514-826万元，与当前默认筛选存在区间交集。
+- 产品线索：79-127㎡，100㎡以上户型具体朝向待核
 - 地图可定向到昌平区朱辛庄的百度 POI。
 
 ## Risks and unresolved claims
 
-- 公开页面存在2023年预售证及2025年现房开盘等不同批次口径；不能直接视为2025首次入市。
+- 公开页面存在2023年预售证及2025年现房开盘等不同批次口径，不能直接视为2025首次入市。
 - 项目级价格和面积区间不能证明存在一套同时满足条件的实时可售房源。
 - 百度 POI 中心不是宗地、楼栋或入口边界，通勤与水系距离仍需用核验几何重算。
 
 ## Next verification steps
 
-- 北京市住建委：核对项目、预售证、楼栋和可售房屋状态。
-- 土地与报规：补齐地块编号、占地、建面、容积率、控高、楼栋和户数。
-- 产品资料：补齐楼栋—户型分布、梯户比、层高、朝向、交付和物业信息。
-- 现场核验：确认入口、周边界面、噪声遮挡、楼间距和真实步行接驳。
+- 北京市住建委：核对项目、预售证、楼栋及可售房屋状态。
+- 土地与报规：补齐地块编号、占地、建面、容积率、控高、楼栋及户数。
+- 产品资料：补齐楼栋-户型分布、梯户比、层高、朝向、交付及物业信息。
+- 现场核验：确认入口、周边界面、噪声遮挡、楼间距及真实步行接驳。
 
 ## Verification state
 
-公开页面存在2023年预售证及2025年现房开盘等不同批次口径；不能直接视为2025首次入市。
+公开页面存在2023年预售证及2025年现房开盘等不同批次口径，不能直接视为2025首次入市。
 
 The market figures above are attributed claims, not a live offer. Confirm the
 project, permit, building, legal unit status, price, orientation, and contract
@@ -120,7 +120,7 @@ terms before making a purchase decision.
 - Precision: baidu-poi-center-converted-wgs84
 - Conversion: BD09MC → BD-09 → GCJ-02 → WGS84
 - Glass cover: 180m visual radius, not a cadastral parcel boundary
-- Distance/recommendation use: POI point may support orientation only; parcel, entrance, and route-distance use remain review-gated
+- Distance/recommendation use: Orientation only. Parcel, entrance, and route-distance use remain review-gated.
 
 ## Provenance
 

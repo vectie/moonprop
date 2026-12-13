@@ -14,7 +14,7 @@ updated_at: 1790744842241
 - Dataset entity ID: `bahe`
 - Entity type: water system
 - Category: `river`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: no
 
 ## Description
@@ -44,7 +44,7 @@ updated_at: 1790744842241
 
 ## Recharge points
 
-- **酒仙桥再生水厂** (39.968047, 116.493703): 北京排水集团坝河流域分公司所属再生水厂；其入河补水口精确位置未见公开权威资料，标记为示意
+- **酒仙桥再生水厂** (39.968047, 116.493703): 北京排水集团坝河流域分公司所属再生水厂，其入河补水口精确位置未见公开权威资料，标记为示意
 
 ## Geometry
 

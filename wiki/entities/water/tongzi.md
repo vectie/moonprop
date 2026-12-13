@@ -14,7 +14,7 @@ updated_at: 1790744842241
 - Dataset entity ID: `tongzi`
 - Entity type: lake
 - Category: `lake`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: yes
 
 ## Description
@@ -34,7 +34,7 @@ updated_at: 1790744842241
 
 ### Declared outflow
 
-经菖蒲河—御河故道向东
+经菖蒲河-御河故道向东
 
 ## Sources
 

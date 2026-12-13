@@ -14,7 +14,7 @@ updated_at: 1790744842241
 - Dataset entity ID: `tonghui`
 - Entity type: water system
 - Category: `river`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: no
 
 ## Description
@@ -40,11 +40,11 @@ updated_at: 1790744842241
 ## Sources
 
 - **东便门大通桥（护城河来水）** (39.901575, 116.431171): 通惠河现状西端起点，承接护城河来水
-- **白浮泉（历史源头，已断流）** (40.202, 116.259) — outside Sixth Ring: 元代通惠河水源，白浮堰明代拆除；今建有大运河源头遗址公园；位于六环外
+- **白浮泉（历史源头，已断流）** (40.202, 116.259, outside Sixth Ring): 元代通惠河水源，白浮堰明代拆除，今建有大运河源头遗址公园，位于六环外
 
 ## Recharge points
 
-- **高碑店再生水厂** (39.906911, 116.530907): 排水集团通惠河流域分公司所属；高碑店湖使用再生水（工业与景观补水）；另有再生水经大观园泵站、八一湖泵站加压，沿永定河引水渠管道输送至京西热电厂
+- **高碑店再生水厂** (39.906911, 116.530907): 排水集团通惠河流域分公司所属，高碑店湖使用再生水（工业与景观补水），另有再生水经大观园泵站、八一湖泵站加压，沿永定河引水渠管道输送至京西热电厂
 
 ## Geometry
 

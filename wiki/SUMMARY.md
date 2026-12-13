@@ -37,7 +37,7 @@
   - [团城湖明渠](./entities/water/tuancheng.md)
   - [永定河](./entities/water/yongding.md)
   - [凉水河](./entities/water/liangshui.md)
-  - [人民渠—新开渠](./entities/water/renminqu.md)
+  - [人民渠-新开渠](./entities/water/renminqu.md)
   - [莲花河](./entities/water/lianhua.md)
   - [水衙沟](./entities/water/shuiya.md)
   - [马草河](./entities/water/machao.md)

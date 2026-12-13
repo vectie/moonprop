@@ -1,6 +1,6 @@
 # Pending Review
 
-## WATER-R001 — Claim-level provenance
+## WATER-R001, Claim-level provenance
 
 - Priority: high before production real-estate recommendations.
 - Scope: descriptions, outflow text, inflow edges, source/recharge marks, and
@@ -8,64 +8,64 @@
 - Need: authoritative URLs or raw captures, publication/retrieval dates, and a
   mapping from each claim to supporting evidence.
 
-## WATER-R002 — Approximate geometry
+## WATER-R002, Approximate geometry
 
 - Priority: high before distance-based scoring.
 - Scope: 26 entities with `approx: true`.
 - Need: verify geometry or define conservative distance/error semantics.
 
-## WATER-R003 — Unlocated marks
+## WATER-R003, Unlocated marks
 
 - Priority: medium.
 - Scope: 12 source or recharge marks with empty coordinates.
 - Need: locate them from authoritative material or retain them as explicitly
   non-spatial descriptions.
 
-## WATER-R004 — MoonDesk packaging gate
+## WATER-R004, MoonDesk packaging gate
 
 - Priority: low for current data work.
 - Decision gate: create the pack after the water-map launch/build contract and
   official MoonClaw registration are stable.
 
-## PROPERTY-R001 — Official identity and live inventory
+## PROPERTY-R001, Official identity and live inventory
 
 - Priority: critical before recommendations.
 - Scope: all 34 project candidates.
 - Need: map each marketing name to official project, permit, building, and unit
-  identifiers; capture currently saleable unit states and a verification time.
+  identifiers. Capture currently saleable unit states and a verification time.
 
-## PROPERTY-R002 — Launch-date semantics
+## PROPERTY-R002, Launch-date semantics
 
-- Priority: high for the “2024—2026入市” filter.
+- Priority: high for the “2024-2026入市” filter.
 - Scope: projects where first opening, later phase, permit, and现房开盘 dates
   are mixed, including 栖海澐颂、紫金书院、北京国贤府、越秀·星樾、嘉棠璟樾.
 - Need: define whether eligibility uses project first opening or qualifying phase.
 
-## PROPERTY-R003 — Exact geometry
+## PROPERTY-R003, Exact geometry
 
 - Priority: critical before water/distance scoring.
 - Scope: 27 exact/normalized Baidu project POIs, 2 sales-center POIs, and 5
-  ambiguous results; all 34 colored covers are visual radii.
+  ambiguous results. All 34 colored covers are visual radii.
 - Need: resolve 北京润府、京熙润府、水岸壹号、龙樾海序 and 西红门橡树湾,
   replace sales-center points where appropriate, and acquire verified parcel,
   building, or entrance geometry.
 
-## PROPERTY-R004 — Price and floorplan verification
+## PROPERTY-R004, Price and floorplan verification
 
 - Priority: critical before buyer-facing recommendations.
 - Scope: all unit-price, total-price, area, orientation, ventilation, and
   sell-through claims.
 - Need: dated official/unit evidence plus floorplan and building-stack review.
 
-## PROPERTY-R005 — Expansion-packet normalization
+## PROPERTY-R005, Expansion-packet normalization
 
 - Priority: high before recommendations.
 - Scope: the 2026-08-08 expansion packet and five revised existing records.
 - Need: resolve the packet's contradictory status/date fields, confirm whether
-  京熙润府 belongs only to 房山, and verify developer legal entities rather than
+  京熙润府 belongs only to 房山, and verify developer legal entities instead of
   presentation brands. `开发商待核·京熙润府` must remain visibly unresolved.
 
-## PROPERTY-R006 — Unopened-state verification
+## PROPERTY-R006, Unopened-state verification
 
 - Priority: high for launch-year filtering and map color semantics.
 - Scope: 绿城·朗月和风, currently stored as `尚未开盘` because the packet cites
@@ -74,7 +74,7 @@
   or launch notice. Until then its unique pink cover is a review signal, not a
   prediction.
 
-## PROPERTY-R007 — Dossier research completion
+## PROPERTY-R007, Dossier research completion
 
 - Priority: high before buyer-facing comparison or scoring.
 - Scope: the land/planning, building distribution, transport, delivery,
@@ -84,7 +84,7 @@
   level. The current dossier is a complete information architecture, not a
   claim that every project already has 松榆里-level research depth.
 
-## PROPERTY-R008 — Resale completion-year building map
+## PROPERTY-R008, Resale completion-year building map
 
 - Priority: critical before selecting individual resale units.
 - Scope: all 115 resale-community candidates, especially the 25 mixed-year

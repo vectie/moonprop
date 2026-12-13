@@ -14,12 +14,12 @@ updated_at: 1790744842241
 - Dataset entity ID: `kunming`
 - Entity type: lake
 - Category: `lake`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: no
 
 ## Description
 
-京密引水渠的调节湖，密云水库来水在此停留后再分配；西侧团城湖为南水北调中线终点调蓄池。
+京密引水渠的调节湖，密云水库来水在此停留后再分配，西侧团城湖为南水北调中线终点调蓄池。
 
 ## Network relationships
 
@@ -39,8 +39,8 @@ updated_at: 1790744842241
 
 ## Sources
 
-- **密云水库** (40.47, 116.97) — outside Sixth Ring: 经怀柔水库调蓄，沿京密引水渠入团城湖—昆明湖；位置为示意
-- **南水北调·丹江口水库** (39.711, 116.06) — outside Sixth Ring, illustrative location: 南水北调中线2014年通水，终点团城湖调节池；距京约1200公里，方向性示意
+- **密云水库** (40.47, 116.97, outside Sixth Ring): 经怀柔水库调蓄，沿京密引水渠入团城湖-昆明湖，位置为示意
+- **南水北调·丹江口水库** (39.711, 116.06, outside Sixth Ring, illustrative location): 南水北调中线2014年通水，终点团城湖调节池，距京约1200公里，方向性示意
 
 ## Recharge points
 

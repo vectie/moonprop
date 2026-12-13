@@ -31,7 +31,7 @@ Generated from dataset version `1.0.0`.
 - [二道沟](./erdao.md)
 - [永定河（六环邻近段）](./yongding.md)
 - [凉水河](./liangshui.md)
-- [人民渠—新开渠](./renminqu.md)
+- [人民渠-新开渠](./renminqu.md)
 - [莲花河](./lianhua.md)
 - [水衙沟](./shuiya.md)
 - [马草河](./machao.md)

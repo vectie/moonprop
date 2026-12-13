@@ -22,18 +22,18 @@ updated_at: 1790744842241
 
 ## Submitted market claims
 
-- Unit price: 7.6—8 万元/㎡
-- Area range: 115—159㎡
-- Total-price range: 874—1272万元
+- Unit price: 7.6-8 万元/㎡
+- Area range: 115-159㎡
+- Total-price range: 874-1272万元
 - Claimed launch: 2025-06
-- Claimed availability: 在售；网签率约52%
-- Layout claim: 115—159㎡三至四居；通透性需按户型核验
+- Claimed availability: 在售，网签率约52%
+- Layout claim: 115-159㎡三至四居，通透性需按户型核验
 
 朝阳东部改善项目，部分115㎡产品落在千万内。
 
 ## Research dossier overview
 
-金茂·满曜位于朝阳区定福庄，当前快照记录的面积段为115—159㎡、参考总价为874—1272万元，项目状态为“在售；网签率约52%”。本档案把已提交市场信息、百度位置核验和待补规划字段分开呈现；当前整体证据状态为“部分核验”。
+金茂·满曜位于朝阳区定福庄，当前快照记录的面积段为115-159㎡、参考总价为874-1272万元，项目状态为“在售，网签率约52%”。本档案将已提交市场信息、百度位置核验与待补规划字段分开呈现，当前整体证据状态为“部分核验”。
 
 ## Project facts
 
@@ -42,7 +42,7 @@ updated_at: 1790744842241
 - 行政区: 朝阳区 _[derived]_
 - 板块: 定福庄 _[submitted]_
 - 声称入市: 2025-06 _[submitted]_
-- 销售状态: 在售；网签率约52% _[submitted]_
+- 销售状态: 在售，网签率约52% _[submitted]_
 - 产权年限: 待补权威资料 _[unverified]_
 - 交付标准: 待补权威资料 _[unverified]_
 - 物业公司: 待补权威资料 _[unverified]_
@@ -69,10 +69,10 @@ updated_at: 1790744842241
 
 ## Product and floorplans
 
-- 主力面积段: 115—159㎡ _[submitted]_
-- 参考单价: 7.6—8 万元/㎡ _[submitted]_
-- 参考总价: 874—1272万元 _[submitted]_
-- 户型与朝向: 115—159㎡三至四居；通透性需按户型核验 _[submitted]_
+- 主力面积段: 115-159㎡ _[submitted]_
+- 参考单价: 7.6-8 万元/㎡ _[submitted]_
+- 参考总价: 874-1272万元 _[submitted]_
+- 户型与朝向: 115-159㎡三至四居，通透性需按户型核验 _[submitted]_
 - 梯户比: 待补楼栋表 _[unverified]_
 - 层高: 待补报规或交付资料 _[unverified]_
 - 外立面: 待补报规或开发商资料 _[unverified]_
@@ -80,32 +80,32 @@ updated_at: 1790744842241
 
 ## Timeline
 
-- 2025-06 — **来源所称入市节点**: 在售；网签率约52% _[submitted]_
-- 2026-08-08 — **百度 POI 核验**: 北京市朝阳区高碑店(地区)乡红庄国际文化保税创新园；sales-center _[conflicted]_
-- 2026-08-08 — **MoonProp 快照**: 写入版本化候选数据；价格、库存、报规与户型仍需逐项复核 _[derived]_
+- 2025-06 | **来源所称入市节点**: 在售，网签率约52% _[submitted]_
+- 2026-08-08 | **百度 POI 核验**: 北京市朝阳区高碑店(地区)乡红庄国际文化保税创新园，sales-center _[conflicted]_
+- 2026-08-08 | **MoonProp 快照**: 写入版本化候选数据，价格、库存、报规与户型仍需逐项复核 _[derived]_
 
 ## Initial observations
 
-- 面积与预算观察：115—159㎡、874—1272万元，与当前默认筛选存在区间交集。
-- 产品线索：115—159㎡三至四居；通透性需按户型核验
+- 面积与预算观察：115-159㎡、874-1272万元，与当前默认筛选存在区间交集。
+- 产品线索：115-159㎡三至四居，通透性需按户型核验
 - 地图可定向到朝阳区定福庄的百度 POI。
 
 ## Risks and unresolved claims
 
-- 开发主体、朝阳区位置及产品面积可交叉确认；实时网签率和价格尚未官方复核。
+- 开发主体、朝阳区位置及产品面积可交叉确认，实时网签率和价格尚未官方复核。
 - 项目级价格和面积区间不能证明存在一套同时满足条件的实时可售房源。
 - 当前地图点属于冲突地址、关联名称或营销中心，进入距离评分前必须替换为已核入口或宗地。
 
 ## Next verification steps
 
-- 北京市住建委：核对项目、预售证、楼栋和可售房屋状态。
-- 土地与报规：补齐地块编号、占地、建面、容积率、控高、楼栋和户数。
-- 产品资料：补齐楼栋—户型分布、梯户比、层高、朝向、交付和物业信息。
-- 现场核验：确认入口、周边界面、噪声遮挡、楼间距和真实步行接驳。
+- 北京市住建委：核对项目、预售证、楼栋及可售房屋状态。
+- 土地与报规：补齐地块编号、占地、建面、容积率、控高、楼栋及户数。
+- 产品资料：补齐楼栋-户型分布、梯户比、层高、朝向、交付及物业信息。
+- 现场核验：确认入口、周边界面、噪声遮挡、楼间距及真实步行接驳。
 
 ## Verification state
 
-开发主体、朝阳区位置及产品面积可交叉确认；实时网签率和价格尚未官方复核。
+开发主体、朝阳区位置及产品面积可交叉确认，实时网签率和价格尚未官方复核。
 
 The market figures above are attributed claims, not a live offer. Confirm the
 project, permit, building, legal unit status, price, orientation, and contract
@@ -120,7 +120,7 @@ terms before making a purchase decision.
 - Precision: baidu-sales-center-converted-wgs84
 - Conversion: BD09MC → BD-09 → GCJ-02 → WGS84
 - Glass cover: 180m visual radius, not a cadastral parcel boundary
-- Distance/recommendation use: POI point may support orientation only; parcel, entrance, and route-distance use remain review-gated
+- Distance/recommendation use: Orientation only. Parcel, entrance, and route-distance use remain review-gated.
 
 ## Provenance
 

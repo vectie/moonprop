@@ -14,12 +14,12 @@ updated_at: 1790744842241
 - Dataset entity ID: `fuhai`
 - Entity type: lake
 - Category: `lake`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: no
 
 ## Description
 
-清代皇家园林湖群。2007年11月起使用再生水进行河湖景观补水，年补水量约640万立方米。
+清代皇家园林湖群。2007年11月起使用再生水为河湖景观补水，年补水量约640万立方米。
 
 ## Network relationships
 
@@ -41,7 +41,7 @@ updated_at: 1790744842241
 
 ## Recharge points
 
-- **圆明园再生水补水（北京排水集团）** (40.007, 116.303): 2007年11月起用再生水补水，年补水量约640万m³（2013年报道）；具体再生水厂与补水口公开资料未详，如实标注
+- **圆明园再生水补水（北京排水集团）** (40.007, 116.303): 2007年11月起用再生水补水，年补水量约640万m³（2013年报道），具体再生水厂与补水口公开资料未详，如实标注
 
 ## Geometry
 

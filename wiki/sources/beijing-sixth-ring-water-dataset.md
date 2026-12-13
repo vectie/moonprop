@@ -37,11 +37,11 @@ approximation flag.
 
 Local deterministic validation found:
 
-- 55 unique, path-safe entity IDs;
-- all inflow references resolve to an entity in the dataset;
-- no cycles in the declared inflow graph;
-- all geometry and label coordinates have two finite numbers;
-- the canonical checksum matches its manifest; and
+- 55 unique, path-safe entity IDs.
+- all inflow references resolve to an entity in the dataset.
+- no cycles in the declared inflow graph.
+- all geometry and label coordinates have two finite numbers.
+- the canonical checksum matches its manifest, and
 - the browser projection currently matches the canonical record.
 
 ## Provenance and limitations

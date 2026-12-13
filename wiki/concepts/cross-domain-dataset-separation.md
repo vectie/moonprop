@@ -19,7 +19,7 @@ potentially frequent revisions.
 
 Real-estate versions live under `raw/domains/real-estate/` with their own
 schema, manifest, provenance, and review policy. Version 1.4.0 contains a
-review-gated candidate dataset rather than live listings. Cross-domain outputs
+review-gated candidate dataset instead of live listings. Cross-domain outputs
 such as distance-to-river or recommendation scores should be derived records
 that cite both source dataset versions and the algorithm version.
 

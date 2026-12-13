@@ -14,7 +14,7 @@ updated_at: 1790744842241
 - Dataset entity ID: `gaibanhucheng`
 - Entity type: water system
 - Category: `moat2`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: yes
 
 ## Description
@@ -33,7 +33,7 @@ updated_at: 1790744842241
 
 ### Declared outflow
 
-暗沟向南接入南护城河—通惠河系统
+暗沟向南接入南护城河-通惠河系统
 
 ## Sources
 

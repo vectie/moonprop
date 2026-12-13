@@ -14,7 +14,7 @@ updated_at: 1790744842241
 - Dataset entity ID: `erdao`
 - Entity type: water system
 - Category: `river`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: yes
 
 ## Description
@@ -42,7 +42,7 @@ updated_at: 1790744842241
 
 ## Recharge points
 
-- **二道沟再生水补水** (39.919307, 116.487908): 列入北京排水集团再生水景观补水河道（2013年报道）；具体补水口位置公开资料有限
+- **二道沟再生水补水** (39.919307, 116.487908): 列入北京排水集团再生水景观补水河道（2013年报道），具体补水口位置公开资料有限
 
 ## Geometry
 

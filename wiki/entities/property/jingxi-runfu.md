@@ -22,18 +22,18 @@ updated_at: 1790744842241
 
 ## Submitted market claims
 
-- Unit price: 3.2—3.7 万元/㎡
-- Area range: 79—124㎡
-- Total-price range: 253—458万元
+- Unit price: 3.2-3.7 万元/㎡
+- Area range: 79-124㎡
+- Total-price range: 253-458万元
 - Claimed launch: 2024-03
-- Claimed availability: 尾盘；来源称去化88%
-- Layout claim: 来源称板楼南北通透；具体户型待核
+- Claimed availability: 尾盘，来源称去化88%
+- Layout claim: 来源称板楼南北通透，具体户型待核
 
-房山良乡大学城低总价候选；原表误列在通州区段。
+房山良乡大学城低总价候选，原表误列在通州区段。
 
 ## Research dossier overview
 
-开发商待核·京熙润府位于房山区良乡大学城，当前快照记录的面积段为79—124㎡、参考总价为253—458万元，项目状态为“尾盘；来源称去化88%”。本档案把已提交市场信息、百度位置核验和待补规划字段分开呈现；当前整体证据状态为“存在冲突”。
+开发商待核·京熙润府位于房山区良乡大学城，当前快照记录的面积段为79-124㎡、参考总价为253-458万元，项目状态为“尾盘，来源称去化88%”。本档案将已提交市场信息、百度位置核验与待补规划字段分开呈现，当前整体证据状态为“存在冲突”。
 
 ## Project facts
 
@@ -42,7 +42,7 @@ updated_at: 1790744842241
 - 行政区: 房山区 _[derived]_
 - 板块: 良乡大学城 _[submitted]_
 - 声称入市: 2024-03 _[submitted]_
-- 销售状态: 尾盘；来源称去化88% _[conflicted]_
+- 销售状态: 尾盘，来源称去化88% _[conflicted]_
 - 产权年限: 待补权威资料 _[unverified]_
 - 交付标准: 待补权威资料 _[unverified]_
 - 物业公司: 待补权威资料 _[unverified]_
@@ -69,10 +69,10 @@ updated_at: 1790744842241
 
 ## Product and floorplans
 
-- 主力面积段: 79—124㎡ _[submitted]_
-- 参考单价: 3.2—3.7 万元/㎡ _[submitted]_
-- 参考总价: 253—458万元 _[submitted]_
-- 户型与朝向: 来源称板楼南北通透；具体户型待核 _[submitted]_
+- 主力面积段: 79-124㎡ _[submitted]_
+- 参考单价: 3.2-3.7 万元/㎡ _[submitted]_
+- 参考总价: 253-458万元 _[submitted]_
+- 户型与朝向: 来源称板楼南北通透，具体户型待核 _[submitted]_
 - 梯户比: 待补楼栋表 _[unverified]_
 - 层高: 待补报规或交付资料 _[unverified]_
 - 外立面: 待补报规或开发商资料 _[unverified]_
@@ -80,32 +80,32 @@ updated_at: 1790744842241
 
 ## Timeline
 
-- 2024-03 — **来源所称入市节点**: 尾盘；来源称去化88% _[conflicted]_
-- 2026-08-08 — **百度 POI 核验**: 北京房山拱辰街道东羊庄村；conflicting-address _[conflicted]_
-- 2026-08-08 — **MoonProp 快照**: 写入版本化候选数据；价格、库存、报规与户型仍需逐项复核 _[derived]_
+- 2024-03 | **来源所称入市节点**: 尾盘，来源称去化88% _[conflicted]_
+- 2026-08-08 | **百度 POI 核验**: 北京房山拱辰街道东羊庄村，conflicting-address _[conflicted]_
+- 2026-08-08 | **MoonProp 快照**: 写入版本化候选数据，价格、库存、报规与户型仍需逐项复核 _[derived]_
 
 ## Initial observations
 
-- 面积与预算观察：79—124㎡、253—458万元，与当前默认筛选存在区间交集。
-- 产品线索：来源称板楼南北通透；具体户型待核
+- 面积与预算观察：79-124㎡、253-458万元，与当前默认筛选存在区间交集。
+- 产品线索：来源称板楼南北通透，具体户型待核
 - 地图可定向到房山区良乡大学城的百度 POI。
 
 ## Risks and unresolved claims
 
-- 百度同名POI位于房山拱辰街道，与原表通州区分组冲突；规范化到房山区，开发商、去化率和当前尾盘库存待核。
+- 百度同名POI位于房山拱辰街道，与原表通州区分组冲突，规范化到房山区，开发商、去化率和当前尾盘库存待核。
 - 项目级价格和面积区间不能证明存在一套同时满足条件的实时可售房源。
 - 当前地图点属于冲突地址、关联名称或营销中心，进入距离评分前必须替换为已核入口或宗地。
 
 ## Next verification steps
 
-- 北京市住建委：核对项目、预售证、楼栋和可售房屋状态。
-- 土地与报规：补齐地块编号、占地、建面、容积率、控高、楼栋和户数。
-- 产品资料：补齐楼栋—户型分布、梯户比、层高、朝向、交付和物业信息。
-- 现场核验：确认入口、周边界面、噪声遮挡、楼间距和真实步行接驳。
+- 北京市住建委：核对项目、预售证、楼栋及可售房屋状态。
+- 土地与报规：补齐地块编号、占地、建面、容积率、控高、楼栋及户数。
+- 产品资料：补齐楼栋-户型分布、梯户比、层高、朝向、交付及物业信息。
+- 现场核验：确认入口、周边界面、噪声遮挡、楼间距及真实步行接驳。
 
 ## Verification state
 
-百度同名POI位于房山拱辰街道，与原表通州区分组冲突；规范化到房山区，开发商、去化率和当前尾盘库存待核。
+百度同名POI位于房山拱辰街道，与原表通州区分组冲突，规范化到房山区，开发商、去化率和当前尾盘库存待核。
 
 The market figures above are attributed claims, not a live offer. Confirm the
 project, permit, building, legal unit status, price, orientation, and contract
@@ -120,7 +120,7 @@ terms before making a purchase decision.
 - Precision: baidu-ambiguous-poi-converted-wgs84
 - Conversion: BD09MC → BD-09 → GCJ-02 → WGS84
 - Glass cover: 180m visual radius, not a cadastral parcel boundary
-- Distance/recommendation use: POI point may support orientation only; parcel, entrance, and route-distance use remain review-gated
+- Distance/recommendation use: Orientation only. Parcel, entrance, and route-distance use remain review-gated.
 
 ## Provenance
 

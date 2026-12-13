@@ -9,12 +9,12 @@ updated_at: 1790744842241
 ---
 
 <!-- generated: moonprop-water-data-tool -->
-# 人民渠—新开渠
+# 人民渠-新开渠
 
 - Dataset entity ID: `renminqu`
 - Entity type: water system
 - Category: `river`
-- Review posture: source-preserved; claim-level provenance pending
+- Review posture: source-preserved, claim-level provenance pending
 - Approximate: yes
 
 ## Description
@@ -35,11 +35,11 @@ updated_at: 1790744842241
 
 ### Declared outflow
 
-经莲花池—莲花河入凉水河
+经莲花池-莲花河入凉水河
 
 ## Sources
 
-- **首钢污水处理场退水口（石景山）** (39.918, 116.162): 凉水河水系干流发源地之说（石景山区工程公示）；位置为示意
+- **首钢污水处理场退水口（石景山）** (39.918, 116.162): 凉水河水系干流发源地之说（石景山区工程公示），位置为示意
 
 ## Recharge points
 
