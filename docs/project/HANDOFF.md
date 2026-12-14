@@ -1,0 +1,79 @@
+# MoonProp Engineering Handoff
+
+This note records repository entry points, verification commands, and operational constraints for engineers and agents continuing work in MoonProp.
+
+## Primary Entry Points
+
+- **Module definition**: `moon.mod` (`local/app`, preferred target `js`).
+- **Map application**: `main/main.mbt`, `main/app_state.mbt`, `main/leaflet.mbt`, `main/water_layers.mbt`, `main/property_layers.mbt`, and `geodesy/projection.mbt`.
+- **Dataset and keeper CLIs**: `tools/datasets/main.mbt` and `tools/keeper/main.mbt`.
+- **Command wrappers**: `tools/water-map/run.sh`, `tools/water-data/run.sh`, `tools/property-data/run.sh`, `tools/resale-data/run.sh`, `tools/moonbook-db/run.sh`, and `tools/moonpet/run.sh`.
+- **Governance and queues**: `AGENTS.md`, `KEEPER.md`, `RESOLVER.md`, `docs/PRODUCT_CONTRACT.md`, `plans/index.md`, `wiki/reviews/pending.md`, and `keeper/WORKING.md`.
+
+## Prerequisites
+
+Install MoonBit and Node.js 22.13 or later, then fetch MoonBit dependencies:
+
+```sh
+moon update
+moon install
+```
+
+Database and MoonPet commands also need the PostgreSQL driver installed in `tools/moonbook-db`:
+
+```sh
+npm ci --prefix tools/moonbook-db
+```
+
+## Build, Test, and Verification Commands
+
+Run MoonBit type-checking, whitebox tests, bundle builds, and artifact checks from the repository root:
+
+```sh
+tools/water-map/run.sh check
+tools/water-map/run.sh test
+tools/water-map/run.sh build
+tools/water-map/run.sh verify
+```
+
+Validate canonical datasets and refresh projections after editing files under `raw/domains/`:
+
+```sh
+tools/water-data/run.sh validate
+tools/water-data/run.sh sync-app
+
+tools/property-data/run.sh validate
+tools/property-data/run.sh sync-app
+
+tools/resale-data/run.sh validate
+tools/resale-data/run.sh sync-app
+```
+
+Check local database and companion tooling:
+
+```sh
+tools/moonbook-db/run.sh bootstrap
+tools/moonpet/run.sh check
+```
+
+Start interactive local servers when inspecting UI or companion behavior:
+
+```sh
+tools/water-map/run.sh dev
+tools/water-map/run.sh pet
+```
+
+Validate wiki health from the MoonBook repository checkout:
+
+```sh
+moon run cmd/main -- wiki lint /absolute/path/to/moonprop
+moon run cmd/main -- wiki state /absolute/path/to/moonprop
+```
+
+## Operational and Development Notes
+
+- **Never hand-edit projections**: Treat `public/waterdata.json`, `public/propertydata.json`, `public/resaledata.json`, `dist/`, `site/`, and generated water entity pages as derived outputs. Edit canonical datasets under `raw/domains/` and re-run `sync-app`, `materialize`, or `tools/water-map/run.sh build`.
+- **Leaflet rendering lives in MoonBit**: Map layers and coordinate conversions are implemented in `main/leaflet.mbt`, `main/water_layers.mbt`, `main/property_layers.mbt`, and `geodesy/projection.mbt` against local Leaflet assets in `public/vendor/`.
+- **Local companion dependency chain**: `tools/water-map/run.sh pet` serves the app at `http://127.0.0.1:4178` and supervises an isolated PostgreSQL cluster (`127.0.0.1:15432`, data in `.tmp/moonbook-db/`), MoonGate (`127.0.0.1:15721`), and MoonClaw (`127.0.0.1:18123`). Sibling checkouts are resolved at `../moongate` and `../moonclaw` unless overridden by `MOONPROP_MOONGATE_ROOT` or `MOONPROP_MOONCLAW_ROOT`. Startup logs go to `.tmp/moonpet/`. See `tools/moonpet/README.md` for all environment variables.
+- **Offline vs. live companion tests**: `tools/moonpet/run.sh check` runs offline. Running `tools/moonpet/run.sh live-eval` requires a live local companion stack and sends real model requests.
+- **Wiki and plan handoffs**: Check `plans/index.md`, `wiki/reviews/pending.md`, and `keeper/WORKING.md` before starting multi-page wiki or dataset revisions, and append completed ingest, query, or lint passes to `wiki/log.md`.
