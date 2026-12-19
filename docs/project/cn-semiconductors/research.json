@@ -29573,8 +29573,1573 @@
           }
         ],
         "lead": "晶合集成"
+      },
+      {
+        "round": 32,
+        "plan": {
+          "stage": "设备",
+          "question": "扬环审批（2023）05-51号对应的扩能项目，有哪些晶圆测试设备已实际安装，而非仅列入投资预算？",
+          "target": "688403",
+          "kind": "项目查证",
+          "form": "2025年年度报告",
+          "terms": [
+            "晶圆测试设备",
+            "05-51号",
+            "扬州市生态环境局",
+            "江苏汇成",
+            "实际安装"
+          ],
+          "topic": "扬环审批（2023）05-51号"
+        },
+        "scope": "企业",
+        "finding": "江苏汇成05-51号扩能项目建设地点为扬州市高新区金荣路19号现有厂房。2023年问询回复预算列“测试机”P-N4 38台、“PROBER-N4”70台。",
+        "gap": "尚无实装证据。查05-51号项目竣工环保验收设备清单及安装调试记录，核实实装型号、台数和日期；未见与JD79657直接对应。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688403",
+            "issuer": "汇成股份",
+            "title": "汇成股份：2023年年度报告",
+            "date": "2024-04-20",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+            "digest": "7962b0477318a58c9ee000ec93d52110bba2b3fbc37afee0bf19c3fe5c220432",
+            "page": 70,
+            "text": "        晶圆凸块封装、测试生产厂房工程项目              环建审（新）字〔2016〕83 号\n        12 吋先进制程新型显示驱动芯片晶圆测试与覆晶\n                                       扬环审批（2023）05-51 号\n        封装扩能项目\n        年产 12 万片 12 吋晶圆凸块封测生产线技术改造 …                                        环建审〔2023〕12038 号\n        与晶圆测试扩能项目\n汇成股份    12 吋显示驱动芯片封测扩能项目               环建审〔2021〕12034 号\n        晶圆凸块封装、测试项目（一期）                环建审〔2017〕85 号\n        晶圆凸块封装、测试生产厂房工程项目              环建审（新）字〔2016〕83 号\n        12 吋先进制程新型显示驱动芯片晶圆测试与覆晶\n                                       扬环审批（2023）05-51 号\n        封装扩能项目\n        年产 12 万片 12 吋晶圆凸块封测生产线技术改造\n                                       扬环审批（2023）05-33 号\n江苏汇成    项目\n        新建年产晶圆凸块 43.2 万片生产项目           扬环审批（2022）05-23 号\n        LCD 驱动 IC 封测生产线技术改造项目          扬邗环审〔2018〕52 号 …         晶圆凸块封装、测试项目（一期）                环建审〔2017〕85 号\n        晶圆凸块封装、测试生产厂房工程项目              环建审（新）字〔2016〕83 号\n        12 吋先进制程新型显示驱动芯片晶圆测试与覆晶\n                                       扬环审批（2023）05-51 号\n        封装扩能项目\n        年产 12 万片 12 吋晶圆凸块封测生产线技术改造\n                                       扬环审批（2023）05-33 号\n江苏汇成    项目\n        新建年产晶圆凸块 43.2 万片生产项目           扬环审批（2022）05-23 号\n        LCD 驱动 IC 封测生产线技术改造项目          扬邗环审〔2018〕52 号\n        LCD 驱动 IC 封装测试项目               扬邗环审〔2012〕2 号\n4. 突发环境事件应急预案\n√适用 □不适用 …         晶圆凸块封装、测试生产厂房工程项目              环建审（新）字〔2016〕83 号\n        12 吋先进制程新型显示驱动芯片晶圆测试与覆晶\n                                       扬环审批（2023）05-51 号\n        封装扩能项目\n        年产 12 万片 12 吋晶圆凸块封测生产线技术改造\n                                       扬环审批（2023）05-33 号\n江苏汇成    项目\n        新建年产晶圆凸块 43.2 万片生产项目           扬环审批（2022）05-23 号\n        LCD 驱动 IC 封测生产线技术改造项目          扬邗环审〔2018〕52 号\n        LCD 驱动 IC 封装测试项目               扬邗环审〔2012〕2 号\n4. 突发环境事件应急预案\n√适用 □不适用\n  公司按照《国家突发环境事故应急预案》等相关要求，已编制完成《突发环境事件应急预案》，",
+            "kind": "项目查证"
+          },
+          {
+            "code": "688403",
+            "issuer": "汇成股份",
+            "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告",
+            "date": "2023-09-23",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF",
+            "digest": "c8ae5517c309da197fd43b779a85428870016bfc126dc86be90fb25e62047996",
+            "page": 40,
+            "text": "               设备名称           型号                              单价（万元）\n号                                                位       量                       （万元）\n一    晶圆测试设备               -                  -       -        -                  -\n1    测试机                  P-N4               台           38             540.00       20,520.00\n2    PROBER-N4            PROBER-N4          台           70             110.00        7,700.00",
+            "kind": "项目查证"
+          },
+          {
+            "code": "688403",
+            "issuer": "汇成股份",
+            "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集说明书",
+            "date": "2024-08-05",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-08-05/1220791445.PDF",
+            "digest": "fbd9a216553c7dcb1b962ddbccd764b4c88ee80503bda1b4c2eb93b2f9b9fb11",
+            "page": 222,
+            "text": "   增值税按照 13%测算；城市维护建设税、教育费附加税、地方教育附加税分\n别按照增值税的 7%、3%、2%进行计提；企业所得税率按 15%测算。\n   7、项目的立项、土地、环保等有关报批事项\n   本项目在江苏省扬州市高新区金荣路 19 号现有厂房进行建设，公司已取得\n本项目建设地所属地块的国有土地使用证及房屋所有权证。本项目已取得扬州市\n邗江区工业和信息化局出具的《江苏省投资项目备案证》（扬邗工信备[2023]87\n号），已取得环评批复（扬环审批﹝2023﹞05-51 号）。\n（三）补充流动资金\n   1、项目概况\n   为满足公司未来业务发展对流动资金的需求，公司拟将本次可转换公司债券\n募集资金中的 29,870.00 万元用于补充流动资金。\n   2、补充流动资金的必要性\n   （1）公司业务规模快速增长，营运资金需求逐步增加",
+            "kind": "项目查证"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688403",
+              "form": "项目查证",
+              "terms": [
+                "晶圆测试设备",
+                "05-51号",
+                "扬州市生态环境局",
+                "江苏汇成",
+                "实际安装"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#f77d44ad29f681cf50c459861f0bbb4d1c978b8236827311ce72cbd18637d603",
+            "matches": 13,
+            "attempts": 22,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+              "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF",
+              "https://www.jsstb.gov.cn/yangzhou/202305/t20230519_12535762.htm",
+              "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+              "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+              "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF",
+              "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF",
+              "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF",
+              "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF",
+              "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF",
+              "https://static.cninfo.com.cn/finalpage/2024-01-12/1218858951.PDF",
+              "https://static.cninfo.com.cn/finalpage/2023-11-04/1218246829.PDF",
+              "https://static.cninfo.com.cn/finalpage/2024-08-05/1220791445.PDF"
+            ],
+            "details": {
+              "request": {
+                "kind": "项目查证",
+                "issuer": "688403",
+                "subject": "汇成股份",
+                "topic": "扬环审批（2023）05-51号",
+                "terms": [
+                  "晶圆测试设备",
+                  "05-51号",
+                  "扬州市生态环境局",
+                  "江苏汇成",
+                  "实际安装"
+                ]
+              },
+              "search": "汇成股份 扬环审批（2023）05-51号 晶圆测试设备 05-51号 扬州市生态环境局 江苏汇成 实际安装",
+              "trials": [
+                {
+                  "url": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+                  "status": "已查接口",
+                  "rows": 8,
+                  "query": "688403 扬环审批（2023）05-51号",
+                  "digest": "87226bc8d803e69667fd8fa2d6ddaf1ce1b803cceeb3e146ddc3fdfd59a70928"
+                },
+                {
+                  "url": "https://www.jsstb.gov.cn/yangzhou/202305/t20230519_12535762.htm",
+                  "status": "人工补充入口"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+                  "page": 70,
+                  "status": "OCR 待核"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF",
+                  "status": "复查历史附件",
+                  "rows": 3
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF",
+                  "status": "复查历史附件",
+                  "rows": 8
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+                  "status": "调整范围重读",
+                  "rows": 5
+                },
+                {
+                  "url": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+                  "status": "已查接口",
+                  "rows": 20,
+                  "query": "688403 竣工环境保护验收",
+                  "digest": "5cdac7e65d064140d776b419b40d8fea3093bd7b91d1b13360cc1bab4688ede6"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+                  "page": 70,
+                  "status": "二次识别待核"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2023-08-25/1217634406.PDF",
+                  "status": "正文未匹配"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+                  "status": "原文",
+                  "page": 70,
+                  "type": "表格"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF",
+                  "status": "原文",
+                  "page": 9,
+                  "type": "PDF"
+                },
+                {
+                  "url": "https://www.jsstb.gov.cn/yangzhou/202305/t20230519_12535762.htm",
+                  "status": "原文",
+                  "page": 1,
+                  "type": "网页"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+                  "status": "原文",
+                  "page": 38,
+                  "type": "表格"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+                  "status": "原文",
+                  "page": 39,
+                  "type": "表格"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF",
+                  "status": "原文",
+                  "page": 6,
+                  "type": "PDF"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF",
+                  "status": "原文",
+                  "page": 40,
+                  "type": "表格"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF",
+                  "status": "原文",
+                  "page": 81,
+                  "type": "PDF"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF",
+                  "status": "原文",
+                  "page": 112,
+                  "type": "表格"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF",
+                  "status": "原文",
+                  "page": 113,
+                  "type": "PDF"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2024-01-12/1218858951.PDF",
+                  "status": "原文",
+                  "page": 220,
+                  "type": "PDF"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2023-11-04/1218246829.PDF",
+                  "status": "原文",
+                  "page": 219,
+                  "type": "PDF"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2024-08-05/1220791445.PDF",
+                  "status": "原文",
+                  "page": 222,
+                  "type": "PDF"
+                }
+              ],
+              "reused": [],
+              "documents": [
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+                  "digest": "7962b0477318a58c9ee000ec93d52110bba2b3fbc37afee0bf19c3fe5c220432",
+                  "code": "688403",
+                  "title": "汇成股份：2023年年度报告"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF",
+                  "digest": "546e4e6f8d59cbb4a0c55fd4e4eff04552156943dcf114c950bd0d2401035944",
+                  "code": "688403",
+                  "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告（修订稿）"
+                },
+                {
+                  "url": "https://www.jsstb.gov.cn/yangzhou/202305/t20230519_12535762.htm",
+                  "digest": "ae1171eaf4262c7cc17e1b2cb6ee596fb3b1b750edd21f4fc7b36be6f8af9740",
+                  "code": "web-www.jsstb.gov.cn",
+                  "title": "台企汇成光电、永道射频入选2022年度扬州市创新型企业50强"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+                  "digest": "7962b0477318a58c9ee000ec93d52110bba2b3fbc37afee0bf19c3fe5c220432",
+                  "code": "688403",
+                  "title": "汇成股份：2023年年度报告"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+                  "digest": "7962b0477318a58c9ee000ec93d52110bba2b3fbc37afee0bf19c3fe5c220432",
+                  "code": "688403",
+                  "title": "汇成股份：2023年年度报告"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF",
+                  "digest": "546e4e6f8d59cbb4a0c55fd4e4eff04552156943dcf114c950bd0d2401035944",
+                  "code": "688403",
+                  "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告（修订稿）"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF",
+                  "digest": "c8ae5517c309da197fd43b779a85428870016bfc126dc86be90fb25e62047996",
+                  "code": "688403",
+                  "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF",
+                  "digest": "c8ae5517c309da197fd43b779a85428870016bfc126dc86be90fb25e62047996",
+                  "code": "688403",
+                  "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF",
+                  "digest": "c8ae5517c309da197fd43b779a85428870016bfc126dc86be90fb25e62047996",
+                  "code": "688403",
+                  "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF",
+                  "digest": "c8ae5517c309da197fd43b779a85428870016bfc126dc86be90fb25e62047996",
+                  "code": "688403",
+                  "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2024-01-12/1218858951.PDF",
+                  "digest": "ba81fbe4ab8703828692fdc9fe2432baeac66baf519628bf6f6387835937bff0",
+                  "code": "688403",
+                  "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集说明书（上会稿）"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2023-11-04/1218246829.PDF",
+                  "digest": "44cd929fab65972ab5e30864cdf250d5298d9e70d08e5974279e7e5c83190ff1",
+                  "code": "688403",
+                  "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集说明书（修订稿）"
+                },
+                {
+                  "url": "https://static.cninfo.com.cn/finalpage/2024-08-05/1220791445.PDF",
+                  "digest": "fbd9a216553c7dcb1b962ddbccd764b4c88ee80503bda1b4c2eb93b2f9b9fb11",
+                  "code": "688403",
+                  "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集说明书"
+                }
+              ],
+              "inspection": {
+                "inputs": 93,
+                "routes": [
+                  {
+                    "digest": "5cdac7e65d064140d776b419b40d8fea3093bd7b91d1b13360cc1bab4688ede6",
+                    "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集说明书(申报稿)(2023年半年度财务数据更新版)",
+                    "url": "https://static.cninfo.com.cn/finalpage/2023-08-25/1217634406.PDF"
+                  },
+                  {
+                    "digest": "5cdac7e65d064140d776b419b40d8fea3093bd7b91d1b13360cc1bab4688ede6",
+                    "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集说明书（上会稿）",
+                    "url": "https://static.cninfo.com.cn/finalpage/2024-01-12/1218858951.PDF"
+                  },
+                  {
+                    "digest": "5cdac7e65d064140d776b419b40d8fea3093bd7b91d1b13360cc1bab4688ede6",
+                    "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集说明书（修订稿）",
+                    "url": "https://static.cninfo.com.cn/finalpage/2023-11-04/1218246829.PDF"
+                  },
+                  {
+                    "digest": "5cdac7e65d064140d776b419b40d8fea3093bd7b91d1b13360cc1bab4688ede6",
+                    "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集说明书",
+                    "url": "https://static.cninfo.com.cn/finalpage/2024-08-05/1220791445.PDF"
+                  }
+                ],
+                "scans": [
+                  {
+                    "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+                    "page": 70,
+                    "type": "OCR",
+                    "excerpt": "封装扩能项目\n扬环审批 (2023) 05-51 号\n年产 12 万片 12 时晶圆凸块封测生产线技术改造\n扬环审批 (2023) 05-33 号\n江苏汇成\n项目\n新建年产唱圆凸块 43.2 万片生产项目\n扬环审批 (2022) 05-23 号\nLCD 驱动 IC 封测生产线技术改造项目\nJATBAH (2018) 52 号\nLCD 驱动 IC 封装测试项目\nAWA (2012) 2 号\n4",
+                    "status": "待核"
+                  },
+                  {
+                    "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+                    "page": 70,
+                    "type": "OCR",
+                    "excerpt": "(2021) 12034 号\n日圆吓块封装、测试项目〈一期)\n环建审\n(2017) 85 号\n晶圆凸块封装、测试生产厂房工程项目\n环建审\n(新) 字 (2016) 83 号\n12 时先进制程新型显示驱动芯片唱圆测试与覆唱\n封装扩能项目\n扬环审批 (2023) 05-51 号\n年产 12 万片 12 时晶圆凸块封测生产线技术改造\n扬环审批 (2023) 05-33 号\n江苏汇成",
+                    "status": "待核"
+                  },
+                  {
+                    "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+                    "page": 70,
+                    "type": "OCR",
+                    "excerpt": "(2017) 85 号\n晶圆凸块封装、测试生产厂房工程项目\n环建审\n(新) 字 (2016) 83 号\n12 时先进制程新型显示驱动芯片唱圆测试与覆唱\n封装扩能项目\n扬环审批 (2023) 05-51 号\n年产 12 万片 12 时晶圆凸块封测生产线技术改造\n扬环审批 (2023) 05-33 号\n江苏汇成\n项目\n新建年产唱圆凸块 43.2 万片生产项目\n扬环审批 (2022) 05-23 号",
+                    "status": "待核"
+                  }
+                ]
+              },
+              "collector": {
+                "revision": "8ce6432900771bdd111f6ac25526026a4ce9f75c75fdd0287a6c840d261669cb",
+                "language": "MoonBit",
+                "passed": 18,
+                "verified": true,
+                "program": {
+                  "code": [
+                    "fn has(s : String, ks : Array[String]) -> Bool { ks.any(k => s.contains(k)) }",
+                    "fn clean(line : String) -> String { let s = line.replace_all(old=\" \",new=\"\"); let b = StringBuilder::new()",
+                    "  for c in s.iter() { let n = c.to_int(); if n > 32 && n != 160 && n != 12288 && n != 8203 && n != 65279 { b.write_char((if n >= 65281 && n <= 65374 { n - 65248 } else { n }).unsafe_to_char()) } }",
+                    "  b.to_string().to_lower().replace_all(old=\"朮\",new=\"术\").replace_all(old=\"攺\",new=\"改\").replace_all(old=\"项曰\",new=\"项目\").replace_all(old=\"地扯\",new=\"地址\").replace_all(old=\"–\",new=\"-\") }",
+                    "fn title(s : String) -> String { let mut k = 0; let mut p = 0; let mut alt = \"\"",
+                    "  for x in s.replace_all(old=\"\\\\\\\"\",new=\"'\").split(\"\\\"\") { let t = x.to_string(); if p == 2 { return t }; if p == 1 { alt = t }; p = if t == \":\" { k } else { 0 }; let f = t.replace_all(old=\"_\",new=\"\").replace_all(old=\"-\",new=\"\"); k = if [\"announcementtitle\",\"announcementname\",\"noticetitle\",\"noticename\",\"bulletintitle\",\"doctitle\",\"documenttitle\",\"公告标题\",\"公告名称\"].any(v => v == f) { 2 } else if f == \"title\" || f == \"标题\" { 1 } else { 0 } }",
+                    "  alt }",
+                    "fn skip(t : String, a : Bool) -> Bool { if a { has(t,[\"年报\",\"年度报告\",\"季度报告\",\"法律意见\",\"保荐书\",\"担保\",\"财务事项\",\"跟踪报告\"]) } else { has(t,[\"术语释义\",\"的缩写\"]) } }",
+                    "fn project(t : String) -> Bool { has(t,[\"项目\",\"工程\",\"产线\",\"生产线\",\"厂房\",\"基地\",\"设备\",\"封测\",\"晶圆\"]) }",
+                    "fn asked(t : String, terms : Array[String]) -> Bool { terms.any(k => { let v = clean(k); v != \"\" && t.contains(v) }) }",
+                    "fn filing(t : String) -> Bool { has(t,[\"募集说明书\",\"招股说明书\",\"募集资金使用情况报告\"]) || (t.contains(\"回复\") && has(t,[\"问询\",\"反馈意见\"])) }",
+                    "fn approval(t : String) -> Bool { has(t,[\"可行性\",\"可研报告\",\"环审批\",\"环审(\",\"环审[\",\"环审〔\",\"环境影响报告\",\"拟审批\",\"行政许可决定\"]) }",
+                    "fn rank(t : String, a : Bool, terms : Array[String]) -> Int {",
+                    "  if skip(t,a) { -1 } else if approval(t) || (t.contains(\"批复\") && (if a { has(t,[\"环评\",\"环境影响\",\"项目\",\"工程\"]) } else { asked(t,terms) || (!t.contains(\"批复文号\") && has(t,[\"环评\",\"生态环境\"])) })) { 0 }",
+                    "  else if has(t,[\"建设方案\",\"技术改造\",\"技改\",\"扩能\",\"扩产\",\"募投项目\",\"投资建设\",\"项目备案\"]) || (project(t) && has(t,[\"新建\",\"改建\",\"扩建\",\"方案\",\"年产\",\"开工\",\"投产\",\"验收\"])) || (!a && (has(t,[\"建设地点:\",\"建设地址:\",\"建设地点为\",\"建设地址为\",\"测试机型号\",\"设备型号:\"]) || (t.contains(\"增资\") && has(t,[\"封测\",\"产线\",\"产能\"])) || (asked(t,terms) && has(t,[\"型号\",\"许可\",\"建设地址\",\"建设地点\"])))) { 1 } else if a && filing(t) { 2 } else { -1 } }",
+                    "fn audit(rows : Array[String], terms : Array[String]) -> Array[Int] { let out : Array[Int] = []",
+                    "  for i, line in rows { let s = clean(line); if !s.starts_with(\"miss[\") { continue }; let a = s.starts_with(\"miss[api]\"); let t = if a { title(s) } else { s }",
+                    "    if !skip(t,a) && (approval(t) || has(t,[\"可研\",\"技改\",\"技术改\",\"扩能\",\"扩产\",\"募投项目\",\"投资建设\",\"项目备案\",\"建设方案\"]) || (project(t) && has(t,[\"方案\",\"新建\",\"改建\",\"扩建\",\"年产\",\"开工\",\"投产\",\"验收\"])) || (if a { filing(t) || (t.contains(\"批复\") && project(t)) || t.contains(\"环评批复\") } else { has(t,[\"建设地址:\",\"建设地点:\",\"建设地址为\",\"建设地点为\",\"测试机型号\",\"设备型号:\"]) || (asked(t,terms) && has(t,[\"批复\",\"许可\",\"型号\",\"建设\",\"开工\"])) || (!t.contains(\"批复文号\") && has(t,[\"环评批复\",\"生态环境局批复\"])) || (has(t,[\"增资\",\"总投资\",\"投资额\"]) && has(t,[\"封测\",\"晶圆\",\"产线\",\"产能\"])) })) { out.push(i) } }",
+                    "  out }",
+                    "fn collect(rows : Array[String], terms : Array[String], links : Bool, depth : Int) -> Array[Int] { if links { return audit(rows,terms) }; let out : Array[Int] = []; for r in 0..<3 { for i, line in rows { let s = clean(line); let a = s.starts_with(\"[api]\"); if rank(if a { title(s) } else { s },a,terms) == r { out.push(i) } } }; out }"
+                  ],
+                  "tests": [
+                    {
+                      "html": "<p>[表格] 新建晶圆封测生产线，建设地点为星河产业园。</p>",
+                      "expect": "建设地点为星河产业园"
+                    },
+                    {
+                      "html": "<p>［ＯＣＲ］ 生产线技朮攺造，计划年产晶圆六万片。</p>",
+                      "expect": "计划年产晶圆六万片"
+                    },
+                    {
+                      "html": "<p>[表格] 术语释义：覆晶封装是封装工艺的一种。</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>[PDF] 无关文本</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>[表格] 先进封 测　增 资　自有资金</p>",
+                      "expect": "自有资金"
+                    },
+                    {
+                      "html": "<p>[API] {\"notice_title\":\"新材料中试线可行性研究报告\",\"summary\":\"例行披露\"}</p>",
+                      "expect": "新材料中试线可行性研究报告"
+                    },
+                    {
+                      "html": "<p>[API] {\"title\":\"栏目更新通知\",\"announcementTitle\":\"董事会成员变更公告\",\"summary\":\"扩产项目建设方案\"}</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>[表格] 项目名称　建设单位　环评批复文号</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>[PDF] 晶圆封测扩建项目环评批复：建设地点为示范园东区。</p>",
+                      "expect": "建设地点为示范园东区"
+                    },
+                    {
+                      "html": "<p>［ＯＣＲ］</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>[OCR] 封测项曰建设地扯：示范园南区；主要设备为晶圆检测台。</p>",
+                      "expect": "示范园南区"
+                    },
+                    {
+                      "html": "<p>[API] {\"announcement_title\":\"晶圆封测扩建项目可行性研究报告\",\"remark\":\"归档件\"}</p>",
+                      "expect": "晶圆封测扩建项目可行性研究报告"
+                    },
+                    {
+                      "html": "<p>[API] {\"announcementTitle\":\"银行授信担保公告\",\"remark\":\"封测项目建设方案及环评批复\"}</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>[表格] 玻璃覆晶封装 指 将芯片直接绑定在玻璃上的封装技术。</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>［ＡＰＩ］ {\"notice_title\":\"精密检测产线扩能项目建设方 案\",\"remark\":\"附件见原公告\"}</p>",
+                      "expect": "精密检测产线扩能项目"
+                    },
+                    {
+                      "html": "<p>[OCR] 建设项目环境影响评价分类管理名录；环评批复文号</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>[网页] 功率器件厂扩建工程开工认定，建设地址为示范园西区。</p>",
+                      "expect": "扩建工程开工认定"
+                    },
+                    {
+                      "html": "<p>[API] {\"noticeName\":\"档案目录更新通知\",\"attachmentName\":\"扩建项目可行性研究报告.pdf\"}</p>",
+                      "expect": ""
+                    }
+                  ]
+                }
+              },
+              "history": [
+                {
+                  "action": "复用",
+                  "reason": "复核已安装的读取和自检策略",
+                  "revision": "0c85f9ca5b9b2f84c9a90776a596ca119a6a2adeff267dd574797d087463f21b",
+                  "passed": 9,
+                  "verified": true,
+                  "accepted": true,
+                  "gain": 3,
+                  "recovered": 3,
+                  "repairs": 0,
+                  "linked": 18
+                },
+                {
+                  "action": "复用",
+                  "reason": "复核已安装的读取和自检策略",
+                  "revision": "8ce6432900771bdd111f6ac25526026a4ce9f75c75fdd0287a6c840d261669cb",
+                  "passed": 18,
+                  "verified": true,
+                  "accepted": true,
+                  "gain": 4,
+                  "recovered": 4,
+                  "repairs": 1,
+                  "linked": 24
+                },
+                {
+                  "action": "复用",
+                  "reason": "复核已安装的读取和自检策略",
+                  "revision": "2e9dfd2b6e71bb39e611af7b01cdc8dc451ea410d468c0cad7c9a96798f784f6",
+                  "passed": 4,
+                  "verified": true,
+                  "accepted": false,
+                  "gain": 3,
+                  "recovered": 4,
+                  "repairs": 0,
+                  "linked": 26
+                },
+                {
+                  "action": "修订",
+                  "reason": "补采仍只依据 API 顶层公告标题，不用摘要、备注或附件名替代标题。扩展标题字段别名，并将可研及审批、建设方案及项目进展、融资披露分别排序。独立诊断只复核 MISS，不调用正常排序器；两种模式共用空白、全半角和常见 OCR 错字归一化。保留旧版回归，并新增标题别名、跨行标题和附件干扰用例。",
+                  "revision": "84d18ea62e1257005c838f5178924febdb621b420bd22e9acb3d56a3053b0cc0",
+                  "passed": 22,
+                  "verified": true,
+                  "accepted": false,
+                  "gain": 4,
+                  "recovered": 4,
+                  "repairs": 0,
+                  "linked": 24
+                },
+                {
+                  "action": "修订",
+                  "reason": "API 只按顶层公告题名判定，不让摘要、备注或附件名替公告命中。可研、环评和验收优先，其次是建设与募投方案；募集说明书、审核回复以及与具体发行相关的保荐书和回报填补公告分级保留为下载候选，不当作项目实证。audit 独立对 MISS 查找补采信号，跳过 HIT，并保留旧版回归样例。",
+                  "revision": "71e690b90921ae1616bfe15d90687cb28243aa55ab3f24c309515932bcd4f403",
+                  "passed": 26,
+                  "verified": true,
+                  "accepted": false,
+                  "gain": 4,
+                  "recovered": 4,
+                  "repairs": 0,
+                  "linked": 28
+                },
+                {
+                  "action": "修订",
+                  "reason": "优先从公告标题识别可行性、审批验收和建设方案，其次筛选募集说明及审核回复；不拿摘要、备注或附件名替代标题。漏选审计独立检查 MISS 行，补查项目实施变更及设备实装线索，跳过 HIT。保留旧版回归，并新增嵌套公告、字段变体和附件干扰用例。",
+                  "revision": "330c99b0a7786a7c86d143aea0fa442c4c1f040481403a2a606372c94a68f623",
+                  "passed": 30,
+                  "verified": true,
+                  "accepted": false,
+                  "gain": 4,
+                  "recovered": 4,
+                  "repairs": 0,
+                  "linked": 29
+                }
+              ],
+              "task": {
+                "owner": "MoonFind",
+                "id": "2299d000e38dfde290201649bfa78af0786fe12189584a14131767b6096891d9",
+                "gap": "按原页表格重排复核OCR，核对跨行项目名、批复号和设备列，避免串入相似技改项目。打开索引对应的原件及附件，以环评批复和验收设备表交叉核对地址、型号及台数，区分拟购、获批和实装。",
+                "query": {
+                  "kind": "项目查证",
+                  "subject": "汇成股份",
+                  "issuer": "688403",
+                  "topic": "扬环审批（2023）05-51号",
+                  "terms": [
+                    "晶圆测试设备",
+                    "05-51号",
+                    "扬州市生态环境局",
+                    "江苏汇成",
+                    "实际安装"
+                  ]
+                },
+                "baseline": 0,
+                "expected": 6,
+                "expand": [
+                  "扬环审批",
+                  "设备清单",
+                  "实际安装",
+                  "验收监测"
+                ],
+                "context": 6,
+                "query_more": "竣工环境保护验收",
+                "rescan": true
+              }
+            }
+          }
+        ],
+        "lead": "江苏汇成"
+      },
+      {
+        "round": 32,
+        "plan": {
+          "stage": "工厂",
+          "question": "江苏汇成的独立竣工或调试公示是否写明，扬环审批（2023）05-33号对应的12吋晶圆凸块封测技改产线实际设在哪个车间？",
+          "target": "lead-22-16",
+          "kind": "跨站查证",
+          "form": "2025年年度报告",
+          "terms": [
+            "生产车间",
+            "05-33号",
+            "竣工环境保护验收",
+            "调试公示",
+            "晶圆凸块封测"
+          ],
+          "topic": "技改竣工"
+        },
+        "scope": "企业",
+        "finding": "天德钰2020至2021年向江苏汇成采购封测服务。汇成股份年报将扬环审批（2023）05-33号对应至年产12万片12吋晶圆凸块封测技改项目；政府报道该项目引进DN4测试机。",
+        "gap": "材料未收录该项目的独立竣工或调试公示，实际车间未确认。下一步按05-33号查江苏汇成公示及验收报告的设备布置图；项目与JD79657无直接对应证据。",
+        "state": "互补",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 189,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书项目2021年2020年2019年变动比率44.43%-9.09%-8.33%（三）主要能源供应情况公司从事芯片的研发及销售，不从事具体生产工作，所需能源主要为日常经营使用的少量水电，由当地相关部门配套供应，报告期内供应稳定。（四）前五大供应商采购情况1、前五大供应商情况公司主要采购内容为原材料晶圆及封装测试服务，主要供应商为晶圆制造企业及封装测试企业。报告期各期，公司前五大供应商情况如下：单位：万元序号供应商名称主要采购内容采购金额（万元）占比2021年度1合肥晶合集成电路股份有限公司晶圆34,501.1354.70%新汇成封装测试5,165.518.19%2江苏汇成光电有限公司封装测试580.430.92%小计5,745.949.11%InterhubTechnologyCo.,Ltd.晶圆1,969.183.12%3SYNICSolutionCo.,Ltd晶圆1,682.872.67%小计3,652.055.79%联芯集成电路制造（厦门）有限公司晶圆1,819.442.88%联华电子股份有限公司晶圆1,752.312.78%4和舰芯片制造（苏州）股份有限公司晶圆77.060.12%小计3,648.815.79%5HI-STEPTechnologyLtd晶圆2,658.464.22%合计50,206.3979.60%2020年度1合肥晶合集成电路股份有限公司晶圆12,776.0133.75%2世界先进积体电路股份有限公司晶圆6,728.7317.77%合肥新汇成微电子有限公司封装测试3,798.4810.03%3江苏汇成光电有限公司封装测试1,496.153.95%小计5,294.6313.98%1-1-189"
+          },
+          {
+            "code": "688403",
+            "issuer": "汇成股份",
+            "title": "汇成股份：合肥新汇成微电子股份有限公司2024年年度报告",
+            "date": "2025-03-28",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-03-28/1222924742.PDF",
+            "digest": "a81ced5b5d34f6a4c405d789895384a406964a5587dc6771d5c64eb5fa1cd5d5",
+            "page": 69,
+            "text": "建审〔2017〕85号晶圆凸块封装、测试生产厂房工程项目环建审（新）字〔2016〕83号12吋先进制程新型显示驱动芯片晶圆测试与覆扬环审批（2023）05-51号晶封装扩能项目年产12万片12吋晶圆凸块封测生产线技术改造扬环审批（2023）05-33号江苏汇成项目新建年产晶圆凸块43.2万片生产项目扬环审批（2022）05-23号LCD驱动IC封测生产线技术改造项目扬邗环审〔2018〕52号LCD驱动IC封装测试项目扬邗环审〔2012〕2号4、报告期内突发环境事件情况□适用√不适用5、突发环境事件应急预案√适用□不适用公司按照《国家突发环境事故应急预案》等相关要求，已编制完成《突发环境事件应急预案》，并按照规定报送属地环保主管部门备"
+          },
+          {
+            "code": "web-www.jsstb.gov.cn",
+            "issuer": "www.jsstb.gov.cn",
+            "title": "台企汇成光电、永道射频入选2022年度扬州市创新型企业50强",
+            "date": "",
+            "url": "https://www.jsstb.gov.cn/yangzhou/202305/t20230519_12535762.htm",
+            "digest": "ae1171eaf4262c7cc17e1b2cb6ee596fb3b1b750edd21f4fc7b36be6f8af9740",
+            "page": 1,
+            "text": "江苏汇成光电有限公司成立于2011年，主营业务为显示驱动芯片的金凸块制造及封装测试服务。今年3月该公司通过市级开工认定的12吋晶圆凸块封测生产线技术改造项目，引进DN4测试机等相关设备，可形成年产12万片12吋晶圆测试、18000万颗玻璃覆晶封装的生产能力。",
+            "kind": "项目查证"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "lead-22-16",
+              "form": "跨站查证",
+              "terms": [
+                "生产车间",
+                "05-33号",
+                "竣工环境保护验收",
+                "调试公示",
+                "晶圆凸块封测"
+              ]
+            },
+            "index": "https://search.brave.com/search#e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "跨站查证",
+                "issuer": "lead-22-16",
+                "subject": "江苏汇成",
+                "topic": "技改竣工",
+                "terms": [
+                  "生产车间",
+                  "05-33号",
+                  "竣工环境保护验收",
+                  "调试公示",
+                  "晶圆凸块封测"
+                ],
+                "prior": [
+                  "\"天德钰\" 晶合集成",
+                  "\"天德钰\" 采购明细",
+                  "\"天德钰\" 晶圆切割",
+                  "\"天德钰\" 供应商明细",
+                  "\"天德钰\" 封装测试"
+                ]
+              },
+              "search": "\"江苏汇成\" 技改竣工",
+              "trials": [],
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "2025年年度报告",
+              "terms": [
+                "生产车间",
+                "05-33号",
+                "竣工环境保护验收",
+                "调试公示",
+                "晶圆凸块封测",
+                "JD79657"
+              ]
+            },
+            "index": "https://np-anotice-stock.eastmoney.com/api/security/ann#896fcd875f19169a166ade1919eac58d07f5e8fbb9ccdfd0b489826ee08908c5",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "技改竣工",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "生产车间",
+                "05-33号",
+                "竣工环境保护验收",
+                "调试公示",
+                "晶圆凸块封测"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#cd6165e6152e8cac1f00338f0658fc3f6122e820fde3b80261dd9f767d117b23",
+            "matches": 33,
+            "attempts": 3,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "封装测试",
+                "供应商名称",
+                "晶圆",
+                "采购金额",
+                "代工",
+                "产线",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#ae121b6841c6a19d88e895d790a15d5bd6a5158f4e6208c38dd45db1fbbe51f2",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "江苏汇成",
+              "terms": [
+                "天德钰",
+                "电子标签驱动芯片",
+                "生产车间",
+                "05-33号",
+                "竣工环境保护验收",
+                "调试公示",
+                "晶圆凸块封测"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#49081377cea8cd1e7d6480d8c7972b3c562142b3f3f5ba3dcaaef81b913bd7ef",
+            "matches": 35,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2025-03-28/1222924742.PDF"
+            ]
+          }
+        ],
+        "lead": "江苏汇成"
       }
     ],
+    "inventory": {
+      "reread": {
+        "terms": {
+          "installation": [
+            "实际建设内容",
+            "设备变动",
+            "设备台账",
+            "设备铭牌",
+            "设备验收单",
+            "转固明细",
+            "调试公示",
+            "验收监测"
+          ],
+          "process": [
+            "产污环节",
+            "晶圆点测",
+            "电浆清洗",
+            "晶圆贴膜",
+            "雷射切割",
+            "晶粒挑拣",
+            "TrayAOI",
+            "发泡机",
+            "UV照射",
+            "内引脚接合",
+            "镭射打标",
+            "点胶固化"
+          ]
+        },
+        "review": {
+          "files": 7,
+          "excerpts": 24,
+          "findings": [
+            {
+              "claim": "汇成股份2022年8月12日招股书披露的公司晶圆测试（CP）工艺：测试设备与探针台协同，用探针逐一接触晶圆上的每个晶粒以检测电气特性，再对不合格晶粒点墨标识，据此计算晶圆良率。",
+              "sources": [
+                {
+                  "title": "688403:汇成股份首次公开发行股票并在科创板上市招股说明书",
+                  "date": "2022-08-12",
+                  "url": "https://pdf.dfcfw.com/pdf/H2_AN202208111577128893_1.pdf",
+                  "digest": "23cbb5bc738cbc76fe37558b9014962ee088264dbe24bf3f7b60fc093ceca599",
+                  "page": 114,
+                  "text": "合肥新汇成微电子股份有限公司招股说明书\n2、晶圆测试（CP）\n晶圆测试是指用探针与晶圆上的每个晶粒接触进行电气连接以检测其电气\n特性，对于检测不合格的晶粒用点墨进行标识，通过点墨标识一方面可以直接计\n算出晶圆的良率，另一方面可以减少后续工序的工作量，提高封装的效率，有效\n降低整体封装的成本。该工序主要通过测试设备与探针台协同完成。\n正在测试的晶圆点墨标识后的显示图\n3、玻璃覆晶封装（COG）\n玻璃覆晶封装是指将芯片上的金凸块与玻璃基板进行接合的先进封装技术，\n由封装测试厂商将芯片研磨、切割成型后，由面板或模组厂商将芯片与玻璃基板\n相结合。公司的玻璃覆晶封装制程主要包括研磨、切割和挑拣等环节，主要步骤\n的工艺流程图如下：\n具体过程如下：\n1-1-113"
+                }
+              ]
+            },
+            {
+              "claim": "汇成股份2022年8月12日招股书披露的公司COG工艺：正面覆膜→背磨至客户要求厚度→去膜、用钻石刀片切割并查缺陷→UV照射去除有机污染物并减弱胶层→挑拣入盘、显微镜终检；玻璃接合由面板或模组厂商完成。",
+              "sources": [
+                {
+                  "title": "汇成股份：汇成股份首次公开发行股票并在科创板上市招股说明书",
+                  "date": "2022-08-12",
+                  "url": "https://static.cninfo.com.cn/finalpage/2022-08-12/1214276795.PDF",
+                  "digest": "23cbb5bc738cbc76fe37558b9014962ee088264dbe24bf3f7b60fc093ceca599",
+                  "page": 115,
+                  "text": "（1）覆保护膜：将胶膜覆于晶圆正面，胶膜可以在研磨过程中保护晶圆表\n面免受损伤与污染。\n（2）背面研磨：将晶圆背面朝上进行研磨，研磨至客户要求的厚度。\n（3）去膜、切割：去掉保护胶膜后，将晶圆箍于铁框内，用钻石刀片将晶\n圆切割成相应规格的芯片，切割后再次观测其是否存在碎裂、裂痕、刮伤、金属\n翘起等缺陷。\n（4）UV照射清洗：UV照射清除表面有机污染物，减弱胶层强度以便后续\n挑拣。\n（5）挑拣放置、最终目检：将切割好的清洁的芯片挑拣放置于盛载盘上，\n最终通过显微镜进一步目检。\n4、薄膜覆晶封装（COF）\n薄膜覆晶封装与玻璃覆晶封装的工艺差别在于与芯片直接接合的基板不同，\n以及薄膜覆晶封装需进行芯片成品测试。玻璃覆晶封装是将芯片引脚直接与玻璃\n基板接合，故只需切割成型，后续引脚接合由面板或模组厂商负责，而薄膜覆晶\n封装的软性电路基板（卷带）上通常会设计输入端和输出端引脚，需要公司先将\n芯片的金凸块与卷带上的内引脚接合，之后由面板或模组厂商将外引脚与玻璃基\n板接合，如下图所示：\n薄膜覆晶封装主要步骤的工艺流程图如下\n1-1-114"
+                },
+                {
+                  "title": "688403:汇成股份首次公开发行股票并在科创板上市招股说明书",
+                  "date": "2022-08-12",
+                  "url": "https://pdf.dfcfw.com/pdf/H2_AN202208111577128893_1.pdf",
+                  "digest": "23cbb5bc738cbc76fe37558b9014962ee088264dbe24bf3f7b60fc093ceca599",
+                  "page": 114,
+                  "text": "合肥新汇成微电子股份有限公司招股说明书\n2、晶圆测试（CP）\n晶圆测试是指用探针与晶圆上的每个晶粒接触进行电气连接以检测其电气\n特性，对于检测不合格的晶粒用点墨进行标识，通过点墨标识一方面可以直接计\n算出晶圆的良率，另一方面可以减少后续工序的工作量，提高封装的效率，有效\n降低整体封装的成本。该工序主要通过测试设备与探针台协同完成。\n正在测试的晶圆点墨标识后的显示图\n3、玻璃覆晶封装（COG）\n玻璃覆晶封装是指将芯片上的金凸块与玻璃基板进行接合的先进封装技术，\n由封装测试厂商将芯片研磨、切割成型后，由面板或模组厂商将芯片与玻璃基板\n相结合。公司的玻璃覆晶封装制程主要包括研磨、切割和挑拣等环节，主要步骤\n的工艺流程图如下：\n具体过程如下：\n1-1-113"
+                }
+              ]
+            },
+            {
+              "claim": "汇成股份2022年8月12日招股书披露的公司COF工艺：覆膜→背磨→去膜切割→UV清洗→挑拣并接合金凸块与卷带内引脚→底部填胶、用烘烤设备加固→镭射刻号→用检测设备测电性及微观结构、自动光检外观→合格品整卷包装出库。",
+              "sources": [
+                {
+                  "title": "688403:汇成股份首次公开发行股票并在科创板上市招股说明书",
+                  "date": "2022-08-12",
+                  "url": "https://pdf.dfcfw.com/pdf/H2_AN202208111577128893_1.pdf",
+                  "digest": "23cbb5bc738cbc76fe37558b9014962ee088264dbe24bf3f7b60fc093ceca599",
+                  "page": 116,
+                  "text": "合肥新汇成微电子股份有限公司招股说明书\n具体过程如下：\n（1）覆保护膜（2）背面研磨（3）去膜、切割（4）UV照射清洗的过程参\n见本节之“3、玻璃覆晶封装（COG）”。\n（5）挑拣、内引脚接合：将切割好的清洁的芯片挑拣出来把芯片上的金凸\n块与卷带的内引脚进行接合。\n（6）底部填胶、烘烤加固：对准芯片周边底部进行填胶粘合，再置于烘烤\n设备中烘烤牢固。\n（7）镭射刻印：公司会对加工好的芯片镭射刻印编号，便于后续追溯到产\n品。\n（8）成品测试、光学自动检测及包装出库：利用检测设备进行芯片成品测\n试，检验其电气性、微观结构等，以及外观检测其是否存在缺陷，检验合格则可\n整卷包装出库。\n（五）生产经营中涉及的主要环境污染物、主要处理设施及处理能力\n公司日常生产经营中会产生一定的废气、废水、固体废弃物和噪声，为此建\n1-1-115"
+                },
+                {
+                  "title": "汇成股份：汇成股份首次公开发行股票并在科创板上市招股说明书",
+                  "date": "2022-08-12",
+                  "url": "https://static.cninfo.com.cn/finalpage/2022-08-12/1214276795.PDF",
+                  "digest": "23cbb5bc738cbc76fe37558b9014962ee088264dbe24bf3f7b60fc093ceca599",
+                  "page": 115,
+                  "text": "（1）覆保护膜：将胶膜覆于晶圆正面，胶膜可以在研磨过程中保护晶圆表\n面免受损伤与污染。\n（2）背面研磨：将晶圆背面朝上进行研磨，研磨至客户要求的厚度。\n（3）去膜、切割：去掉保护胶膜后，将晶圆箍于铁框内，用钻石刀片将晶\n圆切割成相应规格的芯片，切割后再次观测其是否存在碎裂、裂痕、刮伤、金属\n翘起等缺陷。\n（4）UV照射清洗：UV照射清除表面有机污染物，减弱胶层强度以便后续\n挑拣。\n（5）挑拣放置、最终目检：将切割好的清洁的芯片挑拣放置于盛载盘上，\n最终通过显微镜进一步目检。\n4、薄膜覆晶封装（COF）\n薄膜覆晶封装与玻璃覆晶封装的工艺差别在于与芯片直接接合的基板不同，\n以及薄膜覆晶封装需进行芯片成品测试。玻璃覆晶封装是将芯片引脚直接与玻璃\n基板接合，故只需切割成型，后续引脚接合由面板或模组厂商负责，而薄膜覆晶\n封装的软性电路基板（卷带）上通常会设计输入端和输出端引脚，需要公司先将\n芯片的金凸块与卷带上的内引脚接合，之后由面板或模组厂商将外引脚与玻璃基\n板接合，如下图所示：\n薄膜覆晶封装主要步骤的工艺流程图如下\n1-1-114"
+                }
+              ]
+            }
+          ],
+          "missing": "缺少本项目晶圆测试、玻璃覆晶封装和薄膜覆晶封装三组设备的实际安装台账及验收记录，也缺少将实装型号对应到实际工序顺序和用途的项目级记录。",
+          "next": "江苏汇成光电的本项目竣工验收或设备移交资料中，是否有按CP、COG、COF列明实装型号、台数、安装验收日期及对应工序的附件？"
+        }
+      },
+      "usage": {
+        "receipts": 3,
+        "seen": 0,
+        "unseen": 24,
+        "groups": [
+          {
+            "name": "晶圆测试设备",
+            "rows": 5,
+            "units": 150,
+            "read": 0,
+            "unused": 5
+          },
+          {
+            "name": "玻璃覆晶封装设备",
+            "rows": 14,
+            "units": 94,
+            "read": 0,
+            "unused": 14
+          },
+          {
+            "name": "薄膜覆晶封装设备",
+            "rows": 5,
+            "units": 24,
+            "read": 0,
+            "unused": 5
+          }
+        ],
+        "audit": {
+          "documentsWithExcerpts": 17,
+          "pagesWithExcerpts": 63,
+          "blankPages": 298,
+          "schedules": 2,
+          "rows": 38,
+          "inExcerpts": 13,
+          "sameScheduleInExcerpts": 11
+        }
+      },
+      "profile": {
+        "model": "JD79657",
+        "fingerprint": "57c407ab46c7bfc679eb81c38aea3e989aa8db9baf5c43e645ffd0b39a42ec58",
+        "documents": 333,
+        "pdfs": 19,
+        "pages": 36120,
+        "indexes": 5294,
+        "unmapped": 0,
+        "rejected": 0,
+        "tables": 10,
+        "anchors": [
+          {
+            "issuer": "天德钰",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "model": [
+              [
+                327,
+                "原因\n\n2020年较2019年毛利率上升15.57%，其中，单价变动对毛利率变动的影响\n为19.97%，单位成本变动对毛利率变动的影响为-4.40%。单价和单位成本均上\n升主要受发行人2020年JD79655产品和新产品JD79657产品销售占比上升的影\n响，具体如下：\n\n项目2020年度2019年度\n毛利贡献率\n\n\n1-1-327\n"
+              ],
+              [
+                328,
+                "产品收入占比；毛利贡献率合计=综合毛利率；产品结构\n对毛利率的影响数=（当年各产品毛利贡献率-上年各产品毛利贡献率）。\n\n由上表可知，发行人ESLDRIVERIC产品2020年毛利率上升主要受高性能\nJD79655产品和JD79657产品销售占比上升，毛利贡献率上升所致，主要分析如\n下：\n\n①发行人高毛利产品JD79655产品2020年由于取得终端客户标案，销售收\n入占比由2019年的5.63%上升至31.20%，拉升发行人2020年ESLDRIVERIC\n产品整体毛利率。\n\n②发行人为顺应不断发展的国内新零售市场"
+              ]
+            ],
+            "mentions": [
+              {
+                "page": 15,
+                "text": "器件有限公司\n华星光电指武汉华星光电科技有限公司\n群创光电指群创光电股份有限公司\n南京群志指南京群志光电有限公司\n佛山群志指佛山群志光电有限公司\n虹晶科技指虹晶科技股份有限公司\n信利指信利光电有限公司\n无锡威峰指无锡威峰科技股份有限公司\n新汇成指合肥新汇成微电子股份有限公司\n晶合、晶合集成、合\n指合肥晶合集成电路股份有限公司\n肥集成\n台积电指台湾积体电路制造股份有限公司\n世界先进指世界先进积体电路股份有限公司\n联电指联华电子股份有限公司\n华天科技指天水华天科技股份有限公司\n气派科技指气派科技股份有限公司\n元太科技指元太科技工业股份有限公司\nPRIME-MATIC\n指PRIM"
+              },
+              {
+                "page": 24,
+                "text": "4、杰出的供应链管理能力\n\n公司采用Fabless经营模式，主要从事芯片的研发、设计及销售，芯片生产\n及封装测试分别由晶圆生产及封装测试企业完成。公司注重产品质量的前端把控，\n与行业内知名的供应商如晶合、台积电、世界先进、联电、华天科技、新汇成等\n建立了良好的合作关系。其中，台积电、世界先进、联电均为国际领先的晶圆生\n产企业，晶合为显示驱动IC晶圆制造行业内领先的晶圆生产企业，华天科技为\n国际领先的封装测试企业，新汇成为行业内领先的凸块和显示驱动领域的封装测\n试企业。同时，公司注重晶圆及封测产能的合理布局，亦与行业内其他知名供应\n商如气派科技等建立了有效的合作关系。良好的合"
+              },
+              {
+                "page": 177,
+                "text": "4）杰出的供应链管理能力\n\n公司采用Fabless经营模式，主要从事芯片的研发、设计及销售，芯片生产\n及封装测试分别由晶圆生产及封装测试企业完成。公司注重产品质量的前端把控，\n与行业内知名的供应商如晶合、台积电、世界先进、联电、华天科技、新汇成等\n建立了良好的合作关系。其中，台积电、世界先进、联电均为国际领先的晶圆生\n产企业，晶合为显示驱动IC晶圆制造行业内领先的晶圆生产企业，华天科技为\n国际领先的封装测试企业，新汇成为行业内领先的凸块和显示驱动领域的封装测\n试企业。同时，公司注重晶圆及封测产能的合理布局，亦与行业内其他知名供应\n商如气派科技等建立了有效的合作关系。良好的合"
+              },
+              {
+                "page": 189,
+                "text": "及封装测试服务，主要供应商为晶圆制造企\n业及封装测试企业。报告期各期，公司前五大供应商情况如下：\n单位：万元\n序号供应商名称主要采购内容采购金额（万元）占比\n2021年度\n1合肥晶合集成电路股份有限公司晶圆34,501.1354.70%\n新汇成封装测试5,165.518.19%\n2江苏汇成光电有限公司封装测试580.430.92%\n小计5,745.949.11%\nInterhubTechnologyCo.,Ltd.晶圆1,969.183.12%\n3SYNICSolutionCo.,Ltd晶圆1,682.872.67%\n小计3,652.055.79%\n联芯集成电路制造（厦门）"
+              },
+              {
+                "page": 190,
+                "text": "8%\n2019年度\n1台湾积体电路制造股份有限公司晶圆8,532.5426.52%\n\n联华电子股份有限公司5,471.2817.01%\n晶圆\n2和舰芯片制造（苏州）股份有限公司3.770.01%\n\n小计5,475.0517.02%\n\n合肥新汇成微电子有限公司封装测试2,298.767.15%\n\n3江苏汇成光电有限公司封装测试1,415.504.40%\n\n小计3,714.2611.55%\n4世界先进积体电路股份有限公司晶圆3,459.1110.75%\n5合肥晶合集成电路股份有限公司晶圆2,466.107.67%\n\n合计23,647.0773.50%\n注：江苏汇成光电为合肥新汇"
+              },
+              {
+                "page": 191,
+                "text": "\n\n5SYNICSolutionCo.,Ltd2,215.046.88%\n\n合计22,147.8468.84%\n\n（2）封装测试供应商\n\n报告期各期，公司前五大封装测试供应商情况如下：\n序\n供应商名称采购金额（万元）占比\n号\n2021年\n新汇成5,165.518.19%\n1\n江苏汇成光电有限公司580.430.92%\n\n\n\n1-1-191\n"
+              },
+              {
+                "page": 192,
+                "text": ".95%\n3\n天水华天科技股份有限公司1.670.00%\n小计1,433.602.27%\n4宁波芯健半导体有限公司978.141.55%\n5广东气派科技有限公司786.991.25%\n合计11,341.5417.98%\n2020年度\n合肥新汇成微电子有限公司3,798.4810.03%\n1江苏汇成光电有限公司1,496.153.95%\n\n小计5,294.6313.98%\n华天科技（西安）有限公司844.272.23%\n\n2华天科技（昆山）电子有限公司687.671.82%\n\n小计1,531.954.05%\n3宁波芯健半导体有限公司916.322.42%\n4颀邦科技股份有限公"
+              },
+              {
+                "page": 362,
+                "text": "公司应付账款前五名情况如下：\n单位：万元\n序占期末应付账交易往\n公司名称金额账龄\n号款余额比例%来事项\n2021.12.31\nNexchipSemiconductor\n14,680.101年以内46.18原料款\nCorporation\n2新汇成1,439.781年以内14.21加工费\n3久元电子股份有限公司947.971年以内9.35加工费\n4颀邦科技股份有限公司772.791年以内7.62加工费\n5澄毅半导体股份有限公司354.031年以内3.49原料款\n合计8,194.6780.85\n2020.12.31\nNexchipSemiconductor\n11,581.131年"
+              },
+              {
+                "page": 363,
+                "text": "首次公开发行股票并在科创板上市招股说明书\n\n\n序占期末应付账交易往\n公司名称金额账龄\n号款余额比例%来事项\n合计4,243.5463.59\n2019.12.31\n1世界先进积体电路股份有限公司2,368.981年以内31.16原料款\n2江苏汇成光电有限公司753.271年以内9.91加工费\n3合肥新汇成微电子有限公司704.961年以内9.27加工费\n4SYNICSolutionCo.,Ltd596.151年以内7.84原料款\n5联华电子股份有限公司529.611年以内6.97原料款\n合计4,952.9765.15\n\n（3）预收款项\n\n报告期各期末，公司预收账款分别为662"
+              },
+              {
+                "page": 427,
+                "text": "与部分供应商签订\n了框架协议，就原材料质量标准/封装测试服务提供标准、交货方式、结算方式\n等内容进行约定，报告期内，发行人与部分主要供应商签订的正在履行的及履行\n完毕的重大采购框架协议如下：\n\n序号供应商名称签署日期采购标的及金额\n1合肥新汇成微电子有限公司2021/3/16以实际订单确定\n2江苏汇成光电有限公司2020/8/1以实际订单确定\n3江苏纳沛斯半导体有限公司2017/10/1以实际订单确定\n\n\n\n1-1-427\n"
+              }
+            ]
+          }
+        ]
+      },
+      "day": "2026-12-20",
+      "plan": {
+        "id": 0,
+        "project": "12吋先进制程新型显示驱动芯片晶圆测试与覆晶封装扩能项目",
+        "reason": "JD79657属天德钰，其招股书披露向江苏汇成光电采购封测服务。所选表为同类候选最新版，分三类、合计268台；仅为拟购清单，须核对实装，不证明该型号在此加工。",
+        "subject": "江苏汇成光电",
+        "topic": "江苏汇成光电晶圆测试与覆晶封装扩能项目实际装机、投产进度及工序",
+        "reports": [
+          "最新募集资金存放与实际使用情况专项报告",
+          "项目竣工环境保护验收报告"
+        ],
+        "terms": [
+          "江苏汇成光电",
+          "晶圆测试",
+          "玻璃覆晶封装",
+          "薄膜覆晶封装",
+          "设备到货",
+          "安装调试",
+          "实际设备清单",
+          "工艺流程"
+        ]
+      },
+      "table": {
+        "task": {
+          "owner": "MoonFind",
+          "baseline": "同一问题词的原版摘录窗口",
+          "read": 10,
+          "unused": 14,
+          "groups": [
+            {
+              "name": "晶圆测试设备",
+              "rows": 5,
+              "units": 150,
+              "read": 4,
+              "unused": 1
+            },
+            {
+              "name": "玻璃覆晶封装设备",
+              "rows": 14,
+              "units": 94,
+              "read": 4,
+              "unused": 10
+            },
+            {
+              "name": "薄膜覆晶封装设备",
+              "rows": 5,
+              "units": 24,
+              "read": 2,
+              "unused": 3
+            }
+          ],
+          "rawLines": 35
+        },
+        "history": [
+          {
+            "action": "编写",
+            "reason": "从行尾识别单位、数量、单价和金额，不固定名称与规格的列宽；排除说明和汇总行。",
+            "revision": "76894b847036a103a6423afef3db97a1d5b1f0936252f5e88e818dbe34fe87ed",
+            "passed": 2,
+            "matched": 24,
+            "unexpected": 0,
+            "missed": 0,
+            "accepted": true
+          },
+          {
+            "action": "复用",
+            "reason": "运行已保存的表格程序",
+            "revision": "76894b847036a103a6423afef3db97a1d5b1f0936252f5e88e818dbe34fe87ed",
+            "passed": 2,
+            "matched": 24,
+            "unexpected": 0,
+            "missed": 0,
+            "accepted": true
+          }
+        ],
+        "collector": {
+          "revision": "76894b847036a103a6423afef3db97a1d5b1f0936252f5e88e818dbe34fe87ed",
+          "passed": 2,
+          "program": {
+            "code": [
+              "fn collect(rows : Array[String], terms : Array[String], links : Bool, depth : Int) -> Array[Int] {",
+              "  fn digits(t : String) -> Bool { if t == \"\" { return false }; for c in t { if c < '0' || c > '9' { return false } }; true }",
+              "  fn integer(t : String) -> Bool { let a = t.split(\",\").to_array()",
+              "    for j,v in a { let x = v.to_owned(); if !digits(x) || (j > 0 && x.length() != 3) || (j == 0 && a.length() > 1 && x.length() > 3) { return false } }; a.length() > 0",
+              "  }",
+              "  fn amount(t : String) -> Bool { let a = t.split(\".\").to_array(); let n = a.length(); n > 0 && n <= 2 && integer(a[0].to_owned()) && (n == 1 || digits(a[1].to_owned())) }",
+              "  let out : Array[Int] = []",
+              "  for i,s in rows { let a = s.split(\" \").to_array(); let n = a.length()",
+              "    if n >= 6 && digits(a[0].to_owned()) && !s.contains(\"说明\") && !s.contains(\"合计\") && !s.contains(\"小计\") && !s.contains(\"总计\") && !amount(a[n-4].to_owned()) && integer(a[n-3].to_owned()) && amount(a[n-2].to_owned()) && amount(a[n-1].to_owned()) { out.push(i) }",
+              "  }",
+              "  out",
+              "}"
+            ],
+            "tests": [
+              {
+                "html": "<p>陈列器材</p><p>4 云纹 影像架 QX-2 套 12 1,234.50 14,814.00</p>",
+                "expect": "4 云纹 影像架 QX-2 套 12 1,234.50 14,814.00"
+              },
+              {
+                "html": "<p>6 陈列器材 小计 套 12 1,234.50 14,814.00</p>",
+                "expect": ""
+              }
+            ]
+          }
+        },
+        "source": {
+          "url": "https://static.cninfo.com.cn/finalpage/2024-05-14/1220042246.PDF",
+          "digest": "1d60e7ed8f234b25e87dd8d89664691ee3c25b2ff3fc72b99bc59618d4fed08e",
+          "title": "汇成股份：海通证券股份有限公司关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（2023年度财务数据更新版）",
+          "issuer": "汇成股份",
+          "date": "2024-05-14"
+        },
+        "rows": [
+          {
+            "ordinal": 1,
+            "name": "测试机 P-N4",
+            "unit": "台",
+            "count": 38,
+            "page": 43,
+            "line": 11,
+            "raw": "1    测试机              P-N4              台           38       540.00       20,520.00",
+            "section": "晶圆测试设备"
+          },
+          {
+            "ordinal": 2,
+            "name": "PROBER-N4 PROBER-N4",
+            "unit": "台",
+            "count": 70,
+            "page": 43,
+            "line": 12,
+            "raw": "2    PROBER-N4        PROBER-N4         台           70       110.00        7,700.00",
+            "section": "晶圆测试设备"
+          },
+          {
+            "ordinal": 3,
+            "name": "晶圆点测机 P-IK",
+            "unit": "台",
+            "count": 1,
+            "page": 43,
+            "line": 13,
+            "raw": "3    晶圆点测机            P-IK              台            1        96.38          96.38",
+            "section": "晶圆测试设备"
+          },
+          {
+            "ordinal": 4,
+            "name": "PROBER P-UF",
+            "unit": "台",
+            "count": 40,
+            "page": 43,
+            "line": 14,
+            "raw": "4    PROBER           P-UF              台           40       110.00        4,400.00",
+            "section": "晶圆测试设备"
+          },
+          {
+            "ordinal": 5,
+            "name": "descum 电浆清洗机 Descum",
+            "unit": "台",
+            "count": 1,
+            "page": 43,
+            "line": 15,
+            "raw": "5    descum 电浆清洗机     Descum            台            1       590.00         590.00",
+            "section": "晶圆测试设备"
+          },
+          {
+            "ordinal": 1,
+            "name": "全自动影像扫描机-AOI G-AI",
+            "unit": "台",
+            "count": 1,
+            "page": 43,
+            "line": 17,
+            "raw": "1    全自动影像扫描机-AOI     G-AI              台            1        75.15          75.15",
+            "section": "玻璃覆晶封装设备"
+          },
+          {
+            "ordinal": 2,
+            "name": "TrayAOI TrayAOI",
+            "unit": "台",
+            "count": 3,
+            "page": 43,
+            "line": 18,
+            "raw": "2    TrayAOI          TrayAOI           台            3       300.00         900.00",
+            "section": "玻璃覆晶封装设备"
+          },
+          {
+            "ordinal": 3,
+            "name": "自动束带机 G-BD",
+            "unit": "台",
+            "count": 4,
+            "page": 43,
+            "line": 19,
+            "raw": "3    自动束带机            G-BD              台            4         5.90          23.59",
+            "section": "玻璃覆晶封装设备"
+          },
+          {
+            "ordinal": 4,
+            "name": "发泡机 G-CO2",
+            "unit": "台",
+            "count": 10,
+            "page": 43,
+            "line": 20,
+            "raw": "4    发泡机              G-CO2             台           10        17.38         173.80",
+            "section": "玻璃覆晶封装设备"
+          },
+          {
+            "ordinal": 5,
+            "name": "涂布机 G-CW",
+            "unit": "台",
+            "count": 1,
+            "page": 43,
+            "line": 21,
+            "raw": "5    涂布机              G-CW              台            1        21.73          21.73",
+            "section": "玻璃覆晶封装设备"
+          },
+          {
+            "ordinal": 6,
+            "name": "全自动多功能晶圆贴膜机 G-DM",
+            "unit": "台",
+            "count": 1,
+            "page": 43,
+            "line": 22,
+            "raw": "6    全自动多功能晶圆贴膜机      G-DM              台            1       175.32         175.32",
+            "section": "玻璃覆晶封装设备"
+          },
+          {
+            "ordinal": 7,
+            "name": "切割机 G-DS",
+            "unit": "台",
+            "count": 22,
+            "page": 43,
+            "line": 23,
+            "raw": "7    切割机              G-DS              台           22       204.78        4,505.17",
+            "section": "玻璃覆晶封装设备"
+          },
+          {
+            "ordinal": 8,
+            "name": "雷射切割机 G-LS",
+            "unit": "台",
+            "count": 5,
+            "page": 43,
+            "line": 24,
+            "raw": "8    雷射切割机            G-LS              台            5       529.97        2,649.85",
+            "section": "玻璃覆晶封装设备"
+          },
+          {
+            "ordinal": 9,
+            "name": "真空包装机 G-PK",
+            "unit": "台",
+            "count": 3,
+            "page": 43,
+            "line": 25,
+            "raw": "9    真空包装机            G-PK              台            3         7.00          21.00",
+            "section": "玻璃覆晶封装设备"
+          },
+          {
+            "ordinal": 10,
+            "name": "全自动晶粒挑拣机 G-PP",
+            "unit": "台",
+            "count": 17,
+            "page": 43,
+            "line": 26,
+            "raw": "10   全自动晶粒挑拣机         G-PP              台           17       114.55        1,947.30",
+            "section": "玻璃覆晶封装设备"
+          },
+          {
+            "ordinal": 11,
+            "name": "3D 量测仪 3D 量测仪",
+            "unit": "台",
+            "count": 1,
+            "page": 43,
+            "line": 27,
+            "raw": "11   3D 量测仪           3D 量测仪            台            1       139.22         139.22",
+            "section": "玻璃覆晶封装设备"
+          },
+          {
+            "ordinal": 12,
+            "name": "厚度量测仪 G-TR",
+            "unit": "台",
+            "count": 1,
+            "page": 43,
+            "line": 28,
+            "raw": "12   厚度量测仪            G-TR              台            1       170.00         170.00",
+            "section": "玻璃覆晶封装设备"
+          },
+          {
+            "ordinal": 13,
+            "name": "UV 照射机 G-UV",
+            "unit": "台",
+            "count": 1,
+            "page": 43,
+            "line": 29,
+            "raw": "13   UV 照射机           G-UV              台            1       124.88         124.88",
+            "section": "玻璃覆晶封装设备"
+          },
+          {
+            "ordinal": 14,
+            "name": "正像金相显微镜 G-VC",
+            "unit": "台",
+            "count": 24,
+            "page": 43,
+            "line": 30,
+            "raw": "14   正像金相显微镜          G-VC              台           24         5.00         120.00",
+            "section": "玻璃覆晶封装设备"
+          },
+          {
+            "ordinal": 1,
+            "name": "测试机 F-N3",
+            "unit": "台",
+            "count": 3,
+            "page": 43,
+            "line": 32,
+            "raw": "1    测试机              F-N3              台            3       345.93        1,037.79",
+            "section": "薄膜覆晶封装设备"
+          },
+          {
+            "ordinal": 2,
+            "name": "内引脚接合机 F-IB",
+            "unit": "台",
+            "count": 6,
+            "page": 43,
+            "line": 33,
+            "raw": "2    内引脚接合机           F-IB              台            6       259.90        1,559.40",
+            "section": "薄膜覆晶封装设备"
+          },
+          {
+            "ordinal": 3,
+            "name": "镭射机 F-MK",
+            "unit": "台",
+            "count": 4,
+            "page": 43,
+            "line": 34,
+            "raw": "3    镭射机              F-MK              台            4       189.68         758.73",
+            "section": "薄膜覆晶封装设备"
+          },
+          {
+            "ordinal": 4,
+            "name": "烤箱 F-OV",
+            "unit": "台",
+            "count": 2,
+            "page": 43,
+            "line": 35,
+            "raw": "4    烤箱               F-OV              台            2         9.94          19.89",
+            "section": "薄膜覆晶封装设备"
+          },
+          {
+            "ordinal": 5,
+            "name": "点胶机 F-PT",
+            "unit": "台",
+            "count": 9,
+            "page": 43,
+            "line": 36,
+            "raw": "5    点胶机              F-PT              台            9       230.16        2,071.48",
+            "section": "薄膜覆晶封装设备"
+          }
+        ],
+        "groups": [
+          {
+            "name": "晶圆测试设备",
+            "rows": 5,
+            "units": 150,
+            "read": 5,
+            "unused": 0
+          },
+          {
+            "name": "玻璃覆晶封装设备",
+            "rows": 14,
+            "units": 94,
+            "read": 14,
+            "unused": 0
+          },
+          {
+            "name": "薄膜覆晶封装设备",
+            "rows": 5,
+            "units": 24,
+            "read": 5,
+            "unused": 0
+          }
+        ],
+        "count": 268,
+        "remaining": 0,
+        "totalLine": "                 合计                      -        268   -            49,800.67",
+        "totalPage": 44,
+        "balanced": true
+      },
+      "extra": 5,
+      "lookup": {
+        "follow": {
+          "ids": [
+            52,
+            30,
+            27,
+            29,
+            28,
+            94
+          ],
+          "subject": "江苏汇成光电有限公司",
+          "keyword": "江苏汇成光电 12吋先进制程新型显示驱动芯片晶圆测试与覆晶封装扩能项目 竣工环境保护验收",
+          "terms": [
+            "实际建设内容",
+            "实际设备清单",
+            "安装调试",
+            "试生产",
+            "工艺流程",
+            "晶圆测试",
+            "玻璃覆晶封装",
+            "薄膜覆晶封装"
+          ],
+          "why": "优先用结项公告、募资专项和保荐跟踪核对进度，以半年报和调研记录补充投产线索。结项不等于设备到位；另寻竣工验收报告，逐项比对实装设备和实际工序。"
+        },
+        "trials": [
+          {
+            "url": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+            "status": "已查接口",
+            "rows": 40,
+            "query": "688403 12吋先进制程新型显示驱动芯片晶圆测试与覆晶封装扩能项目",
+            "digest": "a3bbd6367ce0ce8ac7957d23cb3694f10b0d1f888705c3f6b175da353613a990"
+          },
+          {
+            "url": "https://np-anotice-stock.eastmoney.com/api/security/ann",
+            "digest": "54ecca4f69a2dfaef0f81e3fd6196485685237198f424ee8d7bd3ceebc21678d",
+            "rows": 97,
+            "status": "发行人索引"
+          },
+          {
+            "url": "https://static.cninfo.com.cn/finalpage/2026-06-30/1225396961.PDF",
+            "title": "汇成股份：关于向不特定对象发行可转换公司债券募投项目结项并注销募集资金专户的公告",
+            "status": "复用原件"
+          },
+          {
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-13/1225469608.PDF",
+            "title": "汇成股份：2026年半年度募集资金存放、管理与实际使用情况专项报告",
+            "digest": "ee4fd72344e3bec9c96cb069f24ac1fec769f356f177ca147861de48ca35b27d",
+            "status": "读取原件",
+            "pages": 8
+          },
+          {
+            "url": "https://static.cninfo.com.cn/finalpage/2026-09-01/1225536687.PDF",
+            "title": "汇成股份：国泰海通证券股份有限公司关于合肥新汇成微电子股份有限公司2026年度持续督导半年度跟踪报告",
+            "digest": "5e145d1d39b1e4ca0808b0cebf7c314a8a28e889e3b10b956d22735efb698be9",
+            "status": "读取原件",
+            "pages": 26
+          },
+          {
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-13/1225469610.PDF",
+            "title": "汇成股份：2026年半年度报告",
+            "digest": "41fac4bfca1e39704395a31ccc13bde1f9996bd9c7ea6c116656d6045125c64a",
+            "status": "读取原件",
+            "pages": 224
+          },
+          {
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN202608171828061551_1.pdf",
+            "title": "汇成股份:合肥新汇成微电子股份有限公司投资者关系活动记录表(2026年8月14日)",
+            "digest": "e74e310864d844c713b8142d63128113028fa977c6aa95f826f8fb2561fd2c57",
+            "status": "读取原件",
+            "pages": 4
+          },
+          {
+            "url": "https://static.cninfo.com.cn/finalpage/2026-03-20/1225019905.PDF",
+            "title": "汇成股份：2025年度募集资金存放与实际使用情况专项报告",
+            "digest": "902b333f42e3767096435704b75baaa18852351ea50c218794424b24ebcd00da",
+            "status": "读取原件",
+            "pages": 10
+          }
+        ],
+        "web": {
+          "index": "https://search.brave.com/search",
+          "index_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "query": "\"江苏汇成光电有限公司\" 江苏汇成光电 12吋先进制程新型显示驱动芯片晶圆测试与覆晶封装扩能项目 竣工环境保护验收",
+          "matches": 0,
+          "attempts": 0,
+          "trials": [],
+          "failures": [
+            "https://search.brave.com/search"
+          ],
+          "documents": [],
+          "reused": []
+        }
+      },
+      "editions": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2024-05-09/1220010831.PDF",
+          "digest": "6cb3a474a38719334989ae61d0620ebb4db718ab0bac824bcfc329b25374a827",
+          "page": 43,
+          "title": "汇成股份：海通证券股份有限公司关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（2023年度财务数据更新版）",
+          "date": "2024-05-09",
+          "sameRows": true,
+          "matched": 24,
+          "missed": 0,
+          "extra": 0,
+          "balanced": true
+        },
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2023-11-04/1218246824.PDF",
+          "digest": "4b393641780f7505e60a0c9a69631f5941eb4a48d538c51822bf053d59187dce",
+          "page": 43,
+          "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（修订稿）",
+          "date": "2023-11-04",
+          "sameRows": true,
+          "matched": 24,
+          "missed": 0,
+          "extra": 0,
+          "balanced": true
+        },
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2023-10-25/1218137841.PDF",
+          "digest": "b3ba965650ac0e1df26526b011c5ceb5630e40a460659b198a96605698aecdc8",
+          "page": 43,
+          "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（修订稿）",
+          "date": "2023-10-25",
+          "sameRows": true,
+          "matched": 24,
+          "missed": 0,
+          "extra": 0,
+          "balanced": true
+        },
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF",
+          "digest": "c8ae5517c309da197fd43b779a85428870016bfc126dc86be90fb25e62047996",
+          "page": 40,
+          "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告",
+          "date": "2023-09-23",
+          "sameRows": true,
+          "matched": 24,
+          "missed": 0,
+          "extra": 0,
+          "balanced": true
+        }
+      ],
+      "controls": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2024-05-14/1220042246.PDF",
+          "digest": "1d60e7ed8f234b25e87dd8d89664691ee3c25b2ff3fc72b99bc59618d4fed08e",
+          "page": 40,
+          "title": "汇成股份：海通证券股份有限公司关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（2023年度财务数据更新版）",
+          "date": "2024-05-14",
+          "sameRows": false,
+          "matched": 14,
+          "missed": 0,
+          "extra": 0,
+          "balanced": true
+        }
+      ],
+      "status": {
+        "files": 17,
+        "excerpts": 35,
+        "findings": [
+          {
+            "claim": "2024年8月5日募集说明书载明，本项目由江苏汇成光电有限公司实施，建设地点为江苏省扬州市高新区金荣路19号现有厂房。",
+            "sources": [
+              {
+                "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集说明书",
+                "date": "2024-08-05",
+                "url": "https://static.cninfo.com.cn/finalpage/2024-08-05/1220791445.PDF",
+                "digest": "fbd9a216553c7dcb1b962ddbccd764b4c88ee80503bda1b4c2eb93b2f9b9fb11",
+                "page": 217,
+                "text": "（3）所得税测算\n增值税按照 13%测算；城市维护建设税、教育费附加税、地方教育附加税分\n别按照增值税的 7%、3%、2%进行计提；企业所得税率按 15%测算。\n7、项目的立项、土地、环保等有关报批事项\n本项目在合肥市新站区合肥综合保税区内项王路 8 号现有厂房进行建设，公\n司已取得本项目建设地所属地块的不动产权证书。本项目已完成项目备案手续\n（项目备案号：2306-340163-04-05-470278），已取得环评批复（环建审﹝2023﹞\n12038 号）。\n（二）12 吋先进制程新型显示驱动芯片晶圆测试与覆晶封装扩能项目\n1、项目概况\n本项目的实施主体为公司的全资子公司江苏汇成光电有限公司，项目建设地\n点为江苏省扬州市高新区金荣路 19 号，项目总投资 56,099.47 万元，计划建设期\n为 36 个月。本项目利用现有厂房进行扩产建设，拟在现有业务的基础上，结合\n当前市场需求和技术发展趋势，通过购置先进的设备，扩大新型显示驱动芯片晶\n圆测试（CP）、玻璃覆晶封装（COG）和薄膜覆晶封装（COF）的生产规模。\n本项目建成后，将有效提高公司生产能力，满足下游市场需求，扩大公司在行业\n的影响力，提高盈利能力。\n1-1-216"
+              }
+            ]
+          },
+          {
+            "claim": "2024年8月5日募集说明书列明，本项目拟扩充晶圆测试（CP）、玻璃覆晶封装（COG）和薄膜覆晶封装（COF），金凸块制造扩能属另一同批项目。",
+            "sources": [
+              {
+                "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集说明书",
+                "date": "2024-08-05",
+                "url": "https://static.cninfo.com.cn/finalpage/2024-08-05/1220791445.PDF",
+                "digest": "fbd9a216553c7dcb1b962ddbccd764b4c88ee80503bda1b4c2eb93b2f9b9fb11",
+                "page": 217,
+                "text": "（3）所得税测算\n增值税按照 13%测算；城市维护建设税、教育费附加税、地方教育附加税分\n别按照增值税的 7%、3%、2%进行计提；企业所得税率按 15%测算。\n7、项目的立项、土地、环保等有关报批事项\n本项目在合肥市新站区合肥综合保税区内项王路 8 号现有厂房进行建设，公\n司已取得本项目建设地所属地块的不动产权证书。本项目已完成项目备案手续\n（项目备案号：2306-340163-04-05-470278），已取得环评批复（环建审﹝2023﹞\n12038 号）。\n（二）12 吋先进制程新型显示驱动芯片晶圆测试与覆晶封装扩能项目\n1、项目概况\n本项目的实施主体为公司的全资子公司江苏汇成光电有限公司，项目建设地\n点为江苏省扬州市高新区金荣路 19 号，项目总投资 56,099.47 万元，计划建设期\n为 36 个月。本项目利用现有厂房进行扩产建设，拟在现有业务的基础上，结合\n当前市场需求和技术发展趋势，通过购置先进的设备，扩大新型显示驱动芯片晶\n圆测试（CP）、玻璃覆晶封装（COG）和薄膜覆晶封装（COF）的生产规模。\n本项目建成后，将有效提高公司生产能力，满足下游市场需求，扩大公司在行业\n的影响力，提高盈利能力。\n1-1-216"
+              },
+              {
+                "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集说明书",
+                "date": "2024-08-05",
+                "url": "https://static.cninfo.com.cn/finalpage/2024-08-05/1220791445.PDF",
+                "digest": "fbd9a216553c7dcb1b962ddbccd764b4c88ee80503bda1b4c2eb93b2f9b9fb11",
+                "page": 224,
+                "text": "合肥新汇成微电子股份有限公司 向不特定对象发行可转换公司债券募集说明书\n（二）募投项目实施将促进公司科技创新水平提升\n“12吋先进制程新型显示驱动芯片晶圆金凸块制造与晶圆测试扩能项目”和\n“12吋先进制程新型显示驱动芯片晶圆测试与覆晶封装扩能项目”都是公司利用\n现有厂区，在现有技术及工艺的基础上进行的产能扩充。项目达产后，前者将形\n成公司每年新增晶圆金凸块制造240,000.00片、晶圆测试54,000.00片的生产能力，\n后者将形成公司每年新增晶圆测试68,400.00片、玻璃覆晶封装20,400.00万颗、薄\n膜覆晶封装9,600.00万颗的生产能力，在保证产品良率的同时，提升产品技术水\n平和生产效率，巩固并提升公司的市场地位和综合竞争力，进一步提高相关产品\n的市场占有率。“补充流动资金项目”主要满足业务规模扩大带动的营运资金需\n求、研发投入的资金需求，将帮助公司夯实研发的软硬件基础，进一步提升研发\n实力。\n四、本次募投项目相关既有业务的发展概况、扩大业务规模的必要性\n及新增产能规模的合理性\n（一）本次募投项目相关既有业务的发展概况\n本次募投项目募集资金系用于扩大公司显示驱动芯片封装测试业务的规模。"
+              }
+            ]
+          },
+          {
+            "claim": "2026年6月30日公告将本项目与金凸块制造及晶圆测试扩能项目一并结项，并与补充流动资金合并披露为已达到预定可使用状态或完成投入。",
+            "sources": [
+              {
+                "title": "汇成股份：关于向不特定对象发行可转换公司债券募投项目结项并注销募集资金专户的公告",
+                "date": "2026-06-30",
+                "url": "https://static.cninfo.com.cn/finalpage/2026-06-30/1225396961.PDF",
+                "digest": "3f5bf4ab30d7004c70fc2cd5cd22db0948935a8857d3b71555bdc4154e2c1d74",
+                "page": 1,
+                "text": "合肥新汇成微电子股份有限公司\n关于向不特定对象发行可转换公司债券募投项目结\n项并注销募集资金专户的公告\n本公司董事会及全体董事保证本公告内容不存在任何虚假记载、误导性陈\n述或者重大遗漏，并对其内容的真实性、准确性和完整性依法承担法律责任。\n合肥新汇成微电子股份有限公司（以下简称“公司”）向不特定对象发行\n可转换公司债券募集资金投资项目“12 吋先进制程新型显示驱动芯片晶圆金凸\n块制造与晶圆测试扩能项目”、“12 吋先进制程新型显示驱动芯片晶圆测试与\n覆晶封装扩能项目”和“补充流动资金”均已达到预定可使用状态或完成投入，\n公司决定将“12 吋先进制程新型显示驱动芯片晶圆金凸块制造与晶圆测试扩能\n项目”和“12 吋先进制程新型显示驱动芯片晶圆测试与覆晶封装扩能项目”结\n项并注销相应募集资金专户。根据《上海证券交易所科创板上市公司自律监管\n指引第 1 号——规范运作》等相关规定，本次募投项目结项无需董事会审议，\n亦无需保荐机构发表意见。现将相关情况公告如下：\n一、募集资金基本情况\n根据中国证券监督管理委员会《关于同意合肥新汇成微电子股份有限公司\n向不特定对象发行可转换公司债券注册的批复》（证监许可〔2024〕883 号），\n公司由主承销商采用余额包销方式，向不特定对象发行可转换公司债券\n11,487,000 张 ， 每张 面 值 为 人 民币 100.00 元 ， 按 面 值 发 行 ， 共计 募 集 资 金\n1,148,700,000.00 元，坐扣承销和保荐费用 3,500,000.00 元(不含税)后的募集资金\n为 1,145,200,000.00 元，已由主承销商于 2024 年 8 月 13 日汇入公司募集资金监"
+              }
+            ]
+          },
+          {
+            "claim": "2026年8月13日募集资金专项报告将本项目达到预定可使用状态的日期列为2026年6月，未列明逐台设备安装或验收日期。",
+            "sources": [
+              {
+                "title": "汇成股份：2026年半年度募集资金存放、管理与实际使用情况专项报告",
+                "date": "2026-08-13",
+                "url": "https://static.cninfo.com.cn/finalpage/2026-08-13/1225469608.PDF",
+                "digest": "ee4fd72344e3bec9c96cb069f24ac1fec769f356f177ca147861de48ca35b27d",
+                "page": 7,
+                "text": "显示驱动芯片晶圆 建设 6月 1,656 用\n金凸块制造与晶圆 .22\n测试扩能项目\n12 吋先进制程新型 50,028.58 28.58 100.06\n显示驱动芯片晶圆 生产 2026 年 753.4 不适\n否 50,000.00 50,000.00 50,000.00 否\n测试与覆晶封装扩 建设 6月 8 用\n能项目\n补充流动资金 29,256.81 4.02 100.01 不适 不适\n其他 否 29,870.00 29,252.79 29,252.79 否\n用 用\n-\n合计 114,870.00 114,252.79 114,252.79 2,032.41 114,362.49 109.70 — 902.7 — —\n4\n未达到计划进度原\n因（分具体募投项 无"
+              }
+            ]
+          }
+        ],
+        "missing": "仍缺扬州现场可归属本项目的设备清单、安装及验收记录和分工序生产记录，无法核实实际装机型号、台数、安装时间及投产状态。",
+        "next": "独立追查扬州金荣路19号本项目的竣工验收材料，将设备验收单与固定资产台账、分工序生产记录交叉核对，确认哪些设备为本项目新增、何时装机并投入运行。"
+      }
+    },
     "links": [
       {
         "from": "JD79657",
@@ -31010,9 +32575,114 @@
             "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书项目2021年2020年2019年变动比率44.43%-9.09%-8.33%（三）主要能源供应情况公司从事芯片的研发及销售，不从事具体生产工作，所需能源主要为日常经营使用的少量水电，由当地相关部门配套供应，报告期内供应稳定。（四）前五大供应商采购情况1、前五大供应商情况公司主要采购内容为原材料晶圆及封装测试服务，主要供应商为晶圆制造企业及封装测试企业。报告期各期，公司前五大供应商情况如下：单位：万元序号供应商名称主要采购内容采购金额（万元）占比2021年度1合肥晶合集成电路股份有限公司晶圆34,501.1354.70%新汇成封装测试5,165.518.19%2江苏汇成光电有限公司封装测试580.430.92%小计5,745.949.11%InterhubTechnologyCo.,Ltd.晶圆1,969.183.12%3SYNICSolutionCo.,Ltd晶圆1,682.872.67%小计3,652.055.79%联芯集成电路制造（厦门）有限公司晶圆1,819.442.88%联华电子股份有限公司晶圆1,752.312.78%4和舰芯片制造（苏州）股份有限公司晶圆77.060.12%小计3,648.815.79%5HI-STEPTechnologyLtd晶圆2,658.464.22%合计50,206.3979.60%2020年度1合肥晶合集成电路股份有限公司晶圆12,776.0133.75%2世界先进积体电路股份有限公司晶圆6,728.7317.77%合肥新汇成微电子有限公司封装测试3,798.4810.03%3江苏汇成光电有限公司封装测试1,496.153.95%小计5,294.6313.98%1-1-189"
           }
         ]
+      },
+      {
+        "from": "金凸块制造",
+        "to": "江苏汇成光电有限公司",
+        "item": "2022年度扬州市创新型企业50强报道列为显示驱动芯片主营工序，未披露适用型号。",
+        "scope": "企业",
+        "stage": "工艺",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "web-www.jsstb.gov.cn",
+            "issuer": "www.jsstb.gov.cn",
+            "title": "台企汇成光电、永道射频入选2022年度扬州市创新型企业50强",
+            "date": "",
+            "url": "https://www.jsstb.gov.cn/yangzhou/202305/t20230519_12535762.htm",
+            "digest": "ae1171eaf4262c7cc17e1b2cb6ee596fb3b1b750edd21f4fc7b36be6f8af9740",
+            "page": 1,
+            "text": "江苏汇成光电有限公司成立于2011年，主营业务为显示驱动芯片的金凸块制造及封装测试服务。今年3月该公司通过市级开工认定的12吋晶圆凸块封测生产线技术改造项目，引进DN4测试机等相关设备，可形成年产12万片12吋晶圆测试、18000万颗玻璃覆晶封装的生产能力。",
+            "kind": "项目查证"
+          }
+        ]
+      },
+      {
+        "from": "P-N4",
+        "to": "汇成股份",
+        "item": "2023年问询回复的晶圆测试设备表列P-N4测试机38台，未证实已购置或投用。",
+        "scope": "企业",
+        "stage": "设备",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688403",
+            "issuer": "汇成股份",
+            "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告",
+            "date": "2023-09-23",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF",
+            "digest": "c8ae5517c309da197fd43b779a85428870016bfc126dc86be90fb25e62047996",
+            "page": 40,
+            "text": "               设备名称           型号                              单价（万元）\n号                                                位       量                       （万元）\n一    晶圆测试设备               -                  -       -        -                  -\n1    测试机                  P-N4               台           38             540.00       20,520.00\n2    PROBER-N4            PROBER-N4          台           70             110.00        7,700.00",
+            "kind": "项目查证"
+          }
+        ]
+      },
+      {
+        "from": "PROBER-N4",
+        "to": "汇成股份",
+        "item": "2023年问询回复的晶圆测试设备表列PROBER-N4共70台，未证实已购置或投用。",
+        "scope": "企业",
+        "stage": "设备",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688403",
+            "issuer": "汇成股份",
+            "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告",
+            "date": "2023-09-23",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF",
+            "digest": "c8ae5517c309da197fd43b779a85428870016bfc126dc86be90fb25e62047996",
+            "page": 40,
+            "text": "               设备名称           型号                              单价（万元）\n号                                                位       量                       （万元）\n一    晶圆测试设备               -                  -       -        -                  -\n1    测试机                  P-N4               台           38             540.00       20,520.00\n2    PROBER-N4            PROBER-N4          台           70             110.00        7,700.00",
+            "kind": "项目查证"
+          }
+        ]
+      },
+      {
+        "from": "晶圆凸块封装、测试项目（一期）",
+        "to": "汇成股份",
+        "item": "2023年报列示2017年环评批复环建审〔2017〕85号，未披露投产时间。",
+        "scope": "企业",
+        "stage": "工厂",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688403",
+            "issuer": "汇成股份",
+            "title": "汇成股份：2023年年度报告",
+            "date": "2024-04-20",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+            "digest": "7962b0477318a58c9ee000ec93d52110bba2b3fbc37afee0bf19c3fe5c220432",
+            "page": 70,
+            "text": "        晶圆凸块封装、测试生产厂房工程项目              环建审（新）字〔2016〕83 号\n        12 吋先进制程新型显示驱动芯片晶圆测试与覆晶\n                                       扬环审批（2023）05-51 号\n        封装扩能项目\n        年产 12 万片 12 吋晶圆凸块封测生产线技术改造 …                                        环建审〔2023〕12038 号\n        与晶圆测试扩能项目\n汇成股份    12 吋显示驱动芯片封测扩能项目               环建审〔2021〕12034 号\n        晶圆凸块封装、测试项目（一期）                环建审〔2017〕85 号\n        晶圆凸块封装、测试生产厂房工程项目              环建审（新）字〔2016〕83 号\n        12 吋先进制程新型显示驱动芯片晶圆测试与覆晶\n                                       扬环审批（2023）05-51 号\n        封装扩能项目\n        年产 12 万片 12 吋晶圆凸块封测生产线技术改造\n                                       扬环审批（2023）05-33 号\n江苏汇成    项目\n        新建年产晶圆凸块 43.2 万片生产项目           扬环审批（2022）05-23 号\n        LCD 驱动 IC 封测生产线技术改造项目          扬邗环审〔2018〕52 号 …         晶圆凸块封装、测试项目（一期）                环建审〔2017〕85 号\n        晶圆凸块封装、测试生产厂房工程项目              环建审（新）字〔2016〕83 号\n        12 吋先进制程新型显示驱动芯片晶圆测试与覆晶\n                                       扬环审批（2023）05-51 号\n        封装扩能项目\n        年产 12 万片 12 吋晶圆凸块封测生产线技术改造\n                                       扬环审批（2023）05-33 号\n江苏汇成    项目\n        新建年产晶圆凸块 43.2 万片生产项目           扬环审批（2022）05-23 号\n        LCD 驱动 IC 封测生产线技术改造项目          扬邗环审〔2018〕52 号\n        LCD 驱动 IC 封装测试项目               扬邗环审〔2012〕2 号\n4. 突发环境事件应急预案\n√适用 □不适用 …         晶圆凸块封装、测试生产厂房工程项目              环建审（新）字〔2016〕83 号\n        12 吋先进制程新型显示驱动芯片晶圆测试与覆晶\n                                       扬环审批（2023）05-51 号\n        封装扩能项目\n        年产 12 万片 12 吋晶圆凸块封测生产线技术改造\n                                       扬环审批（2023）05-33 号\n江苏汇成    项目\n        新建年产晶圆凸块 43.2 万片生产项目           扬环审批（2022）05-23 号\n        LCD 驱动 IC 封测生产线技术改造项目          扬邗环审〔2018〕52 号\n        LCD 驱动 IC 封装测试项目               扬邗环审〔2012〕2 号\n4. 突发环境事件应急预案\n√适用 □不适用\n  公司按照《国家突发环境事故应急预案》等相关要求，已编制完成《突发环境事件应急预案》，",
+            "kind": "项目查证"
+          }
+        ]
+      },
+      {
+        "from": "晶圆凸块封装、测试生产厂房工程项目",
+        "to": "汇成股份",
+        "item": "2023年报列示2016年环评批复环建审（新）字〔2016〕83号，未披露投产时间。",
+        "scope": "企业",
+        "stage": "工厂",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688403",
+            "issuer": "汇成股份",
+            "title": "汇成股份：2023年年度报告",
+            "date": "2024-04-20",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+            "digest": "7962b0477318a58c9ee000ec93d52110bba2b3fbc37afee0bf19c3fe5c220432",
+            "page": 70,
+            "text": "        晶圆凸块封装、测试生产厂房工程项目              环建审（新）字〔2016〕83 号\n        12 吋先进制程新型显示驱动芯片晶圆测试与覆晶\n                                       扬环审批（2023）05-51 号\n        封装扩能项目\n        年产 12 万片 12 吋晶圆凸块封测生产线技术改造 …                                        环建审〔2023〕12038 号\n        与晶圆测试扩能项目\n汇成股份    12 吋显示驱动芯片封测扩能项目               环建审〔2021〕12034 号\n        晶圆凸块封装、测试项目（一期）                环建审〔2017〕85 号\n        晶圆凸块封装、测试生产厂房工程项目              环建审（新）字〔2016〕83 号\n        12 吋先进制程新型显示驱动芯片晶圆测试与覆晶\n                                       扬环审批（2023）05-51 号\n        封装扩能项目\n        年产 12 万片 12 吋晶圆凸块封测生产线技术改造\n                                       扬环审批（2023）05-33 号\n江苏汇成    项目\n        新建年产晶圆凸块 43.2 万片生产项目           扬环审批（2022）05-23 号\n        LCD 驱动 IC 封测生产线技术改造项目          扬邗环审〔2018〕52 号 …         晶圆凸块封装、测试项目（一期）                环建审〔2017〕85 号\n        晶圆凸块封装、测试生产厂房工程项目              环建审（新）字〔2016〕83 号\n        12 吋先进制程新型显示驱动芯片晶圆测试与覆晶\n                                       扬环审批（2023）05-51 号\n        封装扩能项目\n        年产 12 万片 12 吋晶圆凸块封测生产线技术改造\n                                       扬环审批（2023）05-33 号\n江苏汇成    项目\n        新建年产晶圆凸块 43.2 万片生产项目           扬环审批（2022）05-23 号\n        LCD 驱动 IC 封测生产线技术改造项目          扬邗环审〔2018〕52 号\n        LCD 驱动 IC 封装测试项目               扬邗环审〔2012〕2 号\n4. 突发环境事件应急预案\n√适用 □不适用 …         晶圆凸块封装、测试生产厂房工程项目              环建审（新）字〔2016〕83 号\n        12 吋先进制程新型显示驱动芯片晶圆测试与覆晶\n                                       扬环审批（2023）05-51 号\n        封装扩能项目\n        年产 12 万片 12 吋晶圆凸块封测生产线技术改造\n                                       扬环审批（2023）05-33 号\n江苏汇成    项目\n        新建年产晶圆凸块 43.2 万片生产项目           扬环审批（2022）05-23 号\n        LCD 驱动 IC 封测生产线技术改造项目          扬邗环审〔2018〕52 号\n        LCD 驱动 IC 封装测试项目               扬邗环审〔2012〕2 号\n4. 突发环境事件应急预案\n√适用 □不适用\n  公司按照《国家突发环境事故应急预案》等相关要求，已编制完成《突发环境事件应急预案》，",
+            "kind": "项目查证"
+          }
+        ]
       }
     ],
-    "rounds": 31
+    "rounds": 32
   },
   "trails": [
     {

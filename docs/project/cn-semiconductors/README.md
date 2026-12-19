@@ -17,6 +17,14 @@ MoonProp 的 [v1 底图](../../../raw/domains/industry/cn-semiconductors/v1/mani
 - [区域样本](../../../public/semiconductors/index.html#regions)采用 19 份地方报道、项目名录、规划等，链接到相关企业供追查。企业登记地址仅保留省级信息。当地规划、在建工程、现场验证和产线量产分开理解。
 - [探索缺口](../../../public/semiconductors/index.html#gaps)保留 MoonTown 两轮对话结果、失联主体、样本范围和导出表。另见[研究笔记](../../../wiki/queries/cn-semiconductors.md)。
 
+## 单品设备复查
+
+第 32 轮后的[设备明细](../../../public/semiconductors/index.html#product/inventory)把 24 行原始清单、项目进展与公司工艺分开。可下载[拟购设备 CSV](equipment-budget.csv)。本次不增加底图边，也不将项目、机台或工艺自动写入型号关系。
+
+- [首次隔离试验](archive-run.json)使用当时的 329 份缓存，其中 15 份有原 PDF。只传型号，旧关键词摘录模拟命中 0 行。新采集器编译后读回全部明细，在同源的四个其他版本上复用。另在另一张表上读回 14 行，仅检验迁移能力。
+- [独立复跑](archive-replication.json)换空目录，只复制 333 份披露对应的索引、缓存、19 份原 PDF 和已暂停的搜索服务标志。无历史摘录、采集器、人工入口、项目计划或复查缓存。首次从生成程序到后续检索约 161 秒，同资料重跑并复用约 7.6 秒，离线回放与第二次报告完全一致。两个报告保留实际程序、测试、引用和检索失败。
+- [正式工作区](research.json)的 `product.inventory` 为第三个程序的输出。历史摘录只在取证后用于计算覆盖，`usage.audit` 中全库可识别的 38 行与目标项目的 24 行是两种口径。历史覆盖不包含后来的复查输出。三个程序结果按分组、设备名称规格、单位和数量比较。后续检索的材料和工序结论随自主选词有差异。
+
 ## 更新研究记录
 
 [MoonTown 运行说明](../../../../moontown/docs/project/semiconductor-research.md)说明如何续接全图第 27 轮或单品第 27 轮。新会话可从已有企业对转向同页出现的伙伴，继续查产品、工厂、协作和技术演化。双向查证缺一方时保留单方证据。初始矩阵和 CSV 不计后来补充的 7 条原文摘录。

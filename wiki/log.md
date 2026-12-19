@@ -240,3 +240,21 @@ rejected_facts_count: 2
 wiki_pages_changed_count: 3
 book_changed: yes
 ```
+
+## 2026-12-20 03:21 CST · JD79657 archive review after round 32
+
+- Compared [two isolated runs](../docs/project/cn-semiconductors/README.md) with the live archive. All three programs recovered the same 24 budget lines. 11 of those lines had complete matches across earlier excerpts. A separate 14-line schedule served as a transfer test.
+- Filed [project progress and company process steps](./queries/cn-semiconductors.md#jd79657-存量复查). Of ten cited document URLs across the runs, five were absent from the previous journal. Repeated editions and mirrors add no independent corroboration. The project reached completion. Equipment-level installation and a JD79657 lot remain open.
+
+```text
+standing_goal_decision: update
+delta_score: 60
+new_source_count: 5
+next_check_hint: normal
+checked_sources_count: 10
+new_sources_found: 5
+accepted_facts_count: 6
+rejected_facts_count: 2
+wiki_pages_changed_count: 3
+book_changed: yes
+```

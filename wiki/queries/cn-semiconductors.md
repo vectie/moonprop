@@ -5,7 +5,7 @@ summary: "按供需双方、配套工作与年份复查，区分企业往来、�
 review_status: pending-review
 source_quality: partial
 tags: [query, industry, semiconductor]
-updated_at: 1797706522000
+updated_at: 1797708066000
 ---
 
 # 国内半导体产业链可以追到哪一层
@@ -112,6 +112,18 @@ MoonFind 首次补查下载了审核问询回复，返回的摘录没有覆盖�
 | COF 薄膜覆晶封装 | 764 ㎡ | 24 台 | F-N3 测试机 3 台、F-IB 内引脚接合机 6 台、F-PT 点胶机 9 台 |
 
 设备表 24 行的数量加总与[第 44 页合计](https://static.cninfo.com.cn/finalpage/2024-05-14/1220042246.PDF#page=44)一致，共 268 台。装修改造工程量另有仓库 960 ㎡。设备预算不能证明实际采购、装机、设备编号、生产批次或工序顺序。[竣工环保验收公示](https://zhuohuan-ep.com/mes/18_908)只找到检索线索，监测报告表未读到，继续追实际建设与环评对照表。
+
+## JD79657 存量复查
+
+第 32 轮后，MoonTown 只向 MoonFind 传入型号。两次隔离复跑没有人工入口、关键词、页码、预期结果、之前的计划或程序。[第一次](../../docs/project/cn-semiconductors/archive-run.json)有 329 份资料，其中 15 份为原 PDF。[第二次](../../docs/project/cn-semiconductors/archive-replication.json)有 333 份资料，其中 19 份为原 PDF。都从既有披露库出发，未测试从空白网络重建资料库。系统从[天德钰招股书](https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF#page=189)找到企业间的封测采购关系。由此选出的扩能项目只是协作方调查对象。
+
+**遗漏了多少。** [正式复查](../../public/semiconductors/index.html#product/inventory)在原件中找到 10 张带有序号、数量、单价和金额的表。按逐行内容合并相同版本后有两张、38 行，历史摘录完整保留其中 13 行。目标项目五版共 24 行，历史摘录跨版命中 11 行，尚差 13 行。单看最新版本，有摘要及网址匹配的三次历史取证，保留了表头，没有完整明细。用本次正式复查的检索词重跑旧方法能取到 10 行。这里只计算可识别明细，未按页数推断全文利用率。
+
+**能否自行读全。** 三个独立编译的 MoonBit 程序均从[设备预算原表](https://static.cninfo.com.cn/finalpage/2024-05-14/1220042246.PDF#page=43)选回[相同的 24 行](../../docs/project/cn-semiconductors/equipment-budget.csv)。CP 5 行 150 台、COG 14 行 94 台、COF 5 行 24 台，与次页总计 268 台相符。同一发行人的其他四个版本复测均一致。另一项目的 14 行不计入本项目。
+
+**实际建设。** [募集说明书](https://static.cninfo.com.cn/finalpage/2024-08-05/1220791445.PDF#page=217)将实施主体和地址对应到江苏汇成光电有限公司、扬州高新区金荣路 19 号。该项目工程进度从 [2023 年末的 25%](https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF#page=39)升到 [2024 年末的 73.73%](https://static.cninfo.com.cn/finalpage/2025-03-28/1222924742.PDF#page=38)，[2026 年半年报第 29 页](https://static.cninfo.com.cn/finalpage/2026-08-13/1225469610.PDF#page=29)列 100%。复核同表，半年内转入固定资产 777.37 万元。[结项公告](https://static.cninfo.com.cn/finalpage/2026-06-30/1225396961.PDF#page=1)涉及两项扩能与补流，[专项报告](https://static.cninfo.com.cn/finalpage/2026-08-13/1225469608.PDF#page=7)列本项目达到预定可使用状态的时间为 2026 年 6 月。[半年报第 154 页](https://static.cninfo.com.cn/finalpage/2026-08-13/1225469610.PDF#page=154)另列在安装设备余额，没有逐项归属。不能由此计算机台安装完成率。
+
+**工序。** 回查[汇成股份招股书第 114 至 116 页](https://static.cninfo.com.cn/finalpage/2022-08-12/1214276795.PDF#page=114)，公司 CP 工序用测试设备和探针台逐粒电测，标记不合格晶粒。COG 经过覆膜、背磨、去膜切割、UV 清洗、挑拣入盘及目检，后续玻璃接合由面板或模组厂完成。COF 则把金凸块接合到卷带内引脚，填胶烘烤、刻号、检测和整卷包装。这是公司工艺说明。跨站检索仍受限，尚无可逐行核对的项目实际建设对照表、设备验收记录或 JD79657 的批次流转记录。
 
 ## 第 15 至 26 轮，跨来源核对四层
 

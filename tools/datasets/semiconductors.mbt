@@ -277,6 +277,77 @@ fn validate_chip_evidence(
 }
 
 ///|
+fn inventory_link(j : Json) -> Unit raise {
+  guard j is { "url": String(u), "digest": String(d), .. } &&
+    @rt.matches(u, "^https://[A-Za-z0-9.-]+/[^\\s<>]*$") &&
+    @rt.matches(d, "^[a-f0-9]{64}$") else {
+    fail("Missing original in inventory")
+  }
+}
+
+///|
+fn validate_inventory(report : Json, model : String) -> Unit raise {
+  guard report
+    is {
+      "profile": { "model": String(part), .. },
+      "usage": { "audit": Object(_), .. },
+      "table": {
+        "source": original,
+        "rows": Array(rows),
+        "count": Number(count, ..),
+        "balanced": balanced,
+        "remaining": Number(missed, ..),
+        "totalPage": Number(page, ..),
+        ..
+      },
+      "status": status,
+      ..
+    } &&
+    part == model else {
+    fail("Mismatched product inventory")
+  }
+  inventory_link(original)
+  let mut units = 0.0
+  for row in rows {
+    guard row
+      is {
+        "page": Number(p, ..),
+        "count": Number(n, ..),
+        "raw": String(line),
+        ..
+      } &&
+      p > 0 &&
+      n > 0 &&
+      !line.is_blank() else {
+      fail("Missing inventory line")
+    }
+    units += n
+  }
+  if units != count ||
+    (balanced is true && (page < 1 || missed != 0 || rows.is_empty())) {
+    fail("Inconsistent equipment count")
+  }
+  for e in @rt.array(report, "editions") {
+    inventory_link(e)
+  }
+  let extra = if report is { "reread": { "review": review, .. }, .. } {
+    [review]
+  } else {
+    []
+  }
+  for view in [status] + extra {
+    for f in @rt.array(view, "findings") {
+      guard f is { "sources": Array(sources), .. } && !sources.is_empty() else {
+        fail("Missing inventory evidence")
+      }
+      for s in sources {
+        inventory_link(s)
+      }
+    }
+  }
+}
+
+///|
 fn validate_product(product : Json) -> Unit raise {
   if product is Null {
     return
@@ -292,6 +363,9 @@ fn validate_product(product : Json) -> Unit raise {
     initial.length() > 0 &&
     initial.iter().all(s => @rt.text(s, "text").contains(model)) else {
     fail("Missing cited part number")
+  }
+  if product is { "inventory": report, .. } && !(report is Null) {
+    validate_inventory(report, model)
   }
   let origins = Set([])
   validate_chip_evidence(

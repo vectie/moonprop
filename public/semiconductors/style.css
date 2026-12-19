@@ -80,3 +80,10 @@ nav{gap:clamp(10px,1.6vw,22px)}
 .flow details summary p{font-weight:400;color:var(--ink)}
 .read-list{margin:12px 0}.read-list>div{display:flex;justify-content:space-between;align-items:baseline;gap:6px 16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:7px 0}.read-list a{overflow-wrap:anywhere}
 .reader pre,.reader code{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}.reader pre{background:var(--pale);padding:12px;margin:8px 0 16px}.reader h3{margin-top:14px}.reader .evidence{overflow-wrap:anywhere}
+.inventory .head{background:var(--paper);border:0;border-top:1px solid var(--line)}
+.inventory table{border-collapse:collapse;width:100%;text-align:left;margin:10px 0;font-size:14px}
+.inventory th,.inventory td{padding:7px 4px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.inventory th{color:var(--sub);font-weight:500}
+.inventory tr>:not(:first-child){white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+.inventory summary{display:list-item;overflow:auto}.inventory summary small{margin-left:6px}
+.reader summary+p{margin-top:10px}

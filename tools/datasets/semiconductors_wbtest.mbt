@@ -321,3 +321,41 @@ test "project inspections cannot substitute an OCR lead or a neighboring page" {
     _ => fail("OCR admitted")
   }
 }
+
+///|
+test "equipment report is scoped to one product and retains the sum and source" {
+  let source : Json = {
+    "digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+    "url": "https://example.org/file.pdf",
+  }
+  let table : Json = {
+    "source": source,
+    "count": 3,
+    "rows": [{ "count": 3, "page": 2, "raw": "冲压机 3" }],
+    "remaining": 0,
+    "totalPage": 3,
+    "balanced": true,
+  }
+  let report : Json = {
+    "profile": { "model": "XY21" },
+    "usage": { "audit": {} },
+    "editions": [],
+    "table": table,
+    "status": { "findings": [] },
+  }
+  validate_inventory(report, "XY21")
+  for
+    bad in [
+      @rt.merge(report, { "profile": { "model": "XX22" } }),
+      @rt.merge(report, { "table": @rt.merge(table, { "count": 4 }) }),
+      @rt.merge(report, {
+        "editions": [@rt.merge(source, { "url": "javascript:alert(1)" })],
+      }),
+    ] {
+    try validate_inventory(bad, "XY21") catch {
+      _ => continue
+    } noraise {
+      _ => fail("Accepted unrelated data")
+    }
+  }
+}

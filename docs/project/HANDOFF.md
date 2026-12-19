@@ -1,5 +1,9 @@
 # MoonProp Engineering Handoff
 
+## 2026-12-20 · Separate equipment budgets, plant progress and process scope
+
+A project can report 100% engineering progress and transfer assets during the same period without naming installed machines. Keep company process steps, the project budget and site records separate. Compare mirrored tables by ordered rows before counting them. The live archive test found 11 historical line matches across editions even though the latest edition had none.
+
 ## 2026-12-20 · Distinguish OCR, filing pointers and source pages
 
 One PDF can serve several projects on adjacent rows and the same issuer republishes the same equipment plan. For 项目查证 match a citation to a read page including its physical page number. Keep OCR candidates and unresolved announcements separate. An equipment budget does not establish installation or assign a part number to a factory.

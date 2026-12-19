@@ -111,15 +111,45 @@ function partnerMap(rows,people,focus){
  return '<section class="panel"><div class="head"><h2>上下游协作</h2><small>虚线为企业或品类关系，尚未确认用于 '+E(product.selection.model)+'。点主体查看依据。</small></div>'+
  '<div class="network"><div id="graph" class="graph product-graph" style="grid-template-columns:repeat('+columns+',minmax(0,1fr));min-width:'+columns*184+'px"><svg aria-hidden="true"></svg>'+nodes+'</div></div></section>'
 }
+function inventoryView({table:t,plan,profile,usage,editions,status,reread,lookup}){
+ const {audit}=usage
+ const tableUrl=(page,label)=>url(original(t.source.url,page),label)
+ const groups=t.groups.map(g=>{
+  const rows=t.rows.filter(r=>r.section===g.name)
+  const sum=rows.reduce((n,r)=>n+r.count,0)
+  const caption=g.unused?rows.length+' / '+g.rows+' 项 · 待核':rows.length+' 项 · '+sum+' '+E(rows[0]?.unit)
+  const items=rows.map(r=>'<tr><td>'+E(r.name)+'</td><td>'+r.count+' '+E(r.unit)+'</td><td>'+tableUrl(r.page,'第 '+r.page+' 页')+'</td></tr>').join('')
+  return '<details><summary>'+E(g.name||'未分组')+'<small>'+caption+'</small></summary>'+(items?
+   '<table><thead><tr><th>设备及规格</th><th>拟购数量</th><th>原表</th></tr></thead><tbody>'+items+'</tbody></table>':'<p>这组明细还未读回。</p>')+'</details>'
+ }).join('')
+ const total=t.balanced?'拟购合计 '+t.count+' '+E(t.rows[0].unit):'合计待核 · 已读 '+t.rows.length+' 项'
+ const rows=items=>items.map(f=>'<details><summary>'+E(f.claim)+'</summary>'+quotes(f.sources)+'</details>').join('')
+ const matches=editions.filter(v=>v.sameRows&&v.balanced&&!v.extra&&!v.missed).length
+ const trail=(usage.receipts?'同表各版在历史摘录中留有 '+audit.sameScheduleInExcerpts+' 条完整明细。':'缺少对应原件的历史摘录。')+
+  '同一组检索词用旧方法读到 '+t.task.read+' 项，本次读到 '+t.rows.length+' 项。另有 '+matches+' 个版本核对一致，同源版本不重复计证。'
+ const code=t.collector?.program.code
+ const process=reread?.review
+ return '<section class="panel note inventory"><div class="inset"><h2>'+E(plan.project)+'</h2><p class="sub">'+E(plan.reason)+'</p></div>'+
+  '<div class="head"><b>设备购置预算</b><span>'+total+'　'+tableUrl(t.totalPage||t.rows[0]?.page,'核对合计')+'</span></div>'+groups+'</section>'+
+  '<h2 class="section">项目进展</h2><section class="panel flow">'+rows(status.findings)+'<p class="inset warn">'+E(status.missing)+'</p></section>'+
+  (process?.findings.length?'<h2 class="section">工序依据</h2><section class="panel flow">'+rows(process.findings)+'<p class="inset warn">'+E(process.missing)+'</p></section>':'')+
+  '<section class="panel reader"><details><summary>查看复查过程</summary><p>'+profile.documents+' 份存量资料中，'+profile.pdfs+' 份有 PDF 原件。'+profile.tables+' 张候选表去重后有 '+audit.schedules+' 张，'+audit.rows+' 条明细中有 '+audit.inExcerpts+' 条见于历史摘录。</p><p>'+trail+'</p>'+
+  (lookup.web?.failures?.length||lookup.web?.error?'<p class="warn">跨站检索未完成，仍缺少独立来源。</p>':'')+
+  (reread?.error?'<p class="warn">'+E(reread.error)+'</p>':'')+
+  '<div class="read-list">'+editions.map(v=>'<div>'+url(original(v.url,v.page),v.date+' · 第 '+v.page+' 页')+'<span>'+(!v.sameRows?'版本有差异':v.matched+' 项匹配')+'</span></div>').join('')+'</div>'+
+  (code?'<h3>MoonFind 采集器</h3><pre>'+E(code.join('\n'))+'</pre>':'')+'</details></section>'
+}
 function productView(id){
  if(!product)return heading('单品追查','尚未选定产品')+'<a href="#research">返回自主研究</a>'
  const p=product.selection,stage=stages[+id],steps=product.steps.slice().reverse()
  const links=product.links||[]
  const focus=steps.filter(t=>t.plan.stage===stage)
  const scans=steps.filter(t=>t.checks.some(trackedRead))
+ const inventory=id==='inventory'&&product.inventory
  const access=id==='lookup'
- const nav='<div class="tags"><a href="#product" class="'+(!access&&!stage?'active':'')+'">协作网络</a>'+stages.map((s,i)=>'<a href="#product/'+i+'" class="'+(stage===s?'active':'')+'">'+s+'</a>').join('')+(scans.length?'<a href="#product/lookup" class="'+(access?'active':'')+'">跨站查证</a>':'')+'</div>'
+ const nav='<div class="tags"><a href="#product" class="'+(!access&&!inventory&&!stage?'active':'')+'">协作网络</a>'+stages.map((s,i)=>'<a href="#product/'+i+'" class="'+(stage===s?'active':'')+'">'+s+'</a>').join('')+(product.inventory?'<a href="#product/inventory" class="'+(inventory?'active':'')+'">设备明细</a>':'')+(scans.length?'<a href="#product/lookup" class="'+(access?'active':'')+'">跨站查证</a>':'')+'</div>'
  const title='<p class="kicker"><a href="#paths">产业链</a>　/　<a href="#research">自主研究</a>　/　单品追查</p>'+heading(productTitle(),journal.epoch+' · '+product.rounds+' 轮 · '+steps.length+' 个问题')+nav
+ if(inventory)return title+inventoryView(inventory)
  if(access&&scans.length)return title+scans.map(t=>{
   const c=t.checks.find(trackedRead)
   return '<article class="panel note"><div class="head"><b>第 '+t.round+' 轮 · '+E(c.query.form)+'　'+E(c.details?.search||c.query.issuer)+'</b><a href="#product/'+stages.indexOf(t.plan.stage)+'">'+E(t.plan.stage)+'追查</a></div><div class="inset"><h3>'+E(t.plan.question)+'</h3>'+accessRows(c,t.evidence)+'<p>'+E((t.finding&&!t.evidence.some(s=>s.kind===c.query.form)?'其他材料　':'')+(t.scope==='旁证'?'旁证　':'')+(t.finding||t.gap))+'</p></div></article>'
