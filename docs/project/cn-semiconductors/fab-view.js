@@ -1,0 +1,1 @@
+../../../public/semiconductors/fab-view.js

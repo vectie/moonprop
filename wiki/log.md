@@ -276,3 +276,13 @@ rejected_facts_count: 0
 wiki_pages_changed_count: 3
 book_changed: yes
 ```
+
+## 2026-12-20 06:18 CST · Mainland wafer fab map
+
+- Indexed the supplied FAB ATLAS + 2026 image as a [separate sample](../raw/domains/industry/cn-wafer-fabs/v1/manifest.json). The [map](../public/semiconductors/index.html#fabs) covers 27 cities and 76 source rows, with Yangtze and Pearl River Delta views.
+- Kept installation claims and exact site locations pending review. Checked filter counts, city links, multi-size records, source digests and the published bundle.
+
+## 2026-12-20 06:46 CST · Wafer fab evidence
+
+- Published four rounds of [site reviews](../public/semiconductors/index.html#fabs/review). Reopened 66 cached source texts to check 194 excerpts. The 54 excerpts about potential additions still need site and phase matching.
+- Kept 50 uncovered rows searchable alongside [queries and read failures](../public/semiconductors/index.html#fabs/traces). Recorded discrepancies and separate production milestones in the [research note](queries/cn-semiconductors.md#晶圆厂地图).

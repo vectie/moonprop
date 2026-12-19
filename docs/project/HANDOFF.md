@@ -1,5 +1,13 @@
 # MoonProp Engineering Handoff
 
+## 2026-12-20 · Wafer study citations
+
+The map row sequence binds the research journal. Verify new filing extracts against the correct physical page at publication. For later offline builds use the published journal. Never reassign a row by short name or count a new project name as a new operating fab. Multiple rounds can preserve different statements about the same site.
+
+## 2026-12-20 · Wafer atlas preview and source scope
+
+An updated navigation bar can load a cached router and send the new hash back to the chain. Run `node docs/project/cn-semiconductors/build-fabs.mjs --write` to refresh the static asset versions after editing the shared scripts or stylesheet. Keep a running preview's newer research.js intact. The wafer image groups sites, phases, dimensions and an affiliate into lines. Count those lines and keep city coordinates separate from verified plant addresses.
+
 ## 2026-12-20 · Compare independent readings before inferring installation
 
 Equal totals in a procurement budget and a project’s environmental assessment can hide conflicting quantities and device names. Use the incremental column, keep plan and on-site references separate and match the prior budget digest and row order before showing a comparison. The publication title and a regulator’s requirement to organize an acceptance review cannot establish the actual installed machinery.

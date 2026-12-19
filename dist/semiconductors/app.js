@@ -441,6 +441,7 @@ function role(i){
 }
 function cities(){
  return heading('产业集群','区域材料与公司线索分列，项目立项不代表建成投产。')+
+ '<div class="tags"><a href="#fabs">晶圆厂地图</a><a href="#fabs/yrd">长三角</a><a href="#fabs/prd">珠三角</a></div>'+
  '<div class="three">'+regions.map(([place,field,scope,src,ids])=>'<section class="panel cardbody"><small class="kicker">'+place+'</small><h3>'+field+'</h3><p>'+scope+'</p><small>'+url(src,'地方材料')+'</small>'+chip(ids)+'</section>').join('')+'</div>'
 }
 function gaps(){
@@ -465,7 +466,7 @@ function search(){
  const rows=subjects.filter(n=>(n.name+' '+n.full+' '+(n.code||'')).toLowerCase().includes(t)).sort((a,b)=>Number(b.name===t)-Number(a.name===t)||degree(b.id)-degree(a.id))
  const newNames=[...mentioned].filter(([_,n])=>n.toLowerCase().includes(t)).map(([id,n])=>'<a href="#research/org-'+E(id)+'">'+E(n)+'<small>待核线索</small></a>')
  if(product&&[product.selection.model,product.selection.product,...(product.links||[]).flatMap(l=>[l.from,l.to])].some(x=>x.toLowerCase().includes(t)))choices.unshift(productLink())
- box.innerHTML=[...choices,...newNames,...rows.slice(0,35).map(n=>'<a href="#org/'+n.id+'">'+name(n.id)+'<small>'+E(n.full)+'</small></a>')].join('')||'<p class="inset">当前样本中没有找到，试试简称或工序。</p>'
+ box.innerHTML=[...choices,...(window.FabAtlas?.search(t)||[]),...newNames,...rows.slice(0,35).map(n=>'<a href="#org/'+n.id+'">'+name(n.id)+'<small>'+E(n.full)+'</small></a>')].join('')||'<p class="inset">当前样本中没有找到，试试简称或工序。</p>'
 }
 q.addEventListener('input',search);q.addEventListener('focus',search)
 q.addEventListener('keydown',e=>{if(e.key==='Escape')box.hidden=true;if(e.key==='Enter')box.querySelector('a')?.click()})
@@ -473,14 +474,22 @@ document.addEventListener('click',e=>{if(e.target!==q)box.hidden=true})
 const observer=new ResizeObserver(draw)
 function show(){
  const [view,id]=location.hash.slice(1).split('/')
+ const previous=by('fab-atlas')
+ const previousCity=previous?.querySelector('.fab-side')?.dataset.city
  const active=view==='product'?'research':view==='role'?'roles':view==='org'||!view?'paths':view
  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+active?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))
  observer.disconnect();activeGraph=null;q.value='';box.hidden=true
  by('main').innerHTML=({__proto__:null,
-  product:()=>productView(id),research:()=>research(id),matrix:()=>matrix(id),org:()=>org(id),roles:rolesView,role:()=>role(+id),regions:cities,gaps
+  product:()=>productView(id),research:()=>research(id),matrix:()=>matrix(id),org:()=>org(id),roles:rolesView,role:()=>role(+id),regions:cities,fabs:()=>window.FabAtlas?.view(id,subjects)||'<p role="alert">未载入晶圆厂资料。请检查本地数据文件。<a href="fab-atlas-2026.png">查看原图</a></p>',gaps
  }[view]||(()=>routeView(id)))()
  if(by('graph')){draw();observer.observe(by('graph'))}
- window.scrollTo(0,0)
+ if(view==='fabs')window.FabAtlas?.loadStudy(show)
+ const panel=by('fab-atlas')
+ if(panel&&previous){
+  const side=panel.querySelector('.fab-side')
+  if(side.dataset.city&&side.dataset.city!==previousCity&&matchMedia('(max-width:900px)').matches)side.scrollIntoView()
+  else if(window.scrollY>panel.offsetTop)panel.scrollIntoView()
+ }else window.scrollTo(0,0)
 }
 by('stamp').textContent=S.date+'　公开材料 · 可追溯样本'
 addEventListener('hashchange',show);show()

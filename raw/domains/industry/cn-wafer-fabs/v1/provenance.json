@@ -1,0 +1,84 @@
+{
+  "source": "硅基笔记 · FAB ATLAS + 2026",
+  "original": "public/semiconductors/fab-atlas-2026.png",
+  "sha256": "c597e98c5704dfcd1cd10f2b2b074e83eaf02ec0054c71419a7f856cfc8b8972",
+  "scope": "原图仅列部分工厂，按图中每行一条记录保留分期、关联企业与多尺寸，不能据此统计独立厂数、产能或实际投产。",
+  "symbols": {
+    "circle": "成熟厂",
+    "diamond": "新厂（2023 年起通线或投产）",
+    "ring": "建设或规划",
+    "none": "未标状态，仅表示业务方向"
+  },
+  "location": "按城市行政中心示意，不代表厂址。图示线索未经逐厂核验。",
+  "map": "https://datav.aliyun.com/portal/school/atlas/area_selector",
+  "files": [
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/100000_full.json",
+      "sha256": "99adfeded5223848bbe37a0a12f8023e11ee12161c7800521c27db42fdeac275"
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/210000_full.json",
+      "sha256": "679ec739045413f4de0898a9d6a7957f6ffc551809f3f52c786a30d6242b02c5"
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/370000_full.json",
+      "sha256": "04d600e257db17869aa7fabcfcd6a87a7236791a7f02dd891636f5f58da0133f"
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/610000_full.json",
+      "sha256": "969ca94cc865bf3a37c22e30d7c0125196fd22175f7c212953185f7c67921682"
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/510000_full.json",
+      "sha256": "e8e3a3820d97ca3453c18c6335703f4e4f93df95ba394a1259eebab59e7072b1"
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/420000_full.json",
+      "sha256": "0acb559fcfe2ab2c5d2707c2477e60facdf4328ad89b8ab7d9126c5166675502"
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/430000_full.json",
+      "sha256": "091cb4e77e2bc73fb37c8a9b3b174db9b2008db5f544a7156f5a8ad34e77dd66"
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/350500_full.json",
+      "sha256": "60671d99f346c67541042d410a5d645b115d3bb78c1102b110d5fe87d37c71ba"
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/350000_full.json",
+      "sha256": "0c749acd0048a5042a5ee701ddd5a87c17ff91afb9b728d23b7253799135b58f"
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/320800.json",
+      "sha256": "8771ef49e469dc4448774b1195514dcb1f51d6e7485935560bedb3ce5845db92"
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/320100.json",
+      "sha256": "a82e1bab8c8622b4ab060045ba9d0a6d8b4fbcc3f0885d2f29276cef0f0582c2"
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/340000_full.json",
+      "sha256": "7ca3290e0458f34086df4d61fa9804e2c624d55dfe5f8f6a841844b5dcd43207"
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/320200.json",
+      "sha256": "f15a95735b1fd9999096925f5b9be7613af6052a84eaf1bfb0d98d1815bbf313"
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/320200_full.json",
+      "sha256": "e80d4da545916413c6a71a2bf3a24fcacddf13738bddc99403e2c52a6d8c90e7"
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/330000_full.json",
+      "sha256": "f87241d47687264861aa619b8dc37ffeb61a2be5d6018a8c01ec0ce0acb5cb38"
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json",
+      "sha256": "209ad617a296b154c4fd0828180b2a9ab2b270044990ab34e72a344ce913c8c7"
+    },
+    {
+      "url": "https://geo.datav.aliyun.com/areas_v3/bound/320000_full.json",
+      "sha256": "6af17f07a3c83bad7d4d552efdd7f59ba8f7574363d1a686f59bc1d0f91733e7"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "dataset_id": "moonprop.industry.cn-wafer-fabs",
+  "version": "1.0.0",
+  "domain": "industry",
+  "region": "Mainland China",
+  "canonical_path": "raw/domains/industry/cn-wafer-fabs/v1/data.json",
+  "schema_path": "schemas/cn-wafer-fabs.v1.schema.json",
+  "sha256": "0a056ca337eefc4312fdb3d76104b8c28cecd8de439374817a8dfb8702f9527d",
+  "entity_counts": {
+    "cities": 27,
+    "entries": 76
+  },
+  "application_projections": [
+    "public/semiconductors/fab-data.js"
+  ],
+  "review_status": "sample_pending_review"
+}

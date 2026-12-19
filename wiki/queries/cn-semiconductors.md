@@ -5,7 +5,7 @@ summary: "按供需双方、配套工作与年份复查，区分企业往来、�
 review_status: pending-review
 source_quality: partial
 tags: [query, industry, semiconductor]
-updated_at: 1797710174000
+updated_at: 1797718711115
 ---
 
 # 国内半导体产业链可以追到哪一层
@@ -13,6 +13,18 @@ updated_at: 1797710174000
 [打开产业链](../../public/semiconductors/index.html) · [全链关系](../../public/semiconductors/index.html#matrix) · [数据和方法](../../docs/project/cn-semiconductors/README.md)
 
 2026-12-20。保留上海分布与昌平研究作历史参照。这次从大陆的生产、研发和需求出发，保留境外设备、材料、客户等实际依赖，不按注册地或企业规模筛掉伙伴。研究暂时不选创业项目。
+
+## 晶圆厂地图
+
+[全国](../../public/semiconductors/index.html#fabs)可以展开[长三角](../../public/semiconductors/index.html#fabs/yrd)和[珠三角](../../public/semiconductors/index.html#fabs/prd)。按产品方向、尺寸和原图状态筛选，点城市看明细。
+
+[硅基笔记 FAB ATLAS + 2026](../../public/semiconductors/fab-atlas-2026.png)只列举部分工厂。按图中原始条目转录，27 城 76 条，长三角 27 条、珠三角 16 条。分期、合列的厂区和关联企业均保留原图口径，不能据此统计独立厂数或产能。点位取城市中心，边界与坐标见[数据来源](../../raw/domains/industry/cn-wafer-fabs/v1/provenance.json)。厂况待逐条核实，不据此推断 JD79657 的生产关系。
+
+截至 2026-12-20，MoonTown 经 MoonFind 完成 4 轮、[133 次检索与复读](../../public/semiconductors/index.html#fabs/traces)。[逐厂核实](../../public/semiconductors/index.html#fabs/review)中有 26 条至少一个字段有引文，50 条待补证。仅 3 条有厂址或项目选址证据。另有 54 段[图外线索](../../public/semiconductors/index.html#fabs/leads)，同一厂区或项目可能占多段。
+
+- [燕东微 2025 年报第 16 页](https://static.cninfo.com.cn/finalpage/2026-04-29/1225238474.PDF#page=16)将四川的 6 英寸线与北京的 8、12 英寸线分开。原图北京一行并列的 6、8 英寸不能一并归给北京厂区。
+- [士兰微 2026 半年报第 11 页](https://static.cninfo.com.cn/finalpage/2026-08-25/1225497134.PDF#page=11)披露厦门士兰集宏的 8 英寸碳化硅线已批量生产，月产能 5,000 片。另见[2025 年报第 13 页](https://static.cninfo.com.cn/finalpage/2026-04-25/1225189603.PDF#page=13)士兰明镓的 6 英寸线，分开记录。
+- 沿柏诚股份的披露查到长飞先进，再读[长飞光纤 2025 年报第 24 页](https://static.cninfo.com.cn/finalpage/2026-03-28/1225048080.PDF#page=24)。武汉基地在 2025 年 5 月首片晶圆下线，量产进度待查。
 
 ## 结论
 

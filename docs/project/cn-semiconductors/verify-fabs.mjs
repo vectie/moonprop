@@ -1,0 +1,71 @@
+import './build-fabs.mjs'
+import assert from 'node:assert/strict'
+import {readFileSync} from 'node:fs'
+import {runInNewContext} from 'node:vm'
+
+let change, route
+const sandbox={
+  window:{},location:{},URLSearchParams,
+  document:{
+    addEventListener(key,fn){if(key==='change')change=fn},
+    getElementById(){return {dataset:{route}}}
+  }
+}
+for(const f of ['fab-data.js','fab-view.js']){
+  runInNewContext(readFileSync(new URL(f,import.meta.url),'utf8'),sandbox,{filename:f})
+}
+const {view,search}=sandbox.window.FabAtlas
+const render=id=>view(id,[])
+const count=html=>(html.match(/class="fab-entry"/g)||[]).length
+const national=render()
+assert.equal(count(national),76)
+assert.match(national,/长三角，27 条，展开区域/)
+assert.match(national,/珠三角，16 条，展开区域/)
+assert.equal(count(render('yrd')),27)
+assert.equal(count(render('prd')),16)
+for(const city of sandbox.window.CHIP_FABS.cities){
+  const id=city.view+'?city='+city.code
+  assert(render(city.view).includes('aria-label="'+city.name+'，'+city.entries.length+' 条"'))
+  assert.equal(count(render(id)),city.entries.length)
+  assert(search(city.name).some(row=>row.includes('#fabs/'+id+'"')))
+}
+assert.match(render('prd?size=8'),/中芯深圳/)
+assert.match(render('prd?size=12'),/中芯深圳/)
+assert.equal(count(render('prd?size=8&status=0&type=0')),1)
+assert.equal(count(render('yrd?city=310000&status=3')),3)
+assert.match(render('prd?city=440300&size=3'),/深圳 · 0 条.*清除筛选/)
+assert.doesNotMatch(render('prd?size=3'),/data-fab="city"/)
+assert.equal(count(render('invalid?size=99&city=0')),76)
+assert.equal(search('sk海力士').length,2)
+route='#fabs/cn?size=8&status=0'
+change({target:{dataset:{fab:'city'},value:'440300'}})
+assert.equal(sandbox.location.hash,'#fabs/prd?size=8&status=0&city=440300')
+assert.match(view('prd',[{name:'英诺赛科',id:'innoscience'}]),/href="#org\/innoscience"/)
+console.log('Fab atlas city links, filters, search and empty states verified')
+
+const js=f=>readFileSync(new URL(f,import.meta.url),'utf8')
+assert.match(render('review'),/正在加载核实记录/)
+runInNewContext(js('fab-study.js'),sandbox)
+const study=sandbox.window.CHIP_FAB_RESEARCH
+assert(study?.rounds>0)
+assert.match(render('review'),/有字段证据/)
+assert.match(render('leads'),/增补线索/)
+assert.match(render('traces'),/上游 · /)
+assert.match(render('traces'),/下游 · /)
+assert.doesNotMatch(render('traces?field=无命中'),/页命中/)
+for(const field of ['厂址','产线','产能','工艺','进度','差异']){
+  const fact=study.facts.find(f=>f.row>=0&&f.field===field)
+  assert(fact,field)
+  const page=render('review?row='+fact.row)
+  assert(page.includes('返回'+fact.city+'地图'))
+  assert(page.includes(fact.source.title.replaceAll('&','&amp;')))
+  assert(render('review?field='+field).includes(fact.city))
+}
+const gap=study.checks.flatMap(c=>c.rows).find(r=>!study.facts.some(f=>f.row===r))
+if(gap!==undefined)assert.match(render('review?row='+gap),/尚无可归到/)
+if(gap!==undefined)assert.match(render('review?field=待补证'),/暂无命中|读取不全|正文归属待核/)
+assert.doesNotMatch(render('review?field=厂址'),/本项目变电站位于/)
+assert.match(render('review?row=3'),/四川/)
+assert.match(render('leads?city=武汉'),/长飞先进/)
+assert.match(render('review?row=7'),/#page=/)
+console.log('Fab citations, new leads, uncovered rows and query history verified')

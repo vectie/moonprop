@@ -4,6 +4,26 @@
 
 MoonProp 的 [v1 底图](../../../raw/domains/industry/cn-semiconductors/v1/manifest.json)保留初始口径。MoonTown 从图中选题，经 MoonFind 读取披露、发现新名字和交叉复核。每轮写入 [研究记录](research.json)。[另行复核的关系](reviewed.json)加入企业页与产业链路径。地图可离线使用，打开原始披露需联网。昌平数据集独立保留。
 
+## 晶圆厂地图
+
+[全国](index.html#fabs) · [长三角](index.html#fabs/yrd) · [珠三角](index.html#fabs/prd)
+
+[硅基笔记的原图](fab-atlas-2026.png)按行转录成[独立数据集](../../../raw/domains/industry/cn-wafer-fabs/v1/data.json)。27 城 76 条记录包含多期、多个尺寸及关联企业。选择尺寸时，一条多尺寸记录可分别命中不同的尺寸筛选，每次只计一条。形状沿用原图的厂况，短横线表示原图只标业务方向。点位采用城市行政中心，区域气泡汇总该区筛选结果。相同简称可跳转企业页，厂址、投产及型号供货仍需独立核实。
+
+[来源清单](../../../raw/domains/industry/cn-wafer-fabs/v1/provenance.json)记录原图及 DataV 文件的摘要。预览只加载当前视图的 SVG，点击原图才加载 PNG。三个视图使用同一组等积圆锥投影标准纬线，分别设置中心和比例尺。
+
+在仓库根目录运行 `node docs/project/cn-semiconductors/verify.mjs` 离线检查数据、筛选和路径。运行 `node docs/project/cn-semiconductors/build-fabs.mjs --write` 重建坐标及静态资源版本。要一并重建底图，在命令末尾加上缓存目录，按来源清单的原文件名存放 100000、320000、330000、340000、440000 的五个 `_full.json` 文件。最后运行 `tools/water-map/run.sh build` 和 `tools/water-map/run.sh verify`。
+
+### 自主核实
+
+[逐厂核实](index.html#fabs/review) · [增补线索](index.html#fabs/leads) · [检索记录](index.html#fabs/traces) · [按轮留存的原始记录](fab-research.json)
+
+[MoonTown](../../../../moontown/docs/project/semiconductor-research.md#晶圆厂地图核实) 从原图和供需图选择查询对象，通过 MoonFind 沿上下游追查。每个字段保留原文、页码或网页、日期和来源。逐厂核实按原图行号计数。图外项目与不同期次仍需去重。原图状态保持原样，项目选址、设计产能、首片下线都不能证明实际量产。
+
+第 4 轮结束时，76 条中 26 条有字段证据。厂址 3 条、产线 16 条、产能 20 条、工艺 14 条、进度 15 条。其余 50 条可在「待补证」按原因追查。地图仍按城市定位。
+
+MoonTown 调用 `node docs/project/cn-semiconductors/build-fabs.mjs --publish /absolute/path/to/fabs.json` 发布，逐页核对新增轮次的正文摘要和引文，生成进入核实视图才加载的 `fab-study.js`。保有完整 MoonFind 缓存时，用 `--audit` 替换 `--publish` 可复查全部轮次。发布后重建、校验静态站点。
+
 ## 阅读顺序
 
 - [单品协作网络](../../../public/semiconductors/index.html#product)展示 MoonTown 自主选取的天德钰 JD79657。点企业查相邻关系，点[下游应用](../../../public/semiconductors/index.html#product/5)等环节查看问题、检索失败、替代来源和原文。型号证据单列。虚线只说明企业或品类的往来。逐条核对区保留不能按上下游列顺序画出的关系。

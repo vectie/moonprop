@@ -1,3 +1,4 @@
+import './verify-fabs.mjs'
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
 import {fileURLToPath} from 'node:url'

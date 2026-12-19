@@ -2,7 +2,7 @@
 
 ## Domain sources
 
-- [国内半导体产业链与具名供需关系](./queries/cn-semiconductors.md) · [按资料查](../public/semiconductors/index.html#research/sources) · [JD79657 单品协作](../public/semiconductors/index.html#product) · [项目与站内查证、MoonFind 采集器](../public/semiconductors/index.html#product/lookup) · [预算、环评与实装核对](../public/semiconductors/index.html#product/inventory)
+- [国内半导体产业链与具名供需关系](./queries/cn-semiconductors.md) · [晶圆厂地图](../public/semiconductors/index.html#fabs) · [逐厂核实](../public/semiconductors/index.html#fabs/review) · [按资料查](../public/semiconductors/index.html#research/sources) · [JD79657 单品协作](../public/semiconductors/index.html#product) · [项目与站内查证、MoonFind 采集器](../public/semiconductors/index.html#product/lookup) · [预算、环评与实装核对](../public/semiconductors/index.html#product/inventory)
 - [昌平产业地图与供应商中标记录](./sources/changping-industry.md) · 半导体与算电协同，一人服务待核
 
 - [Beijing Sixth Ring water dataset](./sources/beijing-sixth-ring-water-dataset.md)
