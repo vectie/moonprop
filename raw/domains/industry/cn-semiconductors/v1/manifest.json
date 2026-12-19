@@ -1,0 +1,12 @@
+{
+  "dataset_id": "moonprop.industry.cn-semiconductors",
+  "version": "1.0.0",
+  "domain": "industry",
+  "region": "Mainland China, including external dependencies",
+  "canonical_path": "raw/domains/industry/cn-semiconductors/v1/data.json",
+  "schema_path": "schemas/cn-semiconductors.v1.schema.json",
+  "sha256": "8d1b05378a0ed501a8e252f13fbd478e48d24e3dff4de28f0a934fe0baa49bed",
+  "entity_counts": {"labels": 1046, "roles": 49, "edges": 1531, "regions": 19},
+  "application_projections": ["public/semiconductors/atlas.js"],
+  "review_status": "sample_pending_review"
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["nodes","lanes","roles","edges","counts","regions","notes","sources","profileURL","stats"],
+  "properties": {
+    "nodes": {"type":"object","additionalProperties":{"type":"object","required":["id","name","roles"]}},
+    "roles": {"type":"array","items":{"type":"object","required":["lane","name","input","output","ids"]}},
+    "edges": {"type":"array","items":{"type":"object","required":["from","to","item","kind","url"],"properties":{"url":{"type":"string","pattern":"^https?://"}}}},
+    "lanes": {"type":"array"},
+    "regions": {"type":"array"},
+    "stats": {"type":"object","required":["date","rows","masked","unresolved","named"]},
+    "notes": {"type":"array"},
+    "counts": {"type":"object"},
+    "sources": {"type":"object"},
+    "profileURL": {"type":"string"}
+  }
+}

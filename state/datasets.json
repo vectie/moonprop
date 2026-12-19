@@ -32,6 +32,14 @@
       "manifest": "raw/domains/industry/changping-suppliers/v1/manifest.json",
       "status": "active_review_gated",
       "canonical": true
+    },
+    {
+      "id": "moonprop.industry.cn-semiconductors",
+      "version": "1.0.0",
+      "domain": "industry",
+      "manifest": "raw/domains/industry/cn-semiconductors/v1/manifest.json",
+      "status": "active_review_gated",
+      "canonical": true
     }
   ],
   "future_domains": []

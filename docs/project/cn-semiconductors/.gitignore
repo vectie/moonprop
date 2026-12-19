@@ -1,0 +1,6 @@
+# Local outputs of the original extraction, distributed in public/semiconductors.
+/entities.csv
+/relations.csv
+/gaps.csv
+/unresolved.csv
+/atlas.js

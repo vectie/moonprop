@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-19",
+  "study": "docs/project/cn-semiconductors/README.md",
+  "extract": "docs/project/cn-semiconductors/extract.json",
+  "agreements_and_filings": "docs/project/cn-semiconductors/evidence.mjs",
+  "method": "MoonFind corporate register and trading partner tables plus reviewed filing excerpts and public award records. The counts field of each reporting entity preserves the source URL, capture time and version.",
+  "limits": "Role labels are research classifications. A disclosed relationship is neither a part number nor a production site. Anonymous and unresolved rows excluded. MoonTown follow-ups are a separate research layer."
+}

@@ -3976,7 +3976,7 @@ const _bind$27 = undefined;
 const _bind$28 = undefined;
 const _bind$29 = undefined;
 var _M0FP35local3app4main5atlas = new _M0TP35local3app4main7MapView(_bind$7, _bind$8, _bind$3, _bind$4, _bind$5, _bind$6, _M0FP35local3app4main5atlasN7_2abindS12791, _M0FP35local3app4main5atlasN7_2abindS12792, _bind$9, _bind$10, _M0FP35local3app4main5atlasN7_2abindS12793, _M0FP35local3app4main5atlasN7_2abindS12794, _bind$11, _bind$13, _bind$15, _bind$17, _bind$19, _bind$21, _bind$23, _bind$25, _bind$26, _bind$27, _bind$28, _bind$29, false);
-var _M0FP35local3app4main11base__tilesN3urlS15157 = "https://maponline{s}.bdimg.com/tile/?qt=vtile&x={x}&y={y}&z={z}&styles=pl&scaler=1&udt=20260809";
+var _M0FP35local3app4main11base__tilesN3urlS15159 = "https://maponline{s}.bdimg.com/tile/?qt=vtile&x={x}&y={y}&z={z}&styles=pl&scaler=1&udt=20260809";
 var _M0FP35local3app4main12escape__htmlN6recordS13812 = new _M0TPC16string10StringView("&", 0, 1);
 var _M0FP35local3app4main12escape__htmlN6recordS13813 = new _M0TPC16string10StringView("&amp;", 0, 5);
 var _M0FP35local3app4main12escape__htmlN6recordS13814 = new _M0TPC16string10StringView("<", 0, 1);
@@ -3998,20 +3998,20 @@ var _M0FP35local3app4main14draw__industryN5tupleS14282 = { _0: "龙域北街", _
 var _M0FP35local3app4main14draw__industryN5tupleS14283 = { _0: "未来科学城", _1: 40.13, _2: 116.47 };
 var _M0FP35local3app4main13build__resaleN6recordS14254 = new _M0TPC16string10StringView("/", 0, 1);
 var _M0FP35local3app4main12launch__infoN6recordS14150 = new _M0TP35local3app4main6Launch("not-opened", "尚未开盘", "#FF8DB8", "#F03E7A");
-var _M0FP35local3app4main10setup__mapN5tupleS15177 = { _0: "ringPane", _1: 399 };
-var _M0FP35local3app4main10setup__mapN5tupleS15178 = { _0: "waterPane", _1: 410 };
-var _M0FP35local3app4main10setup__mapN5tupleS15179 = { _0: "arrowPane", _1: 430 };
-var _M0FP35local3app4main10setup__mapN5tupleS15180 = { _0: "markPane", _1: 450 };
-var _M0FP35local3app4main10setup__mapN5tupleS15181 = { _0: "hlPane", _1: 460 };
-var _M0FP35local3app4main10setup__mapN5tupleS15182 = { _0: "snapPane", _1: 470 };
-var _M0FP35local3app4main10setup__mapN5tupleS15183 = { _0: "propertyGlassPane", _1: 485 };
-var _M0FP35local3app4main10setup__mapN5tupleS15184 = { _0: "propertyPane", _1: 490 };
-var _M0FP35local3app4main10setup__mapN5tupleS15185 = { _0: "resalePane", _1: 495 };
+var _M0FP35local3app4main10setup__mapN5tupleS15179 = { _0: "ringPane", _1: 399 };
+var _M0FP35local3app4main10setup__mapN5tupleS15180 = { _0: "waterPane", _1: 410 };
+var _M0FP35local3app4main10setup__mapN5tupleS15181 = { _0: "arrowPane", _1: 430 };
+var _M0FP35local3app4main10setup__mapN5tupleS15182 = { _0: "markPane", _1: 450 };
+var _M0FP35local3app4main10setup__mapN5tupleS15183 = { _0: "hlPane", _1: 460 };
+var _M0FP35local3app4main10setup__mapN5tupleS15184 = { _0: "snapPane", _1: 470 };
+var _M0FP35local3app4main10setup__mapN5tupleS15185 = { _0: "propertyGlassPane", _1: 485 };
+var _M0FP35local3app4main10setup__mapN5tupleS15186 = { _0: "propertyPane", _1: 490 };
+var _M0FP35local3app4main10setup__mapN5tupleS15187 = { _0: "resalePane", _1: 495 };
 const _self$2 = _M0MP319moonbit_2dcommunity7rabbita3cmd2Op2Op();
 _M0MP319moonbit_2dcommunity7rabbita3cmd2Op10on__invoke(_self$2, _M0FP319moonbit_2dcommunity7rabbita3cmd10on__invoke);
 var _M0FP319moonbit_2dcommunity7rabbita3cmd2op = _self$2;
 var _M0FP419moonbit_2dcommunity7rabbita8internal7runtime2op = _M0MP319moonbit_2dcommunity7rabbita3cmd2Op2Op();
-var _M0FP35local3app4main23glue__panel__transitionN6recordS15415 = new _M0TPC16string10StringView("-detail", 0, 7);
+var _M0FP35local3app4main23glue__panel__transitionN6recordS15417 = new _M0TPC16string10StringView("-detail", 0, 7);
 var _M0FP35local3app8industry6sectorN6recordS8240 = new _M0TPC16string10StringView("算电协同", 0, 4);
 var _M0FP35local3app8industry6sectorN6recordS8241 = new _M0TPC16string10StringView("算电融合", 0, 4);
 var _M0FP35local3app8industry6sectorN6recordS8242 = new _M0TPC16string10StringView("算电结合", 0, 4);
@@ -4363,13 +4363,15 @@ var _M0FP35local3app4main4viewN6constrS15074 = "button";
 var _M0FP35local3app4main4viewN6constrS15075 = new _M0DTP35local3app4main3Msg10SwitchMode("resale");
 var _M0FP35local3app4main4viewN6constrS15076 = "button";
 var _M0FP35local3app4main4viewN6constrS15077 = new _M0DTP35local3app4main3Msg10SwitchMode("industry");
-var _M0FP35local3app4main4viewN6constrS15078 = "side-rule";
-var _M0FP35local3app4main4viewN6constrS15079 = "side-body";
-var _M0FP35local3app4main4viewN6constrS15080 = "side-foot";
-var _M0FP35local3app4main4viewN6constrS15081 = "foot-note";
-var _M0FP35local3app4main4viewN6constrS15082 = "foot-note foot-tech";
-var _M0FP35local3app4main4viewN6constrS15083 = "water-map";
-var _M0FP35local3app4main4viewN6constrS15084 = "mapfill";
+var _M0FP35local3app4main4viewN6constrS15078 = "mode-btn chain-link";
+var _M0FP35local3app4main4viewN6constrS15079 = true;
+var _M0FP35local3app4main4viewN6constrS15080 = "side-rule";
+var _M0FP35local3app4main4viewN6constrS15081 = "side-body";
+var _M0FP35local3app4main4viewN6constrS15082 = "side-foot";
+var _M0FP35local3app4main4viewN6constrS15083 = "foot-note";
+var _M0FP35local3app4main4viewN6constrS15084 = "foot-note foot-tech";
+var _M0FP35local3app4main4viewN6constrS15085 = "water-map";
+var _M0FP35local3app4main4viewN6constrS15086 = "mapfill";
 function _M0MPC16string10StringView12unsafe__view(self, start, end) {
   return new _M0TPC16string10StringView(self.str, self.start + start | 0, self.start + end | 0);
 }
@@ -40933,7 +40935,7 @@ function _M0FP35local3app4main4view(emit, model) {
   const _tmp$14 = _M0FP319moonbit_2dcommunity7rabbita4html6buttonGsE(undefined, undefined, _tmp$13, undefined, -1, _M0FP35local3app4main4viewN6constrS15074, -1, undefined, undefined, -1, _func$3(_M0FP35local3app4main4viewN6constrS15075), _M0MP319moonbit_2dcommunity7rabbita4html5Attrs13aria__pressed(_M0MP319moonbit_2dcommunity7rabbita4html5Attrs5build(), is_resale ? "true" : "false"), "二手小区");
   const _tmp$15 = is_industry ? "mode-btn is-active" : "mode-btn";
   const _func$4 = emit;
-  return _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15060, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html5asideGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, _M0FP35local3app4main4viewN6constrS15061, _M0FP35local3app4main4viewN6constrS15062, undefined, -1, _tmp$2, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15063, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$3, _tmp$4, _tmp$5, _tmp$7, _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15069, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, _tmp$8, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$10, _tmp$12, _tmp$14, _M0FP319moonbit_2dcommunity7rabbita4html6buttonGsE(undefined, undefined, _tmp$15, undefined, -1, _M0FP35local3app4main4viewN6constrS15076, -1, undefined, undefined, -1, _func$4(_M0FP35local3app4main4viewN6constrS15077), _M0MP319moonbit_2dcommunity7rabbita4html5Attrs13aria__pressed(_M0MP319moonbit_2dcommunity7rabbita4html5Attrs5build(), is_industry ? "true" : "false"), "产业")], 4))], 5)), _M0FP319moonbit_2dcommunity7rabbita4html3divGsE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15078, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, ""), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15079, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, content), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15080, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15081, undefined, -1, undefined, is_water ? "范围限北京六环内及邻近衔接段。水系几何与来源描述仍含待审查、近似和示意记录；本图不是工程测绘或房产决策依据。" : is_property ? "楼盘数据是2026-08-08来源快照；价格、库存和朝向均需复核。中心点来自百度 POI，彩色范围不是宗地红线。" : is_industry ? "按公告供应商地址归区。标记仅示意片区，不代表厂址。中标金额不证明结算或另购服务的意愿。" : "二手小区是2026-08-09候选快照；道路/板块近似点不代表楼栋位置。混合年份小区必须继续核对具体楼栋。"), _M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15082, undefined, -1, undefined, is_industry ? "MoonFind 公开资料 · MoonTown 研究站" : "MoonBook 数据 · MoonBit / Rabbita 界面")], 2))], 4)), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, is_water ? "mapwrap" : is_property ? "mapwrap property-mode" : is_industry ? "mapwrap industry-mode" : "mapwrap resale-mode", undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGsE(undefined, _M0FP35local3app4main4viewN6constrS15083, _M0FP35local3app4main4viewN6constrS15084, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, _M0MP319moonbit_2dcommunity7rabbita4html5Attrs11aria__label(_M0MP319moonbit_2dcommunity7rabbita4html5Attrs4role(_M0MP319moonbit_2dcommunity7rabbita4html5Attrs5build(), "region"), is_water ? "北京六环水系交互地图；点击地图可选择最近水体" : is_property ? "北京新房候选地图；项目中心来自百度 POI，彩色范围为视觉示意" : is_industry ? "昌平供应商片区示意图，选择标记筛选公告" : "北京2016年及以后竣工二手小区候选地图；双环表示同小区含更早年份部分"), ""), _M0FP35local3app4main11map__status(phase, model.mode)], 2)), _M0FP35local3app4main23render__moonpet__button(emit, model), _M0FP35local3app4main22render__moonpet__panel(emit, model)], 4));
+  return _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15060, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html5asideGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, _M0FP35local3app4main4viewN6constrS15061, _M0FP35local3app4main4viewN6constrS15062, undefined, -1, _tmp$2, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15063, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$3, _tmp$4, _tmp$5, _tmp$7, _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15069, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, _tmp$8, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$10, _tmp$12, _tmp$14, _M0FP319moonbit_2dcommunity7rabbita4html6buttonGsE(undefined, undefined, _tmp$15, undefined, -1, _M0FP35local3app4main4viewN6constrS15076, -1, undefined, undefined, -1, _func$4(_M0FP35local3app4main4viewN6constrS15077), _M0MP319moonbit_2dcommunity7rabbita4html5Attrs13aria__pressed(_M0MP319moonbit_2dcommunity7rabbita4html5Attrs5build(), is_industry ? "true" : "false"), "昌平产业"), _M0FP319moonbit_2dcommunity7rabbita4html1aGsE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15078, undefined, -1, "semiconductors/index.html", undefined, undefined, undefined, undefined, "全国半导体", _M0FP35local3app4main4viewN6constrS15079)], 5))], 5)), _M0FP319moonbit_2dcommunity7rabbita4html3divGsE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15080, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, ""), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15081, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, content), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15082, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15083, undefined, -1, undefined, is_water ? "范围限北京六环内及邻近衔接段。水系几何与来源描述仍含待审查、近似和示意记录；本图不是工程测绘或房产决策依据。" : is_property ? "楼盘数据是2026-08-08来源快照；价格、库存和朝向均需复核。中心点来自百度 POI，彩色范围不是宗地红线。" : is_industry ? "按公告供应商地址归区。标记仅示意片区，不代表厂址。中标金额不证明结算或另购服务的意愿。" : "二手小区是2026-08-09候选快照；道路/板块近似点不代表楼栋位置。混合年份小区必须继续核对具体楼栋。"), _M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15084, undefined, -1, undefined, is_industry ? "MoonFind 公开资料 · MoonTown 研究站" : "MoonBook 数据 · MoonBit / Rabbita 界面")], 2))], 4)), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, is_water ? "mapwrap" : is_property ? "mapwrap property-mode" : is_industry ? "mapwrap industry-mode" : "mapwrap resale-mode", undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGsE(undefined, _M0FP35local3app4main4viewN6constrS15085, _M0FP35local3app4main4viewN6constrS15086, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, _M0MP319moonbit_2dcommunity7rabbita4html5Attrs11aria__label(_M0MP319moonbit_2dcommunity7rabbita4html5Attrs4role(_M0MP319moonbit_2dcommunity7rabbita4html5Attrs5build(), "region"), is_water ? "北京六环水系交互地图；点击地图可选择最近水体" : is_property ? "北京新房候选地图；项目中心来自百度 POI，彩色范围为视觉示意" : is_industry ? "昌平供应商片区示意图，选择标记筛选公告" : "北京2016年及以后竣工二手小区候选地图；双环表示同小区含更早年份部分"), ""), _M0FP35local3app4main11map__status(phase, model.mode)], 2)), _M0FP35local3app4main23render__moonpet__button(emit, model), _M0FP35local3app4main22render__moonpet__panel(emit, model)], 4));
 }
 function _M0FP35local3app4main12current__url() {
   return _M0MP319moonbit_2dcommunity7rabbita2js5Value17new__with__stringGRP319moonbit_2dcommunity7rabbita2js5ValueRP319moonbit_2dcommunity7rabbita2js5ValueE(_M0FP319moonbit_2dcommunity7rabbita2js10globalThis, "URL", [_M0FP35local3app4main4prop(_M0FP35local3app4main6global("location"), "href")]);
@@ -41061,7 +41063,7 @@ function _M0FP35local3app4main11base__tiles(container) {
   const _bind$30 = [_tmp$2, _tmp$3, _tmp$4, _tmp$5, _tmp$6, _tmp$7, { _0: "attribution", _1: new _M0DTPC14json4Json6String(_p$8) }];
   const _p$9 = _M0MPB3Map3MapGsRPC14json4JsonE(new _M0TPB9ArrayViewGUsRPC14json4JsonEE(_bind$30, 0, 7), undefined);
   const config = _M0FP35local3app4main7options(new _M0DTPC14json4Json6Object(_p$9));
-  const tiles = _M0FP35local3app4main7leaflet("tileLayer", [_M0FP35local3app4main11base__tilesN3urlS15157, config]);
+  const tiles = _M0FP35local3app4main7leaflet("tileLayer", [_M0FP35local3app4main11base__tilesN3urlS15159, config]);
   _M0MP319moonbit_2dcommunity7rabbita2js5Value17set__with__stringGWdEdE(tiles, "getTileUrl", (coords) => {
     const _bind$31 = [];
     const _p$10 = _M0MPB3Map3MapGsRPC14json4JsonE(new _M0TPB9ArrayViewGUsRPC14json4JsonEE(_bind$31, 0, 0), undefined);
@@ -41071,7 +41073,7 @@ function _M0FP35local3app4main11base__tiles(container) {
     const _p$11 = _M0MP319moonbit_2dcommunity7rabbita2js5Value17get__with__stringGiE(coords, "y");
     _M0MP319moonbit_2dcommunity7rabbita2js5Value17set__with__stringGiE(args, "y", (-_p$11 | 0) - 1 | 0);
     _M0MP319moonbit_2dcommunity7rabbita2js5Value17set__with__stringGRP319moonbit_2dcommunity7rabbita2js5ValueE(args, "z", _M0FP35local3app4main4call(tiles, "_getZoomForUrl", []));
-    return _M0FP35local3app4main4call(_M0FP35local3app4main4prop(_M0FP35local3app4main6global("L"), "Util"), "template", [_M0FP35local3app4main11base__tilesN3urlS15157, args]);
+    return _M0FP35local3app4main4call(_M0FP35local3app4main4prop(_M0FP35local3app4main6global("L"), "Util"), "template", [_M0FP35local3app4main11base__tilesN3urlS15159, args]);
   });
   const _tmp$8 = _M0FP35local3app4main6global("document");
   const _p$10 = "div";
@@ -41159,7 +41161,7 @@ function _M0FP35local3app4main10setup__map(container) {
   const _p$12 = _M0MPB3Map3MapGsRPC14json4JsonE(new _M0TPB9ArrayViewGUsRPC14json4JsonEE(_bind$31, 0, 1), undefined);
   _M0FP35local3app4main6attach(_M0FP35local3app4main4call(_tmp$6, "zoom", [_M0FP35local3app4main7options(new _M0DTPC14json4Json6Object(_p$12))]), map);
   _M0FP35local3app4main11base__tiles(container);
-  let panes_buf = [_M0FP35local3app4main10setup__mapN5tupleS15177, _M0FP35local3app4main10setup__mapN5tupleS15178, _M0FP35local3app4main10setup__mapN5tupleS15179, _M0FP35local3app4main10setup__mapN5tupleS15180, _M0FP35local3app4main10setup__mapN5tupleS15181, _M0FP35local3app4main10setup__mapN5tupleS15182, _M0FP35local3app4main10setup__mapN5tupleS15183, _M0FP35local3app4main10setup__mapN5tupleS15184, _M0FP35local3app4main10setup__mapN5tupleS15185];
+  let panes_buf = [_M0FP35local3app4main10setup__mapN5tupleS15179, _M0FP35local3app4main10setup__mapN5tupleS15180, _M0FP35local3app4main10setup__mapN5tupleS15181, _M0FP35local3app4main10setup__mapN5tupleS15182, _M0FP35local3app4main10setup__mapN5tupleS15183, _M0FP35local3app4main10setup__mapN5tupleS15184, _M0FP35local3app4main10setup__mapN5tupleS15185, _M0FP35local3app4main10setup__mapN5tupleS15186, _M0FP35local3app4main10setup__mapN5tupleS15187];
   let panes_len = 9;
   const _bind$32 = panes_len;
   const _bind$33 = panes_buf;
@@ -41270,7 +41272,7 @@ function _M0FP35local3app4main10setup__map(container) {
     return;
   }
 }
-function _M0FP35local3app4main15glue__init__mapN5readyS15228(el, tries) {
+function _M0FP35local3app4main15glue__init__mapN5readyS15230(el, tries) {
   const container = _M0FP35local3app4main7element(el);
   if (_M0FP35local3app4main7defined(container)) {
     _M0FP35local3app4main10setup__map(container);
@@ -41278,7 +41280,7 @@ function _M0FP35local3app4main15glue__init__mapN5readyS15228(el, tries) {
   } else {
     if (tries < 200) {
       _M0FP35local3app4main5later(50, () => {
-        _M0FP35local3app4main15glue__init__mapN5readyS15228(el, tries + 1 | 0);
+        _M0FP35local3app4main15glue__init__mapN5readyS15230(el, tries + 1 | 0);
       });
       return;
     } else {
@@ -41290,7 +41292,7 @@ function _M0FP35local3app4main15glue__init__map(el) {
   if (!_M0FP35local3app4main7defined(_M0FP35local3app4main6global("document")) || _M0FP35local3app4main7defined(_M0FP35local3app4main5atlas.map)) {
     return undefined;
   }
-  _M0FP35local3app4main15glue__init__mapN5readyS15228(el, 0);
+  _M0FP35local3app4main15glue__init__mapN5readyS15230(el, 0);
 }
 function _M0FP35local3app4main12dataset__url(name) {
   if (!_M0FP35local3app4main7defined(_M0FP35local3app4main6global("location"))) {
@@ -41792,7 +41794,7 @@ function _M0FP35local3app4main23glue__panel__transition(mode) {
         target = _M0FP35local3app4main7element(mode);
       }
       if (_M0FP35local3app4main7defined(target)) {
-        const _bind$30 = [{ _0: "preventScroll", _1: _M0IPC14bool4BoolPC14json6ToJson8to__json(_M0MPC16string6String11has__suffix(mode, _M0FP35local3app4main23glue__panel__transitionN6recordS15415)) }];
+        const _bind$30 = [{ _0: "preventScroll", _1: _M0IPC14bool4BoolPC14json6ToJson8to__json(_M0MPC16string6String11has__suffix(mode, _M0FP35local3app4main23glue__panel__transitionN6recordS15417)) }];
         const _p$6 = _M0MPB3Map3MapGsRPC14json4JsonE(new _M0TPB9ArrayViewGUsRPC14json4JsonEE(_bind$30, 0, 1), undefined);
         _M0FP35local3app4main6invoke(target, "focus", [_M0FP35local3app4main7options(new _M0DTPC14json4Json6Object(_p$6))]);
       }

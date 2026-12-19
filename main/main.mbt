@@ -1377,7 +1377,13 @@ fn view(emit : @rabbita.Emit[Msg], model : Model) -> @html.Html {
                     "false"
                   },
                 ),
-                "产业",
+                "昌平产业",
+              ),
+              @html.a(
+                class="mode-btn chain-link",
+                href="semiconductors/index.html",
+                escape=true,
+                "全国半导体",
               ),
             ],
           ),

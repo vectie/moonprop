@@ -123,3 +123,12 @@
 ## [-1906065601] lint | wiki health check
 
 - findings: `1`
+
+## 2026-12-19 22:56 CST · Semiconductor supply relationships
+
+- Recorded the [national semiconductor query](./queries/cn-semiconductors.md), a local interactive study, source extracts, role assignments, disclosure gaps and two MoonTown rounds. Reviewed public notices separately from customer lists and amount tables. No change to the canonical Changping dataset.
+
+## 2026-12-19 23:30 CST · National semiconductor atlas and autonomous research
+
+- Registered the v1 [atlas](../raw/domains/industry/cn-semiconductors/v1/manifest.json) and published [research](./queries/cn-semiconductors.md) alongside it. The first 14 waves found 97 matching PDF URLs, 96 absent from baseline edge URLs. Grouped the cited material by text into 28 documents. No investment or commercial trials were started.
+- Rechecked four facts across three original filings for the image sensor path. The two accounts of platform cooperation have separate citations. Keep the other findings available for review, including unresolved reads and alternative explanations.

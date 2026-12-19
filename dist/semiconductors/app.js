@@ -1,0 +1,261 @@
+'use strict'
+;(() => {
+const {nodes,edges:baseline,regions,lanes,roles,counts,stats:S,notes,sources,profileURL}=window.CHIP_ATLAS
+const by=id=>document.getElementById(id)
+const E=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const url=(href,text)=>'<a target="_blank" rel="noreferrer" href="'+E(href)+'">'+E(text)+' ↗</a>'
+const name=id=>E(nodes[id].name)
+const link=id=>'<a href="#org/'+id+'">'+name(id)+'</a>'
+const chip=ids=>'<div class="tags">'+ids.map(link).join('')+'</div>'
+const heading=(title,note)=>'<div class="title"><h1>'+title+'</h1><small>'+note+'</small></div>'
+const subjects=Object.values(nodes)
+const journal=window.CHIP_RESEARCH
+const edges=baseline.concat(journal?.reviewed||[])
+const studies=(journal?.notes||[]).slice().reverse()
+const trails=journal?.trails||[]
+const mentioned=new Map(trails.filter(t=>!Object.hasOwn(nodes,t.b)).map(t=>[t.b,t.name]))
+const trailFor=n=>trails.find(t=>t.a===n.a&&t.b===n.b&&t.wave<n.wave)
+const subjectLink=id=>mentioned.has(id)?'<a href="#research/org-'+E(id)+'">'+E(mentioned.get(id))+'</a>':link(id)
+const layers=['产品','工厂','协作','技术演化']
+const mentions=(n,id)=>n.a===id||n.b===id||n.evidence.some(s=>s.code===id)||n.lead===(mentioned.get(id)||nodes[id]?.name)
+const part=name=>subjects.find(n=>n.name===name)
+function noteCard(n){
+ const both=n.state==='互补'||n.state==='互证'
+ const state=n.state==='互证'?'同一事实互证':n.state==='互补'?'不同事实互补':n.state==='单方'?'单方披露':n.state
+ const sources=n.evidence.map(s=>'<div class="evidence"><small>'+E(s.issuer)+' · '+E(s.date)+' · 第 '+s.page+' 页</small>'+
+   url(s.url+'#page='+s.page,s.title)+'<p class="excerpt">'+E(s.text)+'</p></div>').join('')
+ const checks=n.checks.map(c=>{
+   const org=nodes[c.query.issuer]?.name||c.query.issuer||'跨公司'
+   const route=c.index.startsWith('https://np-anotice-')?'东方财富':c.index?'巨潮资讯':'索引不可用'
+   return '<div class="evidence">'+E(org)+' · '+E(c.query.form)+'<small>'+route+'　'+c.matches+' 份候选 / '+c.attempts+' 份尝试 / '+c.hits.length+' 份正文命中'+(c.failures?' / '+c.failures+' 次读取失败':'')+'</small></div>'
+ }).join('')
+ const relatedLead=trails.find(t=>t.wave===n.wave&&t.layer===n.layer&&t.name===n.lead)
+ const lead=n.lead?part(n.lead):null
+ const follow=n.lead?'　延伸到 '+(relatedLead?subjectLink(relatedLead.b):lead?link(lead.id):E(n.lead)):''
+ const failed=n.checks.reduce((m,c)=>m+c.failures,0)
+ return '<article class="panel note"><div class="head"><div>'+subjectLink(n.a)+(trailFor(n)?' · 同页提及 · ':' → ')+subjectLink(n.b)+'</div><small>第 '+n.wave+' 轮　'+E(n.layer)+'　<span class="'+(both?'agree':'warn')+'">'+E(state)+'</span></small></div>'+
+ '<div class="inset"><h3>'+E(n.plan.question)+'</h3>'+
+ (n.finding?'<p>'+E(n.finding)+'</p>':'')+
+ '<p class="sub"><b>待查</b>　'+E(n.gap)+follow+'</p></div>'+
+ (sources?'<details><summary>核对原文 · '+n.evidence.length+' 页</summary>'+sources+'</details>':'')+
+ '<details><summary>查看检索过程'+(failed?' <span class="warn">有 '+failed+' 次读取失败</span>':'')+'</summary><small>'+n.plan.terms.map(E).join(' · ')+'</small>'+checks+'</details></article>'
+}
+function related(ids){
+ const list=studies.filter(n=>ids.some(id=>mentions(n,id)))
+ if(!list.length)return ''
+ return '<h2 class="section">相关追查</h2>'+list.slice(0,2).map(noteCard).join('')+
+ '<p><a href="#research'+(ids.length===1?'/org-'+ids[0]:'')+'">查看'+(ids.length===1?'该企业':'全部')+'研究 →</a></p>'
+}
+function research(id){
+ if(!journal)return heading('自主研究','缺少研究文件，请重新同步 MoonProp 数据。')
+ const filter=layers[+id]
+ const org=id?.startsWith('org-')?id.slice(4):''
+ const scoped=Object.hasOwn(nodes,org)||mentioned.has(org)
+ const sub=studies.filter(n=>scoped?mentions(n,org):filter?n.layer===filter:id==='cross'?['互补','互证','冲突'].includes(n.state):id==='leads'?!!trailFor(n):true)
+ const count=new Set(sub.flatMap(n=>n.evidence.map(s=>s.digest))).size
+ const buttons=[['all','全部'],...layers.map((l,i)=>[String(i),l]),['cross','跨主体对照'],['leads','沿新线索追查']]
+ return heading(scoped?E(mentioned.get(org)||nodes[org]?.name)+' · 自主研究':'自主研究',journal.epoch+' · '+journal.completed+' 轮 · '+sub.length+' 个问题 · '+count+' 份原文')+
+ '<div class="tags">'+buttons.map(([k,l])=>'<a href="#research/'+k+'" class="'+(k===(id||'all')?'active':'')+'">'+l+'</a>').join('')+(scoped&&!mentioned.has(org)?link(org):'')+'</div>'+
+ '<p class="sub section">箭头表示出发时的关系。各条判断由 MoonTown 根据页段生成，仍待核读。互补指不同来源各说明一部分，不能认定属于同一产品或产线。</p>'+
+ (id==='leads'?'<section class="panel"><details open><summary>从原文找到 '+trails.length+' 条待核线索</summary><p class="sub">仅表示在该主体的披露页看到新名称，不推断交易方向或集团归属。</p>'+trails.map(t=>'<div class="evidence">'+subjectLink(t.a)+' · '+subjectLink(t.b)+'　'+url(t.url+'#page='+t.page,'第 '+t.wave+' 轮原文')+'<small>'+(studies.some(n=>trailFor(n)===t)?'已追查':'待追查')+'</small></div>').join('')+'</details></section>':'')+
+ (sub.length?sub.map(noteCard).join(''):'<p class="inset">这个方向还没有追查记录。</p>')
+}
+const rel=new Map(), incoming={}, outgoing={}
+for (const id of Object.keys(nodes)){incoming[id]=new Set(); outgoing[id]=new Set()}
+for (const e of edges){
+  const key=e.from+'>'+e.to
+  if(!rel.has(key))rel.set(key,[])
+  rel.get(key).push(e)
+  incoming[e.to].add(e.from)
+  outgoing[e.from].add(e.to)
+}
+const relation=(a,b)=>rel.get(a+'>'+b)||[]
+const degree=id=>outgoing[id].size+incoming[id].size
+const strong=e=>e.reporter||e.kind==='客户'
+const linked=new Set(edges.filter(strong).flatMap(e=>[e.from,e.to]))
+const titled=(id,feature,routeIndex)=>'<a class="node'+(feature?' focus':'')+'" data-id="'+id+'" href="#org/'+id+'"><strong>'+name(id)+'</strong><small>'+E(id==='002916'&&routeIndex===0?'板卡加工':titles[id]||nodes[id].full)+'</small></a>'
+const titles={
+ 'n88a34073482072':'供气合同共同签约方','603005':'封装测试','002185':'封装测试 · 合并披露','688213':'图像传感器设计',
+ '605358':'硅片与功率器件','688368':'电源管理芯片','688797':'精密零部件及服务','300395':'石英材料',
+ '688801':'AI 加速卡及模组',TX:'直接客户',TT:'板卡加工',
+ '688605':'精密工艺部件','688072':'薄膜沉积设备','688012':'刻蚀设备','688249':'晶圆代工','688352':'显示驱动封测','000725':'显示面板 · 集团口径',
+ JC:'显示驱动芯片设计',NOVA:'显示驱动芯片设计',ZHLX:'硅片材料','688783':'硅片材料','688126':'硅片','688545':'湿电子化学品','688019':'抛光材料','688120':'CMP 设备',
+ '688981':'晶圆制造','688691':'定制与设计服务','301269':'EDA 软件','688409':'设备部件','688652':'温控与工艺设备','688825':'存储 · 集团口径',YMTC:'存储制造',
+ '002916':'封装基板','688362':'封装与测试','688372':'独立测试','688099':'多媒体 SoC',MI:'终端品牌',
+ '688721':'掩模版','688549':'电子化学品','688469':'特色工艺制造',NIO:'模块供货协议','601133':'洁净室工程','688596':'工艺供应系统',
+ '688809':'探针卡','002436':'封装基板与电路板','688820':'先进封装','603986':'存储与控制芯片',CX:'存储 · 披露简称',
+ '688802':'GPU','n188ff700b28759':'系统集成','688041':'处理器','000977':'服务器',
+ AIR:'阀类部件',XING:'阀类部件',BIC:'中试及量产线验证',
+ '688498':'光芯片',XC:'光模块',CANON:'光刻设备',NIKON:'光刻设备'
+}
+// Only draw documented pairs. The articles below explain why a path is not a bill of materials.
+const routes=[
+ ['图像传感器','688213','n88a34073482072>688249,603005,002185>688213','n88a34073482072:688249 688249:688213 603005:688213 002185:688213',
+ '晶合与思特威各自披露了背照式图像传感器平台合作。思特威在 2021 年前九个月向晶方和华天采购封装测试。','供气合同有两家供方。未确认实际供气范围，也无法将两家封测厂对应到该平台的同一款芯片。'],
+ ['AI 板卡','688801','002916,TT>688801>TX','002916:688801 TT:688801 688801:TX',
+ '2025 年燧原向两家企业采购板卡加工，合计 1.61 亿元。对腾讯科技（深圳）的加速卡及模组销售为 7.68 亿元。','三家直接材料供应商以代号出现。没有证据把某家加工的某一批板卡对应到腾讯订单。'],
+ ['显示驱动','JC','688249,688352>JC>000725','688249:JC 688352:JC JC:000725',
+ '集创北方同时向晶圆厂和封测厂采购。两家在 2021 年都披露了对它的销售。','代工与封测落在同一类产品。还缺能把两笔交易和京东方订单对应到同一料号的资料。'],
+ ['零件到晶圆厂','688605','688605>688012,688072>688249>JC','688605:688012 688605:688072 688012:688249 688072:688249 688249:JC',
+ '设备厂向先锋采购不同工艺件。晶合在采购端分别披露了刻蚀机和化学沉积设备。','不同报告期的配套关系不能证明某台机器用了哪一批零件。'],
+ ['晶圆厂配套','688981','301269,688126,688019>688981>688691,688099','301269:688981 688126:688981 688019:688981 688981:688691 688981:688099',
+ 'EDA、硅片与抛光材料三类投入汇到晶圆制造。右侧是委外生产的设计方。','集团覆盖多家工厂。具体每家工厂可用的工艺、软件版本及材料组合仍待确认。'],
+ ['封测到终端','688099','002916>688362,688372>688099>MI','002916:688362 688362:688099 688372:688099 688099:MI',
+ '甬矽采购基板，晶晨既使用封测也使用独立测试。终端品牌可能通过代工方采购。','小米采购发生得更早，不能推定右侧产品使用左侧企业的基板。'],
+ ['存储制造','YMTC','601133,688596,688019>YMTC','601133:YMTC 688596:YMTC 688019:YMTC',
+ '洁净室、高纯介质供应和耗材是产线的不同投入。厂务服务可能由工程总包承接。','长江存储的终端品牌采购、分销商和具体颗粒型号尚待追查。'],
+ ['车用功率','688469','688721,688549,601133>688469>NIO','688721:688469 688549:688469 601133:688469 688469:NIO',
+ '芯联集成连接材料、洁净室建设与整车厂自研模块的生产。','蔚来披露的是供货协议。还缺车型、产量和批次交付，左侧企业没有被指定为该模块的供应商。'],
+ ['测试验证','688809','002436>688809>688820,603986,CX','002436:688809 688809:688820 688809:603986 688809:CX',
+ '探针卡企业一边采购，一边进入封测和存储客户的验证流程。','验证状态只适用于文件中的产品与时点，不能用另一款产品的订单替代。'],
+ ['算力芯片','688802','688041,688802>000977,n188ff700b28759','688041:000977 688802:n188ff700b28759',
+ '两家处理器企业分别披露过服务器或系统公司的采购。','这里能看到直接销售对象。匿名的上游代工厂和最终使用单位仍不能确定。'],
+ ['特色代工','688469','605358>688469>688368','605358:688469 688469:688368',
+ '2025 年，立昂微列芯联集成为客户，晶丰明源列芯联集成为供应商。两端各有独立年报。','无法由交易总额反推具体硅片的去向，也不能用金额差估算利润。'],
+ ['石英与零件','688797','300395>688797>000725','300395:688797 688797:000725',
+ '臻宝科技的 2025 年交易方表同时出现供应商菲利华和客户京东方。','晶圆和面板产线都需要精密部件。公司口径无法归到同一条线，需核对产品与使用地。'],
+ ['光通信','688498','688498>XC','688498:XC',
+ '苏州旭创将 2020 年采购的 25G 光芯片加工成光模块。','2021 年未续购该 MWDM 产品。历史交易无法证明持续供货。']
+]
+let activeGraph=null
+function evidence(entries){
+ return entries.slice().sort((a,b)=>(b.time||b.doc||'').localeCompare(a.time||a.doc||'')).map(e=>{
+  const period=e.time?e.time:(e.doc?e.doc+' 年文件':'公告')
+  const label=e.reporter?name(e.reporter)+'披露 · '+(e.side==='销'?'销售给':'采购自')+' '+E(e.raw):E(e.kind)
+  const value=e.amount?'　'+E(e.amount)+(e.share?'　占比 '+E(e.share):''):''
+  return '<div class="evidence"><div>'+label+value+'</div><small>'+period+'　'+E(e.item)+' '+url(e.url,e.reporter?'交易方表':'原始材料')+'</small></div>'
+ }).join('')
+}
+function routeView(key){
+ const i=Object.hasOwn(routes,Number(key))?Number(key):0
+ const [label,focus,chain,pairs,found,gap]=routes[i]||routes[0]
+ const steps=chain.split('>').map(s=>s.split(','))
+ activeGraph=pairs.split(' ').map(s=>s.split(':'))
+ const lines=activeGraph.map(([a,b])=>{
+   const list=relation(a,b)
+   return '<details><summary>'+name(a)+' → '+name(b)+'<small>'+[...new Set(list.map(e=>e.kind))].join(' · ')+'</small></summary>'+evidence(list)+'</details>'
+ }).join('')
+ return heading('国内半导体产业链',S.roles+' 个细分环节　/　'+S.regions+' 个区域样本　/　'+S.clientPairs+' 对初始交易或客户关系')+
+ '<div class="tags">'+routes.map((r,j)=>'<a class="'+(j===i?'active':'')+'" href="#paths/'+j+'">'+r[0]+'</a>').join('')+'</div>'+
+ '<section class="panel"><div class="head"><h2>'+label+'</h2><small>供给方 → 使用方　虚线表示合同、合作或验证　点企业看已知上下游</small></div>'+
+ '<div id="graph" class="graph" style="grid-template-columns:repeat('+steps.length+',minmax(0,1fr))"><svg aria-hidden="true"></svg>'+steps.map(g=>'<div class="stack">'+g.map(id=>titled(id,id===focus,i)).join('')+'</div>').join('')+
+ '</div><div class="caption"><div><b>能确认</b>'+found+'</div><div><b>还缺什么</b>'+gap+'</div></div></section>'+
+ '<h2 class="section">逐条核对</h2><section class="panel">'+lines+'</section><p class="sub">各条线分别有来源，跨年路径不表示当前连续供货。交易方表未细分具体产品。'+
+ '<a href="#gaps">查看样本范围和缺口 →</a></p>'+related(steps.flat())
+}
+function draw(){
+ const graph=by('graph')
+ if(!graph||!activeGraph)return
+ const host=graph.getBoundingClientRect(),vert=matchMedia('(max-width:650px)').matches
+ const svg=graph.querySelector('svg')
+ const pos=id=>graph.querySelector('[data-id="'+id+'"]').getBoundingClientRect()
+ const marker='<defs><marker id="arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" viewBox="0 0 6 6"><path d="M0,0 L6,3 L0,6 Z" fill="#508f86"/></marker></defs>'
+ svg.innerHTML=marker+activeGraph.map(([a,b])=>{
+   const left=pos(a),right=pos(b), x=(vert?left.left+left.width/2:left.right)-host.left,y=(vert?left.bottom:left.top+left.height/2)-host.top
+   const u=(vert?right.left+right.width/2:right.left-3)-host.left,v=(vert?right.top-3:right.top+right.height/2)-host.top
+   const dx=vert?0:(u-x)*0.54,dy=vert?(v-y)*0.54:0
+   return '<path d="M'+[x,y]+' C'+[x+dx,y+dy,u-dx,v-dy,u,v]+'" stroke="#508f86" stroke-width="1.65" '+(relation(a,b).some(e=>strong(e)||e.kind==='采购')?'':'stroke-dasharray="5 4"')+' fill="none" marker-end="url(#arr)"/>'
+ }).join('')
+}
+function org(id){
+ if(!Object.hasOwn(nodes,id))return routeView()
+ const n=nodes[id],cnt=counts[id]
+ const side=(which,title)=>{
+   const ids=[...which[id]],list=ids.map(x=>[x,which===incoming?relation(x,id):relation(id,x)])
+   list.sort((a,b)=>Number(b[1].some(strong))-Number(a[1].some(strong))||b[1].length-a[1].length)
+   return '<section class="panel"><div class="head"><h2>'+title+'</h2><small>'+list.length+' 个称谓</small></div>'+
+     (list.map(([x,es])=>'<details><summary>'+name(x)+' <small>'+[...new Set(es.map(e=>e.kind))].join(' · ')+'</small></summary><a href="#org/'+x+'">继续追查 '+name(x)+' →</a>'+evidence(es)+'</details>').join('')||'<div class="inset">当前资料没有对应记录。</div>')+'</section>'
+ }
+ return '<p class="kicker"><a href="#paths">产业链</a>　/　主体关系</p>'+heading(name(id),E([n.code,n.region?'注册地 · '+n.region:''].filter(Boolean).join('　')))+
+ '<div class="panel inset"><p>'+E(n.full)+'　'+(n.url?url(n.url,'档案或出处'):'')+'</p>'+(n.business?'<p class="sub">'+E(n.business)+'</p>':'')+
+ '<div class="row">'+n.roles.map(i=>'<a href="#role/'+i+'">'+roles[i].name+' →</a>').join('')+'</div></div>'+
+ '<div class="twocol">'+side(incoming,'上游供给与服务')+side(outgoing,'下游客户与验证方')+'</div>'+
+ '<p class="section sub">'+(cnt?url(cnt.url,'查看该主体交易方表')+'　'+cnt.count+' 行中 '+cnt.named+' 行已连接，'+cnt.masked+' 行匿名，'+cnt.unresolved+' 行称谓待核。':S.unknown.includes(id)?'本次未取得完整交易方表。':'当前主体未作为交易方表的独立采集对象。')+' 关联方的披露也会列入。企业其他业务可能同时出现。注册地不代表工厂所在地。</p>'+related([id])
+}
+function matrix(key){
+ const [filter,a,b]=(key||'').split('-')
+ const mode=['money','year'].includes(filter)?filter:'all'
+ const grid=lanes.map(()=>lanes.map(()=>new Map())),pairs=new Map(),ups=new Set(),downs=new Set()
+ const groups=id=>new Set(nodes[id].roles.map(i=>roles[i].lane))
+ for(const e of edges){
+   if(!strong(e)||!nodes[e.from].roles.length||!nodes[e.to].roles.length)continue
+   if(mode==='money'&&!e.reporter)continue
+   if(mode==='year'&&e.time!=='2025-12-31')continue
+   const pair=e.from+'>'+e.to
+   if(!pairs.has(pair))pairs.set(pair,[])
+   pairs.get(pair).push(e);ups.add(e.from);downs.add(e.to)
+   for(const i of groups(e.from))for(const j of groups(e.to))grid[i][j].set(pair,pairs.get(pair))
+ }
+ const both=[...ups].filter(id=>downs.has(id))
+ const body=grid.map((row,i)=>'<tr><th scope="row">'+lanes[i][0]+'</th>'+row.map((es,j)=>{
+   const n=es.size
+   const here=String(i)===a&&String(j)===b
+   return '<td>'+(n?'<a class="'+(here?'pick':'')+'" style="--strength:'+Math.min(.42,.055+.073*Math.log(n))+'" aria-label="'+lanes[i][0]+'供给'+lanes[j][0]+'，'+n+' 对" href="#matrix/'+mode+'-'+i+'-'+j+'">'+n+'</a>':'<span>·</span>')+'</td>'
+ }).join('')+'</tr>').join('')
+ const links=/^[0-8]$/.test(a)&&/^[0-8]$/.test(b)?grid[a][b]:undefined
+ const results=links instanceof Map?[...links].map(([pair,es])=>{
+   const [l,r]=pair.split('>')
+   return '<details><summary>'+name(l)+' → '+name(r)+' <small>'+es.length+' 条记录</small></summary><div class="row">'+link(l)+link(r)+'</div>'+evidence(es)+'</details>'
+ }).join(''):''
+ const chart='<div class="panel matrix"><table><thead><tr><th>供给方 ↓　使用方 →</th>'+lanes.map(l=>'<th scope="col">'+l[0]+'</th>').join('')+'</tr></thead><tbody>'+body+'</tbody></table></div>'
+ return heading('全链关系','初始样本 · '+pairs.size+' 对具名关系　/　'+both.length+' 个主体两端都可追查')+
+ '<div class="tags">'+[['all','交易与客户材料'],['money','交易方表'],['year','仅 2025 年末交易方表']].map(([m,t])=>'<a href="#matrix/'+m+'" class="'+(mode===m?'active':'')+'">'+t+'</a>').join('')+'</div>'+
+ (results?'<h2 class="section">'+lanes[a][0]+' → '+lanes[b][0]+'</h2><p><a href="#matrix/'+mode+'">返回全链关系</a></p><section class="panel">'+results+'</section>':chart+
+ '<p class="sub">点数字查看具名关系。行列按双方在产业中的角色归类，多角色企业可以出现在多格，不能跨格求和。只看两端都已归类的主体。点号表示未收录。实际交易品类以原文为准。</p>'+
+ '<h2 class="section">在以上样本中，上下游两端都有记录</h2>'+chip(both))
+}
+function rolesView(){
+ return heading('环节与配套','按工作内容查找合作方。主体可跨多个环节。')+
+ '<div class="three">'+lanes.map(([name,desc],g)=>'<section class="panel"><div class="cardbody"><h2>'+name+'</h2><small>'+desc+'</small></div>'+roles.map((r,i)=>r.lane===g?'<a class="cardlink" href="#role/'+i+'"><div class="pair">'+r.name+'<small>'+r.ids.length+' 家 ›</small></div><small>'+r.ids.slice(0,3).map(id=>E(nodes[id].name)).join('、')+'</small></a>':'').join('')+'</section>').join('')+'</div>'
+}
+function role(i){
+ const r=roles[i];if(!r)return rolesView()
+ return '<p class="kicker"><a href="#roles">环节与配套</a>　/　'+lanes[r.lane][0]+'</p>'+heading(r.name,'按企业主营与行业角色整理，需进一步核查具体产品')+
+ '<section class="panel caption"><div><b>需要配合</b>'+r.input+'</div><div><b>可能服务</b>'+r.output+'</div></section>'+
+ '<p>'+lanes[r.lane][2]+'</p><section class="panel list">'+r.ids.slice().sort((a,b)=>degree(b)-degree(a)).map(id=>'<a href="#org/'+id+'"><div class="pair"><strong>'+name(id)+'</strong><small>'+(degree(id)?'上游 '+incoming[id].size+'　下游 '+outgoing[id].size+' ›':'待查对应关系')+'</small></div><small>'+E(nodes[id].business||nodes[id].full)+'</small></a>').join('')+'</section>'
+}
+function cities(){
+ return heading('产业集群','区域材料与公司线索分列，项目立项不代表建成投产。')+
+ '<div class="three">'+regions.map(([place,field,scope,src,ids])=>'<section class="panel cardbody"><small class="kicker">'+place+'</small><h3>'+field+'</h3><p>'+scope+'</p><small>'+url(src,'地方材料')+'</small>'+chip(ids)+'</section>').join('')+'</div>'
+}
+function gaps(){
+ const buckets=[['具名并连线',S.named,'#067565'],['匿名或代号',S.masked,'#8393a1'],['称谓待核',S.unresolved,'#c07434']]
+ return heading('数据缺口',S.date+'　研究快照')+
+ '<section class="panel inset"><h2>主要客户及供应商披露</h2><p>选取 '+S.jobs+' 家企业，读到 '+S.successful+' 家的完整页面，共 '+S.rows+' 条分期记录。'+S.amountPairs+' 对具名关系有披露金额。</p>'+
+ '<div class="bars">'+buckets.map(([_,n,c])=>'<i style="background:'+c+';width:'+n/S.rows*100+'%"></i>').join('')+'</div><div class="metrics">'+buckets.map(([s,n,c])=>'<div><small><i style="background:'+c+'"></i>'+s+'</small><b>'+n.toLocaleString()+'　'+(n/S.rows*100).toFixed(1)+'%</b></div>').join('')+'</div>'+
+ '<p class="section sub">分母是披露行数，同一交易方会跨期重复。链接来自同花顺经营分析，金额与占比保留原口径。别名、截断、外文和合并披露无法可靠对应时单列。'+
+ '披露期跨度 '+S.years[0]+'–'+S.years.at(-1)+' 年，各家并不连续。页面可能随时间更新。</p></section>'+
+ '<section class="panel inset"><h2>哪些主体尚未连上</h2><p>以东方财富企业档案中 '+S.industry+' 条半导体行业记录为起点，按主营和资料补入跨行业伙伴、未上市主体与公共平台。'+S.subjects+' 个角色索引主体中，'+S.linkedSubjects+' 个至少有一项具名交易方披露或客户材料。其中供需双方都在索引中的有 '+S.indexedPairs+' 对，能同时向上和向下追查的有 '+S.indexedBoth+' 个主体。</p><p class="sub">关系只在企业或披露称谓层面成立。部分企业还有非芯片业务。外部供应商保留为边界节点。旧称、集团和工厂可能分别出现。</p></section>'+
+ '<section class="panel"><details><summary>尚无具名交易方或客户材料的主体</summary>'+chip(subjects.filter(n=>n.roles.length&&!linked.has(n.id)).map(n=>n.id))+'</details>'+
+ (S.unknown.length?'<details><summary>读取不完整的企业 · '+S.unknown.length+'</summary>'+chip(S.unknown)+'</details>':'')+'</section>'+
+ '<h2 class="section">初始研究的两轮追问</h2><div class="three">'+notes[1].map((n,i)=>'<section class="panel cardbody"><h3>'+E(n.role)+'</h3><p>'+E(n.reply.finding)+'</p><p class="warn">'+E(n.reply.gap)+'</p><details><summary>第一轮问题</summary>'+E(notes[0][i].reply.gap)+'</details></section>').join('')+'</div>'+
+ '<h2 class="section">下载与复核</h2><div class="tags">'+[['entities','主体表'],['relations','关系与原文'],['unresolved','匿名和待核记录'],['gaps','各环节配套缺口']].map(([f,t])=>'<a href="'+f+'.csv" download>'+t+' CSV</a>').join('')+'</div><p class="section sub">'+url(profileURL,'企业档案数据')+'　'+url(sources.other0,'无锡中试平台')+'　'+url(sources.valid0,'北京中试验证')+'</p>'
+}
+const q=by('q'),box=by('results')
+function search(){
+ const t=q.value.trim().toLowerCase()
+ box.hidden=!t
+ if(!t)return
+ const choices=roles.map((r,i)=>r.name.toLowerCase().includes(t)?'<a href="#role/'+i+'">'+r.name+'<small>环节 · '+r.ids.length+' 个主体</small></a>':'').filter(Boolean)
+ const rows=subjects.filter(n=>(n.name+' '+n.full+' '+(n.code||'')).toLowerCase().includes(t)).sort((a,b)=>Number(b.name===t)-Number(a.name===t)||degree(b.id)-degree(a.id))
+ const newNames=[...mentioned].filter(([_,n])=>n.toLowerCase().includes(t)).map(([id,n])=>'<a href="#research/org-'+E(id)+'">'+E(n)+'<small>待核线索</small></a>')
+ box.innerHTML=[...choices,...newNames,...rows.slice(0,35).map(n=>'<a href="#org/'+n.id+'">'+name(n.id)+'<small>'+E(n.full)+'</small></a>')].join('')||'<p class="inset">当前样本中没有找到，试试简称或工序。</p>'
+}
+q.addEventListener('input',search);q.addEventListener('focus',search)
+q.addEventListener('keydown',e=>{if(e.key==='Escape')box.hidden=true;if(e.key==='Enter')box.querySelector('a')?.click()})
+document.addEventListener('click',e=>{if(e.target!==q)box.hidden=true})
+const observer=new ResizeObserver(draw)
+function show(){
+ const [view,id]=location.hash.slice(1).split('/')
+ const active=view==='role'?'roles':view==='org'||!view?'paths':view
+ document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+active?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))
+ observer.disconnect();activeGraph=null;q.value='';box.hidden=true
+ by('main').innerHTML=({__proto__:null,
+  research:()=>research(id),matrix:()=>matrix(id),org:()=>org(id),roles:rolesView,role:()=>role(+id),regions:cities,gaps
+ }[view]||(()=>routeView(id)))()
+ if(by('graph')){draw();observer.observe(by('graph'))}
+ window.scrollTo(0,0)
+}
+by('stamp').textContent=S.date+'　公开材料 · 可追溯样本'
+addEventListener('hashchange',show);show()
+})()

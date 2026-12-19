@@ -209,8 +209,9 @@ async fn sync_dataset(client : @js.Value, entry : Json) -> Json {
   }
   let data = @json.parse(original)
   let count = match data {
-    { "projects": Array(items), .. } | { "communities": Array(items), .. } =>
-      items.length()
+    { "edges": Array(items), .. }
+    | { "projects": Array(items), .. }
+    | { "communities": Array(items), .. } => items.length()
     _ => @rt.array(data, "systems").length() + @rt.array(data, "lakes").length()
   }
   ignore(

@@ -1,5 +1,9 @@
 # MoonProp Engineering Handoff
 
+## 2026-12-19 · [Semiconductor research](cn-semiconductors/README.md)
+
+The same supplier can sell substrates to one firm and board processing to another. Keep company roles separate from item evidence. Update the national journal with `semiconductors project` and keep the v1 baseline separate. Use `escape=true` on the link to the standalone atlas or Rabbita handles it as an internal water-map route.
+
 This note records repository entry points, verification commands, and operational constraints for engineers and agents continuing work in MoonProp.
 
 ## Primary Entry Points

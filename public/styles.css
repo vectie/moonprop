@@ -131,7 +131,7 @@ select:focus-visible,
 
 .mode-switch {
   display: grid;
-  grid-template-columns: 1fr 1.45fr 1.45fr 1fr;
+  grid-template-columns: .8fr 1.25fr 1.25fr 1.2fr 1.55fr;
   margin-top: 13px;
   border: 1px solid var(--ink);
 }
@@ -144,6 +144,7 @@ select:focus-visible,
   letter-spacing: .04em;
 }
 .mode-btn + .mode-btn { border-left: 1px solid var(--ink); }
+.chain-link {display:flex;align-items:center;justify-content:center;text-decoration:none;text-align:center}
 .mode-btn.is-active { background: var(--ink); color: white; }
 .mode-industry :is(.leaflet-water-pane, .leaflet-mark-pane, .leaflet-arrow-pane, .leaflet-hl-pane, .leaflet-snap-pane, .leaflet-propertyGlass-pane, .leaflet-property-pane, .leaflet-resale-pane) {display:none}
 .industry-mode .mapfill {cursor:grab}

@@ -1,0 +1,51 @@
+# 国内半导体产业链研究快照
+
+2026 年 12 月 19 日。[打开正式地图](../../../public/semiconductors/index.html) · [自主研究](../../../public/semiconductors/index.html#research) · [追查新线索](../../../public/semiconductors/index.html#research/leads)
+
+MoonProp 的 [v1 底图](../../../raw/domains/industry/cn-semiconductors/v1/manifest.json)保留初始口径。MoonTown 从图中选题，经 MoonFind 读取披露、发现新名字和交叉复核。每轮写入 [研究记录](research.json)。[另行复核的关系](reviewed.json)加入企业页与产业链路径。地图可离线使用，打开原始披露需联网。昌平数据集独立保留。
+
+## 阅读顺序
+
+- [全链关系](../../../public/semiconductors/index.html#matrix)按供给方和使用方角色查具体企业对。[2025 年末](../../../public/semiconductors/index.html#matrix/year)限制到交易方表中报告期末相同的行。跨期、跨企业、跨产品的记录不得直接相乘、相除或相加。
+- [产业链](../../../public/semiconductors/index.html#paths)给出 13 组有来源的局部关系。箭头按供给方到采购方、服务使用方或验证方绘制。可能有多家供应商分别服务同一客户。图中没有把它们互相连起来。实线覆盖历史客户或交易披露。虚线展示协议或验证，状态以原文日期为准。
+- [环节与配套](../../../public/semiconductors/index.html#roles)按 9 组 49 个工作环节检索。企业可扮演多个角色。上下游提示是通用分工，点企业后单独核验实际交易。对材料牌号、工艺、产线、价格、认证、生产地点未知的部分保留空白。
+- [区域样本](../../../public/semiconductors/index.html#regions)采用 19 份地方报道、项目名录、规划等，链接到相关企业供追查。企业登记地址仅保留省级信息。当地规划、在建工程、现场验证和产线量产分开理解。
+- [探索缺口](../../../public/semiconductors/index.html#gaps)保留 MoonTown 两轮对话结果、失联主体、样本范围和导出表。另见[研究笔记](../../../wiki/queries/cn-semiconductors.md)。
+
+## 更新研究记录
+
+[MoonTown 运行说明](../../../../moontown/docs/project/semiconductor-research.md)说明如何从第 14 轮续跑。新会话可从已有企业对转向同页出现的伙伴，继续查产品、工厂、协作和技术演化。双向查证缺一方时保留单方证据。初始矩阵和 CSV 不计后来补充的 5 条原文摘录。
+
+在 MoonProp 根目录执行以下操作。project 接收完整的续跑记录，写入本目录和 public。仅修改 reviewed.json 或由底图重建时用 sync-app。运行 build 后更新 dist。
+
+```sh
+moon run tools/datasets -- semiconductors validate
+moon run tools/datasets -- semiconductors sync-app
+tools/water-map/run.sh build
+tools/water-map/run.sh verify
+```
+
+## 底图如何形成
+
+1. MoonFind 的 cn-firms 读取东方财富企业档案，按六位代码及上市日期筛出 5,933 条，其中行业为半导体的 175 条全部纳入采集计划。另加 52 家分类在其他行业的配套和应用企业。其余角色名录来自[同一企业数据源的主营字段](https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_F10_BASIC_ORGINFO&columns=SECUCODE,SECURITY_NAME_ABBR,ORG_NAME,MAIN_BUSINESS,ORG_WEB,PROVINCE,EM2016,LISTING_DATE&pageSize=10000&filter=%28SECURITY_TYPE_CODE%3D%22058001001%22%29)、业务资料及原始披露。角色为人工研究索引，不能证明获得某家厂商的供货资格。企业可能更名、退市或有多项业务。
+2. MoonFind 的 cn-chain 从同花顺经营分析页面读取主要客户和供应商。220 家页面成功，含 1,069 个企业与报告期组合。7 家重试后仍未读全，见 [summary.json](summary.json)。失败通常由个别期间明细缺失或标签数量不一致导致。读取完整仅指通过页面解析，披露本身有筛选也有缺期。
+3. [extract.json](extract.json)保留脱敏后的字段、查询链接和版本号。按全称、标点标准化及少量明确简称匹配，企业历史简称和别名见 [build.mjs](build.mjs)。组合披露、疑似被截断的名称、许多外文名称、未经确认的简称均保留待核。相似名称不自动合并。部分英文或短代号有误分可能。同名集团与子公司、历史称谓仍可能分开或混用。原始称谓随交易保留。
+4. [evidence.mjs](evidence.mjs)逐条补充产品范围、客户名单、协议、验证和区域材料。引用文件年与具体交易期间区分。[cases.json](cases.json)复用 MoonBird 已核的深圳大学 10 项采购以及 MoonProp 旧地图 4 项中标，一律按类型单列，不把高校研究采购外推为量产。未列日期的示例可点进来源查阅。
+5. 早期样稿中，MoonTown 用 field.explore 和既有会话引擎运行三位居民、两轮对话。首轮提供采集过程中的 155 条候选关系，次轮加入按其问题补查的问询回复和年报摘录。居民没有阅读全部原始文件。保留 [首轮](round1.json) 与 [复查](round2.json) 结果。图上只使用独立来源建边。研究中的选源、角色整理、问题复查与地图编排有人参与。
+
+## 输出与口径
+
+|文件|用途|
+|---|---|
+|[entities.csv](../../../public/semiconductors/entities.csv)|全体主体及原文称谓，其中一部分有行业角色。包含外部供应商和其他行业客户。上游和下游数只计交易表和客户材料。|
+|[relations.csv](../../../public/semiconductors/relations.csv)|供给方、使用方、披露方、原始称谓、金额与来源。包含同一关系的多期记录和多种材料。|
+|[unresolved.csv](../../../public/semiconductors/unresolved.csv)|8,056 条匿名或代号，另有 811 条未映射。不能把不同公司的客户 A 连成一个客户。|
+|[gaps.csv](../../../public/semiconductors/gaps.csv)|逐环节的上游需要、使用方、角色索引和缺少具名关系的主体。|
+
+主体对按供给方和使用方的有向组合去重。客户材料可补关系，不等同于一笔交易，两种来源不能重复计入订单。全链矩阵仅含两端都已归类的主体。金额和日期只是各家公开披露，未做回款判断。主营业收入、全部收入、发机、订单和确认销售的口径可能不同。2025 年末统计只包括报告期为 2025-12-31 的交易方表，不含年报文字补充和单独的合同公告。
+
+## 离线复现
+
+在本目录用 Node.js 24 运行 `node build.mjs && node verify.mjs`。脚本使用本地快照重建 atlas.js、统计及四个 CSV。表格和网页均无外部运行依赖。核查 13 条路径的每条边、方向、来源、匿名处理和各表记录数。
+
+本地重建结果可用 `cmp atlas.js ../../../public/semiconductors/atlas.js` 对照正式底图。本目录的 HTML 预览需先重建。collect.mjs、profile-url 和四份采集计划仅记录首版提取过程，重采原始表需要带 cn-firms 与 cn-chain 适配器的采集环境。离线复现使用已归档的 extract.json。自主研究只需 MoonFind 的 cmd/dataset disclosures，不依赖首版适配器。
