@@ -1,0 +1,21 @@
+{
+  "dataset_id": "moonprop.industry.changping-suppliers",
+  "version": "1.0.0",
+  "domain": "industry",
+  "region": "Beijing, Changping supplier addresses, national notices",
+  "canonical_path": "raw/domains/industry/changping-suppliers/v1/data.json",
+  "schema_path": "schemas/industry-atlas.v1.schema.json",
+  "sha256": "0b30a043400a8064cdd0eb6dd8eff188023ceb3a28be2183a80c2b7198229e2a",
+  "coordinate_reference_system": "WGS84",
+  "coordinate_order": "latitude,longitude",
+  "location_precision": "schematic neighborhood labels only",
+  "entity_counts": {
+    "notices": 4,
+    "suppliers": 3,
+    "trials": 12
+  },
+  "application_projections": [
+    "public/industrydata.json"
+  ],
+  "review_status": "unverified_hypotheses"
+}

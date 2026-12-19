@@ -2,6 +2,8 @@
 /// One app owns one map. Layer groups are created after the DOM is mounted.
 /// Data and selection callbacks can arrive before that point.
 priv struct MapView {
+  mut industry_model : Model?
+  mut industry_click : ((String) -> Unit)?
   mut map : @js.Value
   mut water : WaterData?
   mut properties : PropertyData?
@@ -43,6 +45,8 @@ let atlas : MapView = {
   water: None,
   properties: None,
   resale: None,
+  industry_model: None,
+  industry_click: None,
   mode: "water",
   selected: "",
   chain: [],
@@ -190,7 +194,7 @@ fn parameter(key : String, fallback~ : String = "") -> String {
 
 ///|
 fn valid_mode(mode : String) -> String {
-  if mode is ("property" | "resale") {
+  if mode is ("property" | "resale" | "industry") {
     mode
   } else {
     "water"

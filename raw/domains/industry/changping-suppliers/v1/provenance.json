@@ -1,0 +1,12 @@
+{
+  "moonfind_version": "eb91fc9ae8637d8ed63ea1d825794deb0c15fbd9bffcf5bbd607f2d4af8b8251",
+  "source": "MoonBird station-industry both / 2026-12-19 / reviewed public export, round 3",
+  "round_head": "be3539dbf671edcf9f7c15f9cdfc5c81e7ab9ccff60a99c72e53c52672cf6ace",
+  "source_types": {
+    "reviewed_award": "Normalized China Government Procurement Network transcriptions, 2025–26. Digest covers the card. URL per notice.",
+    "supplier_award": "GGZY 0202 national index first page per term since 2026-01-01. Digest covers the captured notice."
+  },
+  "coverage": "Six national hits, five parsed, zero local. Four local reviewed semiconductor notices, zero compute-power. No coverage estimate.",
+  "precision": "Areas are text matches on published supplier addresses. Approximate map labels only. No company-level coordinates, production sites or installation locations.",
+  "interpretation": "Separate awards and modeled one-person hypotheses. No independent settlement, small-business status, willingness to pay or repeat purchase verified."
+}

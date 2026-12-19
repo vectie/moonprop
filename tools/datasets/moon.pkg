@@ -1,4 +1,5 @@
 import {
+  "local/app/industry",
   "local/app/geodesy",
   "local/app/tools/runtime" @rt,
   "moonbitlang/core/json",

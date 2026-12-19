@@ -1157,11 +1157,13 @@ fn map_status(phase : LoadPhase, mode : ExplorerMode) -> @html.Html {
     WaterMode => "正在加载水系图层…"
     PropertyMode => "正在加载新房候选…"
     ResaleMode => "正在加载二手小区…"
+    IndustryMode => "正在加载昌平供应商…"
   }
   let failure_label = match mode {
     WaterMode => "水系图层暂不可用"
     PropertyMode => "新房候选图层暂不可用"
     ResaleMode => "二手小区图层暂不可用"
+    IndustryMode => "供应商快照校验失败或暂不可用"
   }
   match phase {
     Loading =>
@@ -1183,6 +1185,7 @@ fn map_status(phase : LoadPhase, mode : ExplorerMode) -> @html.Html {
 ///|
 fn view(emit : @rabbita.Emit[Msg], model : Model) -> @html.Html {
   let content : Array[@html.Html] = match model.mode {
+    IndustryMode => industry_view(emit, model)
     WaterMode =>
       match (model.water, model.selected_water) {
         (Some(data), Some(id)) =>
@@ -1220,10 +1223,12 @@ fn view(emit : @rabbita.Emit[Msg], model : Model) -> @html.Html {
   let is_water = model.mode is WaterMode
   let is_property = model.mode is PropertyMode
   let is_resale = model.mode is ResaleMode
+  let is_industry = model.mode is IndustryMode
   let phase = match model.mode {
     WaterMode => model.water_phase
     PropertyMode => model.property_phase
     ResaleMode => model.resale_phase
+    IndustryMode => model.industry_phase
   }
   div(class="layout", [
     aside(
@@ -1234,6 +1239,8 @@ fn view(emit : @rabbita.Emit[Msg], model : Model) -> @html.Html {
           "MoonProp 水体检索与溯源详情"
         } else if is_property {
           "MoonProp 新房候选筛选与证据详情"
+        } else if is_industry {
+          "昌平产业地图与供应商公告"
         } else {
           "MoonProp 二手小区竣工年份详情"
         },
@@ -1246,6 +1253,8 @@ fn view(emit : @rabbita.Emit[Msg], model : Model) -> @html.Html {
               "MOONPROP / WATER"
             } else if is_property {
               "MOONPROP / NEW HOME"
+            } else if is_industry {
+              "MOONPROP / INDUSTRY"
             } else {
               "MOONPROP / RESALE"
             },
@@ -1256,6 +1265,8 @@ fn view(emit : @rabbita.Emit[Msg], model : Model) -> @html.Html {
               "北京水域图谱"
             } else if is_property {
               "北京新房候选"
+            } else if is_industry {
+              "昌平产业地图"
             } else {
               "北京二手小区"
             },
@@ -1266,6 +1277,8 @@ fn view(emit : @rabbita.Emit[Msg], model : Model) -> @html.Html {
               "搜索水体，理解它的上游与来源"
             } else if is_property {
               "按预算与面积筛选，再检查每条证据"
+            } else if is_industry {
+              "昌平供应商 · 全国采购方 · 一人公司研究"
             } else {
               "只纳入2016年及以后竣工的部分"
             },
@@ -1277,6 +1290,11 @@ fn view(emit : @rabbita.Emit[Msg], model : Model) -> @html.Html {
                 "55 条记录 · 52 个可检索水体 · v1.0"
               } else if is_property {
                 "34 个百度定位项目 · 11 区 · v1.4 档案"
+              } else if is_industry {
+                match model.industry {
+                  Some(d) => "公告样本 · " + d.as_of
+                  None => "暂无快照"
+                }
               } else {
                 match model.resale {
                   Some(data) =>
@@ -1286,7 +1304,14 @@ fn view(emit : @rabbita.Emit[Msg], model : Model) -> @html.Html {
               },
             )
           } else {
-            span(class="dataset-badge", "资料连接中")
+            span(
+              class="dataset-badge",
+              if phase is LoadFailed {
+                "资料不可用"
+              } else {
+                "资料连接中"
+              },
+            )
           },
           div(
             class="mode-switch",
@@ -1337,6 +1362,23 @@ fn view(emit : @rabbita.Emit[Msg], model : Model) -> @html.Html {
                 ),
                 "二手小区",
               ),
+              button(
+                class=if is_industry {
+                  "mode-btn is-active"
+                } else {
+                  "mode-btn"
+                },
+                type_="button",
+                on_click=emit(SwitchMode("industry")),
+                attrs=@html.Attrs::build().aria_pressed(
+                  if is_industry {
+                    "true"
+                  } else {
+                    "false"
+                  },
+                ),
+                "产业",
+              ),
             ],
           ),
         ]),
@@ -1349,13 +1391,19 @@ fn view(emit : @rabbita.Emit[Msg], model : Model) -> @html.Html {
               "范围限北京六环内及邻近衔接段。水系几何与来源描述仍含待审查、近似和示意记录；本图不是工程测绘或房产决策依据。"
             } else if is_property {
               "楼盘数据是2026-08-08来源快照；价格、库存和朝向均需复核。中心点来自百度 POI，彩色范围不是宗地红线。"
+            } else if is_industry {
+              "按公告供应商地址归区。标记仅示意片区，不代表厂址。中标金额不证明结算或另购服务的意愿。"
             } else {
               "二手小区是2026-08-09候选快照；道路/板块近似点不代表楼栋位置。混合年份小区必须继续核对具体楼栋。"
             },
           ),
           p(
             class="foot-note foot-tech",
-            "MoonBook 数据 · MoonBit / Rabbita 界面",
+            if is_industry {
+              "MoonFind 公开资料 · MoonTown 研究站"
+            } else {
+              "MoonBook 数据 · MoonBit / Rabbita 界面"
+            },
           ),
         ]),
       ],
@@ -1365,6 +1413,8 @@ fn view(emit : @rabbita.Emit[Msg], model : Model) -> @html.Html {
         "mapwrap"
       } else if is_property {
         "mapwrap property-mode"
+      } else if is_industry {
+        "mapwrap industry-mode"
       } else {
         "mapwrap resale-mode"
       },
@@ -1379,6 +1429,8 @@ fn view(emit : @rabbita.Emit[Msg], model : Model) -> @html.Html {
                 "北京六环水系交互地图；点击地图可选择最近水体"
               } else if is_property {
                 "北京新房候选地图；项目中心来自百度 POI，彩色范围为视觉示意"
+              } else if is_industry {
+                "昌平供应商片区示意图，选择标记筛选公告"
               } else {
                 "北京2016年及以后竣工二手小区候选地图；双环表示同小区含更早年份部分"
               },

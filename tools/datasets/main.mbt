@@ -146,6 +146,9 @@ fn resale_action(command : String) -> Json raise {
 
 ///|
 fn dataset_action(args : Array[String]) -> Json raise {
+  if args is ["industry", .. rest] {
+    return industry_action(rest.to_owned())
+  }
   guard args is [domain, .. rest] && domain is ("water" | "property" | "resale") else {
     fail("Choose water, property or resale")
   }

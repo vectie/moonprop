@@ -1,5 +1,13 @@
 # Claims Register
 
+## INDUSTRY-001, Supplier evidence
+
+The [Changping supplier dataset](../sources/changping-industry.md) contains
+four manually checked notices for three named suppliers. Twelve research
+entries use two primary notices for the same supplier. The records support
+the presence of award notices only. Independent payment, recurring demand,
+business size and physical facility locations remain under review.
+
 Source coverage: [Beijing Sixth Ring Water Dataset](../sources/beijing-sixth-ring-water-dataset.md)
 and [Beijing New-Home Candidate Dataset](../sources/beijing-new-home-candidate-dataset.md).
 

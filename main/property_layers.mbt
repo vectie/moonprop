@@ -301,6 +301,11 @@ pub fn glue_set_mode(mode : String) -> Unit {
   let container = call(atlas.map, "getContainer", [])
   css_toggle(container, "mode-property", atlas.mode == "property")
   css_toggle(container, "mode-resale", atlas.mode == "resale")
+  css_toggle(container, "mode-industry", atlas.mode == "industry")
+  draw_industry()
+  if atlas.mode == "industry" {
+    return
+  }
   let (center, zoom) = match atlas.mode {
     "property" =>
       match location_for(false) {

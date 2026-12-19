@@ -18,6 +18,12 @@ Its only eligibility rule is physical building completion in 2016 or later.
 Twenty-five mixed-year communities retain their older excluded cohorts explicitly.
 None of the portal-reported years is promoted to official building proof.
 
+The [Changping industry layer](../sources/changping-industry.md) groups
+national procurement results by the published supplier address. A separate
+review section links each one-person service hypothesis to its primary notice.
+The current snapshot has semiconductor examples only. No service payments
+or production locations have been verified.
+
 The book provides a schema, provenance record, dataset registry, deterministic
 validation/query/materialization tool, 55 generated entity pages, and an app
 tool wrapper for the MoonBit/Rabbita explorer. The explorer now has live search,

@@ -72,6 +72,8 @@ moon run cmd/main -- wiki state /absolute/path/to/moonprop
 
 ## Operational and Development Notes
 
+- [Industry station](../../wiki/sources/changping-industry.md) exports unverified hypotheses alongside public awards. Only sync reviewed, digest-bound versions. Resolve dataset URLs relative to the document with the browser URL constructor. Passing a relative path directly to the HTTP client appended it after the query string and returned HTML on deep links.
+
 - **Never hand-edit projections**: Treat `public/waterdata.json`, `public/propertydata.json`, `public/resaledata.json`, `dist/`, `site/`, and generated water entity pages as derived outputs. Edit canonical datasets under `raw/domains/` and re-run `sync-app`, `materialize`, or `tools/water-map/run.sh build`.
 - **Leaflet rendering lives in MoonBit**: Map layers and coordinate conversions are implemented in `main/leaflet.mbt`, `main/water_layers.mbt`, `main/property_layers.mbt`, and `geodesy/projection.mbt` against local Leaflet assets in `public/vendor/`.
 - **Local companion dependency chain**: `tools/water-map/run.sh pet` serves the app at `http://127.0.0.1:4178` and supervises an isolated PostgreSQL cluster (`127.0.0.1:15432`, data in `.tmp/moonbook-db/`), MoonGate (`127.0.0.1:15721`), and MoonClaw (`127.0.0.1:18123`). Sibling checkouts are resolved at `../moongate` and `../moonclaw` unless overridden by `MOONPROP_MOONGATE_ROOT` or `MOONPROP_MOONCLAW_ROOT`. Startup logs go to `.tmp/moonpet/`. See `tools/moonpet/README.md` for all environment variables.

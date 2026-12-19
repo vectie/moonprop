@@ -12,10 +12,16 @@ enum ExplorerMode {
   WaterMode
   PropertyMode
   ResaleMode
+  IndustryMode
 }
 
 ///|
 struct Model {
+  industry : @industry.MapData?
+  trials : Array[@industry.Trial]
+  industry_phase : LoadPhase
+  industry_sector : String
+  industry_area : String
   water : WaterData?
   properties : PropertyData?
   resale : ResaleData?
@@ -41,6 +47,10 @@ struct Model {
 
 ///|
 enum Msg {
+  LoadedIndustry(Result[String, Error])
+  FilterIndustry(String)
+  SelectArea(String)
+  RetryIndustry
   LoadedWater(Result[String, Error])
   LoadedProperties(Result[String, Error])
   LoadedResale(Result[String, Error])
@@ -146,6 +156,7 @@ fn mode_value(mode : ExplorerMode) -> String {
     WaterMode => "water"
     PropertyMode => "property"
     ResaleMode => "resale"
+    IndustryMode => "industry"
   }
 }
 
@@ -154,6 +165,7 @@ fn route_mode(value : String) -> ExplorerMode {
   match value {
     "property" => PropertyMode
     "resale" => ResaleMode
+    "industry" => IndustryMode
     _ => WaterMode
   }
 }
@@ -176,22 +188,34 @@ fn parse_positive(value : String, fallback : Int32) -> Int32 {
 }
 
 ///|
+fn dataset_url(name : String) -> String {
+  if !defined(global("location")) {
+    return "./" + name
+  }
+  let url : @js.Value = @js.globalThis.new_with_string("URL", [
+    web("./" + name),
+    prop(global("location"), "href"),
+  ])
+  url.get_with_string("href")
+}
+
+///|
 fn load_water_cmd(emit : @rabbita.Emit[Msg]) -> @rabbita.Cmd {
-  @http.get("./waterdata.json").expect_text(fn(result) {
+  @http.get(dataset_url("waterdata.json")).expect_text(fn(result) {
     emit(LoadedWater(result))
   })
 }
 
 ///|
 fn load_properties_cmd(emit : @rabbita.Emit[Msg]) -> @rabbita.Cmd {
-  @http.get("./propertydata.json").expect_text(fn(result) {
+  @http.get(dataset_url("propertydata.json")).expect_text(fn(result) {
     emit(LoadedProperties(result))
   })
 }
 
 ///|
 fn load_resale_cmd(emit : @rabbita.Emit[Msg]) -> @rabbita.Cmd {
-  @http.get("./resaledata.json").expect_text(fn(result) {
+  @http.get(dataset_url("resaledata.json")).expect_text(fn(result) {
     emit(LoadedResale(result))
   })
 }
@@ -464,6 +488,7 @@ fn apply_route(
         }
       }
     }
+    IndustryMode => commands.push(panel_cmd("industry-index"))
     ResaleMode => {
       commands.push(@cmd.custom_cmd(fn(_) { glue_clear() }))
       commands.push(@cmd.custom_cmd(fn(_) { glue_clear_property() }))
@@ -489,6 +514,24 @@ fn update(
   model : Model,
 ) -> (@rabbita.Cmd, Model) {
   match msg {
+    LoadedIndustry(Ok(raw)) => accept_industry(raw, model)
+    LoadedIndustry(Err(err)) => {
+      println("Industry request failed: " + err.to_string())
+      (@rabbita.none, { ..model, industry: None, industry_phase: LoadFailed, })
+    }
+    RetryIndustry =>
+      (load_industry_cmd(emit), { ..model, industry_phase: Loading, })
+    FilterIndustry(sector) =>
+      industry_update({ ..model, industry_sector: sector, industry_area: "", })
+    SelectArea(area) =>
+      industry_update({
+        ..model,
+        industry_area: if area == model.industry_area {
+          ""
+        } else {
+          area
+        },
+      })
     LoadedWater(Ok(raw)) => accept_water(raw, model)
     LoadedWater(Err(_)) =>
       (@rabbita.none, { ..model, water: None, water_phase: LoadFailed, })
@@ -580,6 +623,7 @@ fn update(
       let mode = route_mode(value)
       let next = { ..model, mode, }
       let panel = match mode {
+        IndustryMode => "industry-index"
         WaterMode =>
           if next.selected_water is Some(_) {
             "water-detail"
@@ -786,10 +830,17 @@ fn subscribe(emit : @rabbita.Emit[Msg], _model : Model) -> @sub.Sub {
           load_water_cmd(emit),
           load_properties_cmd(emit),
           load_resale_cmd(emit),
+          load_industry_cmd(emit),
         ]),
       )
+      atlas.industry_click = Some(fn(area) {
+        scheduler.add(emit(SelectArea(area)))
+      })
       scheduler.add(@cmd.custom_cmd(fn(_) { glue_init_map("water-map") }))
-      Some({ unload: fn(_) {  }, update_tagger: fn(_) {  }, })
+      Some({
+        unload: fn(_) { atlas.industry_click = None },
+        update_tagger: fn(_) {  },
+      })
     }),
   )
   let click_sub = @sub.custom_sub(
@@ -857,6 +908,11 @@ fn subscribe(emit : @rabbita.Emit[Msg], _model : Model) -> @sub.Sub {
 ///|
 fn initial_model() -> Model {
   {
+    industry: None,
+    trials: [],
+    industry_phase: Loading,
+    industry_sector: "both",
+    industry_area: "",
     water: None,
     properties: None,
     resale: None,

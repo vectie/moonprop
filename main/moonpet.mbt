@@ -100,11 +100,13 @@ fn moonpet_context(model : Model) -> String {
     WaterMode => selected_value(model.selected_water)
     PropertyMode => selected_value(model.selected_property)
     ResaleMode => selected_value(model.selected_resale)
+    IndustryMode => model.industry_area
   }
   let query = match model.mode {
     WaterMode => model.water_query
     PropertyMode => model.property_query
     ResaleMode => ""
+    IndustryMode => model.industry_sector
   }
   "mode=\{mode_value(model.mode)}; selected=\{selected}; visible_query=\{query}"
 }

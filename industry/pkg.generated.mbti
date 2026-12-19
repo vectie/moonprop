@@ -1,0 +1,72 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "local/app/industry"
+
+import {
+  "moonbitlang/core/json",
+}
+
+// Values
+pub fn area(String) -> String
+
+pub fn decode(String) -> MapData raise
+
+pub fn focus_matches(String, String) -> Bool
+
+pub fn read_atlas(String) -> Atlas raise
+
+pub fn sector(String) -> String
+
+// Errors
+
+// Types and methods
+#derive(@json.FromJson, @json.ToJson)
+pub(all) struct Atlas {
+  map : MapData
+  trials : Array[Trial]
+}
+
+#derive(@json.FromJson, @json.ToJson)
+pub(all) struct Lead {
+  id : String
+  title : String
+  sector : String
+  supplier : String
+  locality : String
+  area : String
+  project : String
+  amount : String
+  buyer : String
+  region : String
+  published : String
+  url : String
+  digest : String
+  kind : String
+}
+
+#derive(@json.FromJson, @json.ToJson)
+pub(all) struct MapData {
+  contract : String
+  district : String
+  team_size : Int32
+  focus : String
+  version : String
+  as_of : String
+  leads : Array[Lead]
+}
+
+#derive(@json.FromJson, @json.ToJson)
+pub(all) struct Trial {
+  entry : String
+  source : String
+  offer : String
+  alternative : String
+  next_question : String
+  hours : Int32
+  price_cny : Int32
+  stress_cny : Int32
+  decision : String
+}
+
+// Type aliases
+
+// Traits

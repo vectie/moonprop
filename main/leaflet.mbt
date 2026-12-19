@@ -91,7 +91,7 @@ fn base_tiles(container : @js.Value) -> Unit {
   warning.set_with_string("className", "tile-warning")
   invoke(warning, "setAttribute", [web("role"), web("status")])
   warning.set_with_string(
-    "textContent", "底图服务暂时不可用，水系图层仍可浏览。",
+    "textContent", "底图服务暂时不可用，仍可查阅图层资料。",
   )
   invoke(container, "appendChild", [warning])
   invoke(tiles, "on", [
@@ -152,7 +152,7 @@ fn setup_map(container : @js.Value) -> Unit {
   for
     name in [
       "covers", "projects", "resale", "base", "labels", "arrows", "sources", "recharges",
-      "highlight", "snap",
+      "highlight", "snap", "industry",
     ] {
     let layer = leaflet("layerGroup", [])
     atlas.groups[name] = layer

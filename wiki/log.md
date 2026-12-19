@@ -110,3 +110,16 @@
 - Preserved 25 mixed-year communities with every pre-2016 cohort excluded and kept 59 listing-observed candidates separate from community-wide claims.
 - Added 64 WGS84 orientation points. Unresolved public-map names use explicit submarket-centroid approximations instead of false address precision.
 - Retained the building-level verification gate and partial-coverage warning before any individual resale unit can be admitted.
+
+## 2026-12-19 20:59 CST · Ingest Changping supplier awards
+
+- Registered [industry v1](./sources/changping-industry.md) with four reviewed notices and twelve advisory trials. No verified service payments. Kept computer facility energy searches separate from general electricity contracts.
+- Verified the packaged district map, industry filters, area selection, source links, trial disclosures and empty state.
+
+## [-1906086772] lint | wiki health check
+
+- findings: `3`
+
+## [-1906065601] lint | wiki health check
+
+- findings: `1`

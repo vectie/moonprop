@@ -2,6 +2,7 @@
 
 - [Home](./Home.md)
 - [Index](./index.md)
+- [昌平产业地图与供应商中标记录](./sources/changping-industry.md)
 - [Water dataset source](./sources/beijing-sixth-ring-water-dataset.md)
 - [Property candidate source](./sources/beijing-new-home-candidate-dataset.md)
 - [Resale build-year candidate source](./sources/beijing-resale-community-candidates.md)

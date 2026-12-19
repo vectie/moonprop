@@ -131,20 +131,35 @@ select:focus-visible,
 
 .mode-switch {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: 1fr 1.45fr 1.45fr 1fr;
   margin-top: 13px;
   border: 1px solid var(--ink);
 }
 
 .mode-btn {
   min-height: 44px;
-  padding: 0 12px;
+  padding: 0 3px;
   color: var(--muted);
   font-size: 12px;
   letter-spacing: .04em;
 }
 .mode-btn + .mode-btn { border-left: 1px solid var(--ink); }
 .mode-btn.is-active { background: var(--ink); color: white; }
+.mode-industry :is(.leaflet-water-pane, .leaflet-mark-pane, .leaflet-arrow-pane, .leaflet-hl-pane, .leaflet-snap-pane, .leaflet-propertyGlass-pane, .leaflet-property-pane, .leaflet-resale-pane) {display:none}
+.industry-mode .mapfill {cursor:grab}
+.industry-pin {background:white;color:var(--blue);font-size:13px;font-weight:600;border:1px solid;text-align:center;line-height:34px;box-shadow:0 3px 7px #18212a25}
+.industry-pin.active, .industry-pin:hover {background:var(--blue);color:white}
+.industry-filter {display:flex;border:1px solid var(--ink);margin-bottom:10px}
+.industry-filter button {flex:1}
+.industry-lead {border-bottom:1px solid var(--line);padding:10px 0 14px;font-size:13px;line-height:1.55;overflow-wrap:anywhere}
+.industry-lead h2 {font-size:16px;margin:3px 0}
+.industry-lead p {margin:3px 0}
+.industry-lead a {display:block;color:var(--blue);text-decoration:underline;text-underline-offset:3px;margin-bottom:7px}
+.industry-locate {font-size:13px;min-height:36px;color:var(--blue);padding:0;text-align:left}
+.industry-note {font-size:12px;color:var(--muted);line-height:1.55}
+.industry-trials summary {cursor:pointer;color:var(--blue);padding:8px 0}
+.industry-trials details {border-top:1px solid var(--line)}
+.industry-trials strong {display:block;margin-top:10px}
 .mode-btn:not(.is-active):hover { background: #ecece8; color: var(--ink); }
 
 .side-rule {
@@ -1370,7 +1385,7 @@ select:focus-visible,
   .title { font-size: 18px; }
   .slogan { display: none; }
   .dataset-badge { display: none; }
-  .mode-switch { position: absolute; top: 10px; right: 16px; width: 234px; margin: 0; }
+  .mode-switch { margin-top: 6px; }
   .mode-btn { min-height: 44px; }
   .side-rule { margin: 0 16px; }
   .side-body { padding: 9px 16px 16px; }

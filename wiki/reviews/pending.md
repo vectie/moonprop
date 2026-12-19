@@ -1,5 +1,9 @@
 # Pending Review
 
+## INDUSTRY-R001 · 昌平供应商公告与另购服务
+
+复核四份人工摘录和片区精度。确认企业规模及实际交付地，分开核对授权、合同、发票、结算及同买家第二笔独立实付。当前三轮研究只集中在一家供应商，服务报价均为模拟。核验前保持暂缓。
+
 ## WATER-R001, Claim-level provenance
 
 - Priority: high before production real-estate recommendations.
