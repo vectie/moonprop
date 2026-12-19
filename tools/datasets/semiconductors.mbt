@@ -82,6 +82,7 @@ fn validate_research(atlas : Json, research : Json) -> Unit raise {
     }
     trails[a + ">" + b] = w
   }
+  let origins = Set([])
   let mut high = 0.0
   for note in notes {
     guard note
@@ -113,6 +114,45 @@ fn validate_research(atlas : Json, research : Json) -> Unit raise {
       fail("Invalid research anchor or missing pages")
     }
     high = w
+    // Only receipts produced before or during this question can back it.
+    for check in @rt.array(note, "checks") {
+      guard check
+        is {
+          "details": {
+            "documents": Array(docs),
+            "request": { "kind": String(kind), .. },
+            ..
+          },
+          "hits": Array(hits),
+          ..
+        } else {
+        continue
+      }
+      guard kind
+        is ("产品目录"
+        | "环评"
+        | "招投标"
+        | "客户认证"
+        | "论文"
+        | "专利") else {
+        fail("Unknown material")
+      }
+      for d in docs {
+        guard d
+          is {
+            "url": String(u),
+            "digest": String(hash),
+            "code": String(code),
+            ..
+          } &&
+          hits.contains(Json(u)) &&
+          @rt.matches(u, "^https://[A-Za-z0-9.-]+/[^\\s<>]*$") &&
+          !hash.is_empty() else {
+          fail("Missing MoonFind receipt")
+        }
+        origins.insert(Json([kind, code, u, hash]).stringify())
+      }
+    }
     let issuers = Set([])
     let files = Set([])
     for source in refs {
@@ -132,9 +172,12 @@ fn validate_research(atlas : Json, research : Json) -> Unit raise {
         !digest.is_empty() &&
         (
           u.has_prefix("https://static.cninfo.com.cn/finalpage/") ||
-          u.has_prefix("https://pdf.dfcfw.com/pdf/")
+          u.has_prefix("https://pdf.dfcfw.com/pdf/") ||
+          origins.contains(
+            Json([@rt.text(source, "kind"), code, u, digest]).stringify(),
+          )
         ) else {
-        fail("Expected public filing and page")
+        fail("Missing source or page")
       }
       issuers.insert(code)
       files.insert(digest)
@@ -158,9 +201,12 @@ fn chip_action(args : Array[String]) -> Json raise {
   }
   let path = STUDY + "research.json"
   let journal = match args {
-    ["project", file] => @rt.load(file)
+    ["project", file] | ["preview", file, _] => @rt.load(file)
     ["sync-app"] | ["validate"] => @rt.load(path)
-    _ => fail("semiconductors validate | sync-app | project JOURNAL")
+    _ =>
+      fail(
+        "semiconductors validate | sync-app | project JOURNAL | preview JOURNAL APP_DIR",
+      )
   }
   validate_research(atlas, journal)
   let data = "window.CHIP_ATLAS=" + raw.trim().to_owned() + ";\n"
@@ -175,18 +221,43 @@ fn chip_action(args : Array[String]) -> Json raise {
       fail("Unknown subject or document")
     }
   }
-  let published = @rt.merge(journal, { "reviewed": reviewed })
+  let catalogue = @rt.load(STUDY + "origins.json")
+  let excluded = @rt.load(STUDY + "excluded.json")
+  guard catalogue is Array(entries) && excluded is Array(skipped) else {
+    fail("Missing source list")
+  }
+  for entry in entries {
+    guard entry
+      is {
+        "issuer": String(id),
+        "url": String(link),
+        "digest": String(hash),
+        ..
+      } &&
+      nodes.contains(id) &&
+      !skipped.contains(Json(link)) &&
+      link.has_prefix("https://") &&
+      hash.length() == 64 else {
+      fail("Invalid source list")
+    }
+  }
+  let published = @rt.merge(journal, {
+    "reviewed": reviewed,
+    "origins": catalogue,
+    "excluded": excluded,
+  })
   let notes = "window.CHIP_RESEARCH=" +
     published.stringify().replace_all(old="<", new="\\u003c") +
     ";\n"
   if args is ["project", _] {
     @rt.save(path, journal)
   }
+  let root = if args is ["preview", _, dir] { dir + "/" } else { CHIP_APP }
   if !(args is ["validate"]) {
-    if args is ["sync-app"] || !@rt.exists(CHIP_APP + "atlas.js") {
-      @rt.write(CHIP_APP + "atlas.js", data)
+    if args is ["sync-app"] || !@rt.exists(root + "atlas.js") {
+      @rt.write(root + "atlas.js", data)
     }
-    let out = CHIP_APP + "research.js"
+    let out = root + "research.js"
     @rt.write(out + ".part", notes)
     ignore(
       @rt.checked(@rt.builtin("fs"), "renameSync", [
@@ -195,8 +266,8 @@ fn chip_action(args : Array[String]) -> Json raise {
       ]),
     )
   }
-  guard @rt.read(CHIP_APP + "atlas.js") == data &&
-    @rt.read(CHIP_APP + "research.js") == notes else {
+  guard @rt.read(root + "atlas.js") == data &&
+    @rt.read(root + "research.js") == notes else {
     fail("Outdated chip projection")
   }
   {

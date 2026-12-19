@@ -5,7 +5,7 @@ summary: "按供需双方、配套工作与年份复查，区分企业往来、�
 review_status: pending-review
 source_quality: partial
 tags: [query, industry, semiconductor]
-updated_at: 1797692083000
+updated_at: 1797696152000
 ---
 
 # 国内半导体产业链可以追到哪一层
@@ -26,7 +26,20 @@ updated_at: 1797692083000
 
 310 个按业务角色索引的主体中，196 个在至少一端有具名交易或客户证据，包含与角色索引外的交易。共 220 家企业取到 10,241 条交易方披露，194 家有 2025 年末记录。8,056 条为代号或匿名，811 条为待核称谓，1,374 条连线。以上只能描述本批资料的可见性。不能由空缺推断国内缺少某项能力，也不能据此估计行业的覆盖率或国产化率。完整采购内容仍需核对原始文件。
 
-## 自主研究沿新线索走了多远
+## 第 15 至 26 轮，跨来源核对四层
+
+[同一事实互证](../../public/semiconductors/index.html#research/confirmed) · [按资料查](../../public/semiconductors/index.html#research/sources) · [复查目录](../../docs/project/cn-semiconductors/origins.json)
+
+48 个新问题中，两项能从不同主体确认同一事实。一个把晶圆厂和设计方连到一份合同，另一个厘清第一工厂的法人。两项都来自原始披露。其余有 6 项互补、37 项单方、2 项未找到、1 项读取不全。以下逐项说明原文能支持到哪一步。
+
+- **产品**　[晶合集成第 406 页](https://static.cninfo.com.cn/finalpage/2023-04-26/1216593341.PDF#page=406)与[天德钰第 428 页](https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF#page=428)共同指向 2021 年 5 月 12 日的产能预约。晶合列出 150、110、90、55 纳米晶圆代工。结合[工艺平台](https://www.nexchip.com.cn/zh-cn/Service/Platform)仍无法确定哪款芯片在哪个节点交付。
+- **工厂**　[靖江拟批公示](https://www.jingjiang.gov.cn/xxgk/zdlyxxgk/sthj/xmspgs/art/2025/art_9a3846a812a449fe8090e8add1d525a1.html)与[批复公告](https://www.jingjiang.gov.cn/xxgk/zdlyxxgk/sthj/xmspgs/art/2025/art_95247ac4ee154789b431c67c27cdedd5.html)把先锋精科加热器精密半导体零部件项目定位到新港大道 195 号鼎电科技厂区。清洗、铝件退膜及洁净车间属于计划建设内容。晶合[厂务升级监理招标](https://ggzy.hefei.gov.cn/jyxx/002001/002001001/20241230/beb7caa9-d47e-4040-993e-23806f8f2972.html)与[二次招标](https://ggzy.hefei.gov.cn/jyxx/002001/002001001/20250122/d4cf4e61-0813-4520-9388-081affc77b15.html)都指向合肥西淝河路 88 号，备案号有别。两份公告不能用来认定具体气体供方。
+- **协作**　[颀中科技公告第 8 页](https://static.cninfo.com.cn/finalpage/2023-06-03/1216978953.PDF#page=8)和[西安奕材招股书第 77 页](https://static.cninfo.com.cn/finalpage/2025-10-22/1224723727.PDF#page=77)均列西安奕斯伟硅片技术有限公司，成立于 2018 年 2 月 9 日。后者还说明该全资子公司承担第一工厂的采购和生产。[官网认证进展](https://www.eswinsi.com/news/info/40.html)未给出可核对的具体客户。不能据此建立供货关系。
+- **技术演化**　MoonTown 在[报道](https://finance.sina.com.cn/stock/aigc/zl/2026-11-25/doc-inizxaut4404014.shtml)找到思特威的专利号。另经人工补查[申请公开文本 CN117374089A](https://patentimages.storage.googleapis.com/36/3e/cd/efdff658094f48/CN117374089A.pdf)，像素结构申请日为 2022 年 6 月 30 日，公开日为 2024 年 1 月 9 日。报道将申请公布日期列为 2026 年 11 月 24 日，与原文首页不符。本次自动回查公开号遇到 HTTP 503，目录保留了另查的原文地址。另有[晶合 28 纳米栅氧退火与可靠性研究](https://doi.org/10.1109/isset70600.2026.11682173)的题名和作者单位。申请公开与论文均不能证明工厂量产或产品采用。
+
+235 次检索中有 86 次扩展检索，33 次取得材料（其中 31 次有材料通过后续筛选），3 次空回，50 次读取有问题且无材料。13 个问题引用过扩展资料。检索中出现的 47 个网址包括复用的早期试读结果。排除 6 篇单位不符的论文和 1 个招聘页面，补回专利原文后，目录有环评相关 5、招投标 2、产品目录 17、客户认证相关 4、专利 7、论文元数据 6。遇到搜索入口暂停或网站不可读时，仍应保留缺口。
+
+## 前 14 轮沿新线索走了多远
 
 [查看追查过程](../../public/semiconductors/index.html#research/leads) · [跨主体对照](../../public/semiconductors/index.html#research/cross)
 

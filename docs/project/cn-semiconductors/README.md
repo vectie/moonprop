@@ -14,9 +14,11 @@ MoonProp 的 [v1 底图](../../../raw/domains/industry/cn-semiconductors/v1/mani
 
 ## 更新研究记录
 
-[MoonTown 运行说明](../../../../moontown/docs/project/semiconductor-research.md)说明如何从第 14 轮续跑。新会话可从已有企业对转向同页出现的伙伴，继续查产品、工厂、协作和技术演化。双向查证缺一方时保留单方证据。初始矩阵和 CSV 不计后来补充的 5 条原文摘录。
+[MoonTown 运行说明](../../../../moontown/docs/project/semiconductor-research.md)说明如何从第 26 轮续跑。新会话可从已有企业对转向同页出现的伙伴，继续查产品、工厂、协作和技术演化。双向查证缺一方时保留单方证据。初始矩阵和 CSV 不计后来补充的 7 条原文摘录。
 
-在 MoonProp 根目录执行以下操作。project 接收完整的续跑记录，写入本目录和 public。仅修改 reviewed.json 或由底图重建时用 sync-app。运行 build 后更新 dist。
+[按资料查](../../../public/semiconductors/index.html#research/sources)按网址汇总环评、招投标、产品目录、客户认证、专利和论文元数据。企业页列出各层最近追查。第 15 至 26 轮发现或复用 47 个扩展资料地址，含前期试读。核对后[排除](excluded.json)六篇作者单位不符的论文和一页招聘信息，另补查一份专利申请公开文本。[可复查目录](origins.json)共 41 个网址。原始检索结果用于复盘，筛去的地址不在资料目录中展示。命中数包含重访与部分相关页面。
+
+在 MoonProp 根目录执行以下操作。project 接收完整的续跑记录，写入本目录和 public。更新来源、排除名单、reviewed.json 或由底图重建时用 sync-app。持续运行时可先复制 dist，在副本上执行 `moon run tools/datasets -- semiconductors preview JOURNAL APP_DIR`，JOURNAL 指向本地研究记录，APP_DIR 为副本的 semiconductors 目录。运行 build 后更新 dist。
 
 ```sh
 moon run tools/datasets -- semiconductors validate
@@ -48,4 +50,4 @@ tools/water-map/run.sh verify
 
 在本目录用 Node.js 24 运行 `node build.mjs && node verify.mjs`。脚本使用本地快照重建 atlas.js、统计及四个 CSV。表格和网页均无外部运行依赖。核查 13 条路径的每条边、方向、来源、匿名处理和各表记录数。
 
-本地重建结果可用 `cmp atlas.js ../../../public/semiconductors/atlas.js` 对照正式底图。本目录的 HTML 预览需先重建。collect.mjs、profile-url 和四份采集计划仅记录首版提取过程，重采原始表需要带 cn-firms 与 cn-chain 适配器的采集环境。离线复现使用已归档的 extract.json。自主研究只需 MoonFind 的 cmd/dataset disclosures，不依赖首版适配器。
+本地重建结果可用 `cmp atlas.js ../../../public/semiconductors/atlas.js` 对照正式底图。本目录的 HTML 预览需先重建。collect.mjs、profile-url 和四份采集计划仅记录首版提取过程，重采原始表需要带 cn-firms 与 cn-chain 适配器的采集环境。离线复现使用已归档的 extract.json。自主研究调用 MoonFind 的 cmd/dataset disclosures、discover 和 origins，不依赖首版适配器。

@@ -19,13 +19,47 @@ const subjectLink=id=>mentioned.has(id)?'<a href="#research/org-'+E(id)+'">'+E(m
 const layers=['产品','工厂','协作','技术演化']
 const mentions=(n,id)=>n.a===id||n.b===id||n.evidence.some(s=>s.code===id)||n.lead===(mentioned.get(id)||nodes[id]?.name)
 const part=name=>subjects.find(n=>n.name===name)
+const kinds=['环评','招投标','产品目录','客户认证','专利','论文']
+const excluded=new Set(journal?.excluded||[])
+const medium=k=>k==='论文'?'论文元数据':k
+const typeName=d=>d.kind==='专利'?d.url.endsWith('.pdf')?'专利公开文本':'专利报道':medium(d.kind)
+const original=(u,p)=>/\.pdf($|\?)/i.test(u)?u+'#page='+p:u
+const stamp=s=>[s.issuer,s.kind&&!['专利','论文'].includes(s.kind)?s.kind:'',s.date,/\.pdf($|\?)/i.test(s.url)?'第 '+s.page+' 页':''].filter(Boolean).map(E).join(' · ')
+function sourceView(id){
+ const selected=kinds.find((_,i)=>id==='source-'+i)
+ const chosen=selected?[selected]:kinds
+ const refs=new Set(studies.flatMap(n=>n.evidence.map(s=>s.digest)))
+ const docs=new Map()
+ for(const r of journal.origins||[])if(chosen.includes(r.kind))docs.set(r.url,{...r,subject:r.issuer,used:false})
+ const records=studies.filter(n=>n.checks.some(c=>chosen.includes(c.details?.request.kind)))
+ for(const n of records)for(const c of n.checks){
+   if(!chosen.includes(c.details?.request.kind))continue
+   for(const d of c.details.documents){
+     if(excluded.has(d.url))continue
+     const k=d.url
+     if(!docs.has(k))docs.set(k,{...d,kind:c.query.form,subject:c.query.issuer,used:false})
+     if(c.details.reused.includes(d.url))docs.get(k).used=true
+   }
+ }
+ const nav=kinds.map((k,i)=>'<a class="'+(selected===k?'active':'')+'" href="#research/source-'+i+'">'+medium(k)+'</a>').join('')
+ const links=[...docs.values()].map(d=>'<div class="evidence"><small>'+[typeName(d),new URL(d.url).hostname,refs.has(d.digest)?'已引用':'可复查',d.used?'已复用':''].filter(Boolean).map(E).join(' · ')+'</small>'+subjectLink(d.subject)+url(d.url,d.title)+'</div>').join('')
+ const cited=records.filter(n=>n.evidence.some(s=>chosen.includes(s.kind)))
+ return '<div class="tags section">'+nav+'</div><section class="panel section"><details'+(selected?' open':'')+'><summary>来源目录 · '+docs.size+' 份</summary><p class="sub">按网址列出可复查的材料。专利报道和公开文本分开标注，论文只读取题名与作者单位。客户认证检索也会保留尚未指明客户的材料。</p>'+links+'</details></section>'+
+ (cited.length?cited.map(noteCard).join(''):'<p class="inset">还没有可引用的材料。</p>')+
+ (records.length>cited.length?'<details><summary>尚未引用这类材料的追查 · '+(records.length-cited.length)+'</summary>'+records.filter(n=>!cited.includes(n)).map(noteCard).join('')+'</details>':'')
+}
 function noteCard(n){
  const both=n.state==='互补'||n.state==='互证'
  const state=n.state==='互证'?'同一事实互证':n.state==='互补'?'不同事实互补':n.state==='单方'?'单方披露':n.state
- const sources=n.evidence.map(s=>'<div class="evidence"><small>'+E(s.issuer)+' · '+E(s.date)+' · 第 '+s.page+' 页</small>'+
-   url(s.url+'#page='+s.page,s.title)+'<p class="excerpt">'+E(s.text)+'</p></div>').join('')
+ const sources=n.evidence.map(s=>'<div class="evidence"><small>'+stamp(s)+'</small>'+
+   url(original(s.url,s.page),s.title)+'<p class="excerpt">'+E(s.text)+'</p></div>').join('')
  const checks=n.checks.map(c=>{
-   const org=nodes[c.query.issuer]?.name||c.query.issuer||'跨公司'
+   const org=nodes[c.query.issuer]?.name||mentioned.get(c.query.issuer)||c.query.issuer||'跨公司'
+   if(c.details){
+     const info=c.details
+     const skipped=info.documents.filter(d=>excluded.has(d.url)).length
+     return '<div class="evidence">'+E(org)+' · '+medium(info.request.kind)+' '+E(info.request.topic)+'<small>'+info.documents.length+' 份命中'+(skipped?' / 排除 '+skipped+' 份':'')+(info.reused.length?' / 复用 '+info.reused.length+' 份':'')+(c.failures?' / '+c.failures+' 次读取失败':'')+'</small>'+info.documents.filter(d=>!excluded.has(d.url)).map(d=>url(d.url,d.title)).join('<br>')+'</div>'
+   }
    const route=c.index.startsWith('https://np-anotice-')?'东方财富':c.index?'巨潮资讯':'索引不可用'
    return '<div class="evidence">'+E(org)+' · '+E(c.query.form)+'<small>'+route+'　'+c.matches+' 份候选 / '+c.attempts+' 份尝试 / '+c.hits.length+' 份正文命中'+(c.failures?' / '+c.failures+' 次读取失败':'')+'</small></div>'
  }).join('')
@@ -37,28 +71,31 @@ function noteCard(n){
  '<div class="inset"><h3>'+E(n.plan.question)+'</h3>'+
  (n.finding?'<p>'+E(n.finding)+'</p>':'')+
  '<p class="sub"><b>待查</b>　'+E(n.gap)+follow+'</p></div>'+
- (sources?'<details><summary>核对原文 · '+n.evidence.length+' 页</summary>'+sources+'</details>':'')+
+ (sources?'<details><summary>查看依据 · '+n.evidence.length+' 条</summary>'+sources+'</details>':'')+
  '<details><summary>查看检索过程'+(failed?' <span class="warn">有 '+failed+' 次读取失败</span>':'')+'</summary><small>'+n.plan.terms.map(E).join(' · ')+'</small>'+checks+'</details></article>'
 }
 function related(ids){
  const list=studies.filter(n=>ids.some(id=>mentions(n,id)))
  if(!list.length)return ''
- return '<h2 class="section">相关追查</h2>'+list.slice(0,2).map(noteCard).join('')+
+ const latest=layers.map(l=>list.find(n=>n.layer===l&&n.finding)).filter(Boolean)
+ const evidence=latest.map(n=>'<details><summary>'+n.layer+' · '+E(n.finding)+'</summary>'+noteCard(n)+'</details>').join('')
+ return '<h2 class="section">相关追查</h2>'+(evidence?'<section class="panel">'+evidence+'</section>':noteCard(list[0]))+
  '<p><a href="#research'+(ids.length===1?'/org-'+ids[0]:'')+'">查看'+(ids.length===1?'该企业':'全部')+'研究 →</a></p>'
 }
 function research(id){
  if(!journal)return heading('自主研究','缺少研究文件，请重新同步 MoonProp 数据。')
+ const sources=id==='sources'||/^source-[0-5]$/.test(id)
  const filter=layers[+id]
  const org=id?.startsWith('org-')?id.slice(4):''
  const scoped=Object.hasOwn(nodes,org)||mentioned.has(org)
- const sub=studies.filter(n=>scoped?mentions(n,org):filter?n.layer===filter:id==='cross'?['互补','互证','冲突'].includes(n.state):id==='leads'?!!trailFor(n):true)
+ const sub=studies.filter(n=>scoped?mentions(n,org):filter?n.layer===filter:id==='confirmed'?n.state==='互证':id==='cross'?['互补','互证','冲突'].includes(n.state):id==='leads'?!!trailFor(n):true)
  const count=new Set(sub.flatMap(n=>n.evidence.map(s=>s.digest))).size
- const buttons=[['all','全部'],...layers.map((l,i)=>[String(i),l]),['cross','跨主体对照'],['leads','沿新线索追查']]
- return heading(scoped?E(mentioned.get(org)||nodes[org]?.name)+' · 自主研究':'自主研究',journal.epoch+' · '+journal.completed+' 轮 · '+sub.length+' 个问题 · '+count+' 份原文')+
- '<div class="tags">'+buttons.map(([k,l])=>'<a href="#research/'+k+'" class="'+(k===(id||'all')?'active':'')+'">'+l+'</a>').join('')+(scoped&&!mentioned.has(org)?link(org):'')+'</div>'+
- '<p class="sub section">箭头表示出发时的关系。各条判断由 MoonTown 根据页段生成，仍待核读。互补指不同来源各说明一部分，不能认定属于同一产品或产线。</p>'+
- (id==='leads'?'<section class="panel"><details open><summary>从原文找到 '+trails.length+' 条待核线索</summary><p class="sub">仅表示在该主体的披露页看到新名称，不推断交易方向或集团归属。</p>'+trails.map(t=>'<div class="evidence">'+subjectLink(t.a)+' · '+subjectLink(t.b)+'　'+url(t.url+'#page='+t.page,'第 '+t.wave+' 轮原文')+'<small>'+(studies.some(n=>trailFor(n)===t)?'已追查':'待追查')+'</small></div>').join('')+'</details></section>':'')+
- (sub.length?sub.map(noteCard).join(''):'<p class="inset">这个方向还没有追查记录。</p>')
+ const buttons=[['all','全部'],...layers.map((l,i)=>[String(i),l]),['sources','按资料查'],['cross','跨主体对照'],['confirmed','同一事实互证'],['leads','沿新线索追查']]
+ return heading(scoped?E(mentioned.get(org)||nodes[org]?.name)+' · 自主研究':'自主研究',journal.epoch+' · '+journal.completed+' 轮'+(sources?'':' · '+sub.length+' 个问题 · '+count+' 份材料'))+
+ '<div class="tags">'+buttons.map(([k,l])=>'<a href="#research/'+k+'" class="'+(k===(sources?'sources':id||'all')?'active':'')+'">'+l+'</a>').join('')+(scoped&&!mentioned.has(org)?link(org):'')+'</div>'+
+ (sources?sourceView(id):'<p class="sub section">箭头表示出发时的关系。各条判断由 MoonTown 根据页段生成，仍待核读。互补指不同来源各说明一部分，不能认定属于同一产品或产线。</p>'+
+ (id==='leads'?'<section class="panel"><details open><summary>从原文找到 '+trails.length+' 条待核线索</summary><p class="sub">仅表示在该主体的披露页看到新名称，不推断交易方向或集团归属。</p>'+trails.map(t=>'<div class="evidence">'+subjectLink(t.a)+' · '+subjectLink(t.b)+'　'+url(original(t.url,t.page),'第 '+t.wave+' 轮原文')+'<small>'+(studies.some(n=>trailFor(n)===t)?'已追查':'待追查')+'</small></div>').join('')+'</details></section>':'')+
+ (sub.length?sub.map(noteCard).join(''):'<p class="inset">这个方向还没有追查记录。</p>'))
 }
 const rel=new Map(), incoming={}, outgoing={}
 for (const id of Object.keys(nodes)){incoming[id]=new Set(); outgoing[id]=new Set()}

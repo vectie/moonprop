@@ -132,3 +132,21 @@
 
 - Registered the v1 [atlas](../raw/domains/industry/cn-semiconductors/v1/manifest.json) and published [research](./queries/cn-semiconductors.md) alongside it. The first 14 waves found 97 matching PDF URLs, 96 absent from baseline edge URLs. Grouped the cited material by text into 28 documents. No investment or commercial trials were started.
 - Rechecked four facts across three original filings for the image sensor path. The two accounts of platform cooperation have separate citations. Keep the other findings available for review, including unresolved reads and alternative explanations.
+
+## 2026-12-20 00:03 CST · Semiconductor research across six source types
+
+- Updated [the four-layer study](./queries/cn-semiconductors.md) and follow-up queue after waves 15–26. The two corroborated claims concern the wafer capacity reservation and the identity of a plant operator. Reviewed related project locations, a patent application and a paper topic separately.
+- Counts below use 39 distinct cited texts for checked sources and 47 candidate URLs outside the historic filings for discoveries, including early probes. The nine useful additions are the two project notices, two tender notices, a product platform, a company certification update, a patent report, its separately located original and a paper record. Six affiliation mismatches and one recruitment page were removed from the directory. No commercial search was started.
+
+```text
+standing_goal_decision: update
+delta_score: 68
+new_source_count: 9
+next_check_hint: normal
+checked_sources_count: 39
+new_sources_found: 47
+accepted_facts_count: 6
+rejected_facts_count: 0
+wiki_pages_changed_count: 3
+book_changed: yes
+```

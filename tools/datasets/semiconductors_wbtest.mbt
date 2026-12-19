@@ -49,3 +49,56 @@ test "national journal preserves source boundaries" {
     }
   }
 }
+
+///|
+test "external evidence must be on a previously read page, including a corporate home page" {
+  let atlas : Json = {
+    "nodes": { "a": {}, "b": {} },
+    "stats": { "date": "d" },
+    "edges": [{ "from": "a", "to": "b", "url": "https://example.org/" }],
+  }
+  let link = "https://example.org/"
+  let doc : Json = {
+    "code": "a",
+    "issuer": "甲",
+    "url": link,
+    "page": 1,
+    "text": "工艺",
+    "digest": "d1",
+    "kind": "产品目录",
+  }
+  let check : Json = {
+    "hits": [link],
+    "details": { "request": { "kind": "产品目录" }, "documents": [doc] },
+  }
+  let n : Json = {
+    "wave": 1,
+    "a": "a",
+    "b": "b",
+    "layer": "产品",
+    "state": "单方",
+    "finding": "工艺",
+    "gap": "应用",
+    "plan": { "question": "型号" },
+    "checks": [check],
+    "evidence": [doc],
+  }
+  validate_research(atlas, { "baseline": "d", "completed": 1, "notes": [n] })
+  for
+    bad in [
+      @rt.merge(n, { "checks": [] }),
+      @rt.merge(n, { "evidence": [@rt.merge(doc, { "digest": "d2" })] }),
+    ] {
+    try
+      validate_research(atlas, {
+        "baseline": "d",
+        "completed": 1,
+        "notes": [bad],
+      })
+    catch {
+      _ => continue
+    } noraise {
+      _ => fail("Unbound source")
+    }
+  }
+}

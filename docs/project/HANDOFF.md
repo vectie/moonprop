@@ -1,5 +1,9 @@
 # MoonProp Engineering Handoff
 
+## 2026-12-20 · 半导体资料目录
+
+企业官网首页的 URL 可以只有根路径，核查来源时需允许这种地址。剔除的候选保留原始检索记录，在资料目录隐藏。preview 使用独立目录，发布版不会自动追随本地轮次。
+
 ## 2026-12-19 · [Semiconductor research](cn-semiconductors/README.md)
 
 The same supplier can sell substrates to one firm and board processing to another. Keep company roles separate from item evidence. Update the national journal with `semiconductors project` and keep the v1 baseline separate. Use `escape=true` on the link to the standalone atlas or Rabbita handles it as an internal water-map route.
