@@ -211,13 +211,14 @@ test "a collector citation must have a tested version and an actual read" {
     "verified": true,
     "program": { "code": ["example"], "tests": [{}, {}] },
   }
+  let mut kind = "自编采集"
   let trial = fn(r : Json, status : String) -> Json {
     {
       "checks": [
         {
           "details": {
             "collector": r,
-            "request": { "kind": "自编采集" },
+            "request": { "kind": kind },
             "documents": [doc],
             "trials": [{ "url": url, "status": status }],
           },
@@ -239,4 +240,39 @@ test "a collector citation must have a tested version and an actual read" {
       _ => fail("Unverified collector")
     }
   }
+  kind = "站内查证"
+  let from_site = @rt.merge(evidence, { "kind": kind })
+  let compiled = @rt.merge(report, { "language": "MoonBit" })
+  validate_chip_evidence(
+    trial(compiled, "原文"),
+    [from_site],
+    "单方",
+    Set([]),
+  )
+  try
+    validate_chip_evidence(
+      trial(report, "原文"),
+      [from_site],
+      "单方",
+      Set([]),
+    )
+  catch {
+    _ => ()
+  } noraise {
+    _ => fail("A legacy program was reported as MoonBit")
+  }
+  let direct : Json = {
+    "checks": [
+      {
+        "details": {
+          "request": { "kind": kind },
+          "strategy": "literal",
+          "documents": [doc],
+          "trials": [{ "url": url, "status": "原文" }],
+        },
+        "hits": [url],
+      },
+    ],
+  }
+  validate_chip_evidence(direct, [from_site], "单方", Set([]))
 }

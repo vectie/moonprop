@@ -204,3 +204,21 @@ rejected_facts_count: 0
 wiki_pages_changed_count: 3
 book_changed: yes
 ```
+
+## 2026-12-20 02:14 CST · JD79657 site research through round 27
+
+- Added [MoonFind development and replay records](../docs/project/cn-semiconductors/collector-runs.json). The revised MoonBit selector recovered previously uncited process details from retained publisher HTML. A later independent fetch of the Chinese article returned HTTP 403.
+- Reviewed [the limits of the new evidence](./queries/cn-semiconductors.md). The Ji’an facility, enterprise process portfolio and Jiangsu project approval are distinct findings. Four questions produced no new model-specific relationship.
+
+```text
+standing_goal_decision: update
+delta_score: 48
+new_source_count: 1
+next_check_hint: normal
+checked_sources_count: 6
+new_sources_found: 2
+accepted_facts_count: 3
+rejected_facts_count: 0
+wiki_pages_changed_count: 3
+book_changed: yes
+```

@@ -5,7 +5,7 @@ summary: "按供需双方、配套工作与年份复查，区分企业往来、�
 review_status: pending-review
 source_quality: partial
 tags: [query, industry, semiconductor]
-updated_at: 1797702416000
+updated_at: 1797704040000
 ---
 
 # 国内半导体产业链可以追到哪一层
@@ -68,6 +68,20 @@ MoonTown 从此前读过的披露中选择了这款电子标签驱动芯片。[�
 | [另一篇车间报道](https://www.seekink.cn/news-detail.aspx?id=16224&cid=23)提及无尘车间用 AOI 视觉检测设备筛查瑕疵。 | 设备品牌、机型与产线编号待查。该文提到的产线自动化率接近 80%，前文的整体自动化率为 73%，口径未统一。 |
 | 模组的制程数据通过 MES 逐片记录。[同一篇原文](https://www.seekink.cn/news-detail.aspx?id=16222&cid=23)还描述与供应商共同验证防水胶和改进边缘封装结构。 | 电子纸模组防潮封装不能说明驱动芯片的邦定工序。没有证据将上述线体、设备或配方对应到 E027A10。 |
 | [汇成股份招股书第 157 页](https://pdf.dfcfw.com/pdf/H2_AN202208111577128893_1.pdf#page=157)列出测试机、探针台、晶圆切割机等自用设备。[2023 年报第 70 页](https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF#page=70)列江苏汇成的年产 12 万片 12 吋晶圆凸块封测生产线技改项目。 | 设备表截至 2021 年末，项目列示环评批复。无法推定设备归属该线、已达产或加工过 JD79657。 |
+
+## JD79657 单品第 26 至 27 轮
+
+[单品网络](../../public/semiconductors/index.html#product)累计 75 个问题、260 次检索、53 条关系，其中 3 条直接指明型号。两轮新增 4 个问题，15 次检索引用 6 份原件。新增引用只有一份。没有新增型号级关系。
+
+[MoonFind 独立运行记录](../../docs/project/cn-semiconductors/collector-runs.json)中，首版程序通过 6 例，第二次查询发现子页只覆盖三个提问词中的两个。MoonClaw 修订后通过 10 例，沿英文站、中文站、新闻中心、铜牌报道、半年度总结取回工艺资料。禁用会话入口再查其他问题仍然可用。第 26 轮 MoonTown 直接复用该程序。[查证页](../../public/semiconductors/index.html#product/lookup)可查看本轮提问词、试读和实际引用。
+
+| 原文 | 可以确认的内容 | 仍需核实 |
+| --- | --- | --- |
+| [兴泰英文官网](https://www.seekink.com/about-us/)与[半年度总结](https://www.seekink.cn/news-detail.aspx?id=16211&cid=23) | 英文官网将江西吉安和越南列为配备自动产线的生产基地。总结列出适用于大、中、小尺寸和柔性产品的产线，以及 UV、全层压工艺。 | 两处披露均来自兴泰，工艺清单是公司口径，未分配到具体厂区。总结原页后续直连返回 403，本次来自带摘要的既有网页捕获。可核对[第 26 轮原文摘录](../../docs/project/cn-semiconductors/research.json)。 |
+| [汇成股份 2023 年报第 70 页](https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF#page=70) | 江苏汇成年产 12 万片 12 吋晶圆凸块封测产线技改对应扬环审批（2023）05-33号。 | 须查环评原件的设备表。汇成股份在别处披露的探针台不能移到该产线。 |
+| [天德钰招股书第 188 至 189 页](https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF#page=188) | 2021 年向联芯集成电路制造（厦门）有限公司采购晶圆。 | 采购方披露未将该项对应到 JD79657。BUMP 采购价格也不能确定凸块金属或承担工序的厂商。 |
+
+[E027A10 图纸第 6 页](https://www.glyn.com/Daten/DSS/Holitech/Products/Specifications/E027A10-A1.pdf#page=6)仍能确认设计指定 JD79657。具体晶圆厂、模组生产线、贴装机型号和实际批次均待查。下一步优先找能把工序落到厂区的设备表或装机记录。
 
 ## 第 15 至 26 轮，跨来源核对四层
 

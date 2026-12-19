@@ -1,5 +1,9 @@
 # MoonProp Engineering Handoff
 
+## 2026-12-20 · MoonFind site evidence
+
+The same MoonBit version may match different numbers of question terms across runs. Keep site trials, selected excerpts and cross-site legacy records distinct. The new Chinese article later returned HTTP 403. Its retained text reports company-wide processes and does not identify an E027A10 manufacturing line.
+
 ## 2026-12-20 · 现场材料和采集器复盘
 
 单品第 22 轮有两个版本的样例全过，真实子页零命中。展开采集器比较采用版本和各候选的子页结果。工厂新闻中的模组封装、晶圆封测和芯片邦定分开核对，产能和设备不可沿关联边自动转移。

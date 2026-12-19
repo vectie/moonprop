@@ -1,0 +1,155 @@
+[
+  {
+    "query": "SEEKINK 产线 工艺 设备 自动化 车间",
+    "task": {
+      "owner": "MoonFind",
+      "id": "3b4244d66243ed78c9c57d644576f52d4d541ee1350e436838ad88e81e39f3c1",
+      "host": "www.seekink.com",
+      "query": {
+        "kind": "站内查证",
+        "subject": "SEEKINK",
+        "issuer": "d77de0d10a0cf1297ff685fe3679659ee2bcc4d2a723835a118ec8258a6b2ccf",
+        "topic": "电子纸模组制造现场",
+        "terms": [
+          "产线",
+          "工艺",
+          "设备",
+          "自动化",
+          "车间"
+        ]
+      },
+      "gap": "当前只读到入口，没有能提取子页正文的程序"
+    },
+    "history": [
+      {
+        "action": "编写",
+        "reason": "入口缺少中文镜像路由。优先跟进已知栏目和制造报道，正文按现场证据排序；全局九页预算由外层宽搜控制。",
+        "revision": "250b1ccccb4f9aad08d129a21ee1ec961838556a8d43647c4ff1dcaba67811bd",
+        "passed": 6,
+        "linked": 3,
+        "verified": true,
+        "gain": 43
+      }
+    ],
+    "selected": "250b1ccccb4f9aad08d129a21ee1ec961838556a8d43647c4ff1dcaba67811bd",
+    "source_pages": [
+      {
+        "url": "https://www.seekink.com/about-us/",
+        "digest": "d77de0d10a0cf1297ff685fe3679659ee2bcc4d2a723835a118ec8258a6b2ccf"
+      },
+      {
+        "url": "https://www.seekink.cn/news-detail.aspx?id=16224&cid=23",
+        "digest": "bf1c36574668016924e4ed87dae980167f08d27921064ac4463323c7c7faf660"
+      },
+      {
+        "url": "https://www.seekink.cn/news-detail.aspx?id=16222&cid=23",
+        "digest": "c4116259bd94693bbeaa284e70ba0c4d3c3d97e2d0b99f264e1acdfd51708a63"
+      },
+      {
+        "url": "https://www.seekink.cn/abouts.aspx?cid=19",
+        "digest": "cea799cc12195876f91920717b0ace49152c4b632c4b7c8017f9d504b13d157d"
+      }
+    ]
+  },
+  {
+    "query": "SEEKINK 工艺 产线 自动化",
+    "task": {
+      "owner": "MoonFind",
+      "id": "ae337f0aa5f985d3cfef15d85bf86e2dec92de09ac69fd19a193e3dc3aee4f43",
+      "host": "www.seekink.com",
+      "query": {
+        "kind": "站内查证",
+        "subject": "SEEKINK",
+        "issuer": "d77de0d10a0cf1297ff685fe3679659ee2bcc4d2a723835a118ec8258a6b2ccf",
+        "topic": "电子纸模组各类产线工艺覆盖",
+        "terms": [
+          "工艺",
+          "产线",
+          "自动化"
+        ]
+      },
+      "gap": "实际试跑有3个子页命中问题词，覆盖2/3。样本中已有证据但未提取的词和所在页 [\"工艺 https://www.seekink.cn/news-detail.aspx?id=16222&cid=23\"]。请按 prior 逐级核查从入口绕到遗漏文章的必要跳转和实际锚文本，避免因中间页标题或大小写漏链。保留已有命中并拓展覆盖。"
+    },
+    "history": [
+      {
+        "action": "复用",
+        "reason": "重跑站点采集器和全部测试",
+        "revision": "250b1ccccb4f9aad08d129a21ee1ec961838556a8d43647c4ff1dcaba67811bd",
+        "passed": 6,
+        "linked": 3,
+        "verified": true,
+        "gain": 23
+      },
+      {
+        "action": "修订",
+        "reason": "样本显示CN首页已直达经济日报，漏项在正文筛选。补取涂布工艺，并沿新闻中心→EcoVadis铜牌报道→半年度总结追查产线覆盖。",
+        "revision": "b8e3c1cd925e089ac4fd3bb3090b091b361dccf3acfc2ec952bc455b530f42dd",
+        "passed": 10,
+        "linked": 4,
+        "verified": true,
+        "gain": 34
+      }
+    ],
+    "selected": "b8e3c1cd925e089ac4fd3bb3090b091b361dccf3acfc2ec952bc455b530f42dd",
+    "source_pages": [
+      {
+        "url": "https://www.seekink.com/about-us/",
+        "digest": "d77de0d10a0cf1297ff685fe3679659ee2bcc4d2a723835a118ec8258a6b2ccf"
+      },
+      {
+        "url": "https://www.seekink.cn/news-detail.aspx?id=16222&cid=23",
+        "digest": "c4116259bd94693bbeaa284e70ba0c4d3c3d97e2d0b99f264e1acdfd51708a63"
+      },
+      {
+        "url": "https://www.seekink.cn/news-detail.aspx?id=16224&cid=23",
+        "digest": "bf1c36574668016924e4ed87dae980167f08d27921064ac4463323c7c7faf660"
+      },
+      {
+        "url": "https://www.seekink.cn/abouts.aspx?cid=19",
+        "digest": "cea799cc12195876f91920717b0ace49152c4b632c4b7c8017f9d504b13d157d"
+      },
+      {
+        "url": "https://www.seekink.cn/news-detail.aspx?id=16211&cid=23",
+        "digest": "48647a859a62ba04e9a67b46e33dcd96be97dab508db49ba0a74db26ff7fe606"
+      }
+    ]
+  },
+  {
+    "query": "SEEKINK 产线 工艺 自动化 车间 设备",
+    "task": null,
+    "history": [
+      {
+        "action": "复用",
+        "reason": "重跑站点采集器和全部测试",
+        "revision": "b8e3c1cd925e089ac4fd3bb3090b091b361dccf3acfc2ec952bc455b530f42dd",
+        "passed": 10,
+        "linked": 4,
+        "verified": true,
+        "gain": 54
+      }
+    ],
+    "selected": "b8e3c1cd925e089ac4fd3bb3090b091b361dccf3acfc2ec952bc455b530f42dd",
+    "source_pages": [
+      {
+        "url": "https://www.seekink.com/about-us/",
+        "digest": "d77de0d10a0cf1297ff685fe3679659ee2bcc4d2a723835a118ec8258a6b2ccf"
+      },
+      {
+        "url": "https://www.seekink.cn/news-detail.aspx?id=16222&cid=23",
+        "digest": "c4116259bd94693bbeaa284e70ba0c4d3c3d97e2d0b99f264e1acdfd51708a63"
+      },
+      {
+        "url": "https://www.seekink.cn/news-detail.aspx?id=16224&cid=23",
+        "digest": "bf1c36574668016924e4ed87dae980167f08d27921064ac4463323c7c7faf660"
+      },
+      {
+        "url": "https://www.seekink.cn/abouts.aspx?cid=19",
+        "digest": "cea799cc12195876f91920717b0ace49152c4b632c4b7c8017f9d504b13d157d"
+      },
+      {
+        "url": "https://www.seekink.cn/news-detail.aspx?id=16211&cid=23",
+        "digest": "48647a859a62ba04e9a67b46e33dcd96be97dab508db49ba0a74db26ff7fe606"
+      }
+    ]
+  }
+]

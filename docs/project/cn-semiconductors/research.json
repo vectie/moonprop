@@ -26479,6 +26479,814 @@
           }
         ],
         "lead": "新汇成"
+      },
+      {
+        "round": 26,
+        "plan": {
+          "stage": "工厂",
+          "question": "兴泰科技官网是否明确将电子标签用小尺寸电子纸模组列为吉州基地自动化产线的生产类别？",
+          "target": "SEEKINK",
+          "kind": "站内查证",
+          "form": "2025年半年度报告",
+          "terms": [
+            "自动化产线",
+            "小尺寸模组",
+            "电子标签",
+            "吉州基地",
+            "柔性生产"
+          ],
+          "topic": "吉州基地"
+        },
+        "scope": "企业",
+        "finding": "兴泰科技官网称，江西吉安基地配有全自动产线，公司于2015年落户吉州时仅有一条人工产线。官网另披露，公司产线体系覆盖大、中、小尺寸。",
+        "gap": "所给官网材料未明确将电子标签用小尺寸电子纸模组列为吉州基地自动化产线的生产类别。待查该基地的官网产线清单或环评产品方案。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "web-www.seekink.com",
+            "issuer": "www.seekink.com",
+            "title": "About Us - SEEKINK",
+            "date": "",
+            "url": "https://www.seekink.com/about-us/",
+            "digest": "d77de0d10a0cf1297ff685fe3679659ee2bcc4d2a723835a118ec8258a6b2ccf",
+            "page": 1,
+            "text": "Seekink has its own automatic manufacturing base with a mass production capacity of 180KK pcs, providing high-quality electronic paper products more quickly than others … Two major production bases own factories (Ji’an, Jiangxi & Vietnam) equipped with fully automatic production lines, providing custom services to meet diverse needs. Fast delivery to the market is required. … 2024Vietnam subsidiary (CÔNG TY TNHH SEEKINK TECHNOLOGY (VIỆT NAM)) and German subsidiary (SEEKINK Europe) had been established and started running. ESL’s market share had continued to grow, and large-sized modules for smart education, commercial displays, and consumer electronics have entered mass production. Meanwhile, SEEKINK had obtained autho",
+            "kind": "站内查证"
+          },
+          {
+            "code": "web-www.seekink.cn",
+            "issuer": "www.seekink.cn",
+            "title": "兴泰盈科",
+            "date": "",
+            "url": "https://www.seekink.cn/news-detail.aspx?id=16224&cid=23",
+            "digest": "bf1c36574668016924e4ed87dae980167f08d27921064ac4463323c7c7faf660",
+            "page": 1,
+            "text": "报道重点关注了兴泰科技的数字化改造成果。在无尘车间内，AOI视觉检测设备自动筛查产品瑕疵，生产线自动化率接近80%，每年节约人力成本近4000万元。今年上半年，企业出口额达1.4亿美元，同比增长13.3%。 … 智变提效：自动化率近80%，上半年出口1.4亿美元 … 兴泰科技自动化产线 … 报道提到，2015年兴泰科技落户吉州时只有一条人工产线。十年间，企业从初创期租用标准厂房，到成长期推进科创平台申报，再到扩张期保障用地、龙头期获得专班服务，逐步成长为年产值近15亿元的国家制造业单项冠军示范企业。",
+            "kind": "站内查证"
+          },
+          {
+            "code": "web-www.seekink.cn",
+            "issuer": "www.seekink.cn",
+            "title": "兴泰盈科",
+            "date": "",
+            "url": "https://www.seekink.cn/news-detail.aspx?id=16211&cid=23",
+            "digest": "48647a859a62ba04e9a67b46e33dcd96be97dab508db49ba0a74db26ff7fe606",
+            "page": 1,
+            "text": "肖绪名围绕电子纸业务经营、行业格局、发展策略及预算目标等重点工作展开全面阐述。报告显示，上半年全球电子纸终端销量同比增长35.6%，市场规模攀升至62亿美元。但高速增长的表象之下，行业巨头加速垂直整合，产能过剩与价格内卷持续加剧，头部企业盈利连年承压。身处变局之中，兴泰科技上半年实现良好增长，以战略定力穿越周期。经营层面，公司自动化率从48%提升至73%，已建成覆盖大、中、小尺寸、柔性、UV及全层压工艺的完备产线体系。越南子公司上半年模组实现“零批退”，交付达成率100%，获国际客户高度评价并成为行业标杆，模组与整机单片人工制费较年初大幅下降。技术创新方面，截至6月累计授权专利达208项，发明专利占比超过四成。面对行业变局，肖绪名指出要聚焦彩色化与大尺寸布局，加快ODM及Turn Key方案",
+            "kind": "站内查证"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "SEEKINK",
+              "form": "站内查证",
+              "terms": [
+                "自动化产线",
+                "小尺寸模组",
+                "电子标签",
+                "吉州基地",
+                "柔性生产"
+              ]
+            },
+            "index": "https://www.seekink.com/about-us/#d77de0d10a0cf1297ff685fe3679659ee2bcc4d2a723835a118ec8258a6b2ccf",
+            "matches": 16,
+            "attempts": 8,
+            "failures": 0,
+            "hits": [
+              "https://www.seekink.com/about-us/",
+              "https://www.seekink.cn/news-detail.aspx?id=16222&cid=23",
+              "https://www.seekink.cn/news-detail.aspx?id=16224&cid=23",
+              "https://www.seekink.cn/abouts.aspx?cid=19",
+              "https://www.seekink.cn/news-detail.aspx?id=16211&cid=23"
+            ],
+            "details": {
+              "request": {
+                "kind": "站内查证",
+                "issuer": "d77de0d10a0cf1297ff685fe3679659ee2bcc4d2a723835a118ec8258a6b2ccf",
+                "subject": "SEEKINK",
+                "topic": "吉州基地",
+                "terms": [
+                  "自动化产线",
+                  "小尺寸模组",
+                  "电子标签",
+                  "吉州基地",
+                  "柔性生产"
+                ]
+              },
+              "search": "SEEKINK 自动化产线 小尺寸模组 电子标签 吉州基地 柔性生产",
+              "trials": [
+                {
+                  "url": "https://www.seekink.com/about-us/",
+                  "status": "原文",
+                  "depth": 0
+                },
+                {
+                  "url": "https://www.seekink.cn/",
+                  "status": "正文未匹配",
+                  "depth": 1
+                },
+                {
+                  "url": "https://www.seekink.cn/news-detail.aspx?id=16222&cid=23",
+                  "status": "原文",
+                  "depth": 2
+                },
+                {
+                  "url": "https://www.seekink.cn/news-detail.aspx?id=16224&cid=23",
+                  "status": "原文",
+                  "depth": 2
+                },
+                {
+                  "url": "https://www.seekink.cn/abouts.aspx?cid=19",
+                  "status": "原文",
+                  "depth": 2
+                },
+                {
+                  "url": "https://www.seekink.cn/news.aspx?cid=23",
+                  "status": "正文未匹配",
+                  "depth": 2
+                },
+                {
+                  "url": "https://www.seekink.cn/news-detail.aspx?id=16212&cid=23",
+                  "status": "正文未匹配",
+                  "depth": 3
+                },
+                {
+                  "url": "https://www.seekink.cn/news-detail.aspx?id=16211&cid=23",
+                  "status": "原文",
+                  "depth": 4
+                }
+              ],
+              "reused": [],
+              "documents": [
+                {
+                  "url": "https://www.seekink.com/about-us/",
+                  "digest": "d77de0d10a0cf1297ff685fe3679659ee2bcc4d2a723835a118ec8258a6b2ccf",
+                  "code": "web-www.seekink.com",
+                  "title": "About Us - SEEKINK"
+                },
+                {
+                  "url": "https://www.seekink.cn/news-detail.aspx?id=16222&cid=23",
+                  "digest": "c4116259bd94693bbeaa284e70ba0c4d3c3d97e2d0b99f264e1acdfd51708a63",
+                  "code": "web-www.seekink.cn",
+                  "title": "兴泰盈科"
+                },
+                {
+                  "url": "https://www.seekink.cn/news-detail.aspx?id=16224&cid=23",
+                  "digest": "bf1c36574668016924e4ed87dae980167f08d27921064ac4463323c7c7faf660",
+                  "code": "web-www.seekink.cn",
+                  "title": "兴泰盈科"
+                },
+                {
+                  "url": "https://www.seekink.cn/abouts.aspx?cid=19",
+                  "digest": "cea799cc12195876f91920717b0ace49152c4b632c4b7c8017f9d504b13d157d",
+                  "code": "web-www.seekink.cn",
+                  "title": "兴泰盈科"
+                },
+                {
+                  "url": "https://www.seekink.cn/news-detail.aspx?id=16211&cid=23",
+                  "digest": "48647a859a62ba04e9a67b46e33dcd96be97dab508db49ba0a74db26ff7fe606",
+                  "code": "web-www.seekink.cn",
+                  "title": "兴泰盈科"
+                }
+              ],
+              "collector": {
+                "language": "MoonBit",
+                "revision": "b8e3c1cd925e089ac4fd3bb3090b091b361dccf3acfc2ec952bc455b530f42dd",
+                "verified": true,
+                "passed": 10,
+                "program": {
+                  "code": [
+                    "fn mf_has(s : String, keys : Array[String]) -> Bool {",
+                    "  for key in keys { if s.contains(key) { return true } }",
+                    "  false",
+                    "}",
+                    "fn mf_path(s : String, p : String) -> Bool {",
+                    "  mf_has(s, [\" /\" + p, \" https://www.seekink.cn/\" + p, \" https://seekink.cn/\" + p, \" http://www.seekink.cn/\" + p, \" http://seekink.cn/\" + p])",
+                    "}",
+                    "fn mf_link(s : String, depth : Int) -> Int {",
+                    "  if depth == 0 {",
+                    "    for host in [\" https://www.seekink.cn\", \" https://seekink.cn\", \" http://www.seekink.cn\", \" http://seekink.cn\"] {",
+                    "      if mf_has(s, [host + \" \", host + \"/ \", host + \"/index.aspx \"]) { return 140 }",
+                    "    }",
+                    "    return 0",
+                    "  }",
+                    "  if depth == 1 && mf_path(s, \"abouts.aspx?cid=19 \") { return 96 }",
+                    "  if depth == 1 && mf_path(s, \"news.aspx?cid=23 \") { return 95 }",
+                    "  if !mf_path(s, \"news-detail.aspx?\") { return 0 }",
+                    "  if mf_has(s, [\"半年度总结会\", \"半年经营总结\"]) { return 140 }",
+                    "  if depth >= 2 && s.contains(\"ecovadis\") && s.contains(\"铜牌\") { return 130 }",
+                    "  if s.contains(\"电子纸赛道打开显示新空间\") || (s.contains(\"经济日报\") && s.contains(\"电子纸\")) { return 125 }",
+                    "  if mf_has(s, [\"从一条人工产线\", \"智变融入链上协同\"]) { return 120 }",
+                    "  if mf_has(s, [\"数智工厂\", \"无尘车间\", \"数字化改造\", \"全自动产线\", \"自动化生产线\"]) { return 78 }",
+                    "  if mf_has(s, [\"电子纸\", \"模组\"]) && mf_has(s, [\"生产线\", \"制造基地\", \"投产\", \"封装工艺\"]) { return 65 }",
+                    "  0",
+                    "}",
+                    "fn mf_body(s : String) -> Int {",
+                    "  if mf_has(s, [\"all rights reserved\", \"版权所有\", \"隐私政策\", \"招聘\", \"人事专线\", \"job openings\"]) { return 0 }",
+                    "  let line = mf_has(s, [\"产线\", \"生产线\", \"封装线\", \"贴合线\", \"production line\", \"assembly line\", \"packaging line\"])",
+                    "  let modu = mf_has(s, [\"模组\", \"epd module\", \"display module\", \"e-paper module\", \"large-sized modules\"])",
+                    "  let plant = mf_has(s, [\"制造基地\", \"生产基地\", \"厂区\", \"manufacturing base\", \"manufacturing facility\"])",
+                    "  let room = mf_has(s, [\"车间\", \"洁净室\", \"cleanroom\", \"clean room\"])",
+                    "  let step = mf_has(s, [\"贴合\", \"层压\", \"邦定\", \"绑定\", \"封装\", \"点胶\", \"上下料\", \"uv固化\", \"lamination\", \"bonding\"])",
+                    "  let auto = mf_has(s, [\"自动化\", \"全自动\", \"automated\", \"automatic manufacturing\", \"automatic production\"])",
+                    "  let output = mf_has(s, [\"产量\", \"产能\", \"良率\", \"每小时\", \"片/小时\", \"mass production capacity\", \"units per hour\"])",
+                    "  let equip = mf_has(s, [\"设备\", \"equipment\"])",
+                    "  if line && s.contains(\"工艺\") && mf_has(s, [\"覆盖\", \"层压\", \"柔性\", \"uv\"]) { return 135 }",
+                    "  if mf_has(s, [\"aoi\", \"自动光学检测\", \"视觉检测\", \"optical inspection\"]) && (room || line || modu || mf_has(s, [\"瑕疵\", \"缺陷\"])) { return 124 }",
+                    "  if mf_has(s, [\"mes（\", \"mes (\", \"制造执行系统\", \"manufacturing execution system\", \"mes系统\"]) && (line || modu || mf_has(s, [\"制程\", \"追溯\", \"traceab\"])) { return 123 }",
+                    "  if mf_has(s, [\"机械臂\", \"robotic arm\"]) && (line || room || modu) { return 122 }",
+                    "  if s.contains(\"工艺\") && ((s.contains(\"涂布\") && (modu || mf_has(s, [\"电子纸\", \"电子墨水膜\"]))) || (s.contains(\"驱动波形\") && s.contains(\"电子墨水膜片\"))) { return 118 }",
+                    "  if step && (line || room || (modu && (equip || auto || output || s.contains(\"工艺\")))) { return 112 }",
+                    "  if mf_has(s, [\"自动化率\", \"automation rate\"]) && mf_has(s, [\"%\", \"％\", \"百分之\"]) { return 103 }",
+                    "  if (line || plant || room || modu) && output { return 98 }",
+                    "  if line && auto && s != \"自动化生产线\" && s != \"automated production line\" { return 91 }",
+                    "  if (room || plant) && auto && (equip || mf_has(s, [\"运转\", \"投产\"])) { return 89 }",
+                    "  if plant && mf_has(s, [\"厂区总建筑面积\", \"automatic manufacturing base\"]) { return 82 }",
+                    "  if (line || room) && equip && mf_has(s, [\"检测\", \"调试\", \"工序\", \"工艺\", \"inspection\"]) { return 81 }",
+                    "  if modu && mf_has(s, [\"entered mass production\", \"已量产\", \"实现量产\", \"批量投产\"]) { return 69 }",
+                    "  if line && ((s.contains(\"专利\") && s.contains(\"已转化至生产线\")) || s.contains(\"只有一条人工产线\")) { return 57 }",
+                    "  0",
+                    "}",
+                    "fn collect(rows : Array[String], terms : Array[String], links : Bool, depth : Int) -> Array[Int] {",
+                    "  let out : Array[Int] = []",
+                    "  if links && (depth < 0 || depth >= 5) { return out }",
+                    "  let scores = Array::make(rows.length(), 0)",
+                    "  for i, line in rows {",
+                    "    let s = line.to_lower()",
+                    "    let base = if links { mf_link(\" \" + s + \" \", depth) } else { mf_body(s) }",
+                    "    let mut score = base",
+                    "    if !links && base > 0 {",
+                    "      for term in terms { if score < base + 3 && term.length() > 0 && s.contains(term.to_lower()) { score = score + 1 } }",
+                    "    }",
+                    "    scores[i] = score",
+                    "  }",
+                    "  let limit = if !links { 6 } else if depth == 0 { 1 } else if depth == 1 { 4 } else if depth == 2 { 3 } else { 2 }",
+                    "  while out.length() < limit {",
+                    "    let mut best = -1",
+                    "    let mut high = 0",
+                    "    for i, score in scores {",
+                    "      if score > high {",
+                    "        best = i",
+                    "        high = score",
+                    "      }",
+                    "    }",
+                    "    if best < 0 { break }",
+                    "    out.push(best)",
+                    "    scores[best] = 0",
+                    "    if links { for i, score in scores { if score == high { scores[i] = 0 } } }",
+                    "  }",
+                    "  out",
+                    "}"
+                  ],
+                  "tests": [
+                    {
+                      "html": "<p>虚构样本：电子墨水膜的微米级精密涂布工艺需要专用设备。</p>",
+                      "expect": "微米级精密涂布工艺"
+                    },
+                    {
+                      "html": "<p>虚构样本：驱动波形决定粒子运动轨迹；由于工艺空白，电子墨水膜片难以调校。</p>",
+                      "expect": "由于工艺空白"
+                    },
+                    {
+                      "html": "<p>虚构样本：已建成覆盖大、中、小尺寸、柔性、UV及全层压工艺的产线体系。</p>",
+                      "expect": "覆盖大、中、小尺寸、柔性、UV及全层压工艺"
+                    },
+                    {
+                      "html": "<p>虚构样本：无尘车间内，AOI视觉检测设备逐片筛查模组缺陷。</p>",
+                      "expect": "AOI视觉检测设备逐片筛查模组缺陷"
+                    },
+                    {
+                      "html": "<p>Fictional example: The automated production line laminates display modules in a cleanroom.</p>",
+                      "expect": "automated production line"
+                    },
+                    {
+                      "html": "<p>电子纸物流标签改善仓储可视化并提高配送操作自动化水平。</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>车间招聘：自动化生产线设备操作员。</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>工艺处负责人出席了新品发布会。</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<nav>首页　关于我们　新闻中心　联系我们</nav>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>虚构样本：封装线上，机械臂完成模组定位，每小时产出860片。</p>",
+                      "expect": "机械臂完成模组定位"
+                    }
+                  ]
+                }
+              },
+              "history": [
+                {
+                  "action": "复用",
+                  "reason": "重跑站点采集器和全部测试",
+                  "revision": "b8e3c1cd925e089ac4fd3bb3090b091b361dccf3acfc2ec952bc455b530f42dd",
+                  "passed": 10,
+                  "linked": 1,
+                  "verified": true,
+                  "gain": 11
+                }
+              ]
+            }
+          }
+        ],
+        "lead": ""
+      },
+      {
+        "round": 26,
+        "plan": {
+          "stage": "设备",
+          "question": "江苏汇成光电年产12万片12吋晶圆凸块封测产线技改项目的环评设备表是否列明用于晶圆电测的探针台？",
+          "target": "江苏汇成光电有限公司",
+          "kind": "环评",
+          "form": "2023年年度报告",
+          "terms": [
+            "探针台",
+            "晶圆测试",
+            "设备清单",
+            "凸块封测",
+            "05-33号"
+          ],
+          "topic": "扬环审批"
+        },
+        "scope": "企业",
+        "finding": "汇成股份招股书列明截至2021年底自用生产设备包括探针台；其2023年报列出江苏汇成该技改项目的环评批复文号：扬环审批（2023）05-33号。",
+        "gap": "材料未提供该项目环评设备表，无法确认是否列有晶圆电测探针台。按批复文号查环评原件核对设备名称和用途；是否用于JD79657仍待查。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688403",
+            "issuer": "汇成股份",
+            "title": "688403:汇成股份首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-08-12",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN202208111577128893_1.pdf",
+            "digest": "23cbb5bc738cbc76fe37558b9014962ee088264dbe24bf3f7b60fc093ceca599",
+            "page": 157,
+            "text": "7426.4828.54%专用设备169,861.4449,593.03120,268.4270.80%运输工具182.23138.0744.1724.24%合计205,835.9259,548.15146,287.7871.07%2、主要机器设备截至2021年12月31日，发行人自用的主要生产用机器设备具体如下：单位：万元项目期末原值累计折旧账面价值成新率测试机60,008.9211,713.2848,295.6480.48%探针台16,650.883,099.3913,551.5081.39%晶圆切割机8,428.712,628.275,800.4468.82%内引脚接合机6,920.992,043.034,877.9670.4"
+          },
+          {
+            "code": "688403",
+            "issuer": "汇成股份",
+            "title": "2023年年度报告",
+            "date": "2024-04-20",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+            "digest": "e2911f755b171b3b611c4c04a8d46c4375c051e45ff71804655a69c32999554e",
+            "page": 70,
+            "text": "实环境“三同时”制度，严格按照建设项目环境影响评价中的要求进行项目建设及生产，无未经许可项目。公司名称项目名称环评批复文号12吋先进制程新型显示驱动芯片晶圆金凸块制造环建审〔2023〕12038号与晶圆测试扩能项目汇成股份12吋显示驱动芯片封测扩能项目环建审〔2021〕12034号晶圆凸块封装、测试项目（一期）环建审〔2017〕85号晶圆凸块封装、测试生产厂房工程项目环建审（新）字〔2016〕83号12吋先进制程新型显示驱动芯片晶圆测试与覆晶扬环审批（2023）05-51号封装扩能项目年产12万片12吋晶圆凸块封测生产线技术改造扬环审批（2023）05-33号江苏汇成项目新建年产晶圆凸块43.2万片生产项目扬环审批（2022）05-"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "江苏汇成光电有限公司",
+              "form": "环评",
+              "terms": [
+                "JD79657",
+                "探针台",
+                "晶圆测试",
+                "设备清单",
+                "凸块封测",
+                "05-33号"
+              ]
+            },
+            "index": "https://www.so.com/s#",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "环评",
+                "issuer": "江苏汇成光电有限公司",
+                "subject": "江苏汇成光电有限公司",
+                "topic": "扬环审批",
+                "terms": [
+                  "JD79657",
+                  "探针台",
+                  "晶圆测试",
+                  "设备清单",
+                  "凸块封测",
+                  "05-33号"
+                ]
+              },
+              "search": "site:gov.cn 江苏汇成光电有限公司 环境影响 扬环审批",
+              "trials": [],
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "江苏汇成光电有限公司",
+              "form": "2023年年度报告",
+              "terms": [
+                "探针台",
+                "晶圆测试",
+                "设备清单",
+                "凸块封测",
+                "05-33号",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#c2a890bbf3a6a53ab02ddc6c1794bf1c72ba45799fe9f59dcc5ba2cc18467114",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "扬环审批",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "探针台",
+                "晶圆测试",
+                "设备清单",
+                "凸块封测",
+                "05-33号"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#6a4e161f57417788ffc8be2942a42992de934efcac717dd4d8151291b9016a9f",
+            "matches": 40,
+            "attempts": 3,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "设备名称",
+                "测试设备",
+                "机器设备",
+                "检测设备",
+                "研发设备",
+                "测试机",
+                "测试平台",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#081835bd5ca162dc03d6421e3d1de38f150110cc1c3a7ce818e6dbc332039543",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "江苏汇成光电有限公司",
+              "terms": [
+                "天德钰",
+                "电子标签驱动芯片",
+                "探针台",
+                "晶圆测试",
+                "设备清单",
+                "凸块封测",
+                "05-33号"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#b847ae28030bceb5402f99f6aa4e380e147be1d478efaa5d75d774e8a2887261",
+            "matches": 38,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2023-04-21/1216498724.PDF"
+            ]
+          }
+        ],
+        "lead": "江苏汇成"
+      },
+      {
+        "round": 27,
+        "plan": {
+          "stage": "材料",
+          "question": "天德钰2022年招股说明书的BUMP采购单价表及相邻说明是否列明凸块所用的金属材料？",
+          "target": "688252",
+          "kind": "跨站查证",
+          "form": "2022年招股说明书",
+          "terms": [
+            "凸块材料",
+            "BUMP",
+            "采购单价",
+            "单价变动",
+            "黄金价格"
+          ],
+          "topic": "封装测试"
+        },
+        "scope": "企业",
+        "finding": "天德钰2022年招股书列示2019—2021年BUMP采购单价及变动率，相邻页列新汇成为天德钰的封测供应商。表及相邻说明均未列明凸块所用金属。",
+        "gap": "查天德钰或封测方的JD79657封装图、凸块工艺规格或物料清单，核实所用金属及BUMP工序供应方。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 188,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书项目2021年2020年2019年示驱动芯片变动比率128.14%-19.13%2.05%摄像头音圈马达单价0.230.230.25驱动芯片变动比率0.08%-8.00%8.70%单价0.620.280.24快充协议芯片变动比率122.17%16.67%4.35%电子标签驱动芯单价4.182.922.16片变动比率43.15%35.19%-45.73%注：单价的计算方式为对应产品的销售收入除以销售数量。四、公司采购情况和主要供应商（一）主要采购情况公司采用Fabless经营模式，不直接从事芯片的生产和加工，采购内容主要为原材料晶圆及封装测试服务。报告期各期，公司晶圆及封装测试服务采购情况如下表所示：单位：万元2021年度2020年度2019年度项目金额占比金额占比金额占比晶圆50,209.3979.65%28,104.4175.29%23,888.6675.08%封装测试12,830.3520.35%9,223.7324.71%7,928.7124.92%合计63,039.74100.00%37,328.14100.00%31,817.37100.00%（二）主要原材料价格变动情况报告期内，公司原材料晶圆及封测测试服务主要工段的采购价格变化情况如下：项目2021年2020年2019年单价（元/片）6,708.003,944.203,327.71晶圆变动比率70.07%18.53%39.11%单价（元/片）930.44634.59493.37BUMP变动比率46.62%28.62%21.78%封装测单价（元/片）479.22204.38208.25试CP变动比率134.47%-1.86%66.84%DieSaw单价（元/颗）0.140.100.111-1-188"
+          },
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 189,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书项目2021年2020年2019年变动比率44.43%-9.09%-8.33%（三）主要能源供应情况公司从事芯片的研发及销售，不从事具体生产工作，所需能源主要为日常经营使用的少量水电，由当地相关部门配套供应，报告期内供应稳定。（四）前五大供应商采购情况1、前五大供应商情况公司主要采购内容为原材料晶圆及封装测试服务，主要供应商为晶圆制造企业及封装测试企业。报告期各期，公司前五大供应商情况如下：单位：万元序号供应商名称主要采购内容采购金额（万元）占比2021年度1合肥晶合集成电路股份有限公司晶圆34,501.1354.70%新汇成封装测试5,165.518.19%2江苏汇成光电有限公司封装测试580.430.92%小计5,745.949.11%InterhubTechnologyCo.,Ltd.晶圆1,969.183.12%3SYNICSolutionCo.,Ltd晶圆1,682.872.67%小计3,652.055.79%联芯集成电路制造（厦门）有限公司晶圆1,819.442.88%联华电子股份有限公司晶圆1,752.312.78%4和舰芯片制造（苏州）股份有限公司晶圆77.060.12%小计3,648.815.79%5HI-STEPTechnologyLtd晶圆2,658.464.22%合计50,206.3979.60%2020年度1合肥晶合集成电路股份有限公司晶圆12,776.0133.75%2世界先进积体电路股份有限公司晶圆6,728.7317.77%合肥新汇成微电子有限公司封装测试3,798.4810.03%3江苏汇成光电有限公司封装测试1,496.153.95%小计5,294.6313.98%1-1-189"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "跨站查证",
+              "terms": [
+                "凸块材料",
+                "BUMP",
+                "采购单价",
+                "单价变动",
+                "黄金价格"
+              ]
+            },
+            "index": "https://search.brave.com/search#e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "matches": 0,
+            "attempts": 1,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "跨站查证",
+                "issuer": "688252",
+                "subject": "天德钰",
+                "topic": "封装测试",
+                "terms": [
+                  "凸块材料",
+                  "BUMP",
+                  "采购单价",
+                  "单价变动",
+                  "黄金价格"
+                ],
+                "prior": [
+                  "\"天德钰\" 封测采购",
+                  "\"天德钰\" 联芯集成",
+                  "\"佳能\" 晶合集成",
+                  "\"天德钰\" 制程节点",
+                  "\"SEEKINK\" industrial park"
+                ]
+              },
+              "search": "\"天德钰\" 封装测试",
+              "trials": [
+                {
+                  "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202205/000967_20220510_931Q.pdf",
+                  "status": "正文未匹配"
+                }
+              ],
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "2022年招股说明书",
+              "terms": [
+                "凸块材料",
+                "BUMP",
+                "采购单价",
+                "单价变动",
+                "黄金价格",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#a4d54fa5969b7c925fa7e000a97ba88c2fde6dec9ce01fc1988ef9ea56acbf1a",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "封装测试",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "凸块材料",
+                "BUMP",
+                "采购单价",
+                "单价变动",
+                "黄金价格"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#a04fe6bb5c06c91e85a0b15a31a410140cf3520607d4bbcc8a4fcd8fc93de80a",
+            "matches": 30,
+            "attempts": 3,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "主要采购内容",
+                "原材料",
+                "供应商",
+                "晶圆",
+                "基板",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#ae121b6841c6a19d88e895d790a15d5bd6a5158f4e6208c38dd45db1fbbe51f2",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "电子标签驱动芯片",
+              "terms": [
+                "天德钰",
+                "电子标签驱动芯片",
+                "凸块材料",
+                "BUMP",
+                "采购单价",
+                "单价变动",
+                "黄金价格"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#a4b40f95a27f24d587c9d7b6a321e796792f1a9708016953afd6901ee74b69e2",
+            "matches": 30,
+            "attempts": 3,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2026-04-23/1225166347.PDF"
+            ]
+          }
+        ],
+        "lead": "新汇成"
+      },
+      {
+        "round": 27,
+        "plan": {
+          "stage": "工厂",
+          "question": "联芯集成的晶圆制造项目环评将量产线列在哪一处厂址？",
+          "target": "联芯集成",
+          "kind": "环评",
+          "form": "2021年年度报告",
+          "terms": [
+            "晶圆制造厂址",
+            "建设地点",
+            "项目选址",
+            "厦门",
+            "生产线"
+          ],
+          "topic": "联芯集成"
+        },
+        "scope": "企业",
+        "finding": "天德钰招股说明书披露，2021年向联芯集成电路制造（厦门）有限公司采购晶圆1,819.44万元。",
+        "gap": "现有材料未载明量产线厂址。下一步查联芯晶圆制造项目环评原件的建设地点及厂区总平面图；JD79657的代工厂仍待确认。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 189,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书项目2021年2020年2019年变动比率44.43%-9.09%-8.33%（三）主要能源供应情况公司从事芯片的研发及销售，不从事具体生产工作，所需能源主要为日常经营使用的少量水电，由当地相关部门配套供应，报告期内供应稳定。（四）前五大供应商采购情况1、前五大供应商情况公司主要采购内容为原材料晶圆及封装测试服务，主要供应商为晶圆制造企业及封装测试企业。报告期各期，公司前五大供应商情况如下：单位：万元序号供应商名称主要采购内容采购金额（万元）占比2021年度1合肥晶合集成电路股份有限公司晶圆34,501.1354.70%新汇成封装测试5,165.518.19%2江苏汇成光电有限公司封装测试580.430.92%小计5,745.949.11%InterhubTechnologyCo.,Ltd.晶圆1,969.183.12%3SYNICSolutionCo.,Ltd晶圆1,682.872.67%小计3,652.055.79%联芯集成电路制造（厦门）有限公司晶圆1,819.442.88%联华电子股份有限公司晶圆1,752.312.78%4和舰芯片制造（苏州）股份有限公司晶圆77.060.12%小计3,648.815.79%5HI-STEPTechnologyLtd晶圆2,658.464.22%合计50,206.3979.60%2020年度1合肥晶合集成电路股份有限公司晶圆12,776.0133.75%2世界先进积体电路股份有限公司晶圆6,728.7317.77%合肥新汇成微电子有限公司封装测试3,798.4810.03%3江苏汇成光电有限公司封装测试1,496.153.95%小计5,294.6313.98%1-1-189"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "联芯集成",
+              "form": "环评",
+              "terms": [
+                "JD79657",
+                "晶圆制造厂址",
+                "建设地点",
+                "项目选址",
+                "厦门",
+                "生产线"
+              ]
+            },
+            "index": "https://www.so.com/s#",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "环评",
+                "issuer": "联芯集成",
+                "subject": "联芯集成",
+                "topic": "联芯集成",
+                "terms": [
+                  "JD79657",
+                  "晶圆制造厂址",
+                  "建设地点",
+                  "项目选址",
+                  "厦门",
+                  "生产线"
+                ]
+              },
+              "search": "site:gov.cn 联芯集成 环境影响 联芯集成",
+              "trials": [],
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "联芯集成",
+              "form": "2021年年度报告",
+              "terms": [
+                "晶圆制造厂址",
+                "建设地点",
+                "项目选址",
+                "厦门",
+                "生产线",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#c2a890bbf3a6a53ab02ddc6c1794bf1c72ba45799fe9f59dcc5ba2cc18467114",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "联芯集成",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "晶圆制造厂址",
+                "建设地点",
+                "项目选址",
+                "厦门",
+                "生产线"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#1c60c4ab45d02909d3ad303d6c98870efb71e191425f785f69ca207d035a6d4f",
+            "matches": 38,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2026-06-12/1225366000.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "封装测试",
+                "供应商名称",
+                "晶圆",
+                "采购金额",
+                "代工",
+                "产线",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#ae121b6841c6a19d88e895d790a15d5bd6a5158f4e6208c38dd45db1fbbe51f2",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          }
+        ],
+        "lead": "联芯集成"
       }
     ],
     "links": [
@@ -27631,9 +28439,112 @@
             "text": "实环境“三同时”制度，严格按照建设项目环境影响评价中的要求进行项目建设及生产，无未经许可项目。公司名称项目名称环评批复文号12吋先进制程新型显示驱动芯片晶圆金凸块制造环建审〔2023〕12038号与晶圆测试扩能项目汇成股份12吋显示驱动芯片封测扩能项目环建审〔2021〕12034号晶圆凸块封装、测试项目（一期）环建审〔2017〕85号晶圆凸块封装、测试生产厂房工程项目环建审（新）字〔2016〕83号12吋先进制程新型显示驱动芯片晶圆测试与覆晶扬环审批（2023）05-51号封装扩能项目年产12万片12吋晶圆凸块封测生产线技术改造扬环审批（2023）05-33号江苏汇成项目新建年产晶圆凸块43.2万片生产项目扬环审批（2022）05-"
           }
         ]
+      },
+      {
+        "from": "全层压工艺",
+        "to": "兴泰科技",
+        "item": "已建成覆盖全层压工艺及UV的电子纸产线体系；未注明建成年份。",
+        "scope": "企业",
+        "stage": "工艺",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "web-www.seekink.cn",
+            "issuer": "www.seekink.cn",
+            "title": "兴泰盈科",
+            "date": "",
+            "url": "https://www.seekink.cn/news-detail.aspx?id=16211&cid=23",
+            "digest": "48647a859a62ba04e9a67b46e33dcd96be97dab508db49ba0a74db26ff7fe606",
+            "page": 1,
+            "text": "肖绪名围绕电子纸业务经营、行业格局、发展策略及预算目标等重点工作展开全面阐述。报告显示，上半年全球电子纸终端销量同比增长35.6%，市场规模攀升至62亿美元。但高速增长的表象之下，行业巨头加速垂直整合，产能过剩与价格内卷持续加剧，头部企业盈利连年承压。身处变局之中，兴泰科技上半年实现良好增长，以战略定力穿越周期。经营层面，公司自动化率从48%提升至73%，已建成覆盖大、中、小尺寸、柔性、UV及全层压工艺的完备产线体系。越南子公司上半年模组实现“零批退”，交付达成率100%，获国际客户高度评价并成为行业标杆，模组与整机单片人工制费较年初大幅下降。技术创新方面，截至6月累计授权专利达208项，发明专利占比超过四成。面对行业变局，肖绪名指出要聚焦彩色化与大尺寸布局，加快ODM及Turn Key方案",
+            "kind": "站内查证"
+          }
+        ]
+      },
+      {
+        "from": "晶圆切割机",
+        "to": "汇成股份",
+        "item": "截至2021年底列为自用生产设备，账面原值8428.71万元；未披露对应产品。",
+        "scope": "企业",
+        "stage": "设备",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688403",
+            "issuer": "汇成股份",
+            "title": "688403:汇成股份首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-08-12",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN202208111577128893_1.pdf",
+            "digest": "23cbb5bc738cbc76fe37558b9014962ee088264dbe24bf3f7b60fc093ceca599",
+            "page": 157,
+            "text": "7426.4828.54%专用设备169,861.4449,593.03120,268.4270.80%运输工具182.23138.0744.1724.24%合计205,835.9259,548.15146,287.7871.07%2、主要机器设备截至2021年12月31日，发行人自用的主要生产用机器设备具体如下：单位：万元项目期末原值累计折旧账面价值成新率测试机60,008.9211,713.2848,295.6480.48%探针台16,650.883,099.3913,551.5081.39%晶圆切割机8,428.712,628.275,800.4468.82%内引脚接合机6,920.992,043.034,877.9670.4"
+          }
+        ]
+      },
+      {
+        "from": "fully automatic production lines",
+        "to": "Ji’an, Jiangxi",
+        "item": "SEEKINK官网披露江西吉安工厂配备全自动产线；未注明配置年份。",
+        "scope": "企业",
+        "stage": "设备",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "web-www.seekink.com",
+            "issuer": "www.seekink.com",
+            "title": "About Us - SEEKINK",
+            "date": "",
+            "url": "https://www.seekink.com/about-us/",
+            "digest": "d77de0d10a0cf1297ff685fe3679659ee2bcc4d2a723835a118ec8258a6b2ccf",
+            "page": 1,
+            "text": "Seekink has its own automatic manufacturing base with a mass production capacity of 180KK pcs, providing high-quality electronic paper products more quickly than others … Two major production bases own factories (Ji’an, Jiangxi & Vietnam) equipped with fully automatic production lines, providing custom services to meet diverse needs. Fast delivery to the market is required. … 2024Vietnam subsidiary (CÔNG TY TNHH SEEKINK TECHNOLOGY (VIỆT NAM)) and German subsidiary (SEEKINK Europe) had been established and started running. ESL’s market share had continued to grow, and large-sized modules for smart education, commercial displays, and consumer electronics have entered mass production. Meanwhile, SEEKINK had obtained autho",
+            "kind": "站内查证"
+          }
+        ]
+      },
+      {
+        "from": "Vietnam Phase II expansion",
+        "to": "SEEKINK",
+        "item": "官网将越南二期扩建完成列为2025年事项；未披露具体模组型号。",
+        "scope": "企业",
+        "stage": "工厂",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "web-www.seekink.com",
+            "issuer": "www.seekink.com",
+            "title": "About Us - SEEKINK",
+            "date": "",
+            "url": "https://www.seekink.com/about-us/",
+            "digest": "d77de0d10a0cf1297ff685fe3679659ee2bcc4d2a723835a118ec8258a6b2ccf",
+            "page": 1,
+            "text": "rse needs. Fast delivery to the market is required. 300+ Patents 180K Kpcs Annual Capacities 30+ JIangxi Production Lines 20+ Vietnam Production Line SEEKINK History 2026 2025The EPD module business has experienced rapid growth. The Vietnam Phase II expansion had been completed. Multiple new application products, such as E Ink Spectra 6 and ",
+            "kind": "跨站查证"
+          }
+        ]
+      },
+      {
+        "from": "12吋显示驱动芯片封测扩能项目",
+        "to": "汇成股份",
+        "item": "2023年报列示环评批复环建审〔2021〕12034号；未披露投产或适用型号。",
+        "scope": "企业",
+        "stage": "工厂",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688403",
+            "issuer": "汇成股份",
+            "title": "2023年年度报告",
+            "date": "2024-04-20",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+            "digest": "e2911f755b171b3b611c4c04a8d46c4375c051e45ff71804655a69c32999554e",
+            "page": 70,
+            "text": "实环境“三同时”制度，严格按照建设项目环境影响评价中的要求进行项目建设及生产，无未经许可项目。公司名称项目名称环评批复文号12吋先进制程新型显示驱动芯片晶圆金凸块制造环建审〔2023〕12038号与晶圆测试扩能项目汇成股份12吋显示驱动芯片封测扩能项目环建审〔2021〕12034号晶圆凸块封装、测试项目（一期）环建审〔2017〕85号晶圆凸块封装、测试生产厂房工程项目环建审（新）字〔2016〕83号12吋先进制程新型显示驱动芯片晶圆测试与覆晶扬环审批（2023）05-51号封装扩能项目年产12万片12吋晶圆凸块封测生产线技术改造扬环审批（2023）05-33号江苏汇成项目新建年产晶圆凸块43.2万片生产项目扬环审批（2022）05-"
+          }
+        ]
       }
     ],
-    "rounds": 25
+    "rounds": 27
   },
   "trails": [
     {
