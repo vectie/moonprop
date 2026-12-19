@@ -186,3 +186,21 @@ rejected_facts_count: 0
 wiki_pages_changed_count: 3
 book_changed: yes
 ```
+
+## 2026-12-20 01:47 CST · JD79657 collector development and factory evidence
+
+- Updated [five findings and their limits](./queries/cn-semiconductors.md) from product rounds 21–25. Thirteen questions cited eight texts. Of nine URLs newly returned across all routes, five new citations came through resident-written collectors. Reprints used for manual checking do not count as new independent confirmations.
+- The map now distinguishes module positioning, visual inspection and process tracking from the still unknown chip bonding station. No new relationship directly identifying the chip was established. Round 22 retained the last working reader after two field misses. Round 25 retained its incumbent when neither revision added coverage.
+
+```text
+standing_goal_decision: update
+delta_score: 76
+new_source_count: 5
+next_check_hint: normal
+checked_sources_count: 8
+new_sources_found: 9
+accepted_facts_count: 5
+rejected_facts_count: 0
+wiki_pages_changed_count: 3
+book_changed: yes
+```

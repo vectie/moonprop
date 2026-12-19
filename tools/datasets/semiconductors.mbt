@@ -142,7 +142,8 @@ fn validate_chip_evidence(
       continue
     }
     guard kind
-      is ("页眉识别"
+      is ("自编采集"
+      | "页眉识别"
       | "原件追读"
       | "跨站查证"
       | "产品目录"
@@ -166,7 +167,29 @@ fn validate_chip_evidence(
         !hash.is_empty() else {
         fail("Missing MoonFind receipt")
       }
-      if kind is ("跨站查证" | "原件追读" | "页眉识别") {
+      if kind == "自编采集" &&
+        !(check
+        is {
+          "details": {
+            "collector": {
+              "verified": true,
+              "revision": String(id),
+              "passed": Number(n, ..),
+              "program": { "code": Array(lines), "tests": Array(cases), .. },
+              ..
+            },
+            ..
+          },
+          ..
+        } &&
+        @rt.matches(id, "^[a-f0-9]{64}$") &&
+        n >= 2 &&
+        n == cases.length().to_double() &&
+        !lines.is_empty()) {
+        fail("Untested collector cannot support evidence")
+      }
+      if kind
+        is ("自编采集" | "跨站查证" | "原件追读" | "页眉识别") {
         let attempts = @rt.array(@rt.get(check, "details"), "trials")
         guard attempts.any(row => {
           row is { "url": String(link), "status": "原文", .. } && link == u

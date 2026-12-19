@@ -79,3 +79,4 @@ nav{gap:clamp(10px,1.6vw,22px)}
 .three .node p{font-size:14px;margin-top:6px}
 .flow details summary p{font-weight:400;color:var(--ink)}
 .read-list{margin:12px 0}.read-list>div{display:flex;justify-content:space-between;align-items:baseline;gap:6px 16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:7px 0}.read-list a{overflow-wrap:anywhere}
+.reader pre,.reader code{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}.reader pre{background:var(--pale);padding:12px;margin:8px 0 16px}.reader h3{margin-top:14px}.reader .evidence{overflow-wrap:anywhere}

@@ -5,7 +5,7 @@ summary: "按供需双方、配套工作与年份复查，区分企业往来、�
 review_status: pending-review
 source_quality: partial
 tags: [query, industry, semiconductor]
-updated_at: 1797699875000
+updated_at: 1797702416000
 ---
 
 # 国内半导体产业链可以追到哪一层
@@ -56,6 +56,18 @@ MoonTown 从此前读过的披露中选择了这款电子标签驱动芯片。[�
 | [第 12 页注 11-2](https://www.glyn.com/Daten/DSS/Holitech/Products/Specifications/E027A10-A1.pdf#page=12)写明亮度测量仪器 Eye - One Pro Spectrophotometer。 | 第 13 页列反射率计算方法。仪器用于模组光学测量，不能据此推定晶圆制造或封测设备。 |
 | [SEEKINK 官网](https://www.seekink.com/about-us/)列江西、越南产线。[合力泰半年报第 11 页](https://static.cninfo.com.cn/finalpage/2025-08-16/1224500016.PDF#page=11)也称越南是兴泰科技的生产基地。 | 页眉识别提示 Jiangxi Xingtai Technology Inc.，人工看[扉页](https://www.glyn.com/Daten/DSS/Holitech/Products/Specifications/E027A10-A1.pdf#page=1)复核为江西兴泰科技股份有限公司。人工复核官网原页可定位到江西吉安。未查到 E027A10 的厂区分配。 |
 | [天德钰第 188 至 190 页](https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF#page=188)分别披露 BUMP、CP、DieSaw 工段单价和封装测试采购。 | 工段价格与供应商汇总不能逐项匹配。JD79657 只确认 COG，晶圆来源、凸块、测试、切割和贴装的实际承接方待查。 |
+
+## JD79657 单品第 21 至 25 轮
+
+[自编采集器与试跑记录](../../public/semiconductors/index.html#product/lookup)可展开查看程序。研究员从上一批英文官网入口识别到中文站，沿栏目和文章中的真实链接取回正文。第 21 轮先写厂址采集器，再修订到 6 个测试。第 22 轮换了企业英文名，仍按入口文档复用该版本。两次修订虽通过样例，却没有提取到子页，均未采用。第 23 轮把此前漏过的车间报道纳入提取。第 24 轮从设备推进到模组封装工艺。第 25 轮追查邦定设备，未将定位机械臂或 AOI 归为邦定设备。人工作了执行器改进，包括识别图片下的报道标题、过滤重复段落和重看已读链接。具体网站选择、程序、测试和修订来自 MoonTown 会话。详细机制见 [MoonFind](../../../moonfind/docs/DISCLOSURES.md)。
+
+| 新证据 | 适用范围与缺口 |
+| --- | --- |
+| [中文官网](https://www.seekink.cn/abouts.aspx?cid=19)列企业位于吉州区工业园区，[英文官网](https://www.seekink.com/about-us/)列吉安和越南两处制造基地。 | 第 21 轮将吉州区推及电子纸基地，复核后只将区县作为企业所在地。[联系页](https://www.seekink.com/contact-us/)的门牌标为总部，不能用来确认生产车间。两站来自同一企业。 |
+| [兴泰转载《经济日报》](https://www.seekink.cn/news-detail.aspx?id=16222&cid=23)描述机械臂在模组封装线上定位，误差在 0.1 毫米以内，单线每小时稳定产出 900 余片。 | [人工复核的同篇报道](https://gr.cri.cn/20261020/ef8f3339-99f3-4dcb-a2bd-31b943c7b297.html)刊于 2026 年 10 月 20 日。转载不增加独立证据。指标只有报道口径，不能外推全年产能。 |
+| [另一篇车间报道](https://www.seekink.cn/news-detail.aspx?id=16224&cid=23)提及无尘车间用 AOI 视觉检测设备筛查瑕疵。 | 设备品牌、机型与产线编号待查。该文提到的产线自动化率接近 80%，前文的整体自动化率为 73%，口径未统一。 |
+| 模组的制程数据通过 MES 逐片记录。[同一篇原文](https://www.seekink.cn/news-detail.aspx?id=16222&cid=23)还描述与供应商共同验证防水胶和改进边缘封装结构。 | 电子纸模组防潮封装不能说明驱动芯片的邦定工序。没有证据将上述线体、设备或配方对应到 E027A10。 |
+| [汇成股份招股书第 157 页](https://pdf.dfcfw.com/pdf/H2_AN202208111577128893_1.pdf#page=157)列出测试机、探针台、晶圆切割机等自用设备。[2023 年报第 70 页](https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF#page=70)列江苏汇成的年产 12 万片 12 吋晶圆凸块封测生产线技改项目。 | 设备表截至 2021 年末，项目列示环评批复。无法推定设备归属该线、已达产或加工过 JD79657。 |
 
 ## 第 15 至 26 轮，跨来源核对四层
 

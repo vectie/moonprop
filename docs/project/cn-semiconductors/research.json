@@ -23809,6 +23809,2676 @@
           }
         ],
         "lead": "元太科技"
+      },
+      {
+        "round": 21,
+        "plan": {
+          "stage": "工厂",
+          "question": "SEEKINK官网及其链接的厂区资料将江西电子纸模组生产基地定位到哪个市、区县？",
+          "target": "SEEKINK",
+          "kind": "自编采集",
+          "form": "2025年半年度报告",
+          "terms": [
+            "生产基地",
+            "江西",
+            "厂区地址",
+            "factory",
+            "production line"
+          ],
+          "topic": "兴泰科技"
+        },
+        "scope": "品类",
+        "finding": "SEEKINK官网将江西电子纸模组基地定位到江西省吉安市吉州区。兴泰科技负责模组设计、开发和制造；中文官网列公司位于吉州区工业园区，英文联系页所列为总部地址。",
+        "gap": "查吉州区环评及竣工验收公示，确认生产线门牌和投产时间；再查厂方物料清单是否列有JD79657。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "web-www.seekink.cn",
+            "issuer": "www.seekink.cn",
+            "title": "兴泰盈科",
+            "date": "",
+            "url": "https://www.seekink.cn/abouts.aspx?cid=19",
+            "digest": "cea799cc12195876f91920717b0ace49152c4b632c4b7c8017f9d504b13d157d",
+            "page": 1,
+            "text": "兴泰科技总部位于中国江西，占地超140亩，同时扩充越南制造基地，两地厂区总建筑面积超13万平方米。公司在深圳、上海、成都、香港、越南和德国设有分子公司，配备先进的研发设备和自动化生产线，建立了服务全球的研发、市场和销售中心。 兴泰科技是电子纸模组产品创新设计的引领者，是电子纸多产业智慧应用试验田，公司同电子纸领域伙伴合作学习成长，营造共荣共赢的电子纸生态伙伴圈。 --> … 智慧医疗 江西兴泰科技股份有限公司成立于2015年6月，注册资本2.68亿元，位于江西省吉安市吉州区工业园区。公司作为一家较早涉足电子纸模组设计开发、及制造行业的企业，是电子纸模组EPD（ElectronicPaperDisplay）一站式服务商。 江西兴泰科技股份有限公司成立于2015年6月，注册资本2.68亿元，位于江西省吉安市吉州区工业园区。公司作为一家较早涉足电子纸模组设计开发、及制造行业的企业，是电子纸模组EPD（ElectronicPaperDisplay）一站式服务商。 … 江西兴泰科技股份有限公司成立于2015年6月，注册资本2.68亿元，位于江西省吉安市吉州区工业园区。公司作为一家较早涉足电子纸模组设计开发、及制造行业的企业，是电子纸模组EPD（ElectronicPaperDisplay）一站式服务商。 江西兴泰科技股份有限公司成立于2015年6月，注册资本2.68亿元，位于江西省吉安市吉州区工业园区。公司作为一家较早涉足电子纸模组设计开发、及制造行业的企业，是电子纸模组EPD（ElectronicPaperDisplay）一站式服务商。 江西兴泰科技股份有限公司成立于2015年6月，注册资本2.68亿元，位于江西省吉安市吉州区工业园区。公司作为一家较早涉足电子纸模组设计开发、及制造行业的企业，是电子纸模组EPD（ElectronicPaperDisplay）一站式服务商。 … 江西兴泰科技股份有限公司成立于2015年6月，注册资本2.68亿元，位于江西省吉安市吉州区工业园区。公司作为一家较早涉足电子纸模组设计开发、及制造行业的企业，是电子纸模组EPD（ElectronicPaperDisplay）一站式服务商。 江西兴泰科技股份有限公司成立于2015年6月，注册资本2.68亿元，位于江西省吉安市吉州区工业园区。公司作为一家较早涉足电子纸模组设计开发、及制造行业的企业，是电子纸模组EPD（ElectronicPaperDisplay）一站式服务商。 技术支持",
+            "kind": "自编采集"
+          },
+          {
+            "code": "web-www.seekink.com",
+            "issuer": "www.seekink.com",
+            "title": "Contact Us - SEEKINK",
+            "date": "",
+            "url": "https://www.seekink.com/contact-us/",
+            "digest": "6342b5a509044f2d7a9c0e46dd8e58894dfca7250148de68090993fb0ddc111b",
+            "page": 1,
+            "text": "(Headquarters) 30 Jiqing Road, Jizhou District, Ji’an City, Jiangxi Province, China",
+            "kind": "自编采集"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "SEEKINK",
+              "form": "自编采集",
+              "terms": [
+                "JD79657",
+                "生产基地",
+                "江西",
+                "厂区地址",
+                "factory",
+                "production line"
+              ]
+            },
+            "index": "https://www.seekink.com/about-us/#d77de0d10a0cf1297ff685fe3679659ee2bcc4d2a723835a118ec8258a6b2ccf",
+            "matches": 13,
+            "attempts": 6,
+            "failures": 0,
+            "hits": [
+              "https://www.seekink.cn/",
+              "https://www.seekink.cn/abouts.aspx?cid=19",
+              "https://www.seekink.cn/news.aspx?cid=23",
+              "https://www.seekink.com/contact-us/"
+            ],
+            "details": {
+              "request": {
+                "kind": "自编采集",
+                "issuer": "d77de0d10a0cf1297ff685fe3679659ee2bcc4d2a723835a118ec8258a6b2ccf",
+                "subject": "SEEKINK",
+                "topic": "",
+                "terms": [
+                  "JD79657",
+                  "生产基地",
+                  "江西",
+                  "厂区地址",
+                  "factory",
+                  "production line"
+                ],
+                "program": {
+                  "code": [
+                    "follow 1 seekink.cn",
+                    "follow 1 /worldwide-networks-locations/",
+                    "follow 2 /abouts.aspx?cid=19",
+                    "follow 2 厂区地址|江西&生产基地|江西&工厂|江西&产线|吉安&厂区|jiangxi&factory|jiangxi&production|/news.aspx?cid=23",
+                    "follow 2 /contact-us/",
+                    "follow 3 厂区地址|吉安&生产基地|吉州&厂区|江西&生产基地|江西&产线|电子纸&投产|电子纸&扩产|jiangxi&factory|jiangxi&production",
+                    "emit 0 2 厂区地址|生产基地地址|厂址|江西&生产基地|江西&工厂|江西&厂区|jiangxi factory|jiangxi production base|jiangxi&address",
+                    "emit 1 1 江西省吉安市|吉安市&工业园|吉安市&开发区|吉安市&吉州区|district&jiangxi|county&jiangxi|district&ji’an|district&ji'an|county&ji’an|county&ji'an"
+                  ],
+                  "tests": [
+                    {
+                      "html": "<p>厂区地址：江西省吉安市示例区示例路8号。</p>",
+                      "expect": "江西省吉安市示例区示例路8号"
+                    },
+                    {
+                      "html": "<p>江西电子纸模组生产基地</p><p>厂房位于示例市示例县东园路8号。</p>",
+                      "expect": "厂房位于示例市示例县东园路8号。"
+                    },
+                    {
+                      "html": "<p>Module plant: Sample District, Ji’an, Jiangxi.</p>",
+                      "expect": "Sample District, Ji’an, Jiangxi"
+                    },
+                    {
+                      "html": "<p>Two major production bases own factories (Ji’an, Jiangxi &amp; Vietnam) equipped with fully automatic production lines.</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>Vietnam Production Line: Phase II completed in 2025.</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>Sales coverage includes Jiangxi-China, Vietnam, and Germany.</p>",
+                      "expect": ""
+                    }
+                  ]
+                },
+                "parent": "f30c5a189cee0939ca84d912f4a67ef3b7e0167393ab0a765c02ad33f81f0296"
+              },
+              "search": "SEEKINK JD79657 生产基地 江西 厂区地址 factory production line",
+              "trials": [
+                {
+                  "url": "https://www.seekink.com/about-us/",
+                  "status": "正文未匹配",
+                  "depth": 0
+                },
+                {
+                  "url": "https://www.seekink.cn/",
+                  "status": "原文",
+                  "depth": 1
+                },
+                {
+                  "url": "https://www.seekink.com/worldwide-networks-locations/",
+                  "status": "正文未匹配",
+                  "depth": 1
+                },
+                {
+                  "url": "https://www.seekink.cn/abouts.aspx?cid=19",
+                  "status": "原文",
+                  "depth": 2
+                },
+                {
+                  "url": "https://www.seekink.cn/news.aspx?cid=23",
+                  "status": "原文",
+                  "depth": 2
+                },
+                {
+                  "url": "https://www.seekink.com/contact-us/",
+                  "status": "原文",
+                  "depth": 2
+                }
+              ],
+              "reused": [],
+              "documents": [
+                {
+                  "url": "https://www.seekink.cn/",
+                  "digest": "1e6e0cbf508ad46bfe1d0f7f0ffdf632af7ade6b41260fac9f37a2bc01cb743d",
+                  "code": "web-www.seekink.cn",
+                  "title": "兴泰盈科"
+                },
+                {
+                  "url": "https://www.seekink.cn/abouts.aspx?cid=19",
+                  "digest": "cea799cc12195876f91920717b0ace49152c4b632c4b7c8017f9d504b13d157d",
+                  "code": "web-www.seekink.cn",
+                  "title": "兴泰盈科"
+                },
+                {
+                  "url": "https://www.seekink.cn/news.aspx?cid=23",
+                  "digest": "341616fca31c9f756606a8b3553cf366082ca1026b65cb917c07ac987ba5e085",
+                  "code": "web-www.seekink.cn",
+                  "title": "兴泰盈科"
+                },
+                {
+                  "url": "https://www.seekink.com/contact-us/",
+                  "digest": "6342b5a509044f2d7a9c0e46dd8e58894dfca7250148de68090993fb0ddc111b",
+                  "code": "web-www.seekink.com",
+                  "title": "Contact Us - SEEKINK"
+                }
+              ],
+              "history": [
+                {
+                  "action": "编写",
+                  "reason": "入口只确认江西吉安，未给出区县。优先跟进已见的中文站和地点页，再追江西厂区详情及联系地址。",
+                  "revision": "f30c5a189cee0939ca84d912f4a67ef3b7e0167393ab0a765c02ad33f81f0296",
+                  "passed": 4,
+                  "linked": 4,
+                  "verified": true,
+                  "gain": 12
+                },
+                {
+                  "action": "修订",
+                  "reason": "旧版重复访问英文联系页，所得门牌标为总部。改走已见的中文公司介绍链接，再追厂区和投产详情，核对基地所在区县。",
+                  "revision": "fa2d96a56f23ad519f8981e0ede5882c20d5a043f459522a325300e0b2537496",
+                  "passed": 6,
+                  "linked": 4,
+                  "verified": true,
+                  "gain": 16
+                }
+              ],
+              "collector": {
+                "revision": "fa2d96a56f23ad519f8981e0ede5882c20d5a043f459522a325300e0b2537496",
+                "passed": 6,
+                "verified": true,
+                "program": {
+                  "code": [
+                    "follow 1 seekink.cn",
+                    "follow 1 /worldwide-networks-locations/",
+                    "follow 2 /abouts.aspx?cid=19",
+                    "follow 2 厂区地址|江西&生产基地|江西&工厂|江西&产线|吉安&厂区|jiangxi&factory|jiangxi&production|/news.aspx?cid=23",
+                    "follow 2 /contact-us/",
+                    "follow 3 厂区地址|吉安&生产基地|吉州&厂区|江西&生产基地|江西&产线|电子纸&投产|电子纸&扩产|jiangxi&factory|jiangxi&production",
+                    "emit 0 2 厂区地址|生产基地地址|厂址|江西&生产基地|江西&工厂|江西&厂区|jiangxi factory|jiangxi production base|jiangxi&address",
+                    "emit 1 1 江西省吉安市|吉安市&工业园|吉安市&开发区|吉安市&吉州区|district&jiangxi|county&jiangxi|district&ji’an|district&ji'an|county&ji’an|county&ji'an"
+                  ],
+                  "tests": [
+                    {
+                      "html": "<p>厂区地址：江西省吉安市示例区示例路8号。</p>",
+                      "expect": "江西省吉安市示例区示例路8号"
+                    },
+                    {
+                      "html": "<p>Module plant: Sample District, Ji’an, Jiangxi.</p>",
+                      "expect": "Sample District, Ji’an, Jiangxi"
+                    },
+                    {
+                      "html": "<p>Two major production bases own factories (Ji’an, Jiangxi &amp; Vietnam) equipped with fully automatic production lines.</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>Vietnam Production Line: Phase II completed in 2025.</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>江西电子纸模组生产基地</p><p>厂房位于示例市示例县东园路8号。</p>",
+                      "expect": "厂房位于示例市示例县东园路8号。"
+                    },
+                    {
+                      "html": "<p>Sales coverage includes Jiangxi-China, Vietnam, and Germany.</p>",
+                      "expect": ""
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "lead": "兴泰科技"
+      },
+      {
+        "round": 21,
+        "plan": {
+          "stage": "设备",
+          "question": "江苏纳沛斯半导体有限公司的项目环评设备清单是否列明晶圆凸块工序所用的电镀设备类型？",
+          "target": "江苏纳沛斯半导体有限公司",
+          "kind": "环评",
+          "form": "竣工环境保护验收报告",
+          "terms": [
+            "电镀设备",
+            "凸块电镀",
+            "主要设备",
+            "晶圆凸块",
+            "BUMP"
+          ],
+          "topic": "江苏纳沛斯"
+        },
+        "scope": "待查",
+        "finding": "",
+        "gap": "查该公司项目环评原件的设备清单及相邻工艺流程页，核对是否列明晶圆凸块工序所用的电镀设备类型。",
+        "state": "读取不全",
+        "evidence": [],
+        "checks": [
+          {
+            "query": {
+              "issuer": "江苏纳沛斯半导体有限公司",
+              "form": "环评",
+              "terms": [
+                "JD79657",
+                "电镀设备",
+                "凸块电镀",
+                "主要设备",
+                "晶圆凸块",
+                "BUMP"
+              ]
+            },
+            "index": "https://www.so.com/s#",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "环评",
+                "issuer": "江苏纳沛斯半导体有限公司",
+                "subject": "江苏纳沛斯半导体有限公司",
+                "topic": "江苏纳沛斯",
+                "terms": [
+                  "JD79657",
+                  "电镀设备",
+                  "凸块电镀",
+                  "主要设备",
+                  "晶圆凸块",
+                  "BUMP"
+                ]
+              },
+              "search": "site:gov.cn 江苏纳沛斯半导体有限公司 环境影响 江苏纳沛斯",
+              "trials": [],
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "江苏纳沛斯半导体有限公司",
+              "form": "竣工环境保护验收报告",
+              "terms": [
+                "电镀设备",
+                "凸块电镀",
+                "主要设备",
+                "晶圆凸块",
+                "BUMP",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#c2a890bbf3a6a53ab02ddc6c1794bf1c72ba45799fe9f59dcc5ba2cc18467114",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "江苏纳沛斯",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "电镀设备",
+                "凸块电镀",
+                "主要设备",
+                "晶圆凸块",
+                "BUMP"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#23f5e736f17fa4cce8359c2b32e44a2c81d1eab08457f656dd43bbb42e8c9afe",
+            "matches": 16,
+            "attempts": 3,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2019-08-15/1206530137.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "设备名称",
+                "测试设备",
+                "机器设备",
+                "检测设备",
+                "研发设备",
+                "测试机",
+                "测试平台",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#a21bce695dbb8e50982e2e691ba734116c5ad10430d09d5362d64ef6f661f7ff",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "江苏纳沛斯半导体有限公司",
+              "terms": [
+                "天德钰",
+                "电子标签驱动芯片",
+                "电镀设备",
+                "凸块电镀",
+                "主要设备",
+                "晶圆凸块",
+                "BUMP"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#c2a890bbf3a6a53ab02ddc6c1794bf1c72ba45799fe9f59dcc5ba2cc18467114",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 0,
+            "hits": []
+          }
+        ],
+        "lead": ""
+      },
+      {
+        "round": 22,
+        "plan": {
+          "stage": "工厂",
+          "question": "兴泰科技的厂方现场报道是否指明江西吉州基地的电子纸模组自动组装线设在哪座生产车间？",
+          "target": "Xingtai Technology",
+          "kind": "自编采集",
+          "form": "2025年半年度报告",
+          "terms": [
+            "模组车间",
+            "自动组装线",
+            "生产现场",
+            "production line"
+          ],
+          "topic": "兴泰科技"
+        },
+        "scope": "企业",
+        "finding": "兴泰科技官网称公司位于江西省吉安市吉州区工业园区，从事电子纸模组设计与制造。官网另称公司配有自动化生产线，但所给摘录未指明吉州基地的电子纸模组自动组装线设在哪座生产车间。",
+        "gap": "查兴泰科技吉州基地的探厂或投产报道原文，核对报道日期、车间名称及产线是否涉及JD79657。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "web-www.seekink.cn",
+            "issuer": "www.seekink.cn",
+            "title": "兴泰盈科",
+            "date": "",
+            "url": "https://www.seekink.cn/",
+            "digest": "1e6e0cbf508ad46bfe1d0f7f0ffdf632af7ade6b41260fac9f37a2bc01cb743d",
+            "page": 1,
+            "text": "智慧医疗 江西兴泰科技股份有限公司成立于2015年6月，注册资本2.68亿元，位于江西省吉安市吉州区工业园区。公司作为一家较早涉足电子纸模组设计开发、及制造行业的企业，是电子纸模组EPD（ElectronicPaperDisplay）一站式服务商。 技术支持",
+            "kind": "自编采集"
+          },
+          {
+            "code": "web-www.seekink.cn",
+            "issuer": "www.seekink.cn",
+            "title": "兴泰盈科",
+            "date": "",
+            "url": "https://www.seekink.cn/abouts.aspx?cid=19",
+            "digest": "cea799cc12195876f91920717b0ace49152c4b632c4b7c8017f9d504b13d157d",
+            "page": 1,
+            "text": "兴泰科技总部位于中国江西，占地超140亩，同时扩充越南制造基地，两地厂区总建筑面积超13万平方米。公司在深圳、上海、成都、香港、越南和德国设有分子公司，配备先进的研发设备和自动化生产线，建立了服务全球的研发、市场和销售中心。 兴泰科技是电子纸模组产品创新设计的引领者，是电子纸多产业智慧应用试验田，公司同电子纸领域伙伴合作学习成长，营造共荣共赢的电子纸生态伙伴圈。 --> … 智慧医疗 江西兴泰科技股份有限公司成立于2015年6月，注册资本2.68亿元，位于江西省吉安市吉州区工业园区。公司作为一家较早涉足电子纸模组设计开发、及制造行业的企业，是电子纸模组EPD（ElectronicPaperDisplay）一站式服务商。 技术支持",
+            "kind": "自编采集"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "Xingtai Technology",
+              "form": "自编采集",
+              "terms": [
+                "JD79657",
+                "模组车间",
+                "自动组装线",
+                "生产现场",
+                "production line"
+              ]
+            },
+            "index": "https://www.seekink.com/about-us/#d77de0d10a0cf1297ff685fe3679659ee2bcc4d2a723835a118ec8258a6b2ccf",
+            "matches": 5,
+            "attempts": 6,
+            "failures": 0,
+            "hits": [
+              "https://www.seekink.cn/",
+              "https://www.seekink.cn/abouts.aspx?cid=19",
+              "https://www.seekink.cn/news-detail.aspx?id=16224&cid=23",
+              "https://www.seekink.com/contact-us/"
+            ],
+            "details": {
+              "request": {
+                "kind": "自编采集",
+                "issuer": "d77de0d10a0cf1297ff685fe3679659ee2bcc4d2a723835a118ec8258a6b2ccf",
+                "subject": "Xingtai Technology",
+                "topic": "",
+                "terms": [
+                  "JD79657",
+                  "模组车间",
+                  "自动组装线",
+                  "生产现场",
+                  "production line"
+                ],
+                "revision": "fa2d96a56f23ad519f8981e0ede5882c20d5a043f459522a325300e0b2537496"
+              },
+              "search": "Xingtai Technology JD79657 模组车间 自动组装线 生产现场 production line",
+              "trials": [
+                {
+                  "url": "https://www.seekink.com/about-us/",
+                  "status": "正文未匹配",
+                  "depth": 0
+                },
+                {
+                  "url": "https://www.seekink.cn/",
+                  "status": "原文",
+                  "depth": 1
+                },
+                {
+                  "url": "https://www.seekink.com/worldwide-networks-locations/",
+                  "status": "正文未匹配",
+                  "depth": 1
+                },
+                {
+                  "url": "https://www.seekink.cn/abouts.aspx?cid=19",
+                  "status": "原文",
+                  "depth": 2
+                },
+                {
+                  "url": "https://www.seekink.cn/news-detail.aspx?id=16224&cid=23",
+                  "status": "原文",
+                  "depth": 2
+                },
+                {
+                  "url": "https://www.seekink.com/contact-us/",
+                  "status": "原文",
+                  "depth": 2
+                }
+              ],
+              "reused": [],
+              "documents": [
+                {
+                  "url": "https://www.seekink.cn/",
+                  "digest": "1e6e0cbf508ad46bfe1d0f7f0ffdf632af7ade6b41260fac9f37a2bc01cb743d",
+                  "code": "web-www.seekink.cn",
+                  "title": "兴泰盈科"
+                },
+                {
+                  "url": "https://www.seekink.cn/abouts.aspx?cid=19",
+                  "digest": "cea799cc12195876f91920717b0ace49152c4b632c4b7c8017f9d504b13d157d",
+                  "code": "web-www.seekink.cn",
+                  "title": "兴泰盈科"
+                },
+                {
+                  "url": "https://www.seekink.cn/news-detail.aspx?id=16224&cid=23",
+                  "digest": "bf1c36574668016924e4ed87dae980167f08d27921064ac4463323c7c7faf660",
+                  "code": "web-www.seekink.cn",
+                  "title": "兴泰盈科"
+                },
+                {
+                  "url": "https://www.seekink.com/contact-us/",
+                  "digest": "6342b5a509044f2d7a9c0e46dd8e58894dfca7250148de68090993fb0ddc111b",
+                  "code": "web-www.seekink.com",
+                  "title": "Contact Us - SEEKINK"
+                }
+              ],
+              "history": [
+                {
+                  "action": "复用",
+                  "reason": "复用上轮通过测试的采集器",
+                  "revision": "fa2d96a56f23ad519f8981e0ede5882c20d5a043f459522a325300e0b2537496",
+                  "passed": 6,
+                  "linked": 4,
+                  "verified": true,
+                  "gain": 2
+                },
+                {
+                  "action": "修订",
+                  "reason": "前版只抽取厂址，未进入中文新闻中心。改追现场报道和相邻详情，优先保留车间与组装线原文。",
+                  "revision": "0eda6db1f07fbd1f73b5eaf17769973047145db8614939388f6375c781120150",
+                  "passed": 11,
+                  "linked": 0,
+                  "verified": false,
+                  "gain": -1
+                },
+                {
+                  "action": "修订",
+                  "reason": "已读两篇转载未提取到车间正文。改从新闻中心进入未读的兴泰现场活动与绿色智造报道，再沿同栏相邻详情追查。",
+                  "revision": "558b30c21a7f5ee09add270ca6733cafaf60c08a4f7a864e0f7bf85295d5ee87",
+                  "passed": 8,
+                  "linked": 0,
+                  "verified": false,
+                  "gain": -1
+                }
+              ],
+              "collector": {
+                "revision": "fa2d96a56f23ad519f8981e0ede5882c20d5a043f459522a325300e0b2537496",
+                "passed": 6,
+                "verified": true,
+                "program": {
+                  "code": [
+                    "follow 1 seekink.cn",
+                    "follow 1 /worldwide-networks-locations/",
+                    "follow 2 /abouts.aspx?cid=19",
+                    "follow 2 厂区地址|江西&生产基地|江西&工厂|江西&产线|吉安&厂区|jiangxi&factory|jiangxi&production|/news.aspx?cid=23",
+                    "follow 2 /contact-us/",
+                    "follow 3 厂区地址|吉安&生产基地|吉州&厂区|江西&生产基地|江西&产线|电子纸&投产|电子纸&扩产|jiangxi&factory|jiangxi&production",
+                    "emit 0 2 厂区地址|生产基地地址|厂址|江西&生产基地|江西&工厂|江西&厂区|jiangxi factory|jiangxi production base|jiangxi&address",
+                    "emit 1 1 江西省吉安市|吉安市&工业园|吉安市&开发区|吉安市&吉州区|district&jiangxi|county&jiangxi|district&ji’an|district&ji'an|county&ji’an|county&ji'an"
+                  ],
+                  "tests": [
+                    {
+                      "html": "<p>厂区地址：江西省吉安市示例区示例路8号。</p>",
+                      "expect": "江西省吉安市示例区示例路8号"
+                    },
+                    {
+                      "html": "<p>Module plant: Sample District, Ji’an, Jiangxi.</p>",
+                      "expect": "Sample District, Ji’an, Jiangxi"
+                    },
+                    {
+                      "html": "<p>Two major production bases own factories (Ji’an, Jiangxi &amp; Vietnam) equipped with fully automatic production lines.</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>Vietnam Production Line: Phase II completed in 2025.</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>江西电子纸模组生产基地</p><p>厂房位于示例市示例县东园路8号。</p>",
+                      "expect": "厂房位于示例市示例县东园路8号。"
+                    },
+                    {
+                      "html": "<p>Sales coverage includes Jiangxi-China, Vietnam, and Germany.</p>",
+                      "expect": ""
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "lead": ""
+      },
+      {
+        "round": 22,
+        "plan": {
+          "stage": "工艺",
+          "question": "天德钰2022年招股说明书的分产品技术表或表注是否列明电子标签驱动芯片品类采用的晶圆制程节点？",
+          "target": "688252",
+          "kind": "跨站查证",
+          "form": "2022年招股说明书",
+          "terms": [
+            "晶圆制程",
+            "电子标签驱动",
+            "工艺平台",
+            "ESL DRIVER IC"
+          ],
+          "topic": "制程节点"
+        },
+        "scope": "型号",
+        "finding": "天德钰2022年招股说明书第144页的电子标签驱动芯片型号表列明，JD79657采用COG封装；这是封装方式，并非晶圆制程节点。",
+        "gap": "所给表格节选未列该品类的晶圆制程节点；需核对招股说明书完整的分产品技术表及表注。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 144,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书公司已成功研发并批量出货多款电子标签驱动芯片，以满足不同客户及市场需求，公司主要型号电子标签驱动芯片的基本情况如下：产品型号分辨率应用尺寸（寸）封装方式应用领域JD79651176*2962.13-2.9COG智能零售JD79656128*2502.13COG智能零售JD79657200*3842.66-3.52COG智能零售智能零售、智慧办公、智JD79686800*6003.5-6COG慧医疗JD79653200*200"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "跨站查证",
+              "terms": [
+                "晶圆制程",
+                "电子标签驱动",
+                "工艺平台",
+                "ESL DRIVER IC"
+              ]
+            },
+            "index": "https://search.brave.com/search#e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "matches": 0,
+            "attempts": 1,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "跨站查证",
+                "issuer": "688252",
+                "subject": "天德钰",
+                "topic": "制程节点",
+                "terms": [
+                  "晶圆制程",
+                  "电子标签驱动",
+                  "工艺平台",
+                  "ESL DRIVER IC"
+                ],
+                "prior": [
+                  "\"SEEKINK\" industrial park",
+                  "\"SEEKINK\" 项目验收",
+                  "\"Xingtai Technology\" Jiangxi plant",
+                  "\"SEEKINK\" manufacturing",
+                  "\"Jiangxi Xingtai Technology Inc.\" manufacturing"
+                ]
+              },
+              "search": "\"天德钰\" 制程节点",
+              "trials": [
+                {
+                  "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202205/000967_20220510_931Q.pdf",
+                  "status": "正文未匹配"
+                }
+              ],
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "2022年招股说明书",
+              "terms": [
+                "晶圆制程",
+                "电子标签驱动",
+                "工艺平台",
+                "ESL DRIVER IC",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#a4d54fa5969b7c925fa7e000a97ba88c2fde6dec9ce01fc1988ef9ea56acbf1a",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "制程节点",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "晶圆制程",
+                "电子标签驱动",
+                "工艺平台",
+                "ESL DRIVER IC"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#306ff6fb89965186495fd4db1d60e00e11e80d074ec0b5f66618cb9d387878dc",
+            "matches": 27,
+            "attempts": 3,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2026-05-28/1225334440.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "工艺流程",
+                "封装",
+                "制程",
+                "工艺节点",
+                "制造工艺",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#ddcae4a36a81d1c28a05f4d7eec2329a960b6e803324cd4a5409227a26550043",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          }
+        ],
+        "lead": ""
+      },
+      {
+        "round": 22,
+        "plan": {
+          "stage": "设备",
+          "question": "江苏汇成光电有限公司的项目设备清单是否列明用于8吋显示驱动芯片晶圆电测的测试机类型？",
+          "target": "江苏汇成光电有限公司",
+          "kind": "环评",
+          "form": "2022年招股说明书",
+          "terms": [
+            "晶圆测试机",
+            "探针台",
+            "主要设备",
+            "8吋晶圆",
+            "显示驱动芯片"
+          ],
+          "topic": "江苏汇成"
+        },
+        "scope": "企业",
+        "finding": "汇成股份招股书披露，江苏汇成于2021年新增测试机台，新增折旧等使当年8吋晶圆测试（CP）单位制造费用上涨。",
+        "gap": "现有材料未附项目设备清单。查江苏汇成项目环评或验收报告，核对是否列明8吋显示驱动芯片晶圆电测的测试机类型；与JD79657的关联待查。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688403",
+            "issuer": "汇成股份",
+            "title": "688403:汇成股份首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-08-12",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN202208111577128893_1.pdf",
+            "digest": "23cbb5bc738cbc76fe37558b9014962ee088264dbe24bf3f7b60fc093ceca599",
+            "page": 263,
+            "text": "的单位制造费用情况如下：8吋CP2021年度2020年度2019年度单位制造费用（元/片）87.2682.67105.3612吋CP2021年度2020年度2019年度单位制造费用（元/片）368.04431.27609.942019年8吋晶圆测试单位折旧较高。2020年度，随着合肥封测基地产量增长以及扬州封测基地的部分设备折旧到期，8吋晶圆测试单位制造费用整体下降。2021年度，江苏汇成新增测试机台产生的折旧，以及设备增加导致的电费和维修保养等费用的增长使得当期8吋晶圆测试单位制造费用有所上涨。报告期内，12吋晶圆测试的单位制造费用呈下降趋势，主要系合肥封测基地12吋产量增长产生规模效应所致。③玻璃覆晶封装单位：万元2021年度2"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "江苏汇成光电有限公司",
+              "form": "环评",
+              "terms": [
+                "JD79657",
+                "晶圆测试机",
+                "探针台",
+                "主要设备",
+                "8吋晶圆",
+                "显示驱动芯片"
+              ]
+            },
+            "index": "https://www.so.com/s#",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "环评",
+                "issuer": "江苏汇成光电有限公司",
+                "subject": "江苏汇成光电有限公司",
+                "topic": "江苏汇成",
+                "terms": [
+                  "JD79657",
+                  "晶圆测试机",
+                  "探针台",
+                  "主要设备",
+                  "8吋晶圆",
+                  "显示驱动芯片"
+                ]
+              },
+              "search": "site:gov.cn 江苏汇成光电有限公司 环境影响 江苏汇成",
+              "trials": [],
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "江苏汇成光电有限公司",
+              "form": "2022年招股说明书",
+              "terms": [
+                "晶圆测试机",
+                "探针台",
+                "主要设备",
+                "8吋晶圆",
+                "显示驱动芯片",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#c2a890bbf3a6a53ab02ddc6c1794bf1c72ba45799fe9f59dcc5ba2cc18467114",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "江苏汇成",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "晶圆测试机",
+                "探针台",
+                "主要设备",
+                "8吋晶圆",
+                "显示驱动芯片"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#49081377cea8cd1e7d6480d8c7972b3c562142b3f3f5ba3dcaaef81b913bd7ef",
+            "matches": 35,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2023-04-21/1216498724.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "设备名称",
+                "测试设备",
+                "机器设备",
+                "检测设备",
+                "研发设备",
+                "测试机",
+                "测试平台",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#a21bce695dbb8e50982e2e691ba734116c5ad10430d09d5362d64ef6f661f7ff",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "江苏汇成光电有限公司",
+              "terms": [
+                "天德钰",
+                "电子标签驱动芯片",
+                "晶圆测试机",
+                "探针台",
+                "主要设备",
+                "8吋晶圆",
+                "显示驱动芯片"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#b847ae28030bceb5402f99f6aa4e380e147be1d478efaa5d75d774e8a2887261",
+            "matches": 38,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2023-04-21/1216498724.PDF"
+            ]
+          }
+        ],
+        "lead": "江苏汇成"
+      },
+      {
+        "round": 23,
+        "plan": {
+          "stage": "工厂",
+          "question": "兴泰科技的车间报道是否指明吉州基地哪条电子纸模组产线设有驱动芯片邦定工位？",
+          "target": "SEEKINK",
+          "kind": "自编采集",
+          "form": "2025年半年度报告",
+          "terms": [
+            "芯片邦定",
+            "贴合工位",
+            "自动化车间",
+            "生产现场",
+            "COG bonding"
+          ],
+          "topic": "兴泰科技"
+        },
+        "scope": "品类",
+        "finding": "兴泰科技2015年落户吉州时仅有一条人工产线。车间报道提到，电子纸模组封装线由机械臂为模组定位，单线每小时稳定产出900余片。",
+        "gap": "报道未指明吉州基地哪条产线设有驱动芯片邦定工位，也未关联JD79657。待查该基地的产线布局图和工位清单。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "web-www.seekink.cn",
+            "issuer": "www.seekink.cn",
+            "title": "兴泰盈科",
+            "date": "",
+            "url": "https://www.seekink.cn/news-detail.aspx?id=16222&cid=23",
+            "digest": "c4116259bd94693bbeaa284e70ba0c4d3c3d97e2d0b99f264e1acdfd51708a63",
+            "page": 1,
+            "text": "封装是电子纸研发要面对的另一道坎。墨水层最怕水汽渗入，直接影响产品寿命。兴泰科技联合供应商反复验证上百种配方，敲定专属防水胶方案，创新边缘封装结构并申请专利。“目前的封装版本质保期拉长到5年，大幅超越行业平均水平。”胡自萍说。 封装线上，机械臂为每块模组设定坐标，定位误差控制在0.1毫米以内，全程无需人工干预，单条生产线每小时能稳定产出900余片模组。“曾经需要20多人才能开动的手动生产线，如今一条全自动生产线仅需7人，整体自动化率从48%提升至73%。”胡自萍说，MES（制造执行系统）贯穿生产全链路，每一片模组的制程数据实时可查，质量可追溯、异常可预警。今年5月，兴泰科技入选江西省第三批“数智工厂”名单。 拓展应用场景 … 封装线上，机械臂为每块模组设定坐标，定位误差控制在0.1毫米以内，全程无需人工干预，单条生产线每小时能稳定产出900余片模组。“曾经需要20多人才能开动的手动生产线，如今一条全自动生产线仅需7人，整体自动化率从48%提升至73%。”胡自萍说，MES（制造执行系统）贯穿生产全链路，每一片模组的制程数据实时可查，质量可追溯、异常可预警。今年5月，兴泰科技入选江西省第三批“数智工厂”名单。 拓展应用场景 很长一段时间里，人们对电子纸的认知大多停留在电子书阅读器。而今天，电子纸已悄然渗透生产生活的多个角落。“电子纸凭借双稳态与反射式显示特性，且节能环保、护眼，已成为物联网多元应用场景中的理想显示终端之一。”兴泰科技总经理肖绪名说。 … 智慧医疗 江西兴泰科技股份有限公司成立于2015年6月，注册资本2.68亿元，位于江西省吉安市吉州区工业园区。公司作为一家较早涉足电子纸模组设计开发、及制造行业的企业，是电子纸模组EPD（ElectronicPaperDisplay）一站式服务商。 技术支持 … □ 经济日报记者 刘 兴 前不久，第五届电子纸产业生态发展大会在江西省吉安市吉州区举办，京东方等行业领军企业齐聚一堂。大会的主办方之一，就是扎根于此的江西兴泰科技股份有限公司。 在兴泰科技展厅，一幅“锦绣山河”国画静静悬挂，万里长城壮丽夺目。走近细看，竟然是“数字画”。“这是电子纸的魔力。”兴泰科技副总经理胡自萍介绍，“输入一条指令，15秒便能根据需求生成全新画面，在画面定格后，可断电长久留存。”",
+            "kind": "自编采集"
+          },
+          {
+            "code": "web-www.seekink.cn",
+            "issuer": "www.seekink.cn",
+            "title": "兴泰盈科",
+            "date": "",
+            "url": "https://www.seekink.cn/news-detail.aspx?id=16224&cid=23",
+            "digest": "bf1c36574668016924e4ed87dae980167f08d27921064ac4463323c7c7faf660",
+            "page": 1,
+            "text": "智变提效：自动化率近80%，上半年出口1.4亿美元 报道重点关注了兴泰科技的数字化改造成果。在无尘车间内，AOI视觉检测设备自动筛查产品瑕疵，生产线自动化率接近80%，每年节约人力成本近4000万元。今年上半年，企业出口额达1.4亿美元，同比增长13.3%。 兴泰科技自动化产线 … 十年扎根：从一条人工产线到年产值近15亿元 报道提到，2015年兴泰科技落户吉州时只有一条人工产线。十年间，企业从初创期租用标准厂房，到成长期推进科创平台申报，再到扩张期保障用地、龙头期获得专班服务，逐步成长为年产值近15亿元的国家制造业单项冠军示范企业。 兴泰科技新厂区 VS 兴泰科技老厂区 … 智慧医疗 江西兴泰科技股份有限公司成立于2015年6月，注册资本2.68亿元，位于江西省吉安市吉州区工业园区。公司作为一家较早涉足电子纸模组设计开发、及制造行业的企业，是电子纸模组EPD（ElectronicPaperDisplay）一站式服务商。 技术支持",
+            "kind": "自编采集"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "SEEKINK",
+              "form": "自编采集",
+              "terms": [
+                "JD79657",
+                "芯片邦定",
+                "贴合工位",
+                "自动化车间",
+                "生产现场",
+                "COG bonding"
+              ]
+            },
+            "index": "https://www.seekink.com/about-us/#d77de0d10a0cf1297ff685fe3679659ee2bcc4d2a723835a118ec8258a6b2ccf",
+            "matches": 11,
+            "attempts": 7,
+            "failures": 0,
+            "hits": [
+              "https://www.seekink.cn/",
+              "https://www.seekink.cn/news-detail.aspx?id=16222&cid=23",
+              "https://www.seekink.cn/news-detail.aspx?id=16224&cid=23",
+              "https://www.seekink.cn/abouts.aspx?cid=19",
+              "https://www.seekink.com/contact-us/"
+            ],
+            "details": {
+              "request": {
+                "kind": "自编采集",
+                "issuer": "d77de0d10a0cf1297ff685fe3679659ee2bcc4d2a723835a118ec8258a6b2ccf",
+                "subject": "SEEKINK",
+                "topic": "",
+                "terms": [
+                  "JD79657",
+                  "芯片邦定",
+                  "贴合工位",
+                  "自动化车间",
+                  "生产现场",
+                  "COG bonding"
+                ],
+                "program": {
+                  "code": [
+                    "follow 1 seekink.cn",
+                    "follow 2 /news-detail.aspx?id=16222",
+                    "follow 2 /news-detail.aspx?id=16224",
+                    "follow 2 /abouts.aspx?cid=19",
+                    "follow 1 /worldwide-networks-locations/",
+                    "follow 2 /contact-us/",
+                    "emit 2 2 邦定工位|绑定工位|贴合工位|芯片&邦定|芯片&绑定|芯片&键合|芯片&贴装|芯片&贴合|cog&bonding|cog&工位|cog&贴合",
+                    "emit 1 1 封装线上|机械臂&模组|AOI&视觉检测|无尘车间|自动化车间|生产现场|模组产线|模组生产线|产线&吉州|生产线&自动化率|单条生产线&产出",
+                    "emit 0 2 厂区地址|生产基地地址|厂址|江西&生产基地|江西&工厂|江西&厂区|jiangxi factory|jiangxi production base|jiangxi&address",
+                    "emit 1 1 江西省吉安市|吉安市&工业园|吉安市&开发区|吉安市&吉州区|district&jiangxi|county&jiangxi|district&ji’an|district&ji'an|county&ji’an|county&ji'an"
+                  ],
+                  "tests": [
+                    {
+                      "html": "<p>示例车间的B线负责小尺寸电子纸模组。</p><p>该线设有驱动芯片邦定工位。</p>",
+                      "expect": "示例车间的B线负责小尺寸电子纸模组。"
+                    },
+                    {
+                      "html": "<p>Line C has a COG bonding station for display drivers.</p>",
+                      "expect": "COG bonding station for display drivers"
+                    },
+                    {
+                      "html": "<p>封装线上，机械臂逐片定位，每小时处理320片模组。</p>",
+                      "expect": "机械臂逐片定位，每小时处理320片模组。"
+                    },
+                    {
+                      "html": "<p>无尘车间内，AOI视觉检测设备筛查屏面缺陷。</p>",
+                      "expect": "AOI视觉检测设备筛查屏面缺陷"
+                    },
+                    {
+                      "html": "<p>电子纸新品已亮相展会，欢迎参观示例展位。</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>厂区地址：江西省吉安市示例区示例路8号。</p>",
+                      "expect": "江西省吉安市示例区示例路8号"
+                    },
+                    {
+                      "html": "<p>Module plant: Sample District, Ji’an, Jiangxi.</p>",
+                      "expect": "Sample District, Ji’an, Jiangxi"
+                    },
+                    {
+                      "html": "<p>Two major production bases own factories (Ji’an, Jiangxi &amp; Vietnam) equipped with fully automatic production lines.</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>Vietnam Production Line: Phase II completed in 2025.</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>江西电子纸模组生产基地</p><p>厂房位于示例市示例县东园路8号。</p>",
+                      "expect": "厂房位于示例市示例县东园路8号。"
+                    },
+                    {
+                      "html": "<p>Sales coverage includes Jiangxi-China, Vietnam, and Germany.</p>",
+                      "expect": ""
+                    }
+                  ]
+                },
+                "parent": "fa2d96a56f23ad519f8981e0ede5882c20d5a043f459522a325300e0b2537496"
+              },
+              "search": "SEEKINK JD79657 芯片邦定 贴合工位 自动化车间 生产现场 COG bonding",
+              "trials": [
+                {
+                  "url": "https://www.seekink.com/about-us/",
+                  "status": "正文未匹配",
+                  "depth": 0
+                },
+                {
+                  "url": "https://www.seekink.cn/",
+                  "status": "原文",
+                  "depth": 1
+                },
+                {
+                  "url": "https://www.seekink.com/worldwide-networks-locations/",
+                  "status": "正文未匹配",
+                  "depth": 1
+                },
+                {
+                  "url": "https://www.seekink.cn/news-detail.aspx?id=16222&cid=23",
+                  "status": "原文",
+                  "depth": 2
+                },
+                {
+                  "url": "https://www.seekink.cn/news-detail.aspx?id=16224&cid=23",
+                  "status": "原文",
+                  "depth": 2
+                },
+                {
+                  "url": "https://www.seekink.cn/abouts.aspx?cid=19",
+                  "status": "原文",
+                  "depth": 2
+                },
+                {
+                  "url": "https://www.seekink.com/contact-us/",
+                  "status": "原文",
+                  "depth": 2
+                }
+              ],
+              "reused": [],
+              "documents": [
+                {
+                  "url": "https://www.seekink.cn/",
+                  "digest": "1e6e0cbf508ad46bfe1d0f7f0ffdf632af7ade6b41260fac9f37a2bc01cb743d",
+                  "code": "web-www.seekink.cn",
+                  "title": "兴泰盈科"
+                },
+                {
+                  "url": "https://www.seekink.cn/news-detail.aspx?id=16222&cid=23",
+                  "digest": "c4116259bd94693bbeaa284e70ba0c4d3c3d97e2d0b99f264e1acdfd51708a63",
+                  "code": "web-www.seekink.cn",
+                  "title": "兴泰盈科"
+                },
+                {
+                  "url": "https://www.seekink.cn/news-detail.aspx?id=16224&cid=23",
+                  "digest": "bf1c36574668016924e4ed87dae980167f08d27921064ac4463323c7c7faf660",
+                  "code": "web-www.seekink.cn",
+                  "title": "兴泰盈科"
+                },
+                {
+                  "url": "https://www.seekink.cn/abouts.aspx?cid=19",
+                  "digest": "cea799cc12195876f91920717b0ace49152c4b632c4b7c8017f9d504b13d157d",
+                  "code": "web-www.seekink.cn",
+                  "title": "兴泰盈科"
+                },
+                {
+                  "url": "https://www.seekink.com/contact-us/",
+                  "digest": "6342b5a509044f2d7a9c0e46dd8e58894dfca7250148de68090993fb0ddc111b",
+                  "code": "web-www.seekink.com",
+                  "title": "Contact Us - SEEKINK"
+                }
+              ],
+              "history": [
+                {
+                  "action": "复用",
+                  "reason": "复用上轮通过测试的采集器",
+                  "revision": "fa2d96a56f23ad519f8981e0ede5882c20d5a043f459522a325300e0b2537496",
+                  "passed": 6,
+                  "linked": 4,
+                  "verified": true,
+                  "gain": 1
+                },
+                {
+                  "action": "修订",
+                  "reason": "旧版在吉州报道只提取了站点地址。直达同站《经济日报》车间报道，优先提取邦定工位及相邻产线描述，保留原地址规则。",
+                  "revision": "674322e3072757c1ed58fa59616ae9160e1ee8a2b3a47e66864434c6d24cd529",
+                  "passed": 11,
+                  "linked": 5,
+                  "verified": true,
+                  "gain": 2
+                }
+              ],
+              "collector": {
+                "revision": "674322e3072757c1ed58fa59616ae9160e1ee8a2b3a47e66864434c6d24cd529",
+                "passed": 11,
+                "verified": true,
+                "program": {
+                  "code": [
+                    "follow 1 seekink.cn",
+                    "follow 2 /news-detail.aspx?id=16222",
+                    "follow 2 /news-detail.aspx?id=16224",
+                    "follow 2 /abouts.aspx?cid=19",
+                    "follow 1 /worldwide-networks-locations/",
+                    "follow 2 /contact-us/",
+                    "emit 2 2 邦定工位|绑定工位|贴合工位|芯片&邦定|芯片&绑定|芯片&键合|芯片&贴装|芯片&贴合|cog&bonding|cog&工位|cog&贴合",
+                    "emit 1 1 封装线上|机械臂&模组|AOI&视觉检测|无尘车间|自动化车间|生产现场|模组产线|模组生产线|产线&吉州|生产线&自动化率|单条生产线&产出",
+                    "emit 0 2 厂区地址|生产基地地址|厂址|江西&生产基地|江西&工厂|江西&厂区|jiangxi factory|jiangxi production base|jiangxi&address",
+                    "emit 1 1 江西省吉安市|吉安市&工业园|吉安市&开发区|吉安市&吉州区|district&jiangxi|county&jiangxi|district&ji’an|district&ji'an|county&ji’an|county&ji'an"
+                  ],
+                  "tests": [
+                    {
+                      "html": "<p>厂区地址：江西省吉安市示例区示例路8号。</p>",
+                      "expect": "江西省吉安市示例区示例路8号"
+                    },
+                    {
+                      "html": "<p>Module plant: Sample District, Ji’an, Jiangxi.</p>",
+                      "expect": "Sample District, Ji’an, Jiangxi"
+                    },
+                    {
+                      "html": "<p>Two major production bases own factories (Ji’an, Jiangxi &amp; Vietnam) equipped with fully automatic production lines.</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>Vietnam Production Line: Phase II completed in 2025.</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>江西电子纸模组生产基地</p><p>厂房位于示例市示例县东园路8号。</p>",
+                      "expect": "厂房位于示例市示例县东园路8号。"
+                    },
+                    {
+                      "html": "<p>Sales coverage includes Jiangxi-China, Vietnam, and Germany.</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>示例车间的B线负责小尺寸电子纸模组。</p><p>该线设有驱动芯片邦定工位。</p>",
+                      "expect": "示例车间的B线负责小尺寸电子纸模组。"
+                    },
+                    {
+                      "html": "<p>Line C has a COG bonding station for display drivers.</p>",
+                      "expect": "COG bonding station for display drivers"
+                    },
+                    {
+                      "html": "<p>封装线上，机械臂逐片定位，每小时处理320片模组。</p>",
+                      "expect": "机械臂逐片定位，每小时处理320片模组。"
+                    },
+                    {
+                      "html": "<p>无尘车间内，AOI视觉检测设备筛查屏面缺陷。</p>",
+                      "expect": "AOI视觉检测设备筛查屏面缺陷"
+                    },
+                    {
+                      "html": "<p>电子纸新品已亮相展会，欢迎参观示例展位。</p>",
+                      "expect": ""
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "lead": ""
+      },
+      {
+        "round": 23,
+        "plan": {
+          "stage": "工艺",
+          "question": "天德钰2022年招股说明书的封测采购明细及相邻表注，是否具名列出承接晶圆切割（DieSaw）的供应商？",
+          "target": "688252",
+          "kind": "招投标",
+          "form": "2022年招股说明书",
+          "terms": [
+            "晶圆切割",
+            "DieSaw",
+            "采购内容",
+            "主要供应商",
+            "封装测试"
+          ],
+          "topic": "新汇成"
+        },
+        "scope": "企业",
+        "finding": "2022年招股书的所给采购明细列明，2019年和2021年新汇成及其控股子公司江苏汇成光电为天德钰提供封装测试服务；明细及相邻表注未具名指明谁承接晶圆切割（DieSaw）。",
+        "gap": "续查招股书按采购类型列示的封测供应商表及表注，再查采购订单或工序委外记录，确认切割承接方及是否涉及JD79657。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 189,
+            "text": "率44.43%-9.09%-8.33%（三）主要能源供应情况公司从事芯片的研发及销售，不从事具体生产工作，所需能源主要为日常经营使用的少量水电，由当地相关部门配套供应，报告期内供应稳定。（四）前五大供应商采购情况1、前五大供应商情况公司主要采购内容为原材料晶圆及封装测试服务，主要供应商为晶圆制造企业及封装测试企业。报告期各期，公司前五大供应商情况如下：单位：万元序号供应商名称主要采购内容采购金额（万元）占比2021年度1合肥晶合集成电路股份有限公司晶圆34,501.1354.70%新汇成封装测试5,165.518.19%2江苏汇成光电有限公司封装测试580.430.92%小计5,745.949.11%InterhubTechnolo"
+          },
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 190,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书序号供应商名称主要采购内容采购金额（万元）占比4台湾积体电路制造股份有限公司晶圆3,721.999.83%InterhubTechnologyCo.,Ltd.晶圆1,341.533.54%5SYNICSolutionCo.,Ltd晶圆1,137.463.00%小计2,478.996.54%合计31,000.3481.88%2019年度1台湾积体电路制造股份有限公司晶圆8,532.5426.52%联华电子股份有限公司5,471.2817.01%晶圆2和舰芯片制造（苏州）股份有限公司3.770.01%小计5,475.0517.02%合肥新汇成微电子有限公司封装测试2,298.767.15%3江苏汇成光电有限公司封装测试1,415.504.40%小计3,714.2611.55%4世界先进积体电路股份有限公司晶圆3,459.1110.75%5合肥晶合集成电路股份有限公司晶圆2,466.107.67%合计23,647.0773.50%注：江苏汇成光电为合肥新汇成微电子有限公司的控股子公司，下同；InterhubTechnologyCo.,Ltd.为SYNICSolutionCo.,Ltd子公司，下同；和舰芯片制造（苏州）股份有限公司、联芯集成电路制造（厦门）有限公司为联华电子股份有限公司控制的企业，下同。报告期各期，公司、公司董事、监事、高级管理人员或持有公司5%以上股份的股东与前五大供应商之间不存在关联关系。2、按采购类型区分的前五大供应商情况（1）晶圆制造供应商报告期各期，公司前五大晶圆制造供应商情况如下：序号供应商名称采购金额（万元）占比2021年1合肥晶合集成电路股份有限公司34,501.1354.70%InterhubTechnologyCo.,Ltd.1,969.183.12%2SYNICSolutionCo.,Ltd1,682.872.67%小计3,652.055.79%联芯集成电路制造（厦门）有限公司1,819.442.88%3联华电子股份有限公司1,752.312.78%1-1-190"
+          },
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 18,
+            "text": "投影机上OrganicLight-EmittingDiode（有机电激光显示），是指有机半OLED指导体材料和发光材料在电场驱动下，通过载流子注入和复合导致发光的现象，以及以此原理制程的激光显示屏BUMP指凸块CP指晶圆级测试DieSaw指晶圆切割MicrocontrollerUnit（微控制单元），是把中央处理器的频率与规格做适当缩减，并将内存、计数器、USB、A/D转换、UART、MCU指PLC、DMA等周边接口，甚至LCD驱动电路都整合在单一芯片上，形成芯片级的计算机，为不同的应用场合做不同组合控制注：本招股说明书中部分合计数与各加数直接相加之和在尾数上存在差异，这些差异是由于四舍五入所致。1-1-18"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "招投标",
+              "terms": [
+                "JD79657",
+                "晶圆切割",
+                "DieSaw",
+                "采购内容",
+                "主要供应商",
+                "封装测试"
+              ]
+            },
+            "index": "https://www.so.com/s#089d916a3704d83b83f157521f4bf89a81c40d4385b106677bfd80b0ec29c293",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "招投标",
+                "issuer": "688252",
+                "subject": "天德钰",
+                "topic": "新汇成",
+                "terms": [
+                  "JD79657",
+                  "晶圆切割",
+                  "DieSaw",
+                  "采购内容",
+                  "主要供应商",
+                  "封装测试"
+                ]
+              },
+              "search": "site:gov.cn 天德钰 招标 新汇成",
+              "trials": [],
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "2022年招股说明书",
+              "terms": [
+                "晶圆切割",
+                "DieSaw",
+                "采购内容",
+                "主要供应商",
+                "封装测试",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#a4d54fa5969b7c925fa7e000a97ba88c2fde6dec9ce01fc1988ef9ea56acbf1a",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "新汇成",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "晶圆切割",
+                "DieSaw",
+                "采购内容",
+                "主要供应商",
+                "封装测试"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#03a27da9c10fce78de2a9ea606cb3a2b41f1afe72e2782d167a89666738b623c",
+            "matches": 36,
+            "attempts": 3,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "工艺流程",
+                "封装",
+                "制程",
+                "工艺节点",
+                "制造工艺",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#0d54d1cf496ddc94bf51fa28b3c5ee09b5dc807de3f780e050b4fe67add6e49d",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "电子标签驱动芯片",
+              "terms": [
+                "天德钰",
+                "电子标签驱动芯片",
+                "晶圆切割",
+                "DieSaw",
+                "采购内容",
+                "主要供应商",
+                "封装测试"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#a4b40f95a27f24d587c9d7b6a321e796792f1a9708016953afd6901ee74b69e2",
+            "matches": 30,
+            "attempts": 3,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2026-04-23/1225166347.PDF"
+            ]
+          }
+        ],
+        "lead": "新汇成"
+      },
+      {
+        "round": 23,
+        "plan": {
+          "stage": "设备",
+          "question": "佳能的公开装机资料是否列明晶合集成显示驱动晶圆产线使用的光刻机型号？",
+          "target": "CANON",
+          "kind": "跨站查证",
+          "form": "2023年招股说明书",
+          "terms": [
+            "lithography",
+            "stepper",
+            "Nexchip",
+            "光刻机型号"
+          ],
+          "topic": "晶合集成"
+        },
+        "scope": "待查",
+        "finding": "",
+        "gap": "所给材料未收录佳能公开装机资料。下一步查佳能装机清单及晶合集成产线设备验收文件，核对是否明确列出该显示驱动晶圆产线所用的光刻机型号。",
+        "state": "读取不全",
+        "evidence": [],
+        "checks": [
+          {
+            "query": {
+              "issuer": "CANON",
+              "form": "跨站查证",
+              "terms": [
+                "lithography",
+                "stepper",
+                "Nexchip",
+                "光刻机型号"
+              ]
+            },
+            "index": "https://search.brave.com/search#e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "跨站查证",
+                "issuer": "CANON",
+                "subject": "佳能",
+                "topic": "晶合集成",
+                "terms": [
+                  "lithography",
+                  "stepper",
+                  "Nexchip",
+                  "光刻机型号"
+                ],
+                "prior": [
+                  "\"天德钰\" 制程节点",
+                  "\"SEEKINK\" industrial park",
+                  "\"SEEKINK\" 项目验收",
+                  "\"Xingtai Technology\" Jiangxi plant",
+                  "\"SEEKINK\" manufacturing"
+                ]
+              },
+              "search": "\"佳能\" 晶合集成",
+              "trials": [],
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "2023年招股说明书",
+              "terms": [
+                "lithography",
+                "stepper",
+                "Nexchip",
+                "光刻机型号",
+                "JD79657"
+              ]
+            },
+            "index": "https://np-anotice-stock.eastmoney.com/api/security/ann#4eea9120f9de860c37de70732bdf1b25ef51df3284e7e330dd5c60982f1ebb5f",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "晶合集成",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "lithography",
+                "stepper",
+                "Nexchip",
+                "光刻机型号"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#b9737e2f272830031cc8cd48ca9a7ed0495f3c7be31b1b3b9f4c459768b5561c",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "设备名称",
+                "测试设备",
+                "机器设备",
+                "检测设备",
+                "研发设备",
+                "测试机",
+                "测试平台",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#081835bd5ca162dc03d6421e3d1de38f150110cc1c3a7ce818e6dbc332039543",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "佳能",
+              "terms": [
+                "天德钰",
+                "电子标签驱动芯片",
+                "lithography",
+                "stepper",
+                "Nexchip",
+                "光刻机型号"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#0fc62139517926c9b559194c9e6da1e641ef1abd9d10882fa85289e4d48b46f0",
+            "matches": 33,
+            "attempts": 3,
+            "failures": 3,
+            "hits": []
+          }
+        ],
+        "lead": ""
+      },
+      {
+        "round": 24,
+        "plan": {
+          "stage": "工艺",
+          "question": "兴泰科技吉州基地的车间报道是否列明，电子纸模组的驱动芯片邦定前设有异方性导电膜贴附工序？",
+          "target": "SEEKINK",
+          "kind": "自编采集",
+          "form": "2025年半年度报告",
+          "terms": [
+            "导电膜贴附",
+            "芯片邦定",
+            "贴附工位",
+            "自动化车间",
+            "ACF bonding"
+          ],
+          "topic": "兴泰科技"
+        },
+        "scope": "品类",
+        "finding": "报道列明，兴泰科技联合供应商验证上百种配方，确定电子纸模组的专属防水胶方案，并改进边缘封装结构。",
+        "gap": "所给报道未列明邦定前的异方性导电膜贴附，也未注明防水胶方案的实施日期。查吉州基地工艺流程图，核对工序顺序及是否适用于JD79657。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "web-www.seekink.cn",
+            "issuer": "www.seekink.cn",
+            "title": "兴泰盈科",
+            "date": "",
+            "url": "https://www.seekink.cn/news-detail.aspx?id=16222&cid=23",
+            "digest": "c4116259bd94693bbeaa284e70ba0c4d3c3d97e2d0b99f264e1acdfd51708a63",
+            "page": 1,
+            "text": "封装是电子纸研发要面对的另一道坎。墨水层最怕水汽渗入，直接影响产品寿命。兴泰科技联合供应商反复验证上百种配方，敲定专属防水胶方案，创新边缘封装结构并申请专利。“目前的封装版本质保期拉长到5年，大幅超越行业平均水平。”胡自萍说。 封装线上，机械臂为每块模组设定坐标，定位误差控制在0.1毫米以内，全程无需人工干预，单条生产线每小时能稳定产出900余片模组。“曾经需要20多人才能开动的手动生产线，如今一条全自动生产线仅需7人，整体自动化率从48%提升至73%。”胡自萍说，MES（制造执行系统）贯穿生产全链路，每一片模组的制程数据实时可查，质量可追溯、异常可预警。今年5月，兴泰科技入选江西省第三批“数智工厂”名单。 拓展应用场景 … 封装线上，机械臂为每块模组设定坐标，定位误差控制在0.1毫米以内，全程无需人工干预，单条生产线每小时能稳定产出900余片模组。“曾经需要20多人才能开动的手动生产线，如今一条全自动生产线仅需7人，整体自动化率从48%提升至73%。”胡自萍说，MES（制造执行系统）贯穿生产全链路，每一片模组的制程数据实时可查，质量可追溯、异常可预警。今年5月，兴泰科技入选江西省第三批“数智工厂”名单。 拓展应用场景 很长一段时间里，人们对电子纸的认知大多停留在电子书阅读器。而今天，电子纸已悄然渗透生产生活的多个角落。“电子纸凭借双稳态与反射式显示特性，且节能环保、护眼，已成为物联网多元应用场景中的理想显示终端之一。”兴泰科技总经理肖绪名说。 … 智慧医疗 江西兴泰科技股份有限公司成立于2015年6月，注册资本2.68亿元，位于江西省吉安市吉州区工业园区。公司作为一家较早涉足电子纸模组设计开发、及制造行业的企业，是电子纸模组EPD（ElectronicPaperDisplay）一站式服务商。 技术支持 … □ 经济日报记者 刘 兴 前不久，第五届电子纸产业生态发展大会在江西省吉安市吉州区举办，京东方等行业领军企业齐聚一堂。大会的主办方之一，就是扎根于此的江西兴泰科技股份有限公司。 在兴泰科技展厅，一幅“锦绣山河”国画静静悬挂，万里长城壮丽夺目。走近细看，竟然是“数字画”。“这是电子纸的魔力。”兴泰科技副总经理胡自萍介绍，“输入一条指令，15秒便能根据需求生成全新画面，在画面定格后，可断电长久留存。”",
+            "kind": "自编采集"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "SEEKINK",
+              "form": "自编采集",
+              "terms": [
+                "JD79657",
+                "导电膜贴附",
+                "芯片邦定",
+                "贴附工位",
+                "自动化车间",
+                "ACF bonding"
+              ]
+            },
+            "index": "https://www.seekink.com/about-us/#d77de0d10a0cf1297ff685fe3679659ee2bcc4d2a723835a118ec8258a6b2ccf",
+            "matches": 11,
+            "attempts": 6,
+            "failures": 0,
+            "hits": [
+              "https://www.seekink.cn/",
+              "https://www.seekink.cn/news.aspx?cid=23",
+              "https://www.seekink.cn/news-detail.aspx?id=16222&cid=23",
+              "https://www.seekink.cn/news-detail.aspx?id=16224&cid=23",
+              "https://www.seekink.cn/abouts.aspx?cid=19"
+            ],
+            "details": {
+              "request": {
+                "kind": "自编采集",
+                "issuer": "d77de0d10a0cf1297ff685fe3679659ee2bcc4d2a723835a118ec8258a6b2ccf",
+                "subject": "SEEKINK",
+                "topic": "",
+                "terms": [
+                  "JD79657",
+                  "导电膜贴附",
+                  "芯片邦定",
+                  "贴附工位",
+                  "自动化车间",
+                  "ACF bonding"
+                ],
+                "program": {
+                  "code": [
+                    "follow 1 seekink.cn",
+                    "follow 2 /news.aspx?cid=23",
+                    "follow 2 /news-detail.aspx?id=16222",
+                    "follow 2 /news-detail.aspx?id=16224",
+                    "follow 2 /abouts.aspx?cid=19",
+                    "follow 3 导电膜贴附|芯片邦定|贴附工位|ACF bonding|无尘车间|自动化车间|生产车间|生产现场|智造现场|探访兴泰|走进兴泰|数智工厂|智能工厂|自动化产线|模组生产线|模组产线|模组生产基地|吉州&产线|新厂区|数字化改造|技改项目|扩产项目",
+                    "emit 2 2 导电膜贴附|异方性导电膜|各向异性导电膜|各向异性导电胶膜|贴附工位|贴膜工位|贴附机|ACF&预贴|ACF&贴附|ACF&贴合|ACF&bonding|ACF&lamination|ACF&attachment|anisotropic conductive film",
+                    "emit 2 2 邦定工位|绑定工位|贴合工位|芯片&邦定|芯片&绑定|芯片&键合|芯片&贴装|芯片&贴合|cog&bonding|cog&工位|cog&贴合",
+                    "emit 1 1 封装线上|机械臂&模组|AOI&视觉检测|无尘车间|自动化车间|生产现场|模组产线|模组生产线|产线&吉州|生产线&自动化率|单条生产线&产出",
+                    "emit 0 2 厂区地址|生产基地地址|厂址|江西&生产基地|江西&工厂|江西&厂区|jiangxi factory|jiangxi production base|jiangxi&address",
+                    "emit 1 1 江西省吉安市|吉安市&工业园|吉安市&开发区|吉安市&吉州区|district&jiangxi|county&jiangxi|district&ji’an|district&ji'an|county&ji’an|county&ji'an"
+                  ],
+                  "tests": [
+                    {
+                      "html": "<p>示例车间的A线先进行异方性导电膜预贴。</p><p>贴完后再送入下一站完成压接。</p>",
+                      "expect": "贴完后再送入下一站完成压接。"
+                    },
+                    {
+                      "html": "<p>At the sample plant, ACF lamination precedes driver IC mounting.</p>",
+                      "expect": "ACF lamination precedes driver IC mounting"
+                    },
+                    {
+                      "html": "<p>样件到达贴附工位后，由设备逐片送料。</p>",
+                      "expect": "贴附工位后，由设备逐片送料"
+                    },
+                    {
+                      "html": "<p>展柜中的样品外贴普通保护膜，可在使用前揭除。</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>厂区地址：江西省吉安市示例区示例路8号。</p>",
+                      "expect": "江西省吉安市示例区示例路8号"
+                    },
+                    {
+                      "html": "<p>Module plant: Sample District, Ji’an, Jiangxi.</p>",
+                      "expect": "Sample District, Ji’an, Jiangxi"
+                    },
+                    {
+                      "html": "<p>Two major production bases own factories (Ji’an, Jiangxi &amp; Vietnam) equipped with fully automatic production lines.</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>Vietnam Production Line: Phase II completed in 2025.</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>江西电子纸模组生产基地</p><p>厂房位于示例市示例县东园路8号。</p>",
+                      "expect": "厂房位于示例市示例县东园路8号。"
+                    },
+                    {
+                      "html": "<p>Sales coverage includes Jiangxi-China, Vietnam, and Germany.</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>示例车间的B线负责小尺寸电子纸模组。</p><p>该线设有驱动芯片邦定工位。</p>",
+                      "expect": "示例车间的B线负责小尺寸电子纸模组。"
+                    },
+                    {
+                      "html": "<p>Line C has a COG bonding station for display drivers.</p>",
+                      "expect": "COG bonding station for display drivers"
+                    },
+                    {
+                      "html": "<p>封装线上，机械臂逐片定位，每小时处理320片模组。</p>",
+                      "expect": "机械臂逐片定位，每小时处理320片模组。"
+                    },
+                    {
+                      "html": "<p>无尘车间内，AOI视觉检测设备筛查屏面缺陷。</p>",
+                      "expect": "AOI视觉检测设备筛查屏面缺陷"
+                    },
+                    {
+                      "html": "<p>电子纸新品已亮相展会，欢迎参观示例展位。</p>",
+                      "expect": ""
+                    }
+                  ]
+                },
+                "parent": "674322e3072757c1ed58fa59616ae9160e1ee8a2b3a47e66864434c6d24cd529"
+              },
+              "search": "SEEKINK JD79657 导电膜贴附 芯片邦定 贴附工位 自动化车间 ACF bonding",
+              "trials": [
+                {
+                  "url": "https://www.seekink.com/about-us/",
+                  "status": "正文未匹配",
+                  "depth": 0
+                },
+                {
+                  "url": "https://www.seekink.cn/",
+                  "status": "原文",
+                  "depth": 1
+                },
+                {
+                  "url": "https://www.seekink.cn/news.aspx?cid=23",
+                  "status": "原文",
+                  "depth": 2
+                },
+                {
+                  "url": "https://www.seekink.cn/news-detail.aspx?id=16222&cid=23",
+                  "status": "原文",
+                  "depth": 2
+                },
+                {
+                  "url": "https://www.seekink.cn/news-detail.aspx?id=16224&cid=23",
+                  "status": "原文",
+                  "depth": 2
+                },
+                {
+                  "url": "https://www.seekink.cn/abouts.aspx?cid=19",
+                  "status": "原文",
+                  "depth": 2
+                }
+              ],
+              "reused": [],
+              "documents": [
+                {
+                  "url": "https://www.seekink.cn/",
+                  "digest": "1e6e0cbf508ad46bfe1d0f7f0ffdf632af7ade6b41260fac9f37a2bc01cb743d",
+                  "code": "web-www.seekink.cn",
+                  "title": "兴泰盈科"
+                },
+                {
+                  "url": "https://www.seekink.cn/news.aspx?cid=23",
+                  "digest": "341616fca31c9f756606a8b3553cf366082ca1026b65cb917c07ac987ba5e085",
+                  "code": "web-www.seekink.cn",
+                  "title": "兴泰盈科"
+                },
+                {
+                  "url": "https://www.seekink.cn/news-detail.aspx?id=16222&cid=23",
+                  "digest": "c4116259bd94693bbeaa284e70ba0c4d3c3d97e2d0b99f264e1acdfd51708a63",
+                  "code": "web-www.seekink.cn",
+                  "title": "兴泰盈科"
+                },
+                {
+                  "url": "https://www.seekink.cn/news-detail.aspx?id=16224&cid=23",
+                  "digest": "bf1c36574668016924e4ed87dae980167f08d27921064ac4463323c7c7faf660",
+                  "code": "web-www.seekink.cn",
+                  "title": "兴泰盈科"
+                },
+                {
+                  "url": "https://www.seekink.cn/abouts.aspx?cid=19",
+                  "digest": "cea799cc12195876f91920717b0ace49152c4b632c4b7c8017f9d504b13d157d",
+                  "code": "web-www.seekink.cn",
+                  "title": "兴泰盈科"
+                }
+              ],
+              "history": [
+                {
+                  "action": "复用",
+                  "reason": "复用上轮通过测试的采集器",
+                  "revision": "674322e3072757c1ed58fa59616ae9160e1ee8a2b3a47e66864434c6d24cd529",
+                  "passed": 11,
+                  "linked": 5,
+                  "verified": true,
+                  "gain": 0
+                },
+                {
+                  "action": "修订",
+                  "reason": "已读报道未见贴附工序。将英文联络分支换为中文新闻中心及车间详情，保留原报道和制造资料，补抓ACF贴附及工序顺序。",
+                  "revision": "30f25ce2c8f16b32f23cf9e7e2471925dd7cc13988de41d5df932479f93a8e94",
+                  "passed": 15,
+                  "linked": 5,
+                  "verified": true,
+                  "gain": 1
+                }
+              ],
+              "collector": {
+                "revision": "30f25ce2c8f16b32f23cf9e7e2471925dd7cc13988de41d5df932479f93a8e94",
+                "passed": 15,
+                "verified": true,
+                "program": {
+                  "code": [
+                    "follow 1 seekink.cn",
+                    "follow 2 /news.aspx?cid=23",
+                    "follow 2 /news-detail.aspx?id=16222",
+                    "follow 2 /news-detail.aspx?id=16224",
+                    "follow 2 /abouts.aspx?cid=19",
+                    "follow 3 导电膜贴附|芯片邦定|贴附工位|ACF bonding|无尘车间|自动化车间|生产车间|生产现场|智造现场|探访兴泰|走进兴泰|数智工厂|智能工厂|自动化产线|模组生产线|模组产线|模组生产基地|吉州&产线|新厂区|数字化改造|技改项目|扩产项目",
+                    "emit 2 2 导电膜贴附|异方性导电膜|各向异性导电膜|各向异性导电胶膜|贴附工位|贴膜工位|贴附机|ACF&预贴|ACF&贴附|ACF&贴合|ACF&bonding|ACF&lamination|ACF&attachment|anisotropic conductive film",
+                    "emit 2 2 邦定工位|绑定工位|贴合工位|芯片&邦定|芯片&绑定|芯片&键合|芯片&贴装|芯片&贴合|cog&bonding|cog&工位|cog&贴合",
+                    "emit 1 1 封装线上|机械臂&模组|AOI&视觉检测|无尘车间|自动化车间|生产现场|模组产线|模组生产线|产线&吉州|生产线&自动化率|单条生产线&产出",
+                    "emit 0 2 厂区地址|生产基地地址|厂址|江西&生产基地|江西&工厂|江西&厂区|jiangxi factory|jiangxi production base|jiangxi&address",
+                    "emit 1 1 江西省吉安市|吉安市&工业园|吉安市&开发区|吉安市&吉州区|district&jiangxi|county&jiangxi|district&ji’an|district&ji'an|county&ji’an|county&ji'an"
+                  ],
+                  "tests": [
+                    {
+                      "html": "<p>厂区地址：江西省吉安市示例区示例路8号。</p>",
+                      "expect": "江西省吉安市示例区示例路8号"
+                    },
+                    {
+                      "html": "<p>Module plant: Sample District, Ji’an, Jiangxi.</p>",
+                      "expect": "Sample District, Ji’an, Jiangxi"
+                    },
+                    {
+                      "html": "<p>Two major production bases own factories (Ji’an, Jiangxi &amp; Vietnam) equipped with fully automatic production lines.</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>Vietnam Production Line: Phase II completed in 2025.</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>江西电子纸模组生产基地</p><p>厂房位于示例市示例县东园路8号。</p>",
+                      "expect": "厂房位于示例市示例县东园路8号。"
+                    },
+                    {
+                      "html": "<p>Sales coverage includes Jiangxi-China, Vietnam, and Germany.</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>示例车间的B线负责小尺寸电子纸模组。</p><p>该线设有驱动芯片邦定工位。</p>",
+                      "expect": "示例车间的B线负责小尺寸电子纸模组。"
+                    },
+                    {
+                      "html": "<p>Line C has a COG bonding station for display drivers.</p>",
+                      "expect": "COG bonding station for display drivers"
+                    },
+                    {
+                      "html": "<p>封装线上，机械臂逐片定位，每小时处理320片模组。</p>",
+                      "expect": "机械臂逐片定位，每小时处理320片模组。"
+                    },
+                    {
+                      "html": "<p>无尘车间内，AOI视觉检测设备筛查屏面缺陷。</p>",
+                      "expect": "AOI视觉检测设备筛查屏面缺陷"
+                    },
+                    {
+                      "html": "<p>电子纸新品已亮相展会，欢迎参观示例展位。</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>示例车间的A线先进行异方性导电膜预贴。</p><p>贴完后再送入下一站完成压接。</p>",
+                      "expect": "贴完后再送入下一站完成压接。"
+                    },
+                    {
+                      "html": "<p>At the sample plant, ACF lamination precedes driver IC mounting.</p>",
+                      "expect": "ACF lamination precedes driver IC mounting"
+                    },
+                    {
+                      "html": "<p>样件到达贴附工位后，由设备逐片送料。</p>",
+                      "expect": "贴附工位后，由设备逐片送料"
+                    },
+                    {
+                      "html": "<p>展柜中的样品外贴普通保护膜，可在使用前揭除。</p>",
+                      "expect": ""
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "lead": ""
+      },
+      {
+        "round": 24,
+        "plan": {
+          "stage": "工厂",
+          "question": "天德钰招股说明书的晶圆采购供应商表及表注，是否列明联芯集成所供晶圆的实际制造厂区？",
+          "target": "688252",
+          "kind": "跨站查证",
+          "form": "2022年招股说明书",
+          "terms": [
+            "晶圆厂区",
+            "主要供应商",
+            "采购内容",
+            "晶圆采购"
+          ],
+          "topic": "联芯集成"
+        },
+        "scope": "企业",
+        "finding": "2021年，天德钰向联芯集成电路制造（厦门）有限公司采购晶圆1,819.44万元；表注说明联芯集成由联华电子控制。",
+        "gap": "表及表注未列实际制造厂区，名称中的“厦门”不能确认厂址。下一步查联芯供货批次的晶圆追溯记录，核对厂区及是否对应JD79657。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 189,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书项目2021年2020年2019年变动比率44.43%-9.09%-8.33%（三）主要能源供应情况公司从事芯片的研发及销售，不从事具体生产工作，所需能源主要为日常经营使用的少量水电，由当地相关部门配套供应，报告期内供应稳定。（四）前五大供应商采购情况1、前五大供应商情况公司主要采购内容为原材料晶圆及封装测试服务，主要供应商为晶圆制造企业及封装测试企业。报告期各期，公司前五大供应商情况如下：单位：万元序号供应商名称主要采购内容采购金额（万元）占比2021年度1合肥晶合集成电路股份有限公司晶圆34,501.1354.70%新汇成封装测试5,165.518.19%2江苏汇成光电有限公司封装测试580.430.92%小计5,745.949.11%InterhubTechnologyCo.,Ltd.晶圆1,969.183.12%3SYNICSolutionCo.,Ltd晶圆1,682.872.67%小计3,652.055.79%联芯集成电路制造（厦门）有限公司晶圆1,819.442.88%联华电子股份有限公司晶圆1,752.312.78%4和舰芯片制造（苏州）股份有限公司晶圆77.060.12%小计3,648.815.79%5HI-STEPTechnologyLtd晶圆2,658.464.22%合计50,206.3979.60%2020年度1合肥晶合集成电路股份有限公司晶圆12,776.0133.75%2世界先进积体电路股份有限公司晶圆6,728.7317.77%合肥新汇成微电子有限公司封装测试3,798.4810.03%3江苏汇成光电有限公司封装测试1,496.153.95%小计5,294.6313.98%1-1-189"
+          },
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 190,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书序号供应商名称主要采购内容采购金额（万元）占比4台湾积体电路制造股份有限公司晶圆3,721.999.83%InterhubTechnologyCo.,Ltd.晶圆1,341.533.54%5SYNICSolutionCo.,Ltd晶圆1,137.463.00%小计2,478.996.54%合计31,000.3481.88%2019年度1台湾积体电路制造股份有限公司晶圆8,532.5426.52%联华电子股份有限公司5,471.2817.01%晶圆2和舰芯片制造（苏州）股份有限公司3.770.01%小计5,475.0517.02%合肥新汇成微电子有限公司封装测试2,298.767.15%3江苏汇成光电有限公司封装测试1,415.504.40%小计3,714.2611.55%4世界先进积体电路股份有限公司晶圆3,459.1110.75%5合肥晶合集成电路股份有限公司晶圆2,466.107.67%合计23,647.0773.50%注：江苏汇成光电为合肥新汇成微电子有限公司的控股子公司，下同；InterhubTechnologyCo.,Ltd.为SYNICSolutionCo.,Ltd子公司，下同；和舰芯片制造（苏州）股份有限公司、联芯集成电路制造（厦门）有限公司为联华电子股份有限公司控制的企业，下同。报告期各期，公司、公司董事、监事、高级管理人员或持有公司5%以上股份的股东与前五大供应商之间不存在关联关系。2、按采购类型区分的前五大供应商情况（1）晶圆制造供应商报告期各期，公司前五大晶圆制造供应商情况如下：序号供应商名称采购金额（万元）占比2021年1合肥晶合集成电路股份有限公司34,501.1354.70%InterhubTechnologyCo.,Ltd.1,969.183.12%2SYNICSolutionCo.,Ltd1,682.872.67%小计3,652.055.79%联芯集成电路制造（厦门）有限公司1,819.442.88%3联华电子股份有限公司1,752.312.78%1-1-190"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "跨站查证",
+              "terms": [
+                "晶圆厂区",
+                "主要供应商",
+                "采购内容",
+                "晶圆采购"
+              ]
+            },
+            "index": "https://search.brave.com/search#e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "matches": 0,
+            "attempts": 1,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "跨站查证",
+                "issuer": "688252",
+                "subject": "天德钰",
+                "topic": "联芯集成",
+                "terms": [
+                  "晶圆厂区",
+                  "主要供应商",
+                  "采购内容",
+                  "晶圆采购"
+                ],
+                "prior": [
+                  "\"佳能\" 晶合集成",
+                  "\"天德钰\" 制程节点",
+                  "\"SEEKINK\" industrial park",
+                  "\"SEEKINK\" 项目验收",
+                  "\"Xingtai Technology\" Jiangxi plant"
+                ]
+              },
+              "search": "\"天德钰\" 联芯集成",
+              "trials": [
+                {
+                  "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202205/000967_20220510_931Q.pdf",
+                  "status": "正文未匹配"
+                }
+              ],
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "2022年招股说明书",
+              "terms": [
+                "晶圆厂区",
+                "主要供应商",
+                "采购内容",
+                "晶圆采购",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#a4d54fa5969b7c925fa7e000a97ba88c2fde6dec9ce01fc1988ef9ea56acbf1a",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "联芯集成",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "晶圆厂区",
+                "主要供应商",
+                "采购内容",
+                "晶圆采购"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#1c60c4ab45d02909d3ad303d6c98870efb71e191425f785f69ca207d035a6d4f",
+            "matches": 38,
+            "attempts": 3,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "封装测试",
+                "供应商名称",
+                "晶圆",
+                "采购金额",
+                "代工",
+                "产线",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#ae121b6841c6a19d88e895d790a15d5bd6a5158f4e6208c38dd45db1fbbe51f2",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "电子标签驱动芯片",
+              "terms": [
+                "天德钰",
+                "电子标签驱动芯片",
+                "晶圆厂区",
+                "主要供应商",
+                "采购内容",
+                "晶圆采购"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#a4b40f95a27f24d587c9d7b6a321e796792f1a9708016953afd6901ee74b69e2",
+            "matches": 30,
+            "attempts": 3,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2026-04-23/1225166347.PDF"
+            ]
+          }
+        ],
+        "lead": "联芯集成"
+      },
+      {
+        "round": 24,
+        "plan": {
+          "stage": "设备",
+          "question": "汇成股份12吋显示驱动芯片封测扩能项目（环建审〔2021〕12034号）的设备清单列了哪类晶圆切割设备？",
+          "target": "688403",
+          "kind": "环评",
+          "form": "2023年年度报告",
+          "terms": [
+            "晶圆切割机",
+            "主要生产设备",
+            "设备清单",
+            "封测扩能",
+            "12034号"
+          ],
+          "topic": "新汇成"
+        },
+        "scope": "企业",
+        "finding": "截至2021年12月31日，汇成股份自用主要生产设备表列有“晶圆切割机”，期末原值8,428.71万元。这是公司级设备记录。",
+        "gap": "查环建审〔2021〕12034号对应环评原件的设备清单，确认该项目所列切割设备的类别、型号和供应商，并另查是否用于JD79657。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688403",
+            "issuer": "汇成股份",
+            "title": "688403:汇成股份首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-08-12",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN202208111577128893_1.pdf",
+            "digest": "23cbb5bc738cbc76fe37558b9014962ee088264dbe24bf3f7b60fc093ceca599",
+            "page": 157,
+            "text": "7426.4828.54%专用设备169,861.4449,593.03120,268.4270.80%运输工具182.23138.0744.1724.24%合计205,835.9259,548.15146,287.7871.07%2、主要机器设备截至2021年12月31日，发行人自用的主要生产用机器设备具体如下：单位：万元项目期末原值累计折旧账面价值成新率测试机60,008.9211,713.2848,295.6480.48%探针台16,650.883,099.3913,551.5081.39%晶圆切割机8,428.712,628.275,800.4468.82%内引脚接合机6,920.992,043.034,877.9670.4"
+          },
+          {
+            "code": "688403",
+            "issuer": "汇成股份",
+            "title": "2023年年度报告",
+            "date": "2024-04-20",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+            "digest": "e2911f755b171b3b611c4c04a8d46c4375c051e45ff71804655a69c32999554e",
+            "page": 70,
+            "text": "实环境“三同时”制度，严格按照建设项目环境影响评价中的要求进行项目建设及生产，无未经许可项目。公司名称项目名称环评批复文号12吋先进制程新型显示驱动芯片晶圆金凸块制造环建审〔2023〕12038号与晶圆测试扩能项目汇成股份12吋显示驱动芯片封测扩能项目环建审〔2021〕12034号晶圆凸块封装、测试项目（一期）环建审〔2017〕85号晶圆凸块封装、测试生产厂房工程项目环建审（新）字〔2016〕83号12吋先进制程新型显示驱动芯片晶圆测试与覆晶扬环审批（2023）05-51号封装扩能项目年产12万片12吋晶圆凸块封测生产线技术改造扬环审批（2023）05-33号江苏汇成项目新建年产晶圆凸块43.2万片生产项目扬环审批（2022）05-"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688403",
+              "form": "环评",
+              "terms": [
+                "JD79657",
+                "晶圆切割机",
+                "主要生产设备",
+                "设备清单",
+                "封测扩能",
+                "12034号"
+              ]
+            },
+            "index": "https://www.so.com/s#",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "环评",
+                "issuer": "688403",
+                "subject": "汇成股份",
+                "topic": "新汇成",
+                "terms": [
+                  "JD79657",
+                  "晶圆切割机",
+                  "主要生产设备",
+                  "设备清单",
+                  "封测扩能",
+                  "12034号"
+                ]
+              },
+              "search": "site:gov.cn 汇成股份 环境影响 新汇成",
+              "trials": [],
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "688403",
+              "form": "2023年年度报告",
+              "terms": [
+                "晶圆切割机",
+                "主要生产设备",
+                "设备清单",
+                "封测扩能",
+                "12034号",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#218457332f8d84eaa246b5f1982a48bedba6fa2af332297cab49a2a8923f5d0a",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "新汇成",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "晶圆切割机",
+                "主要生产设备",
+                "设备清单",
+                "封测扩能",
+                "12034号"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#03a27da9c10fce78de2a9ea606cb3a2b41f1afe72e2782d167a89666738b623c",
+            "matches": 36,
+            "attempts": 3,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "688403",
+              "form": "原文回查",
+              "terms": [
+                "设备名称",
+                "测试设备",
+                "机器设备",
+                "检测设备",
+                "研发设备",
+                "测试机",
+                "测试平台",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#ea748ead7f88f34b8abef98c9414632424474124a3ac36c4fa6c537a7304455b",
+            "matches": 4,
+            "attempts": 4,
+            "failures": 0,
+            "hits": [
+              "https://pdf.dfcfw.com/pdf/H2_AN202208111577128893_1.pdf",
+              "https://static.cninfo.com.cn/finalpage/2023-04-21/1216498724.PDF",
+              "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+              "https://static.cninfo.com.cn/finalpage/2023-05-31/1216946227.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "汇成股份",
+              "terms": [
+                "天德钰",
+                "电子标签驱动芯片",
+                "晶圆切割机",
+                "主要生产设备",
+                "设备清单",
+                "封测扩能",
+                "12034号"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#68a5a0ef9edac13f8362ad49e608e509f6a272abad26f5e77976034b544b0b7c",
+            "matches": 38,
+            "attempts": 3,
+            "failures": 0,
+            "hits": []
+          }
+        ],
+        "lead": ""
+      },
+      {
+        "round": 25,
+        "plan": {
+          "stage": "设备",
+          "question": "兴泰科技的现场报道或设备案例是否列明吉州基地电子纸模组线上用于驱动芯片邦定的设备类型？",
+          "target": "SEEKINK",
+          "kind": "自编采集",
+          "form": "2025年半年度报告",
+          "terms": [
+            "芯片邦定机",
+            "热压设备",
+            "邦定工位",
+            "设备案例",
+            "COG bonder"
+          ],
+          "topic": "芯片邦定"
+        },
+        "scope": "品类",
+        "finding": "兴泰科技现场报道列明电子纸模组封装线用机械臂定位模组，无尘车间用AOI视觉检测设备筛查瑕疵；两者均未被列为驱动芯片邦定设备。",
+        "gap": "吉州基地的邦定设备类型、投用时间及与JD79657的关系未披露；可查该基地环评设备清单或设备商装机案例。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "web-www.seekink.cn",
+            "issuer": "www.seekink.cn",
+            "title": "兴泰盈科",
+            "date": "",
+            "url": "https://www.seekink.cn/news-detail.aspx?id=16222&cid=23",
+            "digest": "c4116259bd94693bbeaa284e70ba0c4d3c3d97e2d0b99f264e1acdfd51708a63",
+            "page": 1,
+            "text": "封装是电子纸研发要面对的另一道坎。墨水层最怕水汽渗入，直接影响产品寿命。兴泰科技联合供应商反复验证上百种配方，敲定专属防水胶方案，创新边缘封装结构并申请专利。“目前的封装版本质保期拉长到5年，大幅超越行业平均水平。”胡自萍说。 封装线上，机械臂为每块模组设定坐标，定位误差控制在0.1毫米以内，全程无需人工干预，单条生产线每小时能稳定产出900余片模组。“曾经需要20多人才能开动的手动生产线，如今一条全自动生产线仅需7人，整体自动化率从48%提升至73%。”胡自萍说，MES（制造执行系统）贯穿生产全链路，每一片模组的制程数据实时可查，质量可追溯、异常可预警。今年5月，兴泰科技入选江西省第三批“数智工厂”名单。 拓展应用场景 … 封装线上，机械臂为每块模组设定坐标，定位误差控制在0.1毫米以内，全程无需人工干预，单条生产线每小时能稳定产出900余片模组。“曾经需要20多人才能开动的手动生产线，如今一条全自动生产线仅需7人，整体自动化率从48%提升至73%。”胡自萍说，MES（制造执行系统）贯穿生产全链路，每一片模组的制程数据实时可查，质量可追溯、异常可预警。今年5月，兴泰科技入选江西省第三批“数智工厂”名单。 拓展应用场景 很长一段时间里，人们对电子纸的认知大多停留在电子书阅读器。而今天，电子纸已悄然渗透生产生活的多个角落。“电子纸凭借双稳态与反射式显示特性，且节能环保、护眼，已成为物联网多元应用场景中的理想显示终端之一。”兴泰科技总经理肖绪名说。 … 智慧医疗 江西兴泰科技股份有限公司成立于2015年6月，注册资本2.68亿元，位于江西省吉安市吉州区工业园区。公司作为一家较早涉足电子纸模组设计开发、及制造行业的企业，是电子纸模组EPD（ElectronicPaperDisplay）一站式服务商。 技术支持 … □ 经济日报记者 刘 兴 前不久，第五届电子纸产业生态发展大会在江西省吉安市吉州区举办，京东方等行业领军企业齐聚一堂。大会的主办方之一，就是扎根于此的江西兴泰科技股份有限公司。 在兴泰科技展厅，一幅“锦绣山河”国画静静悬挂，万里长城壮丽夺目。走近细看，竟然是“数字画”。“这是电子纸的魔力。”兴泰科技副总经理胡自萍介绍，“输入一条指令，15秒便能根据需求生成全新画面，在画面定格后，可断电长久留存。”",
+            "kind": "自编采集"
+          },
+          {
+            "code": "web-www.seekink.cn",
+            "issuer": "www.seekink.cn",
+            "title": "兴泰盈科",
+            "date": "",
+            "url": "https://www.seekink.cn/news-detail.aspx?id=16224&cid=23",
+            "digest": "bf1c36574668016924e4ed87dae980167f08d27921064ac4463323c7c7faf660",
+            "page": 1,
+            "text": "智变提效：自动化率近80%，上半年出口1.4亿美元 报道重点关注了兴泰科技的数字化改造成果。在无尘车间内，AOI视觉检测设备自动筛查产品瑕疵，生产线自动化率接近80%，每年节约人力成本近4000万元。今年上半年，企业出口额达1.4亿美元，同比增长13.3%。 兴泰科技自动化产线 … 十年扎根：从一条人工产线到年产值近15亿元 报道提到，2015年兴泰科技落户吉州时只有一条人工产线。十年间，企业从初创期租用标准厂房，到成长期推进科创平台申报，再到扩张期保障用地、龙头期获得专班服务，逐步成长为年产值近15亿元的国家制造业单项冠军示范企业。 兴泰科技新厂区 VS 兴泰科技老厂区 … 智慧医疗 江西兴泰科技股份有限公司成立于2015年6月，注册资本2.68亿元，位于江西省吉安市吉州区工业园区。公司作为一家较早涉足电子纸模组设计开发、及制造行业的企业，是电子纸模组EPD（ElectronicPaperDisplay）一站式服务商。 技术支持",
+            "kind": "自编采集"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "SEEKINK",
+              "form": "自编采集",
+              "terms": [
+                "JD79657",
+                "芯片邦定机",
+                "热压设备",
+                "邦定工位",
+                "设备案例",
+                "COG bonder"
+              ]
+            },
+            "index": "https://www.seekink.com/about-us/#d77de0d10a0cf1297ff685fe3679659ee2bcc4d2a723835a118ec8258a6b2ccf",
+            "matches": 11,
+            "attempts": 6,
+            "failures": 0,
+            "hits": [
+              "https://www.seekink.cn/",
+              "https://www.seekink.cn/news.aspx?cid=23",
+              "https://www.seekink.cn/news-detail.aspx?id=16222&cid=23",
+              "https://www.seekink.cn/news-detail.aspx?id=16224&cid=23",
+              "https://www.seekink.cn/abouts.aspx?cid=19"
+            ],
+            "details": {
+              "request": {
+                "kind": "自编采集",
+                "issuer": "d77de0d10a0cf1297ff685fe3679659ee2bcc4d2a723835a118ec8258a6b2ccf",
+                "subject": "SEEKINK",
+                "topic": "",
+                "terms": [
+                  "JD79657",
+                  "芯片邦定机",
+                  "热压设备",
+                  "邦定工位",
+                  "设备案例",
+                  "COG bonder"
+                ],
+                "revision": "30f25ce2c8f16b32f23cf9e7e2471925dd7cc13988de41d5df932479f93a8e94"
+              },
+              "search": "SEEKINK JD79657 芯片邦定机 热压设备 邦定工位 设备案例 COG bonder",
+              "trials": [
+                {
+                  "url": "https://www.seekink.com/about-us/",
+                  "status": "正文未匹配",
+                  "depth": 0
+                },
+                {
+                  "url": "https://www.seekink.cn/",
+                  "status": "原文",
+                  "depth": 1
+                },
+                {
+                  "url": "https://www.seekink.cn/news.aspx?cid=23",
+                  "status": "原文",
+                  "depth": 2
+                },
+                {
+                  "url": "https://www.seekink.cn/news-detail.aspx?id=16222&cid=23",
+                  "status": "原文",
+                  "depth": 2
+                },
+                {
+                  "url": "https://www.seekink.cn/news-detail.aspx?id=16224&cid=23",
+                  "status": "原文",
+                  "depth": 2
+                },
+                {
+                  "url": "https://www.seekink.cn/abouts.aspx?cid=19",
+                  "status": "原文",
+                  "depth": 2
+                }
+              ],
+              "reused": [],
+              "documents": [
+                {
+                  "url": "https://www.seekink.cn/",
+                  "digest": "1e6e0cbf508ad46bfe1d0f7f0ffdf632af7ade6b41260fac9f37a2bc01cb743d",
+                  "code": "web-www.seekink.cn",
+                  "title": "兴泰盈科"
+                },
+                {
+                  "url": "https://www.seekink.cn/news.aspx?cid=23",
+                  "digest": "341616fca31c9f756606a8b3553cf366082ca1026b65cb917c07ac987ba5e085",
+                  "code": "web-www.seekink.cn",
+                  "title": "兴泰盈科"
+                },
+                {
+                  "url": "https://www.seekink.cn/news-detail.aspx?id=16222&cid=23",
+                  "digest": "c4116259bd94693bbeaa284e70ba0c4d3c3d97e2d0b99f264e1acdfd51708a63",
+                  "code": "web-www.seekink.cn",
+                  "title": "兴泰盈科"
+                },
+                {
+                  "url": "https://www.seekink.cn/news-detail.aspx?id=16224&cid=23",
+                  "digest": "bf1c36574668016924e4ed87dae980167f08d27921064ac4463323c7c7faf660",
+                  "code": "web-www.seekink.cn",
+                  "title": "兴泰盈科"
+                },
+                {
+                  "url": "https://www.seekink.cn/abouts.aspx?cid=19",
+                  "digest": "cea799cc12195876f91920717b0ace49152c4b632c4b7c8017f9d504b13d157d",
+                  "code": "web-www.seekink.cn",
+                  "title": "兴泰盈科"
+                }
+              ],
+              "history": [
+                {
+                  "action": "复用",
+                  "reason": "复用上轮通过测试的采集器",
+                  "revision": "30f25ce2c8f16b32f23cf9e7e2471925dd7cc13988de41d5df932479f93a8e94",
+                  "passed": 15,
+                  "linked": 5,
+                  "verified": true,
+                  "gain": 1
+                },
+                {
+                  "action": "修订",
+                  "reason": "新闻中心试跑未找到可继续追的设备报道，改从已见的行业动态入口追正文，补收邦定机、热压设备和COG设备称谓。",
+                  "revision": "aea8042672c04b7e97c45b1b7bc500eeab4f53821969b5e01f4b019e75644658",
+                  "passed": 19,
+                  "linked": 5,
+                  "verified": true,
+                  "gain": 1
+                },
+                {
+                  "action": "修订",
+                  "reason": "旧版走到以展会为主的行业动态，未进入新详情页。改走中文新闻中心，按设备、车间和技改标题选详情，保留已命中的报道与抽取规则。",
+                  "revision": "bcaeeea701a0fc557278c5d30eee92b43e77e25c005b88c79dd36c42517f25fb",
+                  "passed": 21,
+                  "linked": 5,
+                  "verified": true,
+                  "gain": 1
+                }
+              ],
+              "collector": {
+                "revision": "30f25ce2c8f16b32f23cf9e7e2471925dd7cc13988de41d5df932479f93a8e94",
+                "passed": 15,
+                "verified": true,
+                "program": {
+                  "code": [
+                    "follow 1 seekink.cn",
+                    "follow 2 /news.aspx?cid=23",
+                    "follow 2 /news-detail.aspx?id=16222",
+                    "follow 2 /news-detail.aspx?id=16224",
+                    "follow 2 /abouts.aspx?cid=19",
+                    "follow 3 导电膜贴附|芯片邦定|贴附工位|ACF bonding|无尘车间|自动化车间|生产车间|生产现场|智造现场|探访兴泰|走进兴泰|数智工厂|智能工厂|自动化产线|模组生产线|模组产线|模组生产基地|吉州&产线|新厂区|数字化改造|技改项目|扩产项目",
+                    "emit 2 2 导电膜贴附|异方性导电膜|各向异性导电膜|各向异性导电胶膜|贴附工位|贴膜工位|贴附机|ACF&预贴|ACF&贴附|ACF&贴合|ACF&bonding|ACF&lamination|ACF&attachment|anisotropic conductive film",
+                    "emit 2 2 邦定工位|绑定工位|贴合工位|芯片&邦定|芯片&绑定|芯片&键合|芯片&贴装|芯片&贴合|cog&bonding|cog&工位|cog&贴合",
+                    "emit 1 1 封装线上|机械臂&模组|AOI&视觉检测|无尘车间|自动化车间|生产现场|模组产线|模组生产线|产线&吉州|生产线&自动化率|单条生产线&产出",
+                    "emit 0 2 厂区地址|生产基地地址|厂址|江西&生产基地|江西&工厂|江西&厂区|jiangxi factory|jiangxi production base|jiangxi&address",
+                    "emit 1 1 江西省吉安市|吉安市&工业园|吉安市&开发区|吉安市&吉州区|district&jiangxi|county&jiangxi|district&ji’an|district&ji'an|county&ji’an|county&ji'an"
+                  ],
+                  "tests": [
+                    {
+                      "html": "<p>厂区地址：江西省吉安市示例区示例路8号。</p>",
+                      "expect": "江西省吉安市示例区示例路8号"
+                    },
+                    {
+                      "html": "<p>Module plant: Sample District, Ji’an, Jiangxi.</p>",
+                      "expect": "Sample District, Ji’an, Jiangxi"
+                    },
+                    {
+                      "html": "<p>Two major production bases own factories (Ji’an, Jiangxi &amp; Vietnam) equipped with fully automatic production lines.</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>Vietnam Production Line: Phase II completed in 2025.</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>江西电子纸模组生产基地</p><p>厂房位于示例市示例县东园路8号。</p>",
+                      "expect": "厂房位于示例市示例县东园路8号。"
+                    },
+                    {
+                      "html": "<p>Sales coverage includes Jiangxi-China, Vietnam, and Germany.</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>示例车间的B线负责小尺寸电子纸模组。</p><p>该线设有驱动芯片邦定工位。</p>",
+                      "expect": "示例车间的B线负责小尺寸电子纸模组。"
+                    },
+                    {
+                      "html": "<p>Line C has a COG bonding station for display drivers.</p>",
+                      "expect": "COG bonding station for display drivers"
+                    },
+                    {
+                      "html": "<p>封装线上，机械臂逐片定位，每小时处理320片模组。</p>",
+                      "expect": "机械臂逐片定位，每小时处理320片模组。"
+                    },
+                    {
+                      "html": "<p>无尘车间内，AOI视觉检测设备筛查屏面缺陷。</p>",
+                      "expect": "AOI视觉检测设备筛查屏面缺陷"
+                    },
+                    {
+                      "html": "<p>电子纸新品已亮相展会，欢迎参观示例展位。</p>",
+                      "expect": ""
+                    },
+                    {
+                      "html": "<p>示例车间的A线先进行异方性导电膜预贴。</p><p>贴完后再送入下一站完成压接。</p>",
+                      "expect": "贴完后再送入下一站完成压接。"
+                    },
+                    {
+                      "html": "<p>At the sample plant, ACF lamination precedes driver IC mounting.</p>",
+                      "expect": "ACF lamination precedes driver IC mounting"
+                    },
+                    {
+                      "html": "<p>样件到达贴附工位后，由设备逐片送料。</p>",
+                      "expect": "贴附工位后，由设备逐片送料"
+                    },
+                    {
+                      "html": "<p>展柜中的样品外贴普通保护膜，可在使用前揭除。</p>",
+                      "expect": ""
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "lead": ""
+      },
+      {
+        "round": 25,
+        "plan": {
+          "stage": "工艺",
+          "question": "天德钰2022年招股说明书的封测采购分项表及表注是否具名列出承接晶圆凸块加工（BUMP）的企业？",
+          "target": "688252",
+          "kind": "跨站查证",
+          "form": "2022年招股说明书",
+          "terms": [
+            "凸块加工",
+            "BUMP",
+            "采购单价",
+            "采购内容",
+            "主要供应商"
+          ],
+          "topic": "封测采购"
+        },
+        "scope": "企业",
+        "finding": "天德钰2022年招股书单列2019—2021年BUMP采购单价；所见供应商表具名列出新汇成、江苏汇成光电，采购内容均为“封装测试”，所见表及表注未具名列出BUMP承接方。",
+        "gap": "补查招股书第191—192页封测供应商表及表注，核实是否具名分列BUMP；再查工序订单能否绑定JD79657。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 188,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书项目2021年2020年2019年示驱动芯片变动比率128.14%-19.13%2.05%摄像头音圈马达单价0.230.230.25驱动芯片变动比率0.08%-8.00%8.70%单价0.620.280.24快充协议芯片变动比率122.17%16.67%4.35%电子标签驱动芯单价4.182.922.16片变动比率43.15%35.19%-45.73%注：单价的计算方式为对应产品的销售收入除以销售数量。四、公司采购情况和主要供应商（一）主要采购情况公司采用Fabless经营模式，不直接从事芯片的生产和加工，采购内容主要为原材料晶圆及封装测试服务。报告期各期，公司晶圆及封装测试服务采购情况如下表所示：单位：万元2021年度2020年度2019年度项目金额占比金额占比金额占比晶圆50,209.3979.65%28,104.4175.29%23,888.6675.08%封装测试12,830.3520.35%9,223.7324.71%7,928.7124.92%合计63,039.74100.00%37,328.14100.00%31,817.37100.00%（二）主要原材料价格变动情况报告期内，公司原材料晶圆及封测测试服务主要工段的采购价格变化情况如下：项目2021年2020年2019年单价（元/片）6,708.003,944.203,327.71晶圆变动比率70.07%18.53%39.11%单价（元/片）930.44634.59493.37BUMP变动比率46.62%28.62%21.78%封装测单价（元/片）479.22204.38208.25试CP变动比率134.47%-1.86%66.84%DieSaw单价（元/颗）0.140.100.111-1-188"
+          },
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 189,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书项目2021年2020年2019年变动比率44.43%-9.09%-8.33%（三）主要能源供应情况公司从事芯片的研发及销售，不从事具体生产工作，所需能源主要为日常经营使用的少量水电，由当地相关部门配套供应，报告期内供应稳定。（四）前五大供应商采购情况1、前五大供应商情况公司主要采购内容为原材料晶圆及封装测试服务，主要供应商为晶圆制造企业及封装测试企业。报告期各期，公司前五大供应商情况如下：单位：万元序号供应商名称主要采购内容采购金额（万元）占比2021年度1合肥晶合集成电路股份有限公司晶圆34,501.1354.70%新汇成封装测试5,165.518.19%2江苏汇成光电有限公司封装测试580.430.92%小计5,745.949.11%InterhubTechnologyCo.,Ltd.晶圆1,969.183.12%3SYNICSolutionCo.,Ltd晶圆1,682.872.67%小计3,652.055.79%联芯集成电路制造（厦门）有限公司晶圆1,819.442.88%联华电子股份有限公司晶圆1,752.312.78%4和舰芯片制造（苏州）股份有限公司晶圆77.060.12%小计3,648.815.79%5HI-STEPTechnologyLtd晶圆2,658.464.22%合计50,206.3979.60%2020年度1合肥晶合集成电路股份有限公司晶圆12,776.0133.75%2世界先进积体电路股份有限公司晶圆6,728.7317.77%合肥新汇成微电子有限公司封装测试3,798.4810.03%3江苏汇成光电有限公司封装测试1,496.153.95%小计5,294.6313.98%1-1-189"
+          },
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 190,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书序号供应商名称主要采购内容采购金额（万元）占比4台湾积体电路制造股份有限公司晶圆3,721.999.83%InterhubTechnologyCo.,Ltd.晶圆1,341.533.54%5SYNICSolutionCo.,Ltd晶圆1,137.463.00%小计2,478.996.54%合计31,000.3481.88%2019年度1台湾积体电路制造股份有限公司晶圆8,532.5426.52%联华电子股份有限公司5,471.2817.01%晶圆2和舰芯片制造（苏州）股份有限公司3.770.01%小计5,475.0517.02%合肥新汇成微电子有限公司封装测试2,298.767.15%3江苏汇成光电有限公司封装测试1,415.504.40%小计3,714.2611.55%4世界先进积体电路股份有限公司晶圆3,459.1110.75%5合肥晶合集成电路股份有限公司晶圆2,466.107.67%合计23,647.0773.50%注：江苏汇成光电为合肥新汇成微电子有限公司的控股子公司，下同；InterhubTechnologyCo.,Ltd.为SYNICSolutionCo.,Ltd子公司，下同；和舰芯片制造（苏州）股份有限公司、联芯集成电路制造（厦门）有限公司为联华电子股份有限公司控制的企业，下同。报告期各期，公司、公司董事、监事、高级管理人员或持有公司5%以上股份的股东与前五大供应商之间不存在关联关系。2、按采购类型区分的前五大供应商情况（1）晶圆制造供应商报告期各期，公司前五大晶圆制造供应商情况如下：序号供应商名称采购金额（万元）占比2021年1合肥晶合集成电路股份有限公司34,501.1354.70%InterhubTechnologyCo.,Ltd.1,969.183.12%2SYNICSolutionCo.,Ltd1,682.872.67%小计3,652.055.79%联芯集成电路制造（厦门）有限公司1,819.442.88%3联华电子股份有限公司1,752.312.78%1-1-190"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "跨站查证",
+              "terms": [
+                "凸块加工",
+                "BUMP",
+                "采购单价",
+                "采购内容",
+                "主要供应商"
+              ]
+            },
+            "index": "https://search.brave.com/search#e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "matches": 0,
+            "attempts": 1,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "跨站查证",
+                "issuer": "688252",
+                "subject": "天德钰",
+                "topic": "封测采购",
+                "terms": [
+                  "凸块加工",
+                  "BUMP",
+                  "采购单价",
+                  "采购内容",
+                  "主要供应商"
+                ],
+                "prior": [
+                  "\"天德钰\" 联芯集成",
+                  "\"佳能\" 晶合集成",
+                  "\"天德钰\" 制程节点",
+                  "\"SEEKINK\" industrial park",
+                  "\"SEEKINK\" 项目验收"
+                ]
+              },
+              "search": "\"天德钰\" 封测采购",
+              "trials": [
+                {
+                  "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202205/000967_20220510_931Q.pdf",
+                  "status": "正文未匹配"
+                }
+              ],
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "2022年招股说明书",
+              "terms": [
+                "凸块加工",
+                "BUMP",
+                "采购单价",
+                "采购内容",
+                "主要供应商",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#a4d54fa5969b7c925fa7e000a97ba88c2fde6dec9ce01fc1988ef9ea56acbf1a",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "封测采购",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "凸块加工",
+                "BUMP",
+                "采购单价",
+                "采购内容",
+                "主要供应商"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#599240624dcb80906f8d231f21e847e55ce4e53141532637eac6260a524c5ab4",
+            "matches": 25,
+            "attempts": 3,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208373.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "工艺流程",
+                "封装",
+                "制程",
+                "工艺节点",
+                "制造工艺",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#ae121b6841c6a19d88e895d790a15d5bd6a5158f4e6208c38dd45db1fbbe51f2",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          }
+        ],
+        "lead": "新汇成"
       }
     ],
     "links": [
@@ -23937,11 +26607,21 @@
       {
         "from": "合肥晶合集成电路股份有限公司",
         "to": "天德钰",
-        "item": "补录2020年晶圆采购额12,776.01万元；未披露对应产品品类。",
+        "item": "2019、2020、2021年晶圆采购额依次为2,466.10、12,776.01、34,501.13万元。",
         "scope": "企业",
         "stage": "工厂",
         "state": "单方",
         "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 190,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书序号供应商名称主要采购内容采购金额（万元）占比4台湾积体电路制造股份有限公司晶圆3,721.999.83%InterhubTechnologyCo.,Ltd.晶圆1,341.533.54%5SYNICSolutionCo.,Ltd晶圆1,137.463.00%小计2,478.996.54%合计31,000.3481.88%2019年度1台湾积体电路制造股份有限公司晶圆8,532.5426.52%联华电子股份有限公司5,471.2817.01%晶圆2和舰芯片制造（苏州）股份有限公司3.770.01%小计5,475.0517.02%合肥新汇成微电子有限公司封装测试2,298.767.15%3江苏汇成光电有限公司封装测试1,415.504.40%小计3,714.2611.55%4世界先进积体电路股份有限公司晶圆3,459.1110.75%5合肥晶合集成电路股份有限公司晶圆2,466.107.67%合计23,647.0773.50%注：江苏汇成光电为合肥新汇成微电子有限公司的控股子公司，下同；InterhubTechnologyCo.,Ltd.为SYNICSolutionCo.,Ltd子公司，下同；和舰芯片制造（苏州）股份有限公司、联芯集成电路制造（厦门）有限公司为联华电子股份有限公司控制的企业，下同。报告期各期，公司、公司董事、监事、高级管理人员或持有公司5%以上股份的股东与前五大供应商之间不存在关联关系。2、按采购类型区分的前五大供应商情况（1）晶圆制造供应商报告期各期，公司前五大晶圆制造供应商情况如下：序号供应商名称采购金额（万元）占比2021年1合肥晶合集成电路股份有限公司34,501.1354.70%InterhubTechnologyCo.,Ltd.1,969.183.12%2SYNICSolutionCo.,Ltd1,682.872.67%小计3,652.055.79%联芯集成电路制造（厦门）有限公司1,819.442.88%3联华电子股份有限公司1,752.312.78%1-1-190"
+          },
           {
             "code": "688252",
             "issuer": "天德钰",
@@ -24027,11 +26707,21 @@
       {
         "from": "新汇成",
         "to": "天德钰",
-        "item": "补录2020年封装测试采购额3,798.48万元；未披露对应产品品类。",
+        "item": "2019、2020、2021年封装测试采购额依次为2,298.76、3,798.48、5,165.51万元。",
         "scope": "企业",
         "stage": "工厂",
         "state": "单方",
         "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 190,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书序号供应商名称主要采购内容采购金额（万元）占比4台湾积体电路制造股份有限公司晶圆3,721.999.83%InterhubTechnologyCo.,Ltd.晶圆1,341.533.54%5SYNICSolutionCo.,Ltd晶圆1,137.463.00%小计2,478.996.54%合计31,000.3481.88%2019年度1台湾积体电路制造股份有限公司晶圆8,532.5426.52%联华电子股份有限公司5,471.2817.01%晶圆2和舰芯片制造（苏州）股份有限公司3.770.01%小计5,475.0517.02%合肥新汇成微电子有限公司封装测试2,298.767.15%3江苏汇成光电有限公司封装测试1,415.504.40%小计3,714.2611.55%4世界先进积体电路股份有限公司晶圆3,459.1110.75%5合肥晶合集成电路股份有限公司晶圆2,466.107.67%合计23,647.0773.50%注：江苏汇成光电为合肥新汇成微电子有限公司的控股子公司，下同；InterhubTechnologyCo.,Ltd.为SYNICSolutionCo.,Ltd子公司，下同；和舰芯片制造（苏州）股份有限公司、联芯集成电路制造（厦门）有限公司为联华电子股份有限公司控制的企业，下同。报告期各期，公司、公司董事、监事、高级管理人员或持有公司5%以上股份的股东与前五大供应商之间不存在关联关系。2、按采购类型区分的前五大供应商情况（1）晶圆制造供应商报告期各期，公司前五大晶圆制造供应商情况如下：序号供应商名称采购金额（万元）占比2021年1合肥晶合集成电路股份有限公司34,501.1354.70%InterhubTechnologyCo.,Ltd.1,969.183.12%2SYNICSolutionCo.,Ltd1,682.872.67%小计3,652.055.79%联芯集成电路制造（厦门）有限公司1,819.442.88%3联华电子股份有限公司1,752.312.78%1-1-190"
+          },
           {
             "code": "688252",
             "issuer": "天德钰",
@@ -24047,11 +26737,21 @@
       {
         "from": "江苏汇成光电有限公司",
         "to": "天德钰",
-        "item": "补录2020年封装测试采购额1,496.15万元；未披露对应产品品类。",
+        "item": "2019、2020、2021年封装测试采购额依次为1,415.50、1,496.15、580.43万元。",
         "scope": "企业",
         "stage": "工厂",
         "state": "单方",
         "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 190,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书序号供应商名称主要采购内容采购金额（万元）占比4台湾积体电路制造股份有限公司晶圆3,721.999.83%InterhubTechnologyCo.,Ltd.晶圆1,341.533.54%5SYNICSolutionCo.,Ltd晶圆1,137.463.00%小计2,478.996.54%合计31,000.3481.88%2019年度1台湾积体电路制造股份有限公司晶圆8,532.5426.52%联华电子股份有限公司5,471.2817.01%晶圆2和舰芯片制造（苏州）股份有限公司3.770.01%小计5,475.0517.02%合肥新汇成微电子有限公司封装测试2,298.767.15%3江苏汇成光电有限公司封装测试1,415.504.40%小计3,714.2611.55%4世界先进积体电路股份有限公司晶圆3,459.1110.75%5合肥晶合集成电路股份有限公司晶圆2,466.107.67%合计23,647.0773.50%注：江苏汇成光电为合肥新汇成微电子有限公司的控股子公司，下同；InterhubTechnologyCo.,Ltd.为SYNICSolutionCo.,Ltd子公司，下同；和舰芯片制造（苏州）股份有限公司、联芯集成电路制造（厦门）有限公司为联华电子股份有限公司控制的企业，下同。报告期各期，公司、公司董事、监事、高级管理人员或持有公司5%以上股份的股东与前五大供应商之间不存在关联关系。2、按采购类型区分的前五大供应商情况（1）晶圆制造供应商报告期各期，公司前五大晶圆制造供应商情况如下：序号供应商名称采购金额（万元）占比2021年1合肥晶合集成电路股份有限公司34,501.1354.70%InterhubTechnologyCo.,Ltd.1,969.183.12%2SYNICSolutionCo.,Ltd1,682.872.67%小计3,652.055.79%联芯集成电路制造（厦门）有限公司1,819.442.88%3联华电子股份有限公司1,752.312.78%1-1-190"
+          },
           {
             "code": "688252",
             "issuer": "天德钰",
@@ -24777,9 +27477,163 @@
             "kind": "原件追读"
           }
         ]
+      },
+      {
+        "from": "联芯集成电路制造（厦门）有限公司",
+        "to": "天德钰",
+        "item": "2021年晶圆采购额1,819.44万元，单列于联华电子采购额之外。",
+        "scope": "企业",
+        "stage": "工厂",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰：天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 189,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书项目2021年2020年2019年变动比率44.43%-9.09%-8.33%（三）主要能源供应情况公司从事芯片的研发及销售，不从事具体生产工作，所需能源主要为日常经营使用的少量水电，由当地相关部门配套供应，报告期内供应稳定。（四）前五大供应商采购情况1、前五大供应商情况公司主要采购内容为原材料晶圆及封装测试服务，主要供应商为晶圆制造企业及封装测试企业。报告期各期，公司前五大供应商情况如下：单位：万元序号供应商名称主要采购内容采购金额（万元）占比2021年度1合肥晶合集成电路股份有限公司晶圆34,501.1354.70%新汇成封装测试5,165.518.19%2江苏汇成光电有限公司封装测试580.430.92%小计5,745.949.11%InterhubTechnologyCo.,Ltd.晶圆1,969.183.12%3SYNICSolutionCo.,Ltd晶圆1,682.872.67%小计3,652.055.79%联芯集成电路制造（厦门）有限公司晶圆1,819.442.88%联华电子股份有限公司晶圆1,752.312.78%4和舰芯片制造（苏州）股份有限公司晶圆77.060.12%小计3,648.815.79%5HI-STEPTechnologyLtd晶圆2,658.464.22%合计50,206.3979.60%2020年度1合肥晶合集成电路股份有限公司晶圆12,776.0133.75%2世界先进积体电路股份有限公司晶圆6,728.7317.77%合肥新汇成微电子有限公司封装测试3,798.4810.03%3江苏汇成光电有限公司封装测试1,496.153.95%小计5,294.6313.98%1-1-189"
+          }
+        ]
+      },
+      {
+        "from": "和舰芯片制造（苏州）股份有限公司",
+        "to": "天德钰",
+        "item": "2019、2021年晶圆采购额分别为3.77、77.06万元，未披露对应产品。",
+        "scope": "企业",
+        "stage": "工厂",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 190,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书序号供应商名称主要采购内容采购金额（万元）占比4台湾积体电路制造股份有限公司晶圆3,721.999.83%InterhubTechnologyCo.,Ltd.晶圆1,341.533.54%5SYNICSolutionCo.,Ltd晶圆1,137.463.00%小计2,478.996.54%合计31,000.3481.88%2019年度1台湾积体电路制造股份有限公司晶圆8,532.5426.52%联华电子股份有限公司5,471.2817.01%晶圆2和舰芯片制造（苏州）股份有限公司3.770.01%小计5,475.0517.02%合肥新汇成微电子有限公司封装测试2,298.767.15%3江苏汇成光电有限公司封装测试1,415.504.40%小计3,714.2611.55%4世界先进积体电路股份有限公司晶圆3,459.1110.75%5合肥晶合集成电路股份有限公司晶圆2,466.107.67%合计23,647.0773.50%注：江苏汇成光电为合肥新汇成微电子有限公司的控股子公司，下同；InterhubTechnologyCo.,Ltd.为SYNICSolutionCo.,Ltd子公司，下同；和舰芯片制造（苏州）股份有限公司、联芯集成电路制造（厦门）有限公司为联华电子股份有限公司控制的企业，下同。报告期各期，公司、公司董事、监事、高级管理人员或持有公司5%以上股份的股东与前五大供应商之间不存在关联关系。2、按采购类型区分的前五大供应商情况（1）晶圆制造供应商报告期各期，公司前五大晶圆制造供应商情况如下：序号供应商名称采购金额（万元）占比2021年1合肥晶合集成电路股份有限公司34,501.1354.70%InterhubTechnologyCo.,Ltd.1,969.183.12%2SYNICSolutionCo.,Ltd1,682.872.67%小计3,652.055.79%联芯集成电路制造（厦门）有限公司1,819.442.88%3联华电子股份有限公司1,752.312.78%1-1-190"
+          },
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰：天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 189,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书项目2021年2020年2019年变动比率44.43%-9.09%-8.33%（三）主要能源供应情况公司从事芯片的研发及销售，不从事具体生产工作，所需能源主要为日常经营使用的少量水电，由当地相关部门配套供应，报告期内供应稳定。（四）前五大供应商采购情况1、前五大供应商情况公司主要采购内容为原材料晶圆及封装测试服务，主要供应商为晶圆制造企业及封装测试企业。报告期各期，公司前五大供应商情况如下：单位：万元序号供应商名称主要采购内容采购金额（万元）占比2021年度1合肥晶合集成电路股份有限公司晶圆34,501.1354.70%新汇成封装测试5,165.518.19%2江苏汇成光电有限公司封装测试580.430.92%小计5,745.949.11%InterhubTechnologyCo.,Ltd.晶圆1,969.183.12%3SYNICSolutionCo.,Ltd晶圆1,682.872.67%小计3,652.055.79%联芯集成电路制造（厦门）有限公司晶圆1,819.442.88%联华电子股份有限公司晶圆1,752.312.78%4和舰芯片制造（苏州）股份有限公司晶圆77.060.12%小计3,648.815.79%5HI-STEPTechnologyLtd晶圆2,658.464.22%合计50,206.3979.60%2020年度1合肥晶合集成电路股份有限公司晶圆12,776.0133.75%2世界先进积体电路股份有限公司晶圆6,728.7317.77%合肥新汇成微电子有限公司封装测试3,798.4810.03%3江苏汇成光电有限公司封装测试1,496.153.95%小计5,294.6313.98%1-1-189"
+          }
+        ]
+      },
+      {
+        "from": "机械臂",
+        "to": "封装线",
+        "item": "兴泰科技报道：机械臂为模组定位，误差≤0.1毫米；单线每小时稳定产出900余片，未注明年份。",
+        "scope": "品类",
+        "stage": "设备",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "web-www.seekink.cn",
+            "issuer": "www.seekink.cn",
+            "title": "兴泰盈科",
+            "date": "",
+            "url": "https://www.seekink.cn/news-detail.aspx?id=16222&cid=23",
+            "digest": "c4116259bd94693bbeaa284e70ba0c4d3c3d97e2d0b99f264e1acdfd51708a63",
+            "page": 1,
+            "text": "封装是电子纸研发要面对的另一道坎。墨水层最怕水汽渗入，直接影响产品寿命。兴泰科技联合供应商反复验证上百种配方，敲定专属防水胶方案，创新边缘封装结构并申请专利。“目前的封装版本质保期拉长到5年，大幅超越行业平均水平。”胡自萍说。 封装线上，机械臂为每块模组设定坐标，定位误差控制在0.1毫米以内，全程无需人工干预，单条生产线每小时能稳定产出900余片模组。“曾经需要20多人才能开动的手动生产线，如今一条全自动生产线仅需7人，整体自动化率从48%提升至73%。”胡自萍说，MES（制造执行系统）贯穿生产全链路，每一片模组的制程数据实时可查，质量可追溯、异常可预警。今年5月，兴泰科技入选江西省第三批“数智工厂”名单。 拓展应用场景 … 封装线上，机械臂为每块模组设定坐标，定位误差控制在0.1毫米以内，全程无需人工干预，单条生产线每小时能稳定产出900余片模组。“曾经需要20多人才能开动的手动生产线，如今一条全自动生产线仅需7人，整体自动化率从48%提升至73%。”胡自萍说，MES（制造执行系统）贯穿生产全链路，每一片模组的制程数据实时可查，质量可追溯、异常可预警。今年5月，兴泰科技入选江西省第三批“数智工厂”名单。 拓展应用场景 很长一段时间里，人们对电子纸的认知大多停留在电子书阅读器。而今天，电子纸已悄然渗透生产生活的多个角落。“电子纸凭借双稳态与反射式显示特性，且节能环保、护眼，已成为物联网多元应用场景中的理想显示终端之一。”兴泰科技总经理肖绪名说。 … 智慧医疗 江西兴泰科技股份有限公司成立于2015年6月，注册资本2.68亿元，位于江西省吉安市吉州区工业园区。公司作为一家较早涉足电子纸模组设计开发、及制造行业的企业，是电子纸模组EPD（ElectronicPaperDisplay）一站式服务商。 技术支持 … □ 经济日报记者 刘 兴 前不久，第五届电子纸产业生态发展大会在江西省吉安市吉州区举办，京东方等行业领军企业齐聚一堂。大会的主办方之一，就是扎根于此的江西兴泰科技股份有限公司。 在兴泰科技展厅，一幅“锦绣山河”国画静静悬挂，万里长城壮丽夺目。走近细看，竟然是“数字画”。“这是电子纸的魔力。”兴泰科技副总经理胡自萍介绍，“输入一条指令，15秒便能根据需求生成全新画面，在画面定格后，可断电长久留存。”",
+            "kind": "自编采集"
+          }
+        ]
+      },
+      {
+        "from": "AOI视觉检测设备",
+        "to": "无尘车间",
+        "item": "兴泰科技无尘车间使用该设备自动筛查产品瑕疵，报道未注明年份或产品型号。",
+        "scope": "企业",
+        "stage": "设备",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "web-www.seekink.cn",
+            "issuer": "www.seekink.cn",
+            "title": "兴泰盈科",
+            "date": "",
+            "url": "https://www.seekink.cn/news-detail.aspx?id=16224&cid=23",
+            "digest": "bf1c36574668016924e4ed87dae980167f08d27921064ac4463323c7c7faf660",
+            "page": 1,
+            "text": "智变提效：自动化率近80%，上半年出口1.4亿美元 报道重点关注了兴泰科技的数字化改造成果。在无尘车间内，AOI视觉检测设备自动筛查产品瑕疵，生产线自动化率接近80%，每年节约人力成本近4000万元。今年上半年，企业出口额达1.4亿美元，同比增长13.3%。 兴泰科技自动化产线 … 十年扎根：从一条人工产线到年产值近15亿元 报道提到，2015年兴泰科技落户吉州时只有一条人工产线。十年间，企业从初创期租用标准厂房，到成长期推进科创平台申报，再到扩张期保障用地、龙头期获得专班服务，逐步成长为年产值近15亿元的国家制造业单项冠军示范企业。 兴泰科技新厂区 VS 兴泰科技老厂区 … 智慧医疗 江西兴泰科技股份有限公司成立于2015年6月，注册资本2.68亿元，位于江西省吉安市吉州区工业园区。公司作为一家较早涉足电子纸模组设计开发、及制造行业的企业，是电子纸模组EPD（ElectronicPaperDisplay）一站式服务商。 技术支持",
+            "kind": "自编采集"
+          }
+        ]
+      },
+      {
+        "from": "MES（制造执行系统）",
+        "to": "兴泰科技",
+        "item": "MES贯穿模组生产全流程，逐片记录制程数据，可追溯质量并预警异常；未注明年份。",
+        "scope": "品类",
+        "stage": "工艺",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "web-www.seekink.cn",
+            "issuer": "www.seekink.cn",
+            "title": "兴泰盈科",
+            "date": "",
+            "url": "https://www.seekink.cn/news-detail.aspx?id=16222&cid=23",
+            "digest": "c4116259bd94693bbeaa284e70ba0c4d3c3d97e2d0b99f264e1acdfd51708a63",
+            "page": 1,
+            "text": "封装是电子纸研发要面对的另一道坎。墨水层最怕水汽渗入，直接影响产品寿命。兴泰科技联合供应商反复验证上百种配方，敲定专属防水胶方案，创新边缘封装结构并申请专利。“目前的封装版本质保期拉长到5年，大幅超越行业平均水平。”胡自萍说。 封装线上，机械臂为每块模组设定坐标，定位误差控制在0.1毫米以内，全程无需人工干预，单条生产线每小时能稳定产出900余片模组。“曾经需要20多人才能开动的手动生产线，如今一条全自动生产线仅需7人，整体自动化率从48%提升至73%。”胡自萍说，MES（制造执行系统）贯穿生产全链路，每一片模组的制程数据实时可查，质量可追溯、异常可预警。今年5月，兴泰科技入选江西省第三批“数智工厂”名单。 拓展应用场景 … 封装线上，机械臂为每块模组设定坐标，定位误差控制在0.1毫米以内，全程无需人工干预，单条生产线每小时能稳定产出900余片模组。“曾经需要20多人才能开动的手动生产线，如今一条全自动生产线仅需7人，整体自动化率从48%提升至73%。”胡自萍说，MES（制造执行系统）贯穿生产全链路，每一片模组的制程数据实时可查，质量可追溯、异常可预警。今年5月，兴泰科技入选江西省第三批“数智工厂”名单。 拓展应用场景 很长一段时间里，人们对电子纸的认知大多停留在电子书阅读器。而今天，电子纸已悄然渗透生产生活的多个角落。“电子纸凭借双稳态与反射式显示特性，且节能环保、护眼，已成为物联网多元应用场景中的理想显示终端之一。”兴泰科技总经理肖绪名说。 … 智慧医疗 江西兴泰科技股份有限公司成立于2015年6月，注册资本2.68亿元，位于江西省吉安市吉州区工业园区。公司作为一家较早涉足电子纸模组设计开发、及制造行业的企业，是电子纸模组EPD（ElectronicPaperDisplay）一站式服务商。 技术支持 … □ 经济日报记者 刘 兴 前不久，第五届电子纸产业生态发展大会在江西省吉安市吉州区举办，京东方等行业领军企业齐聚一堂。大会的主办方之一，就是扎根于此的江西兴泰科技股份有限公司。 在兴泰科技展厅，一幅“锦绣山河”国画静静悬挂，万里长城壮丽夺目。走近细看，竟然是“数字画”。“这是电子纸的魔力。”兴泰科技副总经理胡自萍介绍，“输入一条指令，15秒便能根据需求生成全新画面，在画面定格后，可断电长久留存。”",
+            "kind": "自编采集"
+          }
+        ]
+      },
+      {
+        "from": "越南制造基地",
+        "to": "兴泰科技",
+        "item": "官网披露扩充越南制造基地，江西与越南两地厂区总建筑面积超13万平方米；未注明年份。",
+        "scope": "企业",
+        "stage": "工厂",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "web-www.seekink.cn",
+            "issuer": "www.seekink.cn",
+            "title": "兴泰盈科",
+            "date": "",
+            "url": "https://www.seekink.cn/abouts.aspx?cid=19",
+            "digest": "cea799cc12195876f91920717b0ace49152c4b632c4b7c8017f9d504b13d157d",
+            "page": 1,
+            "text": "兴泰科技总部位于中国江西，占地超140亩，同时扩充越南制造基地，两地厂区总建筑面积超13万平方米。公司在深圳、上海、成都、香港、越南和德国设有分子公司，配备先进的研发设备和自动化生产线，建立了服务全球的研发、市场和销售中心。 兴泰科技是电子纸模组产品创新设计的引领者，是电子纸多产业智慧应用试验田，公司同电子纸领域伙伴合作学习成长，营造共荣共赢的电子纸生态伙伴圈。 --> … 智慧医疗 江西兴泰科技股份有限公司成立于2015年6月，注册资本2.68亿元，位于江西省吉安市吉州区工业园区。公司作为一家较早涉足电子纸模组设计开发、及制造行业的企业，是电子纸模组EPD（ElectronicPaperDisplay）一站式服务商。 技术支持",
+            "kind": "自编采集"
+          }
+        ]
+      },
+      {
+        "from": "年产12万片12吋晶圆凸块封测生产线技术改造",
+        "to": "江苏汇成",
+        "item": "2023年报列示环评批复扬环审批（2023）05-33号，未披露投产或适用芯片型号。",
+        "scope": "企业",
+        "stage": "工厂",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688403",
+            "issuer": "汇成股份",
+            "title": "2023年年度报告",
+            "date": "2024-04-20",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+            "digest": "e2911f755b171b3b611c4c04a8d46c4375c051e45ff71804655a69c32999554e",
+            "page": 70,
+            "text": "实环境“三同时”制度，严格按照建设项目环境影响评价中的要求进行项目建设及生产，无未经许可项目。公司名称项目名称环评批复文号12吋先进制程新型显示驱动芯片晶圆金凸块制造环建审〔2023〕12038号与晶圆测试扩能项目汇成股份12吋显示驱动芯片封测扩能项目环建审〔2021〕12034号晶圆凸块封装、测试项目（一期）环建审〔2017〕85号晶圆凸块封装、测试生产厂房工程项目环建审（新）字〔2016〕83号12吋先进制程新型显示驱动芯片晶圆测试与覆晶扬环审批（2023）05-51号封装扩能项目年产12万片12吋晶圆凸块封测生产线技术改造扬环审批（2023）05-33号江苏汇成项目新建年产晶圆凸块43.2万片生产项目扬环审批（2022）05-"
+          }
+        ]
       }
     ],
-    "rounds": 20
+    "rounds": 25
   },
   "trails": [
     {

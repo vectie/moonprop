@@ -31,9 +31,22 @@ const productTitle=()=>E(product.selection.model)+' · '+E(product.selection.pro
 const productLink=()=>product?'<a href="#product">单品追查　'+E(product.selection.model)+'</a>':''
 const quotes=items=>items.map(s=>'<div class="evidence"><small>'+stamp(s)+'</small>'+url(original(s.url,s.page),s.title)+'<p class="excerpt">'+E(s.text)+'</p></div>').join('')
 const targetName=id=>nodes[id]?.name||product?.steps.flatMap(t=>t.evidence).find(s=>s.code===id)?.issuer||id
-const trackedRead=c=>['跨站查证','原件追读','页眉识别'].includes(c.query.form)
+const trackedRead=c=>['自编采集','跨站查证','原件追读','页眉识别'].includes(c.query.form)
+function readerHistory(c){
+ if(c.query.form!=='自编采集')return ''
+ const {collector:r,history=[],error}=c.details||{}
+ const attempts=history.map(row=>{
+  const stats=row.error?'测试失败':row.passed+' 个测试通过，'+row.linked+' 个子页命中'
+  const selected=r&&row.revision===r.revision
+  return '<div class="evidence"><b>'+E(row.action)+' '+E(row.revision?.slice(0,8))+(selected?' · 本轮采用':'')+'</b><small>'+E(stats)+'</small><p>'+E(row.reason)+'</p>'+(row.error?'<p class="warn">'+E(row.error)+'</p>':'')+'</div>'
+ }).join('')
+ const status=r?'采集器 '+E(r.revision.slice(0,8))+' · '+r.passed+' 个测试通过':'本轮未启用采集器'
+ const program=r?'<h3>采集程序</h3><pre>'+E(r.program.code.join('\n'))+'</pre><h3>测试样本</h3>'+r.program.tests.map(t=>'<div class="evidence"><code>'+E(t.html)+'</code><p>预期　'+E(t.expect||'无匹配')+'</p></div>').join(''):''
+ return '<details class="reader"><summary>'+status+'</summary>'+attempts+program+(!r&&error?'<p class="warn">'+E(error)+'</p>':'')+'</details>'
+}
 function accessRows(c,refs){
  const trials=c.details?.trials||[]
+ if(!trials.length&&c.query.form==='自编采集')return readerHistory(c)
  if(!trials.length)return '<p class="sub">'+(c.failures?'搜索入口不可用，暂用其他资料。':'搜索结果中未找到可读地址。')+'</p>'
  return '<div class="read-list">'+trials.map(r=>{
   if(!/^https:\/\/[A-Za-z0-9.-]+\//.test(r.url))return ''
@@ -41,7 +54,7 @@ function accessRows(c,refs){
   const source=r.status==='原文'?refs.find(s=>s.url===r.url&&s.kind===c.query.form):null
   const state=source?(c.query.form==='页眉识别'?'OCR 待复核':'引用原文'):r.status==='原文'?'读到原文，未引用':r.status
   return '<div>'+url(original(r.url,source?.page),host)+'<small class="'+(source?'agree':r.status==='原文'?'':'warn')+'">'+E(state)+'</small></div>'
- }).join('')+'</div>'
+ }).join('')+'</div>'+readerHistory(c)
 }
 function traceDetails(t){
  const [primary,...alternatives]=t.checks

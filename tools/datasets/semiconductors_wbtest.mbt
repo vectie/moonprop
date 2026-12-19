@@ -194,3 +194,49 @@ test "only a successful cross-site read can promote an indexed address" {
     _ => fail("Cited a blocked page")
   }
 }
+
+///|
+test "a collector citation must have a tested version and an actual read" {
+  let url = "https://sample.example/line"
+  let doc : Json = { "url": url, "code": "web-sample.example", "digest": "abc" }
+  let evidence = @rt.merge(doc, {
+    "kind": "自编采集",
+    "issuer": "sample.example",
+    "text": "line 3",
+    "page": 1,
+  })
+  let report : Json = {
+    "revision": "a".repeat(64),
+    "passed": 2,
+    "verified": true,
+    "program": { "code": ["example"], "tests": [{}, {}] },
+  }
+  let trial = fn(r : Json, status : String) -> Json {
+    {
+      "checks": [
+        {
+          "details": {
+            "collector": r,
+            "request": { "kind": "自编采集" },
+            "documents": [doc],
+            "trials": [{ "url": url, "status": status }],
+          },
+          "hits": [url],
+        },
+      ],
+    }
+  }
+  validate_chip_evidence(trial(report, "原文"), [evidence], "单方", Set([]))
+  for
+    packet in [
+      trial(report, "HTTP 403"),
+      trial(@rt.merge(report, { "passed": 0 }), "原文"),
+      trial(@rt.merge(report, { "verified": false }), "原文"),
+    ] {
+    try validate_chip_evidence(packet, [evidence], "单方", Set([])) catch {
+      _ => continue
+    } noraise {
+      _ => fail("Unverified collector")
+    }
+  }
+}
