@@ -1,5 +1,9 @@
 # MoonProp Engineering Handoff
 
+## 2026-12-20 · Distinguish OCR, filing pointers and source pages
+
+One PDF can serve several projects on adjacent rows and the same issuer republishes the same equipment plan. For 项目查证 match a citation to a read page including its physical page number. Keep OCR candidates and unresolved announcements separate. An equipment budget does not establish installation or assign a part number to a factory.
+
 ## 2026-12-20 · MoonFind site evidence
 
 The same MoonBit version may match different numbers of question terms across runs. Keep site trials, selected excerpts and cross-site legacy records distinct. The new Chinese article later returned HTTP 403. Its retained text reports company-wide processes and does not identify an E027A10 manufacturing line.

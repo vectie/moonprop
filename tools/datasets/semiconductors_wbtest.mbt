@@ -276,3 +276,48 @@ test "a collector citation must have a tested version and an actual read" {
   }
   validate_chip_evidence(direct, [from_site], "单方", Set([]))
 }
+
+///|
+test "project inspections cannot substitute an OCR lead or a neighboring page" {
+  let doc : Json = {
+    "url": "https://static.cninfo.com.cn/finalpage/report.PDF",
+    "digest": "hash",
+    "code": "123456",
+  }
+  let cite = @rt.merge(doc, {
+    "page": 3,
+    "text": "原表",
+    "issuer": "公司",
+    "kind": "项目查证",
+  })
+  let packet : Json = {
+    "checks": [
+      {
+        "hits": ["https://static.cninfo.com.cn/finalpage/report.PDF"],
+        "details": {
+          "request": { "kind": "项目查证" },
+          "documents": [doc],
+          "strategy": "literal",
+          "inspection": { "inputs": 3 },
+          "trials": [
+            @rt.merge(doc, { "page": 3, "status": "原文" }),
+            @rt.merge(doc, { "page": 4, "status": "OCR 待核" }),
+          ],
+        },
+      },
+    ],
+  }
+  validate_chip_evidence(packet, [cite], "单方", Set([]))
+  try
+    validate_chip_evidence(
+      packet,
+      [@rt.merge(cite, { "page": 4 })],
+      "单方",
+      Set([]),
+    )
+  catch {
+    _ => ()
+  } noraise {
+    _ => fail("OCR admitted")
+  }
+}

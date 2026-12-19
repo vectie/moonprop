@@ -142,7 +142,8 @@ fn validate_chip_evidence(
       continue
     }
     guard kind
-      is ("站内查证"
+      is ("项目查证"
+      | "站内查证"
       | "自编采集"
       | "页眉识别"
       | "原件追读"
@@ -168,17 +169,22 @@ fn validate_chip_evidence(
         !hash.is_empty() else {
         fail("Missing MoonFind receipt")
       }
-      let direct = kind == "站内查证" &&
+      let direct = kind is ("项目查证" | "站内查证") &&
         check is { "details": { "strategy": "literal", .. }, .. } &&
         !(check is { "details": { "collector": _, .. }, .. })
-      if kind == "站内查证" &&
+      if kind is ("项目查证" | "站内查证") &&
         !direct &&
         !(check
         is { "details": { "collector": { "language": "MoonBit", .. }, .. }, .. }) {
         fail("Missing MoonBit selector")
       }
+      if kind == "项目查证" &&
+        !(check
+        is { "details": { "inspection": { "inputs": Number(_), .. }, .. }, .. }) {
+        fail("Missing material inspection")
+      }
       if !direct &&
-        kind is ("站内查证" | "自编采集") &&
+        kind is ("项目查证" | "站内查证" | "自编采集") &&
         !(check
         is {
           "details": {
@@ -200,7 +206,8 @@ fn validate_chip_evidence(
         fail("Untested collector cannot support evidence")
       }
       if kind
-        is ("站内查证"
+        is ("项目查证"
+        | "站内查证"
         | "自编采集"
         | "跨站查证"
         | "原件追读"
@@ -212,7 +219,18 @@ fn validate_chip_evidence(
           fail("A search result or denied page cannot support a claim")
         }
       }
-      origins.insert(Json([kind, code, u, hash]).stringify())
+      if kind == "项目查证" {
+        let attempts = @rt.array(@rt.get(check, "details"), "trials")
+        for attempt in attempts {
+          if attempt
+            is { "url": String(link), "status": "原文", "page": page, .. } &&
+            link == u {
+            origins.insert(Json((kind, code, u, hash, page)).stringify())
+          }
+        }
+      } else {
+        origins.insert(Json([kind, code, u, hash]).stringify())
+      }
     }
   }
   let issuers = Set([])
@@ -236,10 +254,18 @@ fn validate_chip_evidence(
         u.has_prefix("https://static.cninfo.com.cn/finalpage/") ||
         u.has_prefix("https://pdf.dfcfw.com/pdf/") ||
         origins.contains(
-          Json([@rt.text(source, "kind"), code, u, digest]).stringify(),
+          if source is { "kind": "项目查证", .. } {
+            Json(("项目查证", code, u, digest, p)).stringify()
+          } else {
+            Json([@rt.text(source, "kind"), code, u, digest]).stringify()
+          },
         )
       ) else {
       fail("Missing source or page")
+    }
+    if source is { "kind": "项目查证", .. } &&
+      !origins.contains(Json(("项目查证", code, u, digest, p)).stringify()) {
+      fail("Project citation must refer to a read page")
     }
     issuers.insert(code)
     files.insert(digest)

@@ -222,3 +222,21 @@ rejected_facts_count: 0
 wiki_pages_changed_count: 3
 book_changed: yes
 ```
+
+## 2026-12-20 02:55 CST · JD79657 through round 31
+
+- Reviewed [the two Jiangsu approvals separately](./queries/cn-semiconductors.md). A manually supplied local report mentions DN4 for the retrofit. The expansion has a documented Yangzhou address, workshop plan and a 268-unit equipment budget. Neither identifies a JD79657 production batch.
+- [Independent runs](../docs/project/cn-semiconductors/inspection-runs.json) returned 14 distinct document URLs, 12 absent from the previous journal. A focused reread recovered wafer-test rows. Manual checks covered the remaining equipment lines in two editions of the same filing. Installation and model attribution remain unsupported.
+
+```text
+standing_goal_decision: update
+delta_score: 58
+new_source_count: 4
+next_check_hint: normal
+checked_sources_count: 14
+new_sources_found: 12
+accepted_facts_count: 4
+rejected_facts_count: 2
+wiki_pages_changed_count: 3
+book_changed: yes
+```

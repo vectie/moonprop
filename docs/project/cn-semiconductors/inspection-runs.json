@@ -1,0 +1,1249 @@
+[
+  {
+    "query": "江苏汇成 扬环审批（2023）05-33号 05-33 扬环审批 江苏汇成 技术改造 测试机 建设地点 年产12万片 覆晶封装",
+    "request": {
+      "kind": "项目查证",
+      "subject": "江苏汇成",
+      "issuer": "688403",
+      "topic": "扬环审批（2023）05-33号",
+      "terms": [
+        "05-33",
+        "扬环审批",
+        "江苏汇成",
+        "技术改造",
+        "测试机",
+        "建设地点",
+        "年产12万片",
+        "覆晶封装"
+      ]
+    },
+    "task": {
+      "owner": "MoonFind",
+      "id": "0d952e9955675e796c8d7ebe64c52adc13060d0ef12b56afb14725599fe056fe",
+      "gap": "复核跨行项目名、合并主体栏与批复号是否错配。按表格分栏重扫并对照PDF原页，区分相邻扩能和技改项目。确认索引附件可打开，再用环评批复及报告核对建设地址、设备型号和产能口径。",
+      "query": {
+        "kind": "项目查证",
+        "subject": "江苏汇成",
+        "issuer": "688403",
+        "topic": "扬环审批（2023）05-33号",
+        "terms": [
+          "05-33",
+          "扬环审批",
+          "江苏汇成",
+          "技术改造",
+          "测试机",
+          "建设地点",
+          "年产12万片",
+          "覆晶封装"
+        ]
+      },
+      "baseline": 0,
+      "expected": 6,
+      "query_more": "扬环审批05-33环评批复",
+      "rescan": true
+    },
+    "history": [
+      {
+        "action": "编写",
+        "reason": "正常模式先选可行性和环评资料，再选方案及项目原文，最后补充募集说明书等附件；API 只按标题字段判断。漏采模式独立检查 MISS，跳过 HIT，用审批、技改和产能线索追回残缺记录。归一化仅用于匹配，不把同一行的相邻项目、主体或批复号认定为同一条记录。上次返回 null，没有可沿用的程序；保留无关 PDF 反例，并补充原文、释义和 OCR 回归用例。",
+        "revision": "2e9dfd2b6e71bb39e611af7b01cdc8dc451ea410d468c0cad7c9a96798f784f6",
+        "passed": 4,
+        "verified": true,
+        "accepted": true,
+        "gain": 6,
+        "recovered": 6,
+        "repairs": 0,
+        "linked": 18
+      }
+    ],
+    "collector": {
+      "language": "MoonBit",
+      "revision": "2e9dfd2b6e71bb39e611af7b01cdc8dc451ea410d468c0cad7c9a96798f784f6",
+      "passed": 4,
+      "verified": true
+    },
+    "inputs": 82,
+    "attachments": [
+      {
+        "digest": "fedac609c25ac4a55caee611c88121cff3c7c4b7f0adee585827d1cfb413b79e",
+        "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（修订稿）",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-10-25/1218137841.PDF"
+      },
+      {
+        "digest": "fedac609c25ac4a55caee611c88121cff3c7c4b7f0adee585827d1cfb413b79e",
+        "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（修订稿）",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-04/1218246824.PDF"
+      },
+      {
+        "digest": "fedac609c25ac4a55caee611c88121cff3c7c4b7f0adee585827d1cfb413b79e",
+        "title": "汇成股份：海通证券股份有限公司关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（2023年度财务数据更新版）",
+        "url": "https://static.cninfo.com.cn/finalpage/2024-05-14/1220042246.PDF"
+      },
+      {
+        "digest": "fedac609c25ac4a55caee611c88121cff3c7c4b7f0adee585827d1cfb413b79e",
+        "title": "汇成股份：海通证券股份有限公司关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（2023年度财务数据更新版）",
+        "url": "https://static.cninfo.com.cn/finalpage/2024-05-09/1220010831.PDF"
+      }
+    ],
+    "scans": [
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "page": 70,
+        "status": "待核"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "page": 70,
+        "status": "待核"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "page": 70,
+        "status": "待核"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "page": 70,
+        "status": "待核"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "page": 70,
+        "status": "待核"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "page": 70,
+        "status": "待核"
+      }
+    ],
+    "indexes": [
+      {
+        "url": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+        "status": "接口读取失败",
+        "rows": 0,
+        "query": "688403 扬环审批（2023）05-33号",
+        "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "url": "https://np-anotice-stock.eastmoney.com/api/security/ann",
+        "status": "备用接口",
+        "digest": "11db2f5f0c628f1fb66e545991f7d1fe8e29ec1b2df3bd71a3dfb9b4d8bbb3b1",
+        "rows": 1
+      },
+      {
+        "url": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+        "status": "已查接口",
+        "rows": 27,
+        "query": "688403 扬环审批05-33环评批复",
+        "digest": "fedac609c25ac4a55caee611c88121cff3c7c4b7f0adee585827d1cfb413b79e"
+      }
+    ],
+    "failures": [],
+    "pages": [
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "title": "汇成股份：2023年年度报告",
+        "digest": "7962b0477318a58c9ee000ec93d52110bba2b3fbc37afee0bf19c3fe5c220432",
+        "page": 70
+      },
+      {
+        "url": "https://www.jsstb.gov.cn/yangzhou/202305/t20230519_12535762.htm",
+        "title": "台企汇成光电、永道射频入选2022年度扬州市创新型企业50强",
+        "digest": "ae1171eaf4262c7cc17e1b2cb6ee596fb3b1b750edd21f4fc7b36be6f8af9740",
+        "page": 1
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "title": "汇成股份：2023年年度报告",
+        "digest": "7962b0477318a58c9ee000ec93d52110bba2b3fbc37afee0bf19c3fe5c220432",
+        "page": 14
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-10-25/1218137841.PDF",
+        "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（修订稿）",
+        "digest": "b3ba965650ac0e1df26526b011c5ceb5630e40a460659b198a96605698aecdc8",
+        "page": 23
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-10-25/1218137841.PDF",
+        "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（修订稿）",
+        "digest": "b3ba965650ac0e1df26526b011c5ceb5630e40a460659b198a96605698aecdc8",
+        "page": 6
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-10-25/1218137841.PDF",
+        "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（修订稿）",
+        "digest": "b3ba965650ac0e1df26526b011c5ceb5630e40a460659b198a96605698aecdc8",
+        "page": 21
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-10-25/1218137841.PDF",
+        "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（修订稿）",
+        "digest": "b3ba965650ac0e1df26526b011c5ceb5630e40a460659b198a96605698aecdc8",
+        "page": 43
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-04/1218246824.PDF",
+        "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（修订稿）",
+        "digest": "4b393641780f7505e60a0c9a69631f5941eb4a48d538c51822bf053d59187dce",
+        "page": 23
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-04/1218246824.PDF",
+        "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（修订稿）",
+        "digest": "4b393641780f7505e60a0c9a69631f5941eb4a48d538c51822bf053d59187dce",
+        "page": 6
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-04/1218246824.PDF",
+        "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（修订稿）",
+        "digest": "4b393641780f7505e60a0c9a69631f5941eb4a48d538c51822bf053d59187dce",
+        "page": 21
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-04/1218246824.PDF",
+        "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（修订稿）",
+        "digest": "4b393641780f7505e60a0c9a69631f5941eb4a48d538c51822bf053d59187dce",
+        "page": 43
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-05-14/1220042246.PDF",
+        "title": "汇成股份：海通证券股份有限公司关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（2023年度财务数据更新版）",
+        "digest": "1d60e7ed8f234b25e87dd8d89664691ee3c25b2ff3fc72b99bc59618d4fed08e",
+        "page": 23
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-05-14/1220042246.PDF",
+        "title": "汇成股份：海通证券股份有限公司关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（2023年度财务数据更新版）",
+        "digest": "1d60e7ed8f234b25e87dd8d89664691ee3c25b2ff3fc72b99bc59618d4fed08e",
+        "page": 22
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-05-14/1220042246.PDF",
+        "title": "汇成股份：海通证券股份有限公司关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（2023年度财务数据更新版）",
+        "digest": "1d60e7ed8f234b25e87dd8d89664691ee3c25b2ff3fc72b99bc59618d4fed08e",
+        "page": 6
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-05-14/1220042246.PDF",
+        "title": "汇成股份：海通证券股份有限公司关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（2023年度财务数据更新版）",
+        "digest": "1d60e7ed8f234b25e87dd8d89664691ee3c25b2ff3fc72b99bc59618d4fed08e",
+        "page": 21
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-05-09/1220010831.PDF",
+        "title": "汇成股份：海通证券股份有限公司关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（2023年度财务数据更新版）",
+        "digest": "6cb3a474a38719334989ae61d0620ebb4db718ab0bac824bcfc329b25374a827",
+        "page": 23
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-05-09/1220010831.PDF",
+        "title": "汇成股份：海通证券股份有限公司关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（2023年度财务数据更新版）",
+        "digest": "6cb3a474a38719334989ae61d0620ebb4db718ab0bac824bcfc329b25374a827",
+        "page": 22
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-05-09/1220010831.PDF",
+        "title": "汇成股份：海通证券股份有限公司关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（2023年度财务数据更新版）",
+        "digest": "6cb3a474a38719334989ae61d0620ebb4db718ab0bac824bcfc329b25374a827",
+        "page": 6
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-05-09/1220010831.PDF",
+        "title": "汇成股份：海通证券股份有限公司关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（2023年度财务数据更新版）",
+        "digest": "6cb3a474a38719334989ae61d0620ebb4db718ab0bac824bcfc329b25374a827",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "query": "江苏汇成 扬环审批（2023）05-33号 05-33号 扬环审批 江苏汇成 技术改造 测试机 建设地点 年产12万片 覆晶封装",
+    "request": {
+      "kind": "项目查证",
+      "subject": "江苏汇成",
+      "issuer": "688403",
+      "topic": "扬环审批（2023）05-33号",
+      "terms": [
+        "05-33号",
+        "扬环审批",
+        "江苏汇成",
+        "技术改造",
+        "测试机",
+        "建设地点",
+        "年产12万片",
+        "覆晶封装"
+      ]
+    },
+    "task": {
+      "owner": "MoonFind",
+      "id": "4b64b203a0e77236bb3e1930b48a107b26b617e25f6a41de093e06f21c6f2012",
+      "gap": "核查跨行表格是否把项目名与相邻批复串列。按列裁切重做OCR，回看原页核对文号和尺寸单位。公告索引须追到正文及附件，并用环评批复原件核对建设地址、设备清单和改造范围，不把可转债扩能项目并入技改项目。",
+      "query": {
+        "kind": "项目查证",
+        "subject": "江苏汇成",
+        "issuer": "688403",
+        "topic": "扬环审批（2023）05-33号",
+        "terms": [
+          "05-33号",
+          "扬环审批",
+          "江苏汇成",
+          "技术改造",
+          "测试机",
+          "建设地点",
+          "年产12万片",
+          "覆晶封装"
+        ]
+      },
+      "baseline": 0,
+      "expected": 6,
+      "expand": [
+        "建设地点",
+        "测试机",
+        "建设内容",
+        "覆晶封装"
+      ],
+      "query_more": "扬环审批（2023）05-33号",
+      "rescan": true
+    },
+    "history": [
+      {
+        "action": "复用",
+        "reason": "复核已安装的读取和自检策略",
+        "revision": "0c85f9ca5b9b2f84c9a90776a596ca119a6a2adeff267dd574797d087463f21b",
+        "passed": 9,
+        "verified": true,
+        "accepted": true,
+        "gain": 3,
+        "recovered": 3,
+        "repairs": 0,
+        "linked": 15
+      },
+      {
+        "action": "复用",
+        "reason": "复核已安装的读取和自检策略",
+        "revision": "2e9dfd2b6e71bb39e611af7b01cdc8dc451ea410d468c0cad7c9a96798f784f6",
+        "passed": 4,
+        "verified": true,
+        "accepted": true,
+        "gain": 5,
+        "recovered": 5,
+        "repairs": 0,
+        "linked": 19
+      },
+      {
+        "action": "修订",
+        "reason": "API 只按标题字段判断：公告专用字段优先于通用 title，不以摘要、链接或证券代码命中。先选可研和环评，再选建设方案和项目材料，最后补充可能含项目明细的募集文件。自检只扫描 MISS，独立识别筹建、选址等漏读信号。表格和 OCR 只返回候选行，不把相邻栏位的文号与项目绑定。",
+        "revision": "940c359381f879bf3224d82366df0389728fa19508d9d5fd6886d2ad4b30dfb7",
+        "passed": 6,
+        "verified": true,
+        "accepted": false,
+        "gain": 5,
+        "recovered": 5,
+        "repairs": 0,
+        "linked": 21
+      },
+      {
+        "action": "修订",
+        "reason": "API 只按公告题名筛选，优先采用公告专用字段，不把摘要或附件名当作题名。可研和环评优先，其次是建设与技改资料，最后补采保荐书等可追查正文的文件。MISS 自检独立判断并跳过 HIT；跨行表格只返回候选索引，不推断相邻批复与项目的归属。",
+        "revision": "6e6d7befa3bb2d1c737c16051d37abcbb4ac69944d193dee30cf502036206b00",
+        "passed": 8,
+        "verified": true,
+        "accepted": false,
+        "gain": 5,
+        "recovered": 5,
+        "repairs": 0,
+        "linked": 23
+      },
+      {
+        "action": "修订",
+        "reason": "补采发行审核问询函，不再要求标题带“回复”；同时识别发行预案。API 只按标题判定，公告专用标题优先于通用标题，摘要和文件名不参与筛选。正常模式按资料类别排序；诊断独立检查 MISS，跳过 HIT。行内归一化只用于筛选，不用于判定相邻表格字段的归属。",
+        "revision": "c923583c9a5f2667af3826c07fda2fc1aeb4e55f98595b1a0da90f502754aa90",
+        "passed": 10,
+        "verified": true,
+        "accepted": false,
+        "gain": 5,
+        "recovered": 5,
+        "repairs": 0,
+        "linked": 24
+      }
+    ],
+    "collector": {
+      "language": "MoonBit",
+      "revision": "2e9dfd2b6e71bb39e611af7b01cdc8dc451ea410d468c0cad7c9a96798f784f6",
+      "passed": 4,
+      "verified": true
+    },
+    "inputs": 82,
+    "attachments": [
+      {
+        "digest": "b7b801e196ce2f4a7dcbd3c2fecfdfd63a18e44666da6caf72ad455a7c06a34b",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告（修订稿）",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF"
+      },
+      {
+        "digest": "b7b801e196ce2f4a7dcbd3c2fecfdfd63a18e44666da6caf72ad455a7c06a34b",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-06-17/1217087112.PDF"
+      },
+      {
+        "digest": "b7b801e196ce2f4a7dcbd3c2fecfdfd63a18e44666da6caf72ad455a7c06a34b",
+        "title": "汇成股份：关于募投项目延期的公告",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-05-31/1216946227.PDF"
+      },
+      {
+        "digest": "b7b801e196ce2f4a7dcbd3c2fecfdfd63a18e44666da6caf72ad455a7c06a34b",
+        "title": "汇成股份：海通证券股份有限公司关于合肥新汇成微电子股份有限公司募投项目延期的核查意见",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-05-31/1216946223.PDF"
+      }
+    ],
+    "scans": [
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "page": 70,
+        "status": "待核"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "page": 70,
+        "status": "待核"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "page": 70,
+        "status": "待核"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "page": 70,
+        "status": "待核"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "page": 70,
+        "status": "待核"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "page": 70,
+        "status": "待核"
+      }
+    ],
+    "indexes": [
+      {
+        "url": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+        "status": "接口读取失败",
+        "rows": 0,
+        "query": "688403 扬环审批（2023）05-33号",
+        "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "url": "https://np-anotice-stock.eastmoney.com/api/security/ann",
+        "status": "备用接口",
+        "digest": "11db2f5f0c628f1fb66e545991f7d1fe8e29ec1b2df3bd71a3dfb9b4d8bbb3b1",
+        "rows": 1
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "status": "补词重读",
+        "rows": 4
+      }
+    ],
+    "failures": [],
+    "pages": [
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "title": "汇成股份：2023年年度报告",
+        "digest": "7962b0477318a58c9ee000ec93d52110bba2b3fbc37afee0bf19c3fe5c220432",
+        "page": 70
+      },
+      {
+        "url": "https://www.jsstb.gov.cn/yangzhou/202305/t20230519_12535762.htm",
+        "title": "台企汇成光电、永道射频入选2022年度扬州市创新型企业50强",
+        "digest": "ae1171eaf4262c7cc17e1b2cb6ee596fb3b1b750edd21f4fc7b36be6f8af9740",
+        "page": 1
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "title": "汇成股份：2023年年度报告",
+        "digest": "7962b0477318a58c9ee000ec93d52110bba2b3fbc37afee0bf19c3fe5c220432",
+        "page": 14
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告（修订稿）",
+        "digest": "546e4e6f8d59cbb4a0c55fd4e4eff04552156943dcf114c950bd0d2401035944",
+        "page": 6
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告（修订稿）",
+        "digest": "546e4e6f8d59cbb4a0c55fd4e4eff04552156943dcf114c950bd0d2401035944",
+        "page": 9
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告（修订稿）",
+        "digest": "546e4e6f8d59cbb4a0c55fd4e4eff04552156943dcf114c950bd0d2401035944",
+        "page": 2
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告（修订稿）",
+        "digest": "546e4e6f8d59cbb4a0c55fd4e4eff04552156943dcf114c950bd0d2401035944",
+        "page": 3
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-06-17/1217087112.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告",
+        "digest": "3f1858ecaf001bff1a1152ed13c02f9f4cfb0b6f712a6b56eb807b4f8a1de8b4",
+        "page": 6
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-06-17/1217087112.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告",
+        "digest": "3f1858ecaf001bff1a1152ed13c02f9f4cfb0b6f712a6b56eb807b4f8a1de8b4",
+        "page": 9
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-06-17/1217087112.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告",
+        "digest": "3f1858ecaf001bff1a1152ed13c02f9f4cfb0b6f712a6b56eb807b4f8a1de8b4",
+        "page": 2
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-06-17/1217087112.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告",
+        "digest": "3f1858ecaf001bff1a1152ed13c02f9f4cfb0b6f712a6b56eb807b4f8a1de8b4",
+        "page": 3
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-05-31/1216946223.PDF",
+        "title": "汇成股份：海通证券股份有限公司关于合肥新汇成微电子股份有限公司募投项目延期的核查意见",
+        "digest": "4e7a1ba01e0e361907a389260c2d4112ac5e1c868e57b28b6ce827ad85ff35e6",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "query": "江苏汇成光电有限公司 扬环审批（2023）05-51号 05-51 覆晶封装 晶圆测试 建设地点 COG COF 可行性 江苏汇成",
+    "request": {
+      "kind": "项目查证",
+      "subject": "江苏汇成光电有限公司",
+      "issuer": "688403",
+      "topic": "扬环审批（2023）05-51号",
+      "terms": [
+        "05-51",
+        "覆晶封装",
+        "晶圆测试",
+        "建设地点",
+        "COG",
+        "COF",
+        "可行性",
+        "江苏汇成"
+      ]
+    },
+    "task": {
+      "owner": "MoonFind",
+      "id": "4fcd0a2472fe3c9e19bb7355430a0ac2e9cbfcd5678ad2a7e54579b6781dc314",
+      "gap": "按表格行列拼接跨行项目名，分栏重做OCR并对照原页确认批复号归属。按实施主体和章节区分相邻项目，避免误采技改设备；从公告索引打开原件，补查环评批复及附件，核对建设地点、设备清单和工艺产能。",
+      "query": {
+        "kind": "项目查证",
+        "subject": "江苏汇成光电有限公司",
+        "issuer": "688403",
+        "topic": "扬环审批（2023）05-51号",
+        "terms": [
+          "05-51",
+          "覆晶封装",
+          "晶圆测试",
+          "建设地点",
+          "COG",
+          "COF",
+          "可行性",
+          "江苏汇成"
+        ]
+      },
+      "baseline": 0,
+      "expected": 6,
+      "expand": [
+        "环评批复",
+        "建设地点",
+        "设备清单",
+        "生产规模"
+      ],
+      "context": 6,
+      "query_more": "覆晶封装扩能",
+      "rescan": true
+    },
+    "history": [
+      {
+        "action": "复用",
+        "reason": "复核已安装的读取和自检策略",
+        "revision": "0c85f9ca5b9b2f84c9a90776a596ca119a6a2adeff267dd574797d087463f21b",
+        "passed": 9,
+        "verified": true,
+        "accepted": true,
+        "gain": 3,
+        "recovered": 4,
+        "repairs": 0,
+        "linked": 26
+      },
+      {
+        "action": "复用",
+        "reason": "复核已安装的读取和自检策略",
+        "revision": "2e9dfd2b6e71bb39e611af7b01cdc8dc451ea410d468c0cad7c9a96798f784f6",
+        "passed": 4,
+        "verified": true,
+        "accepted": false,
+        "gain": 3,
+        "recovered": 5,
+        "repairs": 0,
+        "linked": 34
+      },
+      {
+        "action": "修订",
+        "reason": "API 只按公告标题字段判定，不从摘要、链接或备注取词；专用标题优先于通用标题。正常模式依次返回可行性与环评、方案、项目与募集资料。诊断独立扫描 MISS，用立项、实施地点、问询回复等信号补采，跳过 HIT。保留四个旧回归，并新增 API 字段变体与干扰字段测试。",
+        "error": "Failure: research/datasets/moonbit_reader.mbt:102:5-107:6@vectie/moonfind FAILED: [moonfind/reader] test collect_wbtest.mbt:86 (\"sample 14\") failed: collect_wbtest.mbt:89:3-89:30@moonfind/reader FAILED: `false` is not true\nTotal tests: 15, passed: 14, failed: 1.\n"
+      },
+      {
+        "action": "修订",
+        "reason": "保留全部旧回归用例，新增 OCR 正例和纯表头反例。正常模式只按 API 公告标题筛选，依次返回可研与环评、方案、其他项目资料；同类项目资料中优先返回命中提问词的记录。独立自检只检查 MISS，还会查找立项、实施地点和产能等漏采线索。归一化只用于判断，不改写原文，也不把同一表格块中的批复号自动归到相邻项目。",
+        "revision": "e4c551f4775acde195b70db90e39e0f36c9967c8460166e8217ebf0e7545e198",
+        "passed": 17,
+        "verified": true,
+        "accepted": false,
+        "gain": 3,
+        "recovered": 5,
+        "repairs": 0,
+        "linked": 33
+      },
+      {
+        "action": "修订",
+        "reason": "常规采集只用已识别的 API 标题字段判断，优先采用公告专用标题，避免摘要和备注触发下载；依次返回可研与环评、方案、项目资料。漏读自检独立扫描 MISS，额外检查项目进展、报批与实施线索，不重跑常规排序，也不推断相邻段落的项目归属。保留旧版回归并新增 API 字段正反例。",
+        "revision": "454fc77e0f8e492cac757b54d76e58ad9782a14faa76402b1d9903c283cd46d6",
+        "passed": 19,
+        "verified": true,
+        "accepted": false,
+        "gain": 3,
+        "recovered": 5,
+        "repairs": 0,
+        "linked": 33
+      }
+    ],
+    "collector": {
+      "language": "MoonBit",
+      "revision": "0c85f9ca5b9b2f84c9a90776a596ca119a6a2adeff267dd574797d087463f21b",
+      "passed": 9,
+      "verified": true
+    },
+    "inputs": 98,
+    "attachments": [
+      {
+        "digest": "a62682d283b13bf040b53719581e65b7360d5aad1ad9a46e55f4b9cdbec6ee5c",
+        "title": "汇成股份：关于向不特定对象发行可转换公司债券募投项目结项并注销募集资金专户的公告",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-06-30/1225396961.PDF"
+      },
+      {
+        "digest": "a62682d283b13bf040b53719581e65b7360d5aad1ad9a46e55f4b9cdbec6ee5c",
+        "title": "汇成股份：关于使用募集资金向全资子公司增资和提供借款以实施募投项目的公告",
+        "url": "https://static.cninfo.com.cn/finalpage/2024-08-17/1220892249.PDF"
+      },
+      {
+        "digest": "a62682d283b13bf040b53719581e65b7360d5aad1ad9a46e55f4b9cdbec6ee5c",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告（修订稿）",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF"
+      },
+      {
+        "digest": "a62682d283b13bf040b53719581e65b7360d5aad1ad9a46e55f4b9cdbec6ee5c",
+        "title": "汇成股份：海通证券股份有限公司关于合肥新汇成微电子股份有限公司使用募集资金向全资子公司增资和提供借款以实施募投项目的核查意见",
+        "url": "https://static.cninfo.com.cn/finalpage/2024-08-17/1220892247.PDF"
+      }
+    ],
+    "scans": [
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "page": 70,
+        "status": "待核"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "page": 70,
+        "status": "待核"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "page": 70,
+        "status": "待核"
+      }
+    ],
+    "indexes": [
+      {
+        "url": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+        "status": "已查接口",
+        "rows": 8,
+        "query": "688403 扬环审批（2023）05-51号",
+        "digest": "87226bc8d803e69667fd8fa2d6ddaf1ce1b803cceeb3e146ddc3fdfd59a70928"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF",
+        "status": "复查历史附件",
+        "rows": 8
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-06-17/1217087112.PDF",
+        "status": "复查历史附件",
+        "rows": 8
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "status": "调整范围重读",
+        "rows": 3
+      },
+      {
+        "url": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+        "status": "已查接口",
+        "rows": 40,
+        "query": "688403 覆晶封装扩能",
+        "digest": "a62682d283b13bf040b53719581e65b7360d5aad1ad9a46e55f4b9cdbec6ee5c"
+      }
+    ],
+    "failures": [],
+    "pages": [
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "title": "汇成股份：2023年年度报告",
+        "digest": "7962b0477318a58c9ee000ec93d52110bba2b3fbc37afee0bf19c3fe5c220432",
+        "page": 70
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告（修订稿）",
+        "digest": "546e4e6f8d59cbb4a0c55fd4e4eff04552156943dcf114c950bd0d2401035944",
+        "page": 6
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告（修订稿）",
+        "digest": "546e4e6f8d59cbb4a0c55fd4e4eff04552156943dcf114c950bd0d2401035944",
+        "page": 2
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告（修订稿）",
+        "digest": "546e4e6f8d59cbb4a0c55fd4e4eff04552156943dcf114c950bd0d2401035944",
+        "page": 11
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-06-17/1217087112.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告",
+        "digest": "3f1858ecaf001bff1a1152ed13c02f9f4cfb0b6f712a6b56eb807b4f8a1de8b4",
+        "page": 6
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-06-17/1217087112.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告",
+        "digest": "3f1858ecaf001bff1a1152ed13c02f9f4cfb0b6f712a6b56eb807b4f8a1de8b4",
+        "page": 2
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-06-17/1217087112.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告",
+        "digest": "3f1858ecaf001bff1a1152ed13c02f9f4cfb0b6f712a6b56eb807b4f8a1de8b4",
+        "page": 11
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2026-06-30/1225396961.PDF",
+        "title": "汇成股份：关于向不特定对象发行可转换公司债券募投项目结项并注销募集资金专户的公告",
+        "digest": "3f5bf4ab30d7004c70fc2cd5cd22db0948935a8857d3b71555bdc4154e2c1d74",
+        "page": 2
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2026-06-30/1225396961.PDF",
+        "title": "汇成股份：关于向不特定对象发行可转换公司债券募投项目结项并注销募集资金专户的公告",
+        "digest": "3f5bf4ab30d7004c70fc2cd5cd22db0948935a8857d3b71555bdc4154e2c1d74",
+        "page": 1
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2026-06-30/1225396961.PDF",
+        "title": "汇成股份：关于向不特定对象发行可转换公司债券募投项目结项并注销募集资金专户的公告",
+        "digest": "3f5bf4ab30d7004c70fc2cd5cd22db0948935a8857d3b71555bdc4154e2c1d74",
+        "page": 3
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-08-17/1220892249.PDF",
+        "title": "汇成股份：关于使用募集资金向全资子公司增资和提供借款以实施募投项目的公告",
+        "digest": "31fd26d56913c267fc7baaaceafaa24a83cf18180f74e201b133e9778b58a9b7",
+        "page": 1
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-08-17/1220892249.PDF",
+        "title": "汇成股份：关于使用募集资金向全资子公司增资和提供借款以实施募投项目的公告",
+        "digest": "31fd26d56913c267fc7baaaceafaa24a83cf18180f74e201b133e9778b58a9b7",
+        "page": 2
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-08-17/1220892249.PDF",
+        "title": "汇成股份：关于使用募集资金向全资子公司增资和提供借款以实施募投项目的公告",
+        "digest": "31fd26d56913c267fc7baaaceafaa24a83cf18180f74e201b133e9778b58a9b7",
+        "page": 3
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告（修订稿）",
+        "digest": "546e4e6f8d59cbb4a0c55fd4e4eff04552156943dcf114c950bd0d2401035944",
+        "page": 9
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-08-17/1220892247.PDF",
+        "title": "汇成股份：海通证券股份有限公司关于合肥新汇成微电子股份有限公司使用募集资金向全资子公司增资和提供借款以实施募投项目的核查意见",
+        "digest": "e2a6caaf2a723416d34f21a1ca609d1345f81747dde4fabf6aeaa091996de9c8",
+        "page": 2
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-08-17/1220892247.PDF",
+        "title": "汇成股份：海通证券股份有限公司关于合肥新汇成微电子股份有限公司使用募集资金向全资子公司增资和提供借款以实施募投项目的核查意见",
+        "digest": "e2a6caaf2a723416d34f21a1ca609d1345f81747dde4fabf6aeaa091996de9c8",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "query": "江苏汇成光电 扬环审批（2023）05-33号 05-33 扬环审批 江苏汇成 技术改造 测试机 建设地点 开工认定 覆晶封装",
+    "request": {
+      "kind": "项目查证",
+      "issuer": "688403",
+      "subject": "江苏汇成光电",
+      "topic": "扬环审批（2023）05-33号",
+      "terms": [
+        "05-33",
+        "扬环审批",
+        "江苏汇成",
+        "技术改造",
+        "测试机",
+        "建设地点",
+        "开工认定",
+        "覆晶封装"
+      ]
+    },
+    "task": null,
+    "history": [
+      {
+        "action": "复用",
+        "reason": "复核服务不可用，重跑已通过的自检与读取程序",
+        "revision": "8ce6432900771bdd111f6ac25526026a4ce9f75c75fdd0287a6c840d261669cb",
+        "passed": 18,
+        "linked": 33,
+        "repairs": 1
+      }
+    ],
+    "collector": {
+      "language": "MoonBit",
+      "revision": "8ce6432900771bdd111f6ac25526026a4ce9f75c75fdd0287a6c840d261669cb",
+      "passed": 18,
+      "verified": true
+    },
+    "inputs": 98,
+    "attachments": [
+      {
+        "digest": "f77d44ad29f681cf50c459861f0bbb4d1c978b8236827311ce72cbd18637d603",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告（修订稿）",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF"
+      },
+      {
+        "digest": "b7b801e196ce2f4a7dcbd3c2fecfdfd63a18e44666da6caf72ad455a7c06a34b",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-06-17/1217087112.PDF"
+      },
+      {
+        "digest": "b7b801e196ce2f4a7dcbd3c2fecfdfd63a18e44666da6caf72ad455a7c06a34b",
+        "title": "汇成股份：海通证券股份有限公司关于合肥新汇成微电子股份有限公司募投项目延期的核查意见",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-05-31/1216946223.PDF"
+      },
+      {
+        "digest": "b7b801e196ce2f4a7dcbd3c2fecfdfd63a18e44666da6caf72ad455a7c06a34b",
+        "title": "汇成股份：关于募投项目延期的公告",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-05-31/1216946227.PDF"
+      }
+    ],
+    "scans": [
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "page": 70,
+        "status": "待核"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "page": 70,
+        "status": "待核"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "page": 70,
+        "status": "待核"
+      }
+    ],
+    "indexes": [
+      {
+        "url": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+        "status": "接口读取失败",
+        "rows": 0,
+        "query": "688403 扬环审批（2023）05-33号",
+        "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "url": "https://np-anotice-stock.eastmoney.com/api/security/ann",
+        "status": "备用接口",
+        "digest": "11db2f5f0c628f1fb66e545991f7d1fe8e29ec1b2df3bd71a3dfb9b4d8bbb3b1",
+        "rows": 1
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF",
+        "status": "复查历史附件",
+        "rows": 8
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF",
+        "status": "复查历史附件",
+        "rows": 8
+      }
+    ],
+    "failures": [],
+    "pages": [
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "title": "汇成股份：2023年年度报告",
+        "digest": "7962b0477318a58c9ee000ec93d52110bba2b3fbc37afee0bf19c3fe5c220432",
+        "page": 70
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告（修订稿）",
+        "digest": "546e4e6f8d59cbb4a0c55fd4e4eff04552156943dcf114c950bd0d2401035944",
+        "page": 6
+      },
+      {
+        "url": "https://www.jsstb.gov.cn/yangzhou/202305/t20230519_12535762.htm",
+        "title": "台企汇成光电、永道射频入选2022年度扬州市创新型企业50强",
+        "digest": "ae1171eaf4262c7cc17e1b2cb6ee596fb3b1b750edd21f4fc7b36be6f8af9740",
+        "page": 1
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "title": "汇成股份：2023年年度报告",
+        "digest": "7962b0477318a58c9ee000ec93d52110bba2b3fbc37afee0bf19c3fe5c220432",
+        "page": 14
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告（修订稿）",
+        "digest": "546e4e6f8d59cbb4a0c55fd4e4eff04552156943dcf114c950bd0d2401035944",
+        "page": 2
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告（修订稿）",
+        "digest": "546e4e6f8d59cbb4a0c55fd4e4eff04552156943dcf114c950bd0d2401035944",
+        "page": 3
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告（修订稿）",
+        "digest": "546e4e6f8d59cbb4a0c55fd4e4eff04552156943dcf114c950bd0d2401035944",
+        "page": 9
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF",
+        "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告",
+        "digest": "c8ae5517c309da197fd43b779a85428870016bfc126dc86be90fb25e62047996",
+        "page": 16
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF",
+        "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告",
+        "digest": "c8ae5517c309da197fd43b779a85428870016bfc126dc86be90fb25e62047996",
+        "page": 18
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF",
+        "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告",
+        "digest": "c8ae5517c309da197fd43b779a85428870016bfc126dc86be90fb25e62047996",
+        "page": 52
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF",
+        "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告",
+        "digest": "c8ae5517c309da197fd43b779a85428870016bfc126dc86be90fb25e62047996",
+        "page": 7
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-06-17/1217087112.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告",
+        "digest": "3f1858ecaf001bff1a1152ed13c02f9f4cfb0b6f712a6b56eb807b4f8a1de8b4",
+        "page": 6
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-06-17/1217087112.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告",
+        "digest": "3f1858ecaf001bff1a1152ed13c02f9f4cfb0b6f712a6b56eb807b4f8a1de8b4",
+        "page": 2
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-06-17/1217087112.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告",
+        "digest": "3f1858ecaf001bff1a1152ed13c02f9f4cfb0b6f712a6b56eb807b4f8a1de8b4",
+        "page": 3
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-06-17/1217087112.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告",
+        "digest": "3f1858ecaf001bff1a1152ed13c02f9f4cfb0b6f712a6b56eb807b4f8a1de8b4",
+        "page": 9
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-05-31/1216946223.PDF",
+        "title": "汇成股份：海通证券股份有限公司关于合肥新汇成微电子股份有限公司募投项目延期的核查意见",
+        "digest": "4e7a1ba01e0e361907a389260c2d4112ac5e1c868e57b28b6ce827ad85ff35e6",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "query": "江苏汇成 扬环审批（2023）05-51号 问询函回复 晶圆测试设备 覆晶封装设备 车间 设备名称 测试机 型号 主要设备",
+    "request": {
+      "kind": "项目查证",
+      "subject": "江苏汇成",
+      "issuer": "688403",
+      "topic": "扬环审批（2023）05-51号",
+      "terms": [
+        "问询函回复",
+        "晶圆测试设备",
+        "覆晶封装设备",
+        "车间",
+        "设备名称",
+        "测试机",
+        "型号",
+        "主要设备"
+      ]
+    },
+    "task": {
+      "owner": "MoonFind",
+      "id": "f61e2ba95baca0fe2f15157f4212a89602300e8dd9f882aeb2098d653b922933",
+      "gap": "以批复号为锚，核对项目全称、实施主体、地址及车间，避免串入相似技改项目。按表格版面重扫，跨页补齐表头及两类设备明细，对照原图核验型号易混字符；仅有公告索引时回查原件及附件。",
+      "query": {
+        "kind": "项目查证",
+        "subject": "江苏汇成",
+        "issuer": "688403",
+        "topic": "扬环审批（2023）05-51号",
+        "terms": [
+          "问询函回复",
+          "晶圆测试设备",
+          "覆晶封装设备",
+          "车间",
+          "设备名称",
+          "测试机",
+          "型号",
+          "主要设备"
+        ]
+      },
+      "baseline": 0,
+      "expected": 6,
+      "expand": [
+        "覆晶封装设备",
+        "主要设备",
+        "实施地点",
+        "车间"
+      ],
+      "context": 6,
+      "query_more": "扩能项目环评批复",
+      "rescan": true
+    },
+    "history": [
+      {
+        "action": "复用",
+        "reason": "复核已安装的读取和自检策略",
+        "revision": "0c85f9ca5b9b2f84c9a90776a596ca119a6a2adeff267dd574797d087463f21b",
+        "passed": 9,
+        "verified": true,
+        "accepted": true,
+        "gain": 4,
+        "recovered": 4,
+        "repairs": 0,
+        "linked": 21
+      },
+      {
+        "action": "复用",
+        "reason": "复核已安装的读取和自检策略",
+        "revision": "2e9dfd2b6e71bb39e611af7b01cdc8dc451ea410d468c0cad7c9a96798f784f6",
+        "passed": 4,
+        "verified": true,
+        "accepted": false,
+        "gain": 4,
+        "recovered": 5,
+        "repairs": 0,
+        "linked": 27
+      },
+      {
+        "action": "修订",
+        "reason": "表格兼看设备名称、规格型号和计价列，也补采缺表头但仍有封测设备线索的续页。API 只依据公告标题选取，不把备注或附件名当作标题；批复优先，项目与方案其次，问询回复和募集说明书补充。自检独立判断 MISS，跳过 HIT；缺少项目归属的片段只作为补采线索。保留旧回归并新增表格和 API 正反例。",
+        "error": "Failure: research/datasets/moonbit_reader.mbt:48:7-50:8@vectie/moonfind FAILED: sample 9: positive expect must be a literal substring of the input window"
+      },
+      {
+        "action": "修订",
+        "reason": "正常模式只从 API 的标题字段判断下载价值，按批复与项目实录、可研与方案、补充披露排序；同级保留输入顺序。审计模式独立扫描 MISS，额外检查跨页残留表头，跳过 HIT。保留旧版回归，将失败样例的期望值改为不跨空白的连续原文「设各名称」。未运行编译或测试。",
+        "revision": "c0f99fb17f9396e683a2474c352aeca5df053726f927a3231e9647414b5c779f",
+        "passed": 16,
+        "verified": true,
+        "accepted": false,
+        "gain": 4,
+        "recovered": 5,
+        "repairs": 0,
+        "linked": 25
+      },
+      {
+        "action": "修订",
+        "reason": "API 分支按公告标题、文档标题及其常见别名取值，不用备注或附件名补齐标题；优先返回批复，其次是可研、方案和项目资料，再次是问询回复或募集说明书。独立自检只查 MISS，并额外识别项目重新论证、实施地点调整和设备清单等补采信号。保留旧版回归用例，并新增标题别名及元数据干扰用例。",
+        "revision": "b91a56e0ab8ace05e78bf03d6cacaf6e1ab3ee09b9a283b0245f6517bd033ec0",
+        "passed": 18,
+        "verified": true,
+        "accepted": false,
+        "gain": 4,
+        "recovered": 5,
+        "repairs": 0,
+        "linked": 25
+      }
+    ],
+    "collector": {
+      "language": "MoonBit",
+      "revision": "0c85f9ca5b9b2f84c9a90776a596ca119a6a2adeff267dd574797d087463f21b",
+      "passed": 9,
+      "verified": true
+    },
+    "inputs": 85,
+    "attachments": [
+      {
+        "digest": "beb3fb77ee4902e7487ae11f1c22a851589f36dcac6a4ca890374c10f8218ea7",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告（修订稿）",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF"
+      },
+      {
+        "digest": "beb3fb77ee4902e7487ae11f1c22a851589f36dcac6a4ca890374c10f8218ea7",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告（二次修订稿）",
+        "url": "https://static.cninfo.com.cn/finalpage/2024-01-11/1218848359.PDF"
+      },
+      {
+        "digest": "beb3fb77ee4902e7487ae11f1c22a851589f36dcac6a4ca890374c10f8218ea7",
+        "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF"
+      },
+      {
+        "digest": "beb3fb77ee4902e7487ae11f1c22a851589f36dcac6a4ca890374c10f8218ea7",
+        "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（修订稿）",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-04/1218246824.PDF"
+      }
+    ],
+    "scans": [],
+    "indexes": [
+      {
+        "url": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+        "status": "已查接口",
+        "rows": 8,
+        "query": "688403 扬环审批（2023）05-51号",
+        "digest": "87226bc8d803e69667fd8fa2d6ddaf1ce1b803cceeb3e146ddc3fdfd59a70928"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-05-14/1220042246.PDF",
+        "status": "复查历史附件",
+        "rows": 8
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-05-31/1216946223.PDF",
+        "status": "复查历史附件",
+        "rows": 1
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "status": "调整范围重读",
+        "rows": 1
+      },
+      {
+        "url": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+        "status": "已查接口",
+        "rows": 40,
+        "query": "688403 扩能项目环评批复",
+        "digest": "beb3fb77ee4902e7487ae11f1c22a851589f36dcac6a4ca890374c10f8218ea7"
+      }
+    ],
+    "failures": [],
+    "pages": [
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+        "title": "汇成股份：2023年年度报告",
+        "digest": "7962b0477318a58c9ee000ec93d52110bba2b3fbc37afee0bf19c3fe5c220432",
+        "page": 70
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-05-14/1220042246.PDF",
+        "title": "汇成股份：海通证券股份有限公司关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（2023年度财务数据更新版）",
+        "digest": "1d60e7ed8f234b25e87dd8d89664691ee3c25b2ff3fc72b99bc59618d4fed08e",
+        "page": 43,
+        "excerpt": "套设备规模确定为 1,000.00 万元。主要设备如下：\n序                                           单       数                 合计金额\n               设备名称       型号                             单价（万元）\n号                                           位       量                 （万元）\n一    晶圆测试设备           -                 -       -        -            - …      项目设备及软件购置费合计 50,800.67 万元，其中设备购置费参考各型号设\n备市场价格测算确定为 49,800.67 万元，软件购置费参考各类软件市场价格和配\n套设备规模确定为 1,000.00 万元。主要设备如下：\n序                                           单       数                 合计金额\n               设备名称       型号                             单价（万元）"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-05-14/1220042246.PDF",
+        "title": "汇成股份：海通证券股份有限公司关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（2023年度财务数据更新版）",
+        "digest": "1d60e7ed8f234b25e87dd8d89664691ee3c25b2ff3fc72b99bc59618d4fed08e",
+        "page": 40
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-05-31/1216946223.PDF",
+        "title": "汇成股份：海通证券股份有限公司关于合肥新汇成微电子股份有限公司募投项目延期的核查意见",
+        "digest": "4e7a1ba01e0e361907a389260c2d4112ac5e1c868e57b28b6ce827ad85ff35e6",
+        "page": 2
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-03/1218243037.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告（修订稿）",
+        "digest": "546e4e6f8d59cbb4a0c55fd4e4eff04552156943dcf114c950bd0d2401035944",
+        "page": 5
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2024-01-11/1218848359.PDF",
+        "title": "汇成股份：合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券募集资金使用可行性分析报告（二次修订稿）",
+        "digest": "2d010f057d34392fe493a2d760d01c08763d7c39f644eed2bcd652ee8b106363",
+        "page": 5
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF",
+        "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告",
+        "digest": "c8ae5517c309da197fd43b779a85428870016bfc126dc86be90fb25e62047996",
+        "page": 40,
+        "excerpt": " 2    COG 车间              929.00                         7,000.00                      650.30\n 3    COF 车间              764.00                         7,000.00                      534.80\n 4    仓库                  960.00     /                              /\n      合计                 3,653.00                                                     1,885.10\n     2、设备及软件购置费\n     项目设备及软件购置费合计 50,800.67 万元，其中设备购置费 49,800.67 万元，\n软件购置费为 1,000.00 万元（生产自动化软件）。主要设备如下：\n序                                                单       数                       合计金额\n               设备名称           型号                              单价（万元）\n号                                                位       量                       （万元）\n一    晶圆测试设备               -                  -       -        -                  -\n1    测试机                  P-N4               台           38             540.00       20,520.00\n2    PROBER-N4            PROBER-N4          台           70             110.00        7,700.00 …      2、设备及软件购置费\n     项目设备及软件购置费合计 50,800.67 万元，其中设备购置费 49,800.67 万元，\n软件购置费为 1,000.00 万元（生产自动化软件）。主要设备如下：\n序                                                单       数                       合计金额\n               设备名称           型号                              单价（万元）\n号                                                位       量                       （万元）\n一    晶圆测试设备               -                  -       -        -                  -\n1    测试机                  P-N4               台           38             540.00       20,520.00\n2    PROBER-N4            PROBER-N4          台           70             110.00        7,700.00\n3    晶圆点测机                P-IK               台            1              96.38          96.38\n4    PROBER               P-UF               台           40             110.00        4,400.00\n5    descum 电浆清洗机         Descum             台            1             590.00         590.00\n二    玻璃覆晶封装设备             -                  -       -        -                  - …      项目设备及软件购置费合计 50,800.67 万元，其中设备购置费 49,800.67 万元，\n软件购置费为 1,000.00 万元（生产自动化软件）。主要设备如下：\n序                                                单       数                       合计金额\n               设备名称           型号                              单价（万元）\n号                                                位       量                       （万元）\n一    晶圆测试设备               -                  -       -        -                  -\n1    测试机                  P-N4               台           38             540.00       20,520.00\n2    PROBER-N4            PROBER-N4          台           70             110.00        7,700.00\n3    晶圆点测机                P-IK               台            1              96.38          96.38\n4    PROBER               P-UF               台           40             110.00        4,400.00\n5    descum 电浆清洗机         Descum             台            1             590.00         590.00\n二    玻璃覆晶封装设备             -                  -       -        -                  -\n1    全自动影像扫描机-AOI         G-AI               台            1              75.15          75.15"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-09-23/1217927167.PDF",
+        "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告",
+        "digest": "c8ae5517c309da197fd43b779a85428870016bfc126dc86be90fb25e62047996",
+        "page": 37
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-04/1218246824.PDF",
+        "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（修订稿）",
+        "digest": "4b393641780f7505e60a0c9a69631f5941eb4a48d538c51822bf053d59187dce",
+        "page": 43,
+        "excerpt": "     项目设备及软件购置费合计 50,800.67 万元，其中设备购置费参考各型号设\n备市场价格测算确定为 49,800.67 万元，软件购置费参考各类软件市场价格和配\n套设备规模确定为 1,000.00 万元。主要设备如下：\n序                                           单       数                 合计金额\n               设备名称       型号                             单价（万元）\n号                                           位       量                 （万元）\n一    晶圆测试设备           -                 -       -        -            -\n1    测试机              P-N4              台           38       540.00       20,520.00\n2    PROBER-N4        PROBER-N4         台           70       110.00        7,700.00\n3    晶圆点测机            P-IK              台            1        96.38          96.38\n4    PROBER           P-UF              台           40       110.00        4,400.00\n5    descum 电浆清洗机     Descum            台            1       590.00         590.00\n二    玻璃覆晶封装设备         -                 -       -        -            - … 备市场价格测算确定为 49,800.67 万元，软件购置费参考各类软件市场价格和配\n套设备规模确定为 1,000.00 万元。主要设备如下：\n序                                           单       数                 合计金额\n               设备名称       型号                             单价（万元）\n号                                           位       量                 （万元）\n一    晶圆测试设备           -                 -       -        -            -\n1    测试机              P-N4              台           38       540.00       20,520.00\n2    PROBER-N4        PROBER-N4         台           70       110.00        7,700.00\n3    晶圆点测机            P-IK              台            1        96.38          96.38\n4    PROBER           P-UF              台           40       110.00        4,400.00\n5    descum 电浆清洗机     Descum            台            1       590.00         590.00\n二    玻璃覆晶封装设备         -                 -       -        -            -\n1    全自动影像扫描机-AOI     G-AI              台            1        75.15          75.15 …      2、设备及软件购置费\n     项目设备及软件购置费合计 50,800.67 万元，其中设备购置费参考各型号设\n备市场价格测算确定为 49,800.67 万元，软件购置费参考各类软件市场价格和配\n套设备规模确定为 1,000.00 万元。主要设备如下：\n序                                           单       数                 合计金额\n               设备名称       型号                             单价（万元）\n号                                           位       量                 （万元）\n一    晶圆测试设备           -                 -       -        -            -\n1    测试机              P-N4              台           38       540.00       20,520.00\n2    PROBER-N4        PROBER-N4         台           70       110.00        7,700.00"
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-04/1218246824.PDF",
+        "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（修订稿）",
+        "digest": "4b393641780f7505e60a0c9a69631f5941eb4a48d538c51822bf053d59187dce",
+        "page": 40
+      },
+      {
+        "url": "https://static.cninfo.com.cn/finalpage/2023-11-04/1218246824.PDF",
+        "title": "汇成股份：关于合肥新汇成微电子股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函回复报告（修订稿）",
+        "digest": "4b393641780f7505e60a0c9a69631f5941eb4a48d538c51822bf053d59187dce",
+        "page": 67
+      }
+    ]
+  }
+]

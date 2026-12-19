@@ -8,6 +8,7 @@ MoonProp 的 [v1 底图](../../../raw/domains/industry/cn-semiconductors/v1/mani
 
 - [单品协作网络](../../../public/semiconductors/index.html#product)展示 MoonTown 自主选取的天德钰 JD79657。点企业查相邻关系，点[下游应用](../../../public/semiconductors/index.html#product/5)等环节查看问题、检索失败、替代来源和原文。型号证据单列。虚线只说明企业或品类的往来。逐条核对区保留不能按上下游列顺序画出的关系。
 
+- [项目查证](../../../public/semiconductors/index.html#product/lookup)可展开查看 MoonFind 自拟的检查、程序版本、附件和待核扫描片段。[独立试跑](inspection-runs.json)记录原件摘要和页码。复核净命中是本次所选正例命中数减去反例误选数。OCR 待核、接口索引及失败测试均不作引文。[人工补充入口](references.json)只提供检索起点。[两份批复和设备预算](../../../wiki/queries/cn-semiconductors.md)逐项区分自动摘录和人工翻页核对。
 - [跨站查证](../../../public/semiconductors/index.html#product/lookup)保留搜索词、读取状态和原件。第 11 轮从完整料号找到 E027A10 图纸，后续追到测量设备和模组验证条件。拒绝访问的目录和页眉识别线索不作为直接关系。第 21 至 25 轮可展开「采集器」查看当轮采用的程序、正反例和回退记录。第 26 轮起，站内查证可展开 MoonFind · MoonBit 查看实际编译的源码和回归样例。[独立运行记录](collector-runs.json)保留初次生成、补漏修订和禁用编程服务后复用的查询、版本及原件摘要。子页命中数按当前查询词计算，实际引文另列。生产现场证据的适用范围见[核查记录](../../../wiki/queries/cn-semiconductors.md)。
 
 - [全链关系](../../../public/semiconductors/index.html#matrix)按供给方和使用方角色查具体企业对。[2025 年末](../../../public/semiconductors/index.html#matrix/year)限制到交易方表中报告期末相同的行。跨期、跨企业、跨产品的记录不得直接相乘、相除或相加。

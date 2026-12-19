@@ -31,29 +31,35 @@ const productTitle=()=>E(product.selection.model)+' · '+E(product.selection.pro
 const productLink=()=>product?'<a href="#product">单品追查　'+E(product.selection.model)+'</a>':''
 const quotes=items=>items.map(s=>'<div class="evidence"><small>'+stamp(s)+'</small>'+url(original(s.url,s.page),s.title)+'<p class="excerpt">'+E(s.text)+'</p></div>').join('')
 const targetName=id=>nodes[id]?.name||product?.steps.flatMap(t=>t.evidence).find(s=>s.code===id)?.issuer||id
-const trackedRead=c=>['站内查证','自编采集','跨站查证','原件追读','页眉识别'].includes(c.query.form)
+const trackedRead=c=>['项目查证','站内查证','自编采集','跨站查证','原件追读','页眉识别'].includes(c.query.form)
 function readerHistory(c){
- if(!['站内查证','自编采集'].includes(c.query.form)||c.details?.strategy==='literal')return ''
- const {collector:r,history=[],error,task}=c.details||{}
+ if(!['项目查证','站内查证','自编采集'].includes(c.query.form)||(c.details?.strategy==='literal'&&!c.details.inspection))return ''
+ const {collector:r,history=[],error,task,inspection}=c.details||{}
  const attempts=history.map(row=>{
-  const stats=row.error?'测试失败':row.passed+' 个测试通过，'+row.linked+' 个子页命中'+(c.query.form==='站内查证'?'提问词':'')
+  const probe=row.recovered!=null?'，漏读复测净命中 '+row.recovered+' / '+task.expected:''
+  const count=c.query.form==='项目查证'?probe+(row.repairs?'，补回 '+row.repairs+' 条':''):'，'+row.linked+' 个子页命中'+(c.query.form==='站内查证'?'提问词':'')
+  const stats=row.error?'测试失败':row.passed+' 个测试通过'+count
   const selected=r&&row.revision===r.revision
   return '<div class="evidence"><b>'+E(row.action)+' '+E(row.revision?.slice(0,8))+(selected?' · 本轮采用':'')+'</b><small>'+E(stats)+'</small><p>'+E(row.reason)+'</p>'+(row.error?'<p class="warn">'+E(row.error)+'</p>':'')+'</div>'
  }).join('')
  const status=r?(r.language==='MoonBit'?'MoonFind · MoonBit ':'采集器 ')+E(r.revision.slice(0,8))+' · '+r.passed+' 个测试通过':'本轮未启用采集器'
  const program=r?'<h3>采集程序</h3><pre>'+E(r.program.code.join('\n'))+'</pre><h3>测试样本</h3>'+r.program.tests.map(t=>'<div class="evidence"><code>'+E(t.html)+'</code><p>预期　'+E(t.expect||'无匹配')+'</p></div>').join(''):''
- return '<details class="reader"><summary>'+status+'</summary>'+(task?'<p>'+E(task.gap)+'</p>':'')+attempts+program+(!r&&error?'<p class="warn">'+E(error)+'</p>':'')+'</details>'
+ const scans=inspection?.scans?.map(s=>'<div class="evidence"><small>OCR 待核 · '+url(original(s.url,s.page),'第 '+s.page+' 页')+'</small><pre>'+E(s.excerpt)+'</pre></div>').join('')||''
+ const attached=inspection?.routes?.map(s=>'<div class="evidence">'+url(s.url,s.title)+'</div>').join('')||''
+ const extra=task?.expand?.length?'<p>补查词　'+E(task.expand.join('、'))+'</p>':''
+ const sources=extra+(attached?'<h3>接口选取的附件</h3>'+attached:'')+(scans?'<h3>扫描识别</h3>'+scans:'')
+ return '<details class="reader"><summary>'+status+'</summary>'+(inspection?.advice?'<p>'+E(inspection.advice)+'</p>':'')+(task?'<p>'+E(task.gap)+'</p>':'')+attempts+sources+program+(!r&&error?'<p class="warn">'+E(error)+'</p>':'')+'</details>'
 }
 function accessRows(c,refs){
  const trials=c.details?.trials||[]
- if(!trials.length&&['站内查证','自编采集'].includes(c.query.form))return readerHistory(c)
+ if(!trials.length&&['项目查证','站内查证','自编采集'].includes(c.query.form))return readerHistory(c)
  if(!trials.length)return '<p class="sub">'+(c.failures?'搜索入口不可用，暂用其他资料。':'搜索结果中未找到可读地址。')+'</p>'
  return '<div class="read-list">'+trials.map(r=>{
   if(!/^https:\/\/[A-Za-z0-9.-]+\//.test(r.url))return ''
   const host=r.url.split('/')[2]
-  const source=r.status==='原文'?refs.find(s=>s.url===r.url&&s.kind===c.query.form):null
+  const source=r.status==='原文'?refs.find(s=>s.url===r.url&&s.kind===c.query.form&&(!r.page||s.page===r.page)):null
   const state=source?(c.query.form==='页眉识别'?'OCR 待复核':'引用原文'):r.status==='原文'?'读到原文，未引用':r.status
-  return '<div>'+url(original(r.url,source?.page),host)+'<small class="'+(source?'agree':r.status==='原文'?'':'warn')+'">'+E(state)+'</small></div>'
+  return '<div>'+url(original(r.url,r.page||source?.page),host+(r.page?' · 第 '+r.page+' 页':''))+'<small class="'+(source?'agree':r.status==='原文'?'':'warn')+'">'+E(state)+'</small></div>'
  }).join('')+'</div>'+readerHistory(c)
 }
 function traceDetails(t){
