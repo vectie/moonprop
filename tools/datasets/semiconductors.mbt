@@ -142,7 +142,10 @@ fn validate_chip_evidence(
       continue
     }
     guard kind
-      is ("产品目录"
+      is ("页眉识别"
+      | "原件追读"
+      | "跨站查证"
+      | "产品目录"
       | "环评"
       | "招投标"
       | "客户认证"
@@ -162,6 +165,14 @@ fn validate_chip_evidence(
         @rt.matches(u, "^https://[A-Za-z0-9.-]+/[^\\s<>]*$") &&
         !hash.is_empty() else {
         fail("Missing MoonFind receipt")
+      }
+      if kind is ("跨站查证" | "原件追读" | "页眉识别") {
+        let attempts = @rt.array(@rt.get(check, "details"), "trials")
+        guard attempts.any(row => {
+          row is { "url": String(link), "status": "原文", .. } && link == u
+        }) else {
+          fail("A search result or denied page cannot support a claim")
+        }
       }
       origins.insert(Json([kind, code, u, hash]).stringify())
     }

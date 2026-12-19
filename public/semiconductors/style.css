@@ -78,3 +78,4 @@ nav{gap:clamp(10px,1.6vw,22px)}
 .three .node .pair{width:100%}
 .three .node p{font-size:14px;margin-top:6px}
 .flow details summary p{font-weight:400;color:var(--ink)}
+.read-list{margin:12px 0}.read-list>div{display:flex;justify-content:space-between;align-items:baseline;gap:6px 16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:7px 0}.read-list a{overflow-wrap:anywhere}

@@ -5,7 +5,7 @@ summary: "按供需双方、配套工作与年份复查，区分企业往来、�
 review_status: pending-review
 source_quality: partial
 tags: [query, industry, semiconductor]
-updated_at: 1797697961000
+updated_at: 1797699875000
 ---
 
 # 国内半导体产业链可以追到哪一层
@@ -28,7 +28,7 @@ updated_at: 1797697961000
 
 ## 天德钰 JD79657 的六个环节
 
-MoonTown 从此前读过的披露中选择了这款电子标签驱动芯片。[单品地图](../../public/semiconductors/index.html#product)收录 10 轮、29 个问题、114 次检索。21 个问题的首选来源读取失败且没有命中。改查发行人、跨公司全文或旧文件后，这 21 个问题都有材料返回，12 个留下企业或品类证据。其中 8 个引用了当次替代检索命中的文件，另 4 个复用以前引用的原文。16 条关系中，只有工艺和应用两条直接写明型号，均出自同一份招股书。没有独立双方同时指名该型号的交付证据。
+MoonTown 从此前读过的披露中选择了这款电子标签驱动芯片。[单品地图](../../public/semiconductors/index.html#product)的初始记录共 10 轮、29 个问题、114 次检索。21 个问题的首选来源读取失败且没有命中。改查发行人、跨公司全文或旧文件后，这 21 个问题都有材料返回，12 个留下企业或品类证据。其中 8 个引用了当次替代检索命中的文件，另 4 个复用以前引用的原文。16 条关系中，只有工艺和应用两条直接写明型号，均出自同一份招股书。没有独立双方同时指名该型号的交付证据。
 
 | 环节 | 已查到的事实 | 仍缺的证据 |
 | --- | --- | --- |
@@ -43,7 +43,19 @@ MoonTown 从此前读过的披露中选择了这款电子标签驱动芯片。[�
 
 **同一家公司可以扮演不同角色。** [天德钰第 185 页](https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF#page=185)列向元太科技直销电子标签驱动芯片，2020 年 427.38 万元、2021 年 800.53 万元。[清越科技第 32 页](https://static.cninfo.com.cn/finalpage/2024-07-06/1220542553.PDF#page=32)又列元太科技供应膜片。这两笔业务不能拼成同批物料的去向。无锡威峰的 513.37 万元属于[跨页直销表的 2019 年](https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF#page=186)，早于 JD79657 量产销售。
 
-**单独人工复查。** [Orient Display 产品目录](https://orientdisplay.com/resources/downloads/display-list/)将 SSD1685/JD79657 并列在 2.90 英寸、168 × 384 红色电子纸屏的一行。MoonFind 未成功读取此页，未计入自主研究。它提供了查找模组数据表的方向，尚不证明实际装配或出货。屏幕分辨率和驱动规格应分开核对。
+**单独人工复查。** [Orient Display 产品目录](https://orientdisplay.com/resources/downloads/display-list/)将 SSD1685/JD79657 并列在 2.90 英寸、168 × 384 红色电子纸屏的一行。第 10 轮时系统尚未发现此站。后续自主找到同站目录地址，仍未取得正文。它提供了查找模组数据表的方向，尚不证明实际装配或出货。屏幕分辨率和驱动规格应分开核对。
+
+## JD79657 单品第 11 至 20 轮
+
+[跨站查证](../../public/semiconductors/index.html#product/lookup)记录中，第 11 轮精确搜索完整料号，同时找到了 Orient Display 目录与 GLYN 托管的模组图纸。前者返回 HTTP 403。第 17 轮在线搜索不可用，改用英文制造和厂址词重排旧结果后取得 SEEKINK 官网。10 轮新增 29 个问题，88 次检索。跨站尝试涉及 14 个不同地址，6 个正文匹配，实际引用其中 2 个。第 20 轮累计 41 条关系，3 条直接写明芯片型号。
+
+| 沿原件确认的五项事实 | 能确认到哪一步 |
+| --- | --- |
+| [E027A10 A1 第 6 页](https://www.glyn.com/Daten/DSS/Holitech/Products/Specifications/E027A10-A1.pdf#page=6)的 2.7 英寸电子纸模组图纸标明驱动 IC 为 JD79657。 | 模组有 300 gate × 200 source。芯片规格 200 × 384 另见[天德钰第 144 页](https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF#page=144)。图纸不能证明采购、出货或终端客户。 |
+| [第 16 页](https://www.glyn.com/Daten/DSS/Holitech/Products/Specifications/E027A10-A1.pdf#page=16)列出静电放电条件，接触 ±2 kV、空气 ±6 kV。 | 同页还有高低温运行条件。第 20 轮追读到运输包装跌落顺序、储存和非工作测试的白屏要求。缺实际样品的测试结果。 |
+| [第 12 页注 11-2](https://www.glyn.com/Daten/DSS/Holitech/Products/Specifications/E027A10-A1.pdf#page=12)写明亮度测量仪器 Eye - One Pro Spectrophotometer。 | 第 13 页列反射率计算方法。仪器用于模组光学测量，不能据此推定晶圆制造或封测设备。 |
+| [SEEKINK 官网](https://www.seekink.com/about-us/)列江西、越南产线。[合力泰半年报第 11 页](https://static.cninfo.com.cn/finalpage/2025-08-16/1224500016.PDF#page=11)也称越南是兴泰科技的生产基地。 | 页眉识别提示 Jiangxi Xingtai Technology Inc.，人工看[扉页](https://www.glyn.com/Daten/DSS/Holitech/Products/Specifications/E027A10-A1.pdf#page=1)复核为江西兴泰科技股份有限公司。人工复核官网原页可定位到江西吉安。未查到 E027A10 的厂区分配。 |
+| [天德钰第 188 至 190 页](https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF#page=188)分别披露 BUMP、CP、DieSaw 工段单价和封装测试采购。 | 工段价格与供应商汇总不能逐项匹配。JD79657 只确认 COG，晶圆来源、凸块、测试、切割和贴装的实际承接方待查。 |
 
 ## 第 15 至 26 轮，跨来源核对四层
 

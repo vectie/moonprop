@@ -168,3 +168,21 @@ rejected_facts_count: 0
 wiki_pages_changed_count: 3
 book_changed: yes
 ```
+
+## 2026-12-20 01:04 CST · JD79657 cross-site research
+
+- Added [five findings and their limits](./queries/cn-semiconductors.md) from product rounds 11–20. The module drawing names the chip. The optical instrument belongs to the module specification. The production site for this module remains open.
+- The 29 questions cite five distinct texts across all routes. Of 14 URLs newly returned relative to earlier rounds, three are cited. The separately counted cross-site attempts include blocked and unmatched URLs. Neither Orient Display's blocked page nor the OCR lead adds a confirmed link.
+
+```text
+standing_goal_decision: update
+delta_score: 78
+new_source_count: 3
+next_check_hint: normal
+checked_sources_count: 5
+new_sources_found: 14
+accepted_facts_count: 5
+rejected_facts_count: 0
+wiki_pages_changed_count: 3
+book_changed: yes
+```

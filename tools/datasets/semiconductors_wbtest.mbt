@@ -156,3 +156,41 @@ test "product projection preserves page ownership, exact parts and the differenc
     }
   }
 }
+
+///|
+test "only a successful cross-site read can promote an indexed address" {
+  let url = "https://example.com/driver.pdf"
+  let receipt : Json = {
+    "url": url,
+    "digest": "abc",
+    "code": "web-example.com",
+  }
+  let page = @rt.merge(receipt, {
+    "kind": "跨站查证",
+    "text": "MX03 chip AX301",
+    "page": 3,
+    "issuer": "example.com",
+  })
+  let make = fn(result : String) -> Json {
+    {
+      "checks": [
+        {
+          "details": {
+            "request": { "kind": "跨站查证" },
+            "trials": [{ "url": url, "status": result }],
+            "documents": [receipt],
+          },
+          "hits": [url],
+        },
+      ],
+    }
+  }
+  validate_chip_evidence(make("原文"), [page], "单方", Set([]))
+  try
+    validate_chip_evidence(make("HTTP 403"), [page], "单方", Set([]))
+  catch {
+    _ => return
+  } noraise {
+    _ => fail("Cited a blocked page")
+  }
+}

@@ -8,6 +8,8 @@ MoonProp 的 [v1 底图](../../../raw/domains/industry/cn-semiconductors/v1/mani
 
 - [单品协作网络](../../../public/semiconductors/index.html#product)展示 MoonTown 自主选取的天德钰 JD79657。点企业查相邻关系，点[下游应用](../../../public/semiconductors/index.html#product/5)等环节查看问题、检索失败、替代来源和原文。型号证据单列。虚线只说明企业或品类的往来。逐条核对区保留不能按上下游列顺序画出的关系。
 
+- [跨站查证](../../../public/semiconductors/index.html#product/lookup)保留搜索词、读取状态和原件。第 11 轮从完整料号找到 E027A10 图纸，后续追到测量设备和模组验证条件。拒绝访问的目录和页眉识别线索不作为直接关系。
+
 - [全链关系](../../../public/semiconductors/index.html#matrix)按供给方和使用方角色查具体企业对。[2025 年末](../../../public/semiconductors/index.html#matrix/year)限制到交易方表中报告期末相同的行。跨期、跨企业、跨产品的记录不得直接相乘、相除或相加。
 - [产业链](../../../public/semiconductors/index.html#paths)给出 13 组有来源的局部关系。箭头按供给方到采购方、服务使用方或验证方绘制。可能有多家供应商分别服务同一客户。图中没有把它们互相连起来。实线覆盖历史客户或交易披露。虚线展示协议或验证，状态以原文日期为准。
 - [环节与配套](../../../public/semiconductors/index.html#roles)按 9 组 49 个工作环节检索。企业可扮演多个角色。上下游提示是通用分工，点企业后单独核验实际交易。对材料牌号、工艺、产线、价格、认证、生产地点未知的部分保留空白。
@@ -16,7 +18,7 @@ MoonProp 的 [v1 底图](../../../raw/domains/industry/cn-semiconductors/v1/mani
 
 ## 更新研究记录
 
-[MoonTown 运行说明](../../../../moontown/docs/project/semiconductor-research.md)说明如何续接全图第 27 轮或单品第 10 轮。新会话可从已有企业对转向同页出现的伙伴，继续查产品、工厂、协作和技术演化。双向查证缺一方时保留单方证据。初始矩阵和 CSV 不计后来补充的 7 条原文摘录。
+[MoonTown 运行说明](../../../../moontown/docs/project/semiconductor-research.md)说明如何续接全图第 27 轮或单品第 20 轮。新会话可从已有企业对转向同页出现的伙伴，继续查产品、工厂、协作和技术演化。双向查证缺一方时保留单方证据。初始矩阵和 CSV 不计后来补充的 7 条原文摘录。
 
 [按资料查](../../../public/semiconductors/index.html#research/sources)按网址汇总环评、招投标、产品目录、客户认证、专利和论文元数据。企业页列出各层最近追查。第 15 至 26 轮发现或复用 47 个扩展资料地址，含前期试读。核对后[排除](excluded.json)六篇作者单位不符的论文和一页招聘信息，另补查一份专利申请公开文本。[可复查目录](origins.json)共 41 个网址。原始检索结果用于复盘，筛去的地址不在资料目录中展示。命中数包含重访与部分相关页面。
 

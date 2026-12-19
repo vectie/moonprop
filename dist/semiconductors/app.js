@@ -23,7 +23,7 @@ const kinds=['环评','招投标','产品目录','客户认证','专利','论文
 const excluded=new Set(journal?.excluded||[])
 const medium=k=>k==='论文'?'论文元数据':k
 const typeName=d=>d.kind==='专利'?d.url.endsWith('.pdf')?'专利公开文本':'专利报道':medium(d.kind)
-const original=(u,p)=>/\.pdf($|\?)/i.test(u)?u+'#page='+p:u
+const original=(u,p)=>p&&/\.pdf($|\?)/i.test(u)?u+'#page='+p:u
 const stamp=s=>[s.issuer,s.kind&&!['专利','论文'].includes(s.kind)?s.kind:'',s.date,/\.pdf($|\?)/i.test(s.url)?'第 '+s.page+' 页':''].filter(Boolean).map(E).join(' · ')
 const product=journal?.product
 const stages=['材料','设备','工厂','工艺','验证','下游应用']
@@ -31,9 +31,21 @@ const productTitle=()=>E(product.selection.model)+' · '+E(product.selection.pro
 const productLink=()=>product?'<a href="#product">单品追查　'+E(product.selection.model)+'</a>':''
 const quotes=items=>items.map(s=>'<div class="evidence"><small>'+stamp(s)+'</small>'+url(original(s.url,s.page),s.title)+'<p class="excerpt">'+E(s.text)+'</p></div>').join('')
 const targetName=id=>nodes[id]?.name||product?.steps.flatMap(t=>t.evidence).find(s=>s.code===id)?.issuer||id
+const trackedRead=c=>['跨站查证','原件追读','页眉识别'].includes(c.query.form)
+function accessRows(c,refs){
+ const trials=c.details?.trials||[]
+ if(!trials.length)return '<p class="sub">'+(c.failures?'搜索入口不可用，暂用其他资料。':'搜索结果中未找到可读地址。')+'</p>'
+ return '<div class="read-list">'+trials.map(r=>{
+  if(!/^https:\/\/[A-Za-z0-9.-]+\//.test(r.url))return ''
+  const host=r.url.split('/')[2]
+  const source=r.status==='原文'?refs.find(s=>s.url===r.url&&s.kind===c.query.form):null
+  const state=source?(c.query.form==='页眉识别'?'OCR 待复核':'引用原文'):r.status==='原文'?'读到原文，未引用':r.status
+  return '<div>'+url(original(r.url,source?.page),host)+'<small class="'+(source?'agree':r.status==='原文'?'':'warn')+'">'+E(state)+'</small></div>'
+ }).join('')+'</div>'
+}
 function traceDetails(t){
  const [primary,...alternatives]=t.checks
- const reason=primary.failures&&!primary.hits.length?'首选来源读取不全':!primary.hits.length?'首选来源未命中':''
+ const reason=primary?.failures&&!primary.hits.length?'首选来源读取不全':!primary?.hits.length?'首选来源未命中':''
  const other=alternatives.filter(c=>c.hits.length)
  const alt=reason?'　'+reason+(other.length?'，其他途径找到材料':'，仍未补齐'):''
  return '<article class="panel note"><div class="head"><b>第 '+t.round+' 轮 · '+E(targetName(t.plan.target))+'</b><small>'+E(t.scope)+' · '+E(t.state)+'</small></div>'+
@@ -42,6 +54,7 @@ function traceDetails(t){
  '<details><summary>检索过程'+E(alt)+'</summary>'+t.checks.map((c,i)=>{
   const method=c.index.startsWith('archive')?'原文回查':c.details?medium(c.query.form):i===0?c.query.form:c.query.issuer?c.query.form:'跨公司查询 · '+c.query.form
   const status=(c.failures?'有读取失败　':'')+c.hits.length+' 份命中'
+  if(trackedRead(c))return '<div class="evidence"><b>'+E(c.query.form)+'</b>　'+E(c.details?.search||c.query.issuer)+accessRows(c,t.evidence)+'</div>'
   return '<div class="evidence"><b>'+E(method)+'</b>　'+E(targetName(c.query.issuer))+'<small>'+E(status)+'　'+c.query.terms.map(E).join(' · ')+'</small></div>'
  }).join('')+'</details></article>'
 }
@@ -84,8 +97,14 @@ function productView(id){
  const p=product.selection,stage=stages[+id],steps=product.steps.slice().reverse()
  const links=product.links||[]
  const focus=steps.filter(t=>t.plan.stage===stage)
- const nav='<div class="tags"><a href="#product" class="'+(!stage?'active':'')+'">协作网络</a>'+stages.map((s,i)=>'<a href="#product/'+i+'" class="'+(stage===s?'active':'')+'">'+s+'</a>').join('')+'</div>'
+ const scans=steps.filter(t=>t.checks.some(trackedRead))
+ const access=id==='lookup'
+ const nav='<div class="tags"><a href="#product" class="'+(!access&&!stage?'active':'')+'">协作网络</a>'+stages.map((s,i)=>'<a href="#product/'+i+'" class="'+(stage===s?'active':'')+'">'+s+'</a>').join('')+(scans.length?'<a href="#product/lookup" class="'+(access?'active':'')+'">跨站查证</a>':'')+'</div>'
  const title='<p class="kicker"><a href="#paths">产业链</a>　/　<a href="#research">自主研究</a>　/　单品追查</p>'+heading(productTitle(),journal.epoch+' · '+product.rounds+' 轮 · '+steps.length+' 个问题')+nav
+ if(access&&scans.length)return title+scans.map(t=>{
+  const c=t.checks.find(trackedRead)
+  return '<article class="panel note"><div class="head"><b>第 '+t.round+' 轮 · '+E(c.query.form)+'　'+E(c.details?.search||c.query.issuer)+'</b><a href="#product/'+stages.indexOf(t.plan.stage)+'">'+E(t.plan.stage)+'追查</a></div><div class="inset"><h3>'+E(t.plan.question)+'</h3>'+accessRows(c,t.evidence)+'<p>'+E((t.finding&&!t.evidence.some(s=>s.kind===c.query.form)?'其他材料　':'')+(t.scope==='旁证'?'旁证　':'')+(t.finding||t.gap))+'</p></div></article>'
+ }).join('')
  if(stage)return title+(focus.length?focus.map(traceDetails).join(''):'<p class="inset">尚未开展这一环节的调查。</p>')
  const rows=links.slice().sort((a,b)=>stages.indexOf(a.stage)-stages.indexOf(b.stage))
  const ties=rows.filter(l=>l.scope!=='型号')
@@ -98,7 +117,7 @@ function productView(id){
  return title+'<section class="panel note"><div class="inset"><b>'+party(p.evidence[0].issuer)+'</b>　'+E(p.reason)+'</div><details><summary>选品原文</summary>'+quotes(p.evidence)+'</details></section>'+
  '<div class="three">'+stages.map((s,i)=>{
   const inquiries=steps.filter(t=>t.plan.stage===s)
-  const best=rows.find(l=>l.stage===s&&l.scope==='型号')||inquiries.find(t=>t.scope==='型号')||inquiries.find(t=>t.scope==='品类'||t.scope==='企业')
+  const best=rows.find(l=>l.stage===s&&l.scope==='型号'&&l.evidence.some(e=>e.kind))||rows.find(l=>l.stage===s&&l.scope==='型号')||inquiries.find(t=>t.scope==='型号')||inquiries.find(t=>t.scope==='品类'||t.scope==='企业')
   const hint=best?.item||best?.finding||inquiries[0]?.gap||'尚未追查'
   return '<a class="node" href="#product/'+i+'"><div class="pair"><strong>'+s+'</strong><small class="'+(best?.scope==='型号'?'agree':'warn')+'">'+E(best?.scope||'待查')+'</small></div><p>'+E(hint)+'</p></a>'
  }).join('')+'</div>'+group('直接提到该型号',rows.filter(l=>l.scope==='型号'))+

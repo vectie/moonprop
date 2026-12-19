@@ -2,7 +2,7 @@
 
 ## INDUSTRY-R002 · 国内半导体产业链
 
-沿 [JD79657](../../public/semiconductors/index.html#product) 查具体屏幕的数据表、驱动初始化说明、封测厂客户资料及设备清单。核对完整料号与后缀。不同年份的直销与代理、清越科技模组送样及元太科技的膜片业务暂留在企业和品类层。
+沿 [JD79657](../../public/semiconductors/index.html#product) 查 E027A10 的生产厂区、COG 贴装工序与设备、原始光学测试报告和独立客户采用记录。向上游反查封测厂客户资料及设备清单。核查[跨站查证](../../public/semiconductors/index.html#product/lookup)时，将图纸指定与实际出货分开。核对完整料号与后缀。不同年份的直销与代理、清越科技模组送样及元太科技的膜片业务暂留在企业和品类层。
 
 第 15 至 26 轮补充两项互证。继续核实天德钰预约产能对应的芯片和交付、先锋精科项目投产情况、第一工厂的具名客户。核读[扩展资料](../../public/semiconductors/index.html#research/sources)时，区分专利申请和授权、论文作者单位和量产工厂、招标和中标。
 
