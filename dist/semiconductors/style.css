@@ -87,3 +87,4 @@ nav{gap:clamp(10px,1.6vw,22px)}
 .inventory tr>:not(:first-child){white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
 .inventory summary{display:list-item;overflow:auto}.inventory summary small{margin-left:6px}
 .reader summary+p{margin-top:10px}
+.inventory .compare{overflow-x:auto}.inventory .compare table{min-width:540px}.inventory td small{display:block;color:var(--amber)}.inventory .inset p{margin-top:7px}.reader .read-list span{overflow-wrap:anywhere}

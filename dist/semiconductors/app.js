@@ -111,17 +111,57 @@ function partnerMap(rows,people,focus){
  return '<section class="panel"><div class="head"><h2>上下游协作</h2><small>虚线为企业或品类关系，尚未确认用于 '+E(product.selection.model)+'。点主体查看依据。</small></div>'+
  '<div class="network"><div id="graph" class="graph product-graph" style="grid-template-columns:repeat('+columns+',minmax(0,1fr));min-width:'+columns*184+'px"><svg aria-hidden="true"></svg>'+nodes+'</div></div></section>'
 }
-function inventoryView({table:t,plan,profile,usage,editions,status,reread,lookup}){
+function projectReading(s){
+ if(!s)return ''
+ const facts=s.observed.observations
+ const list=kind=>facts.filter(f=>f.kind===kind)
+ const steps=kind=>[...new Set(list(kind).map(x=>x.group))].map(group=>{
+   const lines=list(kind).filter(x=>x.group===group)
+   return '<details><summary>'+E(group)+'　'+lines.map(x=>E(x.field)).join(' → ')+'</summary>'+
+    lines.map(x=>'<div class="evidence"><b>'+E(x.field)+'</b>　'+url(original(x.source.url,x.source.page),'第 '+x.source.page+' 页')+'<p>'+E(x.value)+'</p></div>').join('')+'</details>'
+ }).join('')
+ const procedure=steps('设计工序'),actual=steps('现场工序')
+ const uncovered=s.comparison?list('设备实装').filter(f=>!s.comparison.items.some(m=>m.actual.includes(facts.indexOf(f)))):facts.filter(f=>['设备实装','设备计划'].includes(f.kind))
+ const scope=list('项目范围').concat(list('验收状态'))
+ const {learned:l,audit:a}=s
+ const last=l.history.findLast(x=>x.improved&&x.revision===l.revision)
+ const prior=l.history.find(x=>x.exact!=null)
+ const reading=last?.hits!=null?'原文正例 '+last.hits+' / '+a.keep.length+'，误选 '+last.falseHits+'，其中留出页命中 '+last.held+' 条。':''
+ const transfer=s.transfer?.covered?'与独立核读的 '+s.transfer.references+' 项对照，程序覆盖 '+s.transfer.covered.length+' 项原文，键和值都一致的有 '+s.transfer.exactFields.length+' 项。'+(prior&&prior.exact<s.transfer.exactFields.length?'本轮改进前有 '+prior.exact+' 项一致。':''):''
+ return (procedure?'<h2 class="section">项目设计工序</h2><section class="panel flow">'+procedure+'</section>':'')+
+  (uncovered.length?'<h2 class="section">其他设备记录</h2><section class="panel flow">'+quotes(uncovered.map(x=>x.source))+'</section>':'')+
+  (actual?'<h2 class="section">现场工序线索</h2><section class="panel flow">'+actual+'</section>':'')+
+  '<section class="panel reader">'+(scope.length?'<details><summary>项目范围和批复原文</summary>'+quotes(scope.map(x=>x.source))+'</details>':'')+
+  '<details><summary>查看新来源与自测记录</summary><p>'+E(s.observed.next)+'</p>'+
+  '<div class="read-list">'+s.routes.trials.filter(t=>t.title).map(t=>'<div>'+(t.status==='读取正文'?url(t.url,t.title):'<span>'+E(t.title)+'</span>')+'<small>'+E(t.status)+'</small></div>').join('')+'</div>'+
+  '<h3>'+E(a.family)+'</h3><p>'+E(reading+transfer)+'</p><p>'+E(a.diagnosis)+'</p>'+
+  (l.code?'<pre>'+E(l.code.join('\n'))+'</pre>':'<p class="warn">本轮没有通过验证的阅读程序。</p>')+'</details></section>'
+}
+function inventoryView({table:t,plan,profile,usage,editions,status,reread,lookup},study){
  const {audit}=usage
  const tableUrl=(page,label)=>url(original(t.source.url,page),label)
+ const report=study?.comparison
+ const c=report?.budgetSource.digest===t.source.digest&&report?.items.length===t.rows.length&&report.items.every((row,i)=>row.name===t.rows[i].name&&row.budget===t.rows[i].count)?report:null
+ const facts=study?.observed.observations||[]
+ const ref=(indices,empty)=>indices.map(i=>{
+   const f=facts[i]
+   return url(original(f.source.url,f.source.page),f.value)
+ }).join(' / ')||empty
  const groups=t.groups.map(g=>{
   const rows=t.rows.filter(r=>r.section===g.name)
   const sum=rows.reduce((n,r)=>n+r.count,0)
   const caption=g.unused?rows.length+' / '+g.rows+' 项 · 待核':rows.length+' 项 · '+sum+' '+E(rows[0]?.unit)
-  const items=rows.map(r=>'<tr><td>'+E(r.name)+'</td><td>'+r.count+' '+E(r.unit)+'</td><td>'+tableUrl(r.page,'第 '+r.page+' 页')+'</td></tr>').join('')
+  const items=rows.map(r=>{
+   const m=c?.items[t.rows.indexOf(r)]
+   const diff=m?.comparison==='名称有差异'?'<small>环评列作 '+E(facts[m.design[0]].field)+'</small>':''
+   return '<tr><td>'+E(r.name)+diff+'</td><td>'+tableUrl(r.page,r.count+' '+r.unit)+'</td>'+(m?'<td>'+ref(m.design,'—')+'</td><td class="'+(m.comparison==='名称数量一致'?'':'warn')+'">'+E(m.comparison)+'</td><td>'+ref(m.actual,'待核')+'</td>':'')+'</tr>'
+  }).join('')
   return '<details><summary>'+E(g.name||'未分组')+'<small>'+caption+'</small></summary>'+(items?
-   '<table><thead><tr><th>设备及规格</th><th>拟购数量</th><th>原表</th></tr></thead><tbody>'+items+'</tbody></table>':'<p>这组明细还未读回。</p>')+'</details>'
+   '<div class="compare"><table><thead><tr><th>设备及规格</th><th>预算</th>'+(c?'<th>环评增量</th><th>对照</th><th>实装线索</th>':'')+'</tr></thead><tbody>'+items+'</tbody></table></div>':'<p>这组明细还未读回。</p>')+'</details>'
  }).join('')
+ const gaps=study?'<p class="warn">'+E(study.observed.gap)+'</p>':''
+ const summary=c?'<p>'+c.equal+' 项名称数量一致，'+c.quantities+' 项数量有差异，'+c.names+' 项名称有差异，'+c.unresolved+' 项待匹配。</p>':''
+ const extra=c?.other.length?'<details><summary>环评中未对应到预算的设备</summary>'+c.other.map(i=>'<p>'+E(facts[i].field)+' '+ref([i],'')+'</p>').join('')+'</details>':''
  const total=t.balanced?'拟购合计 '+t.count+' '+E(t.rows[0].unit):'合计待核 · 已读 '+t.rows.length+' 项'
  const rows=items=>items.map(f=>'<details><summary>'+E(f.claim)+'</summary>'+quotes(f.sources)+'</details>').join('')
  const matches=editions.filter(v=>v.sameRows&&v.balanced&&!v.extra&&!v.missed).length
@@ -129,12 +169,12 @@ function inventoryView({table:t,plan,profile,usage,editions,status,reread,lookup
   '同一组检索词用旧方法读到 '+t.task.read+' 项，本次读到 '+t.rows.length+' 项。另有 '+matches+' 个版本核对一致，同源版本不重复计证。'
  const code=t.collector?.program.code
  const process=reread?.review
- return '<section class="panel note inventory"><div class="inset"><h2>'+E(plan.project)+'</h2><p class="sub">'+E(plan.reason)+'</p></div>'+
-  '<div class="head"><b>设备购置预算</b><span>'+total+'　'+tableUrl(t.totalPage||t.rows[0]?.page,'核对合计')+'</span></div>'+groups+'</section>'+
-  '<h2 class="section">项目进展</h2><section class="panel flow">'+rows(status.findings)+'<p class="inset warn">'+E(status.missing)+'</p></section>'+
-  (process?.findings.length?'<h2 class="section">工序依据</h2><section class="panel flow">'+rows(process.findings)+'<p class="inset warn">'+E(process.missing)+'</p></section>':'')+
+ return '<section class="panel note inventory"><div class="inset"><h2>'+E(plan.project)+'</h2><p class="sub">'+E(plan.reason)+'</p>'+summary+gaps+'</div>'+
+  '<div class="head"><b>'+(c?'逐项核对':'设备购置预算')+'</b><span>'+total+'　'+tableUrl(t.totalPage||t.rows[0]?.page,'核对合计')+'</span></div>'+groups+extra+'</section>'+projectReading(study)+
+  '<h2 class="section">项目进展</h2><section class="panel flow">'+rows(status.findings)+(study?'':'<p class="inset warn">'+E(status.missing)+'</p>')+'</section>'+
+  (process?.findings.length?'<h2 class="section">公司工艺资料</h2><section class="panel flow">'+rows(process.findings)+'<p class="inset warn">'+E(process.missing)+'</p></section>':'')+
   '<section class="panel reader"><details><summary>查看复查过程</summary><p>'+profile.documents+' 份存量资料中，'+profile.pdfs+' 份有 PDF 原件。'+profile.tables+' 张候选表去重后有 '+audit.schedules+' 张，'+audit.rows+' 条明细中有 '+audit.inExcerpts+' 条见于历史摘录。</p><p>'+trail+'</p>'+
-  (lookup.web?.failures?.length||lookup.web?.error?'<p class="warn">跨站检索未完成，仍缺少独立来源。</p>':'')+
+  (!study&&(lookup.web?.failures?.length||lookup.web?.error)?'<p class="warn">跨站检索未完成，仍缺少独立来源。</p>':'')+
   (reread?.error?'<p class="warn">'+E(reread.error)+'</p>':'')+
   '<div class="read-list">'+editions.map(v=>'<div>'+url(original(v.url,v.page),v.date+' · 第 '+v.page+' 页')+'<span>'+(!v.sameRows?'版本有差异':v.matched+' 项匹配')+'</span></div>').join('')+'</div>'+
   (code?'<h3>MoonFind 采集器</h3><pre>'+E(code.join('\n'))+'</pre>':'')+'</details></section>'
@@ -145,11 +185,11 @@ function productView(id){
  const links=product.links||[]
  const focus=steps.filter(t=>t.plan.stage===stage)
  const scans=steps.filter(t=>t.checks.some(trackedRead))
- const inventory=id==='inventory'&&product.inventory
+ const inventory=id==='inventory'&&(product.inventory||product.study)
  const access=id==='lookup'
- const nav='<div class="tags"><a href="#product" class="'+(!access&&!inventory&&!stage?'active':'')+'">协作网络</a>'+stages.map((s,i)=>'<a href="#product/'+i+'" class="'+(stage===s?'active':'')+'">'+s+'</a>').join('')+(product.inventory?'<a href="#product/inventory" class="'+(inventory?'active':'')+'">设备明细</a>':'')+(scans.length?'<a href="#product/lookup" class="'+(access?'active':'')+'">跨站查证</a>':'')+'</div>'
+ const nav='<div class="tags"><a href="#product" class="'+(!access&&!inventory&&!stage?'active':'')+'">协作网络</a>'+stages.map((s,i)=>'<a href="#product/'+i+'" class="'+(stage===s?'active':'')+'">'+s+'</a>').join('')+((product.inventory||product.study)?'<a href="#product/inventory" class="'+(inventory?'active':'')+'">设备明细</a>':'')+(scans.length?'<a href="#product/lookup" class="'+(access?'active':'')+'">跨站查证</a>':'')+'</div>'
  const title='<p class="kicker"><a href="#paths">产业链</a>　/　<a href="#research">自主研究</a>　/　单品追查</p>'+heading(productTitle(),journal.epoch+' · '+product.rounds+' 轮 · '+steps.length+' 个问题')+nav
- if(inventory)return title+inventoryView(inventory)
+ if(inventory)return title+(product.inventory?inventoryView(product.inventory,product.study):'<p class="warn">'+E(product.study.observed.gap)+'</p>'+projectReading(product.study))
  if(access&&scans.length)return title+scans.map(t=>{
   const c=t.checks.find(trackedRead)
   return '<article class="panel note"><div class="head"><b>第 '+t.round+' 轮 · '+E(c.query.form)+'　'+E(c.details?.search||c.query.issuer)+'</b><a href="#product/'+stages.indexOf(t.plan.stage)+'">'+E(t.plan.stage)+'追查</a></div><div class="inset"><h3>'+E(t.plan.question)+'</h3>'+accessRows(c,t.evidence)+'<p>'+E((t.finding&&!t.evidence.some(s=>s.kind===c.query.form)?'其他材料　':'')+(t.scope==='旁证'?'旁证　':'')+(t.finding||t.gap))+'</p></div></article>'

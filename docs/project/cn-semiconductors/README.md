@@ -17,6 +17,14 @@ MoonProp 的 [v1 底图](../../../raw/domains/industry/cn-semiconductors/v1/mani
 - [区域样本](../../../public/semiconductors/index.html#regions)采用 19 份地方报道、项目名录、规划等，链接到相关企业供追查。企业登记地址仅保留省级信息。当地规划、在建工程、现场验证和产线量产分开理解。
 - [探索缺口](../../../public/semiconductors/index.html#gaps)保留 MoonTown 两轮对话结果、失联主体、样本范围和导出表。另见[研究笔记](../../../wiki/queries/cn-semiconductors.md)。
 
+## 自主研读与实际建设核对
+
+第 33 轮之后，MoonTown 向 MoonFind 发送 `{"kind":"自主研读","subject":"JD79657"}`。本轮承接存量复查提出的项目和问题。早期曾用外部检索接口比对可发现性，正式运行的检索记录中没有外部结果接力。MoonFind 自行从搜狗取得公示标题，转到属地政府环评公示、附件及扬州市生态环境局批复。[项目核对](../../../wiki/queries/cn-semiconductors.md#jd79657-项目环评与实装核对)列明依据和待查的竣工验收资料。
+
+- 打开[设备明细](../../../public/semiconductors/index.html#product/inventory)按组核对预算、环评变化量和实装线索。下载[逐项对照](equipment-comparison.csv)及[设计工序](design-process.csv)。未核实的数量不能记作零。
+- [研究记录](research.json)的 `product.study.observed` 是按原文位置回查的 46 条记录，包括 20 项设备计划、15 道设计工序、10 项项目范围和 1 条验收要求。它们来自两份原件。设备预算在核读后加入对照。未发现实际装机或现场工序的直接证据。
+- `learned` 记录 MoonClaw 生成的 MoonBit 源码、试验和复用，`transfer` 给出对照到上述 46 条的下标。隔离复制已存原件、会话及草稿，禁用新增模型调用后[两次实测](study-replay.json)，先复测旧稿，再复用程序。正式工作区在一次生成超时后自行修订并复用另一版本，得到相同对照结果。覆盖的原文区间从 24 增至 30 条，键值相符从 14 增至 24 条，包括 18 项设备和 6 道工序。旧样本 14 个正例命中 11 个，留出页命中 1 个，另误选 1 个。仍有 22 条键值没有精确重现。编程会话可观察未标注的新资料，独立会话对照也会反馈缺失类别。这组数字只衡量当前批次，不代表其他文档的准确率。
+
 ## 单品设备复查
 
 第 32 轮后的[设备明细](../../../public/semiconductors/index.html#product/inventory)把 24 行原始清单、项目进展与公司工艺分开。可下载[拟购设备 CSV](equipment-budget.csv)。本次不增加底图边，也不将项目、机台或工艺自动写入型号关系。

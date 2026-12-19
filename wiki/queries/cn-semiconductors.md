@@ -5,7 +5,7 @@ summary: "按供需双方、配套工作与年份复查，区分企业往来、�
 review_status: pending-review
 source_quality: partial
 tags: [query, industry, semiconductor]
-updated_at: 1797708066000
+updated_at: 1797710174000
 ---
 
 # 国内半导体产业链可以追到哪一层
@@ -124,6 +124,24 @@ MoonFind 首次补查下载了审核问询回复，返回的摘录没有覆盖�
 **实际建设。** [募集说明书](https://static.cninfo.com.cn/finalpage/2024-08-05/1220791445.PDF#page=217)将实施主体和地址对应到江苏汇成光电有限公司、扬州高新区金荣路 19 号。该项目工程进度从 [2023 年末的 25%](https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF#page=39)升到 [2024 年末的 73.73%](https://static.cninfo.com.cn/finalpage/2025-03-28/1222924742.PDF#page=38)，[2026 年半年报第 29 页](https://static.cninfo.com.cn/finalpage/2026-08-13/1225469610.PDF#page=29)列 100%。复核同表，半年内转入固定资产 777.37 万元。[结项公告](https://static.cninfo.com.cn/finalpage/2026-06-30/1225396961.PDF#page=1)涉及两项扩能与补流，[专项报告](https://static.cninfo.com.cn/finalpage/2026-08-13/1225469608.PDF#page=7)列本项目达到预定可使用状态的时间为 2026 年 6 月。[半年报第 154 页](https://static.cninfo.com.cn/finalpage/2026-08-13/1225469610.PDF#page=154)另列在安装设备余额，没有逐项归属。不能由此计算机台安装完成率。
 
 **工序。** 回查[汇成股份招股书第 114 至 116 页](https://static.cninfo.com.cn/finalpage/2022-08-12/1214276795.PDF#page=114)，公司 CP 工序用测试设备和探针台逐粒电测，标记不合格晶粒。COG 经过覆膜、背磨、去膜切割、UV 清洗、挑拣入盘及目检，后续玻璃接合由面板或模组厂完成。COF 则把金凸块接合到卷带内引脚，填胶烘烤、刻号、检测和整卷包装。这是公司工艺说明。跨站检索仍受限，尚无可逐行核对的项目实际建设对照表、设备验收记录或 JD79657 的批次流转记录。
+
+## JD79657 项目环评与实装核对
+
+[天德钰招股书第 144 页](https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF#page=144)将 JD79657 的封装方式列为 COG。第 33 轮复查仍未找到这个型号的贴装方或厂内批次。封装方式相符只能缩小查证范围。
+
+**第 33 轮后，能核对两个版本的计划，仍缺现场凭证。** 江苏汇成光电有限公司在扬州高新区金荣路 19 号实施 12 吋晶圆测试与覆晶封装扩能项目，代码 2306-321003-07-02-182816。[环评公示附件](https://www.hj.gov.cn/zfxxgk/zjdzfxxgk/yzgxqchjd/fdzdgknr/tzgg/art/2023/art_f78bf36fed894adeaa0c1a173e0fdc54.html)将三组工艺放在 [2 号生产厂房的现有或闲置区域](https://www.hj.gov.cn/cms_files/filemanager/837460888/attach/20249/29456bba1f5a404ab125d78135fc44c7.pdf#page=27)。这里按三组工序对照，不能据此认定有三栋独立厂房。
+
+[环评表 2-2](https://www.hj.gov.cn/cms_files/filemanager/837460888/attach/20249/29456bba1f5a404ab125d78135fc44c7.pdf#page=19)预计全厂封测设备从 470 增至 738 台／套。对照 [2024 年设备预算](https://static.cninfo.com.cn/finalpage/2024-05-14/1220042246.PDF#page=43)，两者都增加 268 台／套。对照只使用环评的变化量。下表中的数量顺序为预算、环评。
+
+| 工序组 | 预算项 / 环评项 | 两份计划各自增量 | 逐项核对 |
+| --- | ---: | ---: | --- |
+| CP 晶圆测试 | 5 / 3 | 150 | P-N4 一致。P-IK 为 1、2，P-UF 为 40、110。环评未单列 PROBER-N4 70 台和 Descum 1 台。 |
+| COG 玻璃覆晶 | 14 / 12 | 94 | 9 项一致。G-AI 为 1、4，G-DS 为 22、27。G-CW 各 1 台，预算写涂布机，环评写研磨机。环评未单列 TrayAOI 3 台和 G-LS 5 台。 |
+| COF 薄膜覆晶 | 5 / 5 | 24 | F-N3、F-IB、F-MK、F-OV、F-PT 的名称、型号和数量均一致。 |
+
+[24 项设备对照](../../docs/project/cn-semiconductors/equipment-comparison.csv)中，15 项一致、4 项数量不同、1 项同型号异名、4 项未匹配。差额相同不能证明替代采购或设备合并。[15 道设计工序](../../docs/project/cn-semiconductors/design-process.csv)据[环评第 27 至 30 页](https://www.hj.gov.cn/cms_files/filemanager/837460888/attach/20249/29456bba1f5a404ab125d78135fc44c7.pdf#page=27)整理。晶圆测试筛选、标记与外检，玻璃覆晶段检验、研磨、切割、选晶及外检，随后部分产品进入薄膜覆晶段，经进料检验、内引脚接合、填胶、烘烤、刻印、测试及外检。现场工序和设备编号仍未核实。
+
+**验收公示与原件。** MoonFind 在两个检索接口暂停时经搜狗自行找到了[江苏卓环的公示地址](https://zhuohuan-ep.com/mes/18_908)。原站未返回可读正文，存档接口也未返回可核实副本。另行检索的索引摘要有“汇成光电验收（公示稿）”字样，发布日期与公示期起始年份冲突，未用作验收日期。[扬环审批〔2023〕05-51 号](https://hj.yangzhou.gov.cn/zfxxgk/bmzfxxgk/sthjj/fdzdgknr/ywgz/pfgg/art/2023/art_8ed51bef22c14f41bc2c7d41f237475e.html)要求组织验收。[募集资金项目结项公告](https://static.cninfo.com.cn/finalpage/2026-06-30/1225396961.PDF#page=1)支持项目进展。这两份材料均不能代替分期验收的实际建设对照表和监测工况。还需要完整料号和生产批次才能证明 JD79657 经由这些设备。
 
 ## 第 15 至 26 轮，跨来源核对四层
 

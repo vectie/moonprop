@@ -1,0 +1,222 @@
+[
+  {
+    "model": "JD79657",
+    "day": "2026-12-20",
+    "fingerprint": "6482f716aeeb373b4cb907292e1cef04349ddfec5c8117aacf65908255568beb",
+    "action": {
+      "revision": "9e70389a328bfab4f2aab45f66a3d53ccc199c0a94d2fa0bef4d01f5427c8e95",
+      "action": "复测",
+      "tests": 13,
+      "hits": 11,
+      "falseHits": 1,
+      "held": 1,
+      "improved": true,
+      "covered": 30,
+      "exact": 24,
+      "target": "4dc3848b39cf4614c62d9b03a3b8fc3cff23f2669dac1a7cea677d138426c974"
+    },
+    "transfer": {
+      "references": 46,
+      "covered": [
+        2,
+        3,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        36,
+        38,
+        43,
+        44,
+        45
+      ],
+      "exactFields": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        36,
+        38,
+        43,
+        44
+      ],
+      "missing": [
+        "项目范围 10",
+        "设备计划 2",
+        "设计工序 9",
+        "验收状态 1"
+      ],
+      "documents": [
+        5,
+        8,
+        1,
+        2,
+        3,
+        0,
+        6
+      ]
+    },
+    "comparison": {
+      "other": [],
+      "equal": 15,
+      "quantities": 4,
+      "names": 1,
+      "unresolved": 4
+    },
+    "evidence": [
+      {
+        "url": "https://hj.yangzhou.gov.cn/zfxxgk/bmzfxxgk/sthjj/fdzdgknr/ywgz/pfgg/art/2023/art_8ed51bef22c14f41bc2c7d41f237475e.html",
+        "digest": "5707b17f3f719d029db71086236c06ad1270b82a6bc0a7d5cc4e538367cd9da3"
+      },
+      {
+        "url": "https://www.hj.gov.cn/cms_files/filemanager/837460888/attach/20249/29456bba1f5a404ab125d78135fc44c7.pdf",
+        "digest": "ec1b9e3eddbe4e09670a571ff7af061a94ab044d5c4c9cd57fb99e637e9fd749"
+      }
+    ]
+  },
+  {
+    "model": "JD79657",
+    "day": "2026-12-20",
+    "fingerprint": "6482f716aeeb373b4cb907292e1cef04349ddfec5c8117aacf65908255568beb",
+    "action": {
+      "revision": "9e70389a328bfab4f2aab45f66a3d53ccc199c0a94d2fa0bef4d01f5427c8e95",
+      "action": "复用",
+      "tests": 13,
+      "hits": 11,
+      "falseHits": 1,
+      "held": 1,
+      "improved": true,
+      "covered": 30,
+      "exact": 24,
+      "target": "4dc3848b39cf4614c62d9b03a3b8fc3cff23f2669dac1a7cea677d138426c974"
+    },
+    "transfer": {
+      "references": 46,
+      "covered": [
+        2,
+        3,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        36,
+        38,
+        43,
+        44,
+        45
+      ],
+      "exactFields": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        36,
+        38,
+        43,
+        44
+      ],
+      "missing": [
+        "项目范围 10",
+        "设备计划 2",
+        "设计工序 9",
+        "验收状态 1"
+      ],
+      "documents": [
+        5,
+        8,
+        1,
+        2,
+        3,
+        0,
+        6
+      ]
+    },
+    "comparison": {
+      "other": [],
+      "equal": 15,
+      "quantities": 4,
+      "names": 1,
+      "unresolved": 4
+    },
+    "evidence": [
+      {
+        "url": "https://hj.yangzhou.gov.cn/zfxxgk/bmzfxxgk/sthjj/fdzdgknr/ywgz/pfgg/art/2023/art_8ed51bef22c14f41bc2c7d41f237475e.html",
+        "digest": "5707b17f3f719d029db71086236c06ad1270b82a6bc0a7d5cc4e538367cd9da3"
+      },
+      {
+        "url": "https://www.hj.gov.cn/cms_files/filemanager/837460888/attach/20249/29456bba1f5a404ab125d78135fc44c7.pdf",
+        "digest": "ec1b9e3eddbe4e09670a571ff7af061a94ab044d5c4c9cd57fb99e637e9fd749"
+      }
+    ]
+  }
+]

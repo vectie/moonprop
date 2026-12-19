@@ -258,3 +258,21 @@ rejected_facts_count: 2
 wiki_pages_changed_count: 3
 book_changed: yes
 ```
+
+## 2026-12-20 04:01 CST · JD79657 project assessment and equipment comparison
+
+- Checked 12 candidate addresses. Eight returned readable material. The [comparison](./queries/cn-semiconductors.md#jd79657-项目环评与实装核对) uses the district assessment and the municipal approval. The notice and archive search did not supply the acceptance report.
+- Compared [24 budget items](../docs/project/cn-semiconductors/equipment-comparison.csv) and [15 design steps](../docs/project/cn-semiconductors/design-process.csv). Kept actual installations and JD79657 batch attribution open. [Two runs without fresh model calls](../docs/project/cn-semiconductors/study-replay.json) reproduced the same field matches as the live study.
+
+```text
+standing_goal_decision: update
+delta_score: 60
+new_source_count: 2
+next_check_hint: normal
+checked_sources_count: 12
+new_sources_found: 8
+accepted_facts_count: 46
+rejected_facts_count: 0
+wiki_pages_changed_count: 3
+book_changed: yes
+```

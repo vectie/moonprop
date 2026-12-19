@@ -348,6 +348,75 @@ fn validate_inventory(report : Json, model : String) -> Unit raise {
 }
 
 ///|
+fn validate_study(report : Json, model : String) -> Unit raise {
+  guard report
+    is {
+      "model": String(part),
+      "observed": { "observations": Array(records), .. },
+      "routes": { "trials": Array(trials), .. },
+      "learned": { "history": Array(_), .. },
+      "audit": { "keep": Array(_), .. },
+      ..
+    } &&
+    part == model else {
+    fail("Mismatched reading")
+  }
+  for r in records {
+    guard r
+      is { "source": source, "field": String(key), "value": String(value), .. } &&
+      !key.is_blank() &&
+      !value.is_blank() &&
+      !@rt.text(source, "text").is_blank() else {
+      fail("Uncited reading")
+    }
+    inventory_link(source)
+  }
+  for t in trials {
+    if t is { "status": "读取正文", .. } {
+      inventory_link(t)
+    }
+  }
+  fn verify_refs(refs : Array[Json], kind : String) -> Unit raise {
+    for entry in refs {
+      guard entry is Number(n, ..) &&
+        n >= 0 &&
+        n < records.length().to_double() &&
+        n.to_int().to_double() == n &&
+        @rt.text(records[n.to_int()], "kind") == kind else {
+        fail("Misclassified equipment reference")
+      }
+    }
+  }
+  if report is { "comparison": comp, .. } && !(comp is Null) {
+    guard comp
+      is {
+        "items": Array(items),
+        "other": Array(other),
+        "budgetSource": source,
+        ..
+      } else {
+      fail("Missing equipment comparison")
+    }
+    inventory_link(source)
+    verify_refs(other, "设备计划")
+    for i, item in items {
+      guard item
+        is {
+          "index": Number(n, ..),
+          "design": Array(design),
+          "actual": Array(actual),
+          ..
+        } &&
+        i.to_double() == n else {
+        fail("Missing comparison row")
+      }
+      verify_refs(design, "设备计划")
+      verify_refs(actual, "设备实装")
+    }
+  }
+}
+
+///|
 fn validate_product(product : Json) -> Unit raise {
   if product is Null {
     return
@@ -366,6 +435,9 @@ fn validate_product(product : Json) -> Unit raise {
   }
   if product is { "inventory": report, .. } && !(report is Null) {
     validate_inventory(report, model)
+  }
+  if product is { "study": report, .. } && !(report is Null) {
+    validate_study(report, model)
   }
   let origins = Set([])
   validate_chip_evidence(

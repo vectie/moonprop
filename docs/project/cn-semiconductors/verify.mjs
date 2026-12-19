@@ -23,6 +23,30 @@ for(const [file,n] of [['relations',edges.length],['unresolved',s.masked+s.unres
 assert.equal(regions.length,s.regions)
 const reviewed=JSON.parse(read('reviewed.json'))
 const journal=JSON.parse(read('research.json'))
+const study=journal.product?.study
+if(study?.comparison){
+  const {observed:{observations:facts},comparison:c}=study
+  const table=journal.product.inventory.table
+  assert.equal(study.model,journal.product.selection.model)
+  assert.equal(c.budgetSource.digest,table.source.digest)
+  assert.equal(c.items.length,table.rows.length)
+  const supported=new Set(study.routes.trials.filter(t=>t.status==='读取正文').map(t=>t.url+' '+t.digest))
+  const fold=s=>s.replace(/\s/g,'').toLowerCase()
+  for(const {source:s,field,value} of facts){
+    assert(supported.has(s.url+' '+s.digest))
+    for(const token of [field,value])assert(fold(s.text).includes(fold(token)))
+  }
+  for(const [i,m] of c.items.entries()){
+    assert.equal(m.index,i)
+    assert.equal(m.name,table.rows[i].name)
+    assert.equal(m.budget,table.rows[i].count)
+    for(const id of m.design)assert.equal(facts[id].kind,'设备计划')
+    for(const id of m.actual)assert.equal(facts[id].kind,'设备实装')
+  }
+  assert.equal(c.equal+c.names+c.quantities+c.unresolved,c.items.length)
+  assert.equal(new Set(c.items.flatMap(m=>m.design).concat(c.other)).size,facts.filter(f=>f.kind==='设备计划').length)
+  console.log(c.items.length+' budget rows checked against '+facts.length+' cited observations')
+}
 for(const e of reviewed)assert(journal.notes.some(n=>n.evidence.some(s=>s.url+'#page='+s.page===e.url)),e.url)
 const paths=[...read('app.js').matchAll(/^ \['([^']+)','([^']+)','([^']+)','([^']+)',/gm)]
 assert(paths.length>=13)

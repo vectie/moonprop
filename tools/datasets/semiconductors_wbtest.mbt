@@ -359,3 +359,62 @@ test "equipment report is scoped to one product and retains the sum and source" 
     }
   }
 }
+
+///|
+test "planned equipment cannot appear in the installed column or come from a search hit" {
+  let source : Json = {
+    "url": "https://example.org/project.pdf",
+    "text": "预计购入 12 台",
+    "digest": "a".repeat(64),
+  }
+  let plan : Json = {
+    "source": source,
+    "kind": "设备计划",
+    "field": "预计购入",
+    "value": "12",
+  }
+  let report : Json = {
+    "model": "XYZ",
+    "audit": { "keep": [] },
+    "routes": { "trials": [] },
+    "learned": { "history": [] },
+    "observed": { "observations": [plan] },
+    "comparison": {
+      "items": [{ "index": 0, "design": [0], "actual": [] }],
+      "other": [],
+      "budgetSource": source,
+    },
+  }
+  validate_study(report, "XYZ")
+  for
+    bad in [
+      @rt.merge(report, { "model": "OTHER" }),
+      @rt.merge(report, {
+        "routes": {
+          "trials": [{ "status": "读取正文", "title": "摘要" }],
+        },
+      }),
+      @rt.merge(report, {
+        "comparison": {
+          "items": [{ "index": 0, "design": [], "actual": [0] }],
+          "other": [],
+          "budgetSource": source,
+        },
+      }),
+      @rt.merge(report, {
+        "observed": {
+          "observations": [
+            @rt.merge(plan, {
+              "source": @rt.merge(source, { "url": "javascript:alert(0)" }),
+            }),
+          ],
+        },
+      }),
+    ] {
+    try validate_study(bad, "XYZ") catch {
+      _ => continue
+    } noraise {
+      _ => fail("Invalid reading passed")
+    }
+  }
+}

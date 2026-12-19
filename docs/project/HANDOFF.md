@@ -1,5 +1,9 @@
 # MoonProp Engineering Handoff
 
+## 2026-12-20 · Compare independent readings before inferring installation
+
+Equal totals in a procurement budget and a project’s environmental assessment can hide conflicting quantities and device names. Use the incremental column, keep plan and on-site references separate and match the prior budget digest and row order before showing a comparison. The publication title and a regulator’s requirement to organize an acceptance review cannot establish the actual installed machinery.
+
 ## 2026-12-20 · Separate equipment budgets, plant progress and process scope
 
 A project can report 100% engineering progress and transfer assets during the same period without naming installed machines. Keep company process steps, the project budget and site records separate. Compare mirrored tables by ordered rows before counting them. The live archive test found 11 historical line matches across editions even though the latest edition had none.
