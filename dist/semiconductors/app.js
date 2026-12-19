@@ -25,6 +25,85 @@ const medium=k=>k==='论文'?'论文元数据':k
 const typeName=d=>d.kind==='专利'?d.url.endsWith('.pdf')?'专利公开文本':'专利报道':medium(d.kind)
 const original=(u,p)=>/\.pdf($|\?)/i.test(u)?u+'#page='+p:u
 const stamp=s=>[s.issuer,s.kind&&!['专利','论文'].includes(s.kind)?s.kind:'',s.date,/\.pdf($|\?)/i.test(s.url)?'第 '+s.page+' 页':''].filter(Boolean).map(E).join(' · ')
+const product=journal?.product
+const stages=['材料','设备','工厂','工艺','验证','下游应用']
+const productTitle=()=>E(product.selection.model)+' · '+E(product.selection.product)
+const productLink=()=>product?'<a href="#product">单品追查　'+E(product.selection.model)+'</a>':''
+const quotes=items=>items.map(s=>'<div class="evidence"><small>'+stamp(s)+'</small>'+url(original(s.url,s.page),s.title)+'<p class="excerpt">'+E(s.text)+'</p></div>').join('')
+const targetName=id=>nodes[id]?.name||product?.steps.flatMap(t=>t.evidence).find(s=>s.code===id)?.issuer||id
+function traceDetails(t){
+ const [primary,...alternatives]=t.checks
+ const reason=primary.failures&&!primary.hits.length?'首选来源读取不全':!primary.hits.length?'首选来源未命中':''
+ const other=alternatives.filter(c=>c.hits.length)
+ const alt=reason?'　'+reason+(other.length?'，其他途径找到材料':'，仍未补齐'):''
+ return '<article class="panel note"><div class="head"><b>第 '+t.round+' 轮 · '+E(targetName(t.plan.target))+'</b><small>'+E(t.scope)+' · '+E(t.state)+'</small></div>'+
+ '<div class="inset"><h3>'+E(t.plan.question)+'</h3>'+(t.finding?'<p>'+E(t.finding)+'</p>':'')+'<p class="sub">待查　'+E(t.gap)+'</p></div>'+
+ (t.evidence.length?'<details><summary>查看依据 · '+t.evidence.length+' 条</summary>'+quotes(t.evidence)+'</details>':'')+
+ '<details><summary>检索过程'+E(alt)+'</summary>'+t.checks.map((c,i)=>{
+  const method=c.index.startsWith('archive')?'原文回查':c.details?medium(c.query.form):i===0?c.query.form:c.query.issuer?c.query.form:'跨公司查询 · '+c.query.form
+  const status=(c.failures?'有读取失败　':'')+c.hits.length+' 份命中'
+  return '<div class="evidence"><b>'+E(method)+'</b>　'+E(targetName(c.query.issuer))+'<small>'+E(status)+'　'+c.query.terms.map(E).join(' · ')+'</small></div>'
+ }).join('')+'</details></article>'
+}
+function party(label){
+ const n=part(label)
+ return n?link(n.id):E(label)
+}
+function partnerMap(rows,people,focus){
+ if(rows.length<2)return ''
+ const pos=new Map(people.map(n=>[n,0]))
+ // Only draw adjacent ranks. Cross-rank or cyclic observations remain in the evidence list.
+ for(let pass=0;pass<people.length;pass++){
+  let changed=false
+  for(const {from,to} of rows)if(pos.get(to)<=pos.get(from)){pos.set(to,pos.get(from)+1);changed=true}
+  if(!changed)break
+  if(pass===people.length-1)return ''
+ }
+ // Keep a direct supplier beside its customer even if a second supplier has
+ // a longer upstream chain. Work backwards so whole branches move together.
+ for(const n of [...people].sort((a,b)=>pos.get(b)-pos.get(a))){
+  const targets=rows.filter(r=>r.from===n).map(r=>pos.get(r.to))
+  if(targets.length)pos.set(n,Math.min(...targets)-1)
+ }
+ const columns=1+Math.max(...pos.values())
+ if(columns>6)return ''
+ const index=n=>'actor'+people.indexOf(n)
+ const direct=rows.filter(r=>pos.get(r.to)===pos.get(r.from)+1)
+ activeGraph=direct.map(r=>[index(r.from),index(r.to)])
+ const nodes=Array.from({length:columns},(_,i)=>'<div class="stack">'+people.filter(n=>pos.get(n)===i).map(n=>{
+  const matches=direct.filter(l=>l.from===n||l.to===n)
+  if(!matches.length)return ''
+  const label=[...new Set(matches.map(l=>l.stage))].join(' · ')
+  return '<a data-id="'+index(n)+'" class="node'+(focus===n?' focus':'')+'" href="#product/party-'+people.indexOf(n)+'"><strong>'+E(n)+'</strong><small>'+E(label)+'</small></a>'
+ }).join('')+'</div>').join('')
+ return '<section class="panel"><div class="head"><h2>上下游协作</h2><small>虚线为企业或品类关系，尚未确认用于 '+E(product.selection.model)+'。点主体查看依据。</small></div>'+
+ '<div class="network"><div id="graph" class="graph product-graph" style="grid-template-columns:repeat('+columns+',minmax(0,1fr));min-width:'+columns*184+'px"><svg aria-hidden="true"></svg>'+nodes+'</div></div></section>'
+}
+function productView(id){
+ if(!product)return heading('单品追查','尚未选定产品')+'<a href="#research">返回自主研究</a>'
+ const p=product.selection,stage=stages[+id],steps=product.steps.slice().reverse()
+ const links=product.links||[]
+ const focus=steps.filter(t=>t.plan.stage===stage)
+ const nav='<div class="tags"><a href="#product" class="'+(!stage?'active':'')+'">协作网络</a>'+stages.map((s,i)=>'<a href="#product/'+i+'" class="'+(stage===s?'active':'')+'">'+s+'</a>').join('')+'</div>'
+ const title='<p class="kicker"><a href="#paths">产业链</a>　/　<a href="#research">自主研究</a>　/　单品追查</p>'+heading(productTitle(),journal.epoch+' · '+product.rounds+' 轮 · '+steps.length+' 个问题')+nav
+ if(stage)return title+(focus.length?focus.map(traceDetails).join(''):'<p class="inset">尚未开展这一环节的调查。</p>')
+ const rows=links.slice().sort((a,b)=>stages.indexOf(a.stage)-stages.indexOf(b.stage))
+ const ties=rows.filter(l=>l.scope!=='型号')
+ const people=[...new Set(ties.flatMap(l=>[l.from,l.to]))]
+ const actor=/^party-\d+$/.test(id)?people[+id.slice(6)]:''
+ const group=(name,list)=>!list.length?'':'<h2 class="section">'+name+'</h2><section class="panel flow">'+list.map(l=>
+  '<details><summary><span>'+E(l.from)+'　→　'+E(l.to)+'</span><small>'+E(l.scope)+' · '+E(l.state)+'</small><p>'+E(l.item)+'</p></summary>'+
+  '<p class="sub">'+party(l.from)+' → '+party(l.to)+'　<a href="#product/'+stages.indexOf(l.stage)+'">查看'+E(l.stage)+'追查</a></p>'+quotes(l.evidence)+'</details>').join('')+'</section>'
+ if(actor)return title+group(E(actor)+' · 相关依据',ties.filter(l=>l.from===actor||l.to===actor))+'<a href="#product">返回协作网络</a>'
+ return title+'<section class="panel note"><div class="inset"><b>'+party(p.evidence[0].issuer)+'</b>　'+E(p.reason)+'</div><details><summary>选品原文</summary>'+quotes(p.evidence)+'</details></section>'+
+ '<div class="three">'+stages.map((s,i)=>{
+  const inquiries=steps.filter(t=>t.plan.stage===s)
+  const best=rows.find(l=>l.stage===s&&l.scope==='型号')||inquiries.find(t=>t.scope==='型号')||inquiries.find(t=>t.scope==='品类'||t.scope==='企业')
+  const hint=best?.item||best?.finding||inquiries[0]?.gap||'尚未追查'
+  return '<a class="node" href="#product/'+i+'"><div class="pair"><strong>'+s+'</strong><small class="'+(best?.scope==='型号'?'agree':'warn')+'">'+E(best?.scope||'待查')+'</small></div><p>'+E(hint)+'</p></a>'
+ }).join('')+'</div>'+group('直接提到该型号',rows.filter(l=>l.scope==='型号'))+
+ partnerMap(ties,people,p.evidence[0].issuer)+group('逐条核对',ties)
+}
 function sourceView(id){
  const selected=kinds.find((_,i)=>id==='source-'+i)
  const chosen=selected?[selected]:kinds
@@ -92,7 +171,7 @@ function research(id){
  const count=new Set(sub.flatMap(n=>n.evidence.map(s=>s.digest))).size
  const buttons=[['all','全部'],...layers.map((l,i)=>[String(i),l]),['sources','按资料查'],['cross','跨主体对照'],['confirmed','同一事实互证'],['leads','沿新线索追查']]
  return heading(scoped?E(mentioned.get(org)||nodes[org]?.name)+' · 自主研究':'自主研究',journal.epoch+' · '+journal.completed+' 轮'+(sources?'':' · '+sub.length+' 个问题 · '+count+' 份材料'))+
- '<div class="tags">'+buttons.map(([k,l])=>'<a href="#research/'+k+'" class="'+(k===(sources?'sources':id||'all')?'active':'')+'">'+l+'</a>').join('')+(scoped&&!mentioned.has(org)?link(org):'')+'</div>'+
+ '<div class="tags">'+productLink()+buttons.map(([k,l])=>'<a href="#research/'+k+'" class="'+(k===(sources?'sources':id||'all')?'active':'')+'">'+l+'</a>').join('')+(scoped&&!mentioned.has(org)?link(org):'')+'</div>'+
  (sources?sourceView(id):'<p class="sub section">箭头表示出发时的关系。各条判断由 MoonTown 根据页段生成，仍待核读。互补指不同来源各说明一部分，不能认定属于同一产品或产线。</p>'+
  (id==='leads'?'<section class="panel"><details open><summary>从原文找到 '+trails.length+' 条待核线索</summary><p class="sub">仅表示在该主体的披露页看到新名称，不推断交易方向或集团归属。</p>'+trails.map(t=>'<div class="evidence">'+subjectLink(t.a)+' · '+subjectLink(t.b)+'　'+url(original(t.url,t.page),'第 '+t.wave+' 轮原文')+'<small>'+(studies.some(n=>trailFor(n)===t)?'已追查':'待追查')+'</small></div>').join('')+'</details></section>':'')+
  (sub.length?sub.map(noteCard).join(''):'<p class="inset">这个方向还没有追查记录。</p>'))
@@ -173,7 +252,7 @@ function routeView(key){
    return '<details><summary>'+name(a)+' → '+name(b)+'<small>'+[...new Set(list.map(e=>e.kind))].join(' · ')+'</small></summary>'+evidence(list)+'</details>'
  }).join('')
  return heading('国内半导体产业链',S.roles+' 个细分环节　/　'+S.regions+' 个区域样本　/　'+S.clientPairs+' 对初始交易或客户关系')+
- '<div class="tags">'+routes.map((r,j)=>'<a class="'+(j===i?'active':'')+'" href="#paths/'+j+'">'+r[0]+'</a>').join('')+'</div>'+
+ '<div class="tags">'+productLink()+routes.map((r,j)=>'<a class="'+(j===i?'active':'')+'" href="#paths/'+j+'">'+r[0]+'</a>').join('')+'</div>'+
  '<section class="panel"><div class="head"><h2>'+label+'</h2><small>供给方 → 使用方　虚线表示合同、合作或验证　点企业看已知上下游</small></div>'+
  '<div id="graph" class="graph" style="grid-template-columns:repeat('+steps.length+',minmax(0,1fr))"><svg aria-hidden="true"></svg>'+steps.map(g=>'<div class="stack">'+g.map(id=>titled(id,id===focus,i)).join('')+'</div>').join('')+
  '</div><div class="caption"><div><b>能确认</b>'+found+'</div><div><b>还缺什么</b>'+gap+'</div></div></section>'+
@@ -183,7 +262,7 @@ function routeView(key){
 function draw(){
  const graph=by('graph')
  if(!graph||!activeGraph)return
- const host=graph.getBoundingClientRect(),vert=matchMedia('(max-width:650px)').matches
+ const host=graph.getBoundingClientRect(),vert=!graph.classList.contains('product-graph')&&matchMedia('(max-width:650px)').matches
  const svg=graph.querySelector('svg')
  const pos=id=>graph.querySelector('[data-id="'+id+'"]').getBoundingClientRect()
  const marker='<defs><marker id="arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" viewBox="0 0 6 6"><path d="M0,0 L6,3 L0,6 Z" fill="#508f86"/></marker></defs>'
@@ -203,7 +282,8 @@ function org(id){
    return '<section class="panel"><div class="head"><h2>'+title+'</h2><small>'+list.length+' 个称谓</small></div>'+
      (list.map(([x,es])=>'<details><summary>'+name(x)+' <small>'+[...new Set(es.map(e=>e.kind))].join(' · ')+'</small></summary><a href="#org/'+x+'">继续追查 '+name(x)+' →</a>'+evidence(es)+'</details>').join('')||'<div class="inset">当前资料没有对应记录。</div>')+'</section>'
  }
- return '<p class="kicker"><a href="#paths">产业链</a>　/　主体关系</p>'+heading(name(id),E([n.code,n.region?'注册地 · '+n.region:''].filter(Boolean).join('　')))+
+ const inProduct=product&&(product.selection.evidence[0].code===id||product.links?.some(l=>l.from===n.name||l.to===n.name))
+ return '<p class="kicker"><a href="#paths">产业链</a>　/　主体关系　'+(inProduct?productLink():'')+'</p>'+heading(name(id),E([n.code,n.region?'注册地 · '+n.region:''].filter(Boolean).join('　')))+
  '<div class="panel inset"><p>'+E(n.full)+'　'+(n.url?url(n.url,'档案或出处'):'')+'</p>'+(n.business?'<p class="sub">'+E(n.business)+'</p>':'')+
  '<div class="row">'+n.roles.map(i=>'<a href="#role/'+i+'">'+roles[i].name+' →</a>').join('')+'</div></div>'+
  '<div class="twocol">'+side(incoming,'上游供给与服务')+side(outgoing,'下游客户与验证方')+'</div>'+
@@ -276,6 +356,7 @@ function search(){
  const choices=roles.map((r,i)=>r.name.toLowerCase().includes(t)?'<a href="#role/'+i+'">'+r.name+'<small>环节 · '+r.ids.length+' 个主体</small></a>':'').filter(Boolean)
  const rows=subjects.filter(n=>(n.name+' '+n.full+' '+(n.code||'')).toLowerCase().includes(t)).sort((a,b)=>Number(b.name===t)-Number(a.name===t)||degree(b.id)-degree(a.id))
  const newNames=[...mentioned].filter(([_,n])=>n.toLowerCase().includes(t)).map(([id,n])=>'<a href="#research/org-'+E(id)+'">'+E(n)+'<small>待核线索</small></a>')
+ if(product&&[product.selection.model,product.selection.product,...(product.links||[]).flatMap(l=>[l.from,l.to])].some(x=>x.toLowerCase().includes(t)))choices.unshift(productLink())
  box.innerHTML=[...choices,...newNames,...rows.slice(0,35).map(n=>'<a href="#org/'+n.id+'">'+name(n.id)+'<small>'+E(n.full)+'</small></a>')].join('')||'<p class="inset">当前样本中没有找到，试试简称或工序。</p>'
 }
 q.addEventListener('input',search);q.addEventListener('focus',search)
@@ -284,11 +365,11 @@ document.addEventListener('click',e=>{if(e.target!==q)box.hidden=true})
 const observer=new ResizeObserver(draw)
 function show(){
  const [view,id]=location.hash.slice(1).split('/')
- const active=view==='role'?'roles':view==='org'||!view?'paths':view
+ const active=view==='product'?'research':view==='role'?'roles':view==='org'||!view?'paths':view
  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+active?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))
  observer.disconnect();activeGraph=null;q.value='';box.hidden=true
  by('main').innerHTML=({__proto__:null,
-  research:()=>research(id),matrix:()=>matrix(id),org:()=>org(id),roles:rolesView,role:()=>role(+id),regions:cities,gaps
+  product:()=>productView(id),research:()=>research(id),matrix:()=>matrix(id),org:()=>org(id),roles:rolesView,role:()=>role(+id),regions:cities,gaps
  }[view]||(()=>routeView(id)))()
  if(by('graph')){draw();observer.observe(by('graph'))}
  window.scrollTo(0,0)

@@ -1,7 +1,7 @@
 {
   "baseline": "2026-12-19",
-  "epoch": "2026-12-19",
-  "completed": 26,
+  "epoch": "2026-12-20",
+  "completed": 27,
   "notes": [
     {
       "wave": 1,
@@ -15190,8 +15190,5102 @@
       "gap": "尚不能确定是否启供及启供日期。先查广钢气体两年年报的具名项目进度，再向晶合集成侧核对同一厂区供氮项目的验收或启供记录。",
       "lead": "",
       "evidence": []
+    },
+    {
+      "wave": 27,
+      "layer": "产品",
+      "a": "688409",
+      "b": "688072",
+      "plan": {
+        "edge": 130,
+        "question": "以富创精密官网的气体输送产品页为线索，拓荆科技2021年的公开中标或成交公告是否具名列出富创精密为气体管路供应商？官网目录只用于识别品类，不作为供货证据。",
+        "left": "问询",
+        "right": "招股说明书",
+        "topic": "半导体气体管路",
+        "terms": [
+          "气体管路",
+          "富创精密",
+          "气体输送系统"
+        ],
+        "routes": [
+          {
+            "side": "右",
+            "kind": "招投标",
+            "keyword": "气体管路"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "query": {
+            "issuer": "688072",
+            "form": "招投标",
+            "terms": [
+              "气体管路",
+              "富创精密",
+              "气体输送系统"
+            ]
+          },
+          "index": "https://www.so.com/s#a7c01dc4ad9b17a201c9888445c458148d6f3482864a8210c4bb0ee0d66df306",
+          "matches": 0,
+          "attempts": 0,
+          "failures": 1,
+          "hits": [],
+          "details": {
+            "request": {
+              "issuer": "688072",
+              "subject": "拓荆科技",
+              "kind": "招投标",
+              "topic": "气体管路",
+              "terms": [
+                "气体管路",
+                "富创精密",
+                "气体输送系统"
+              ]
+            },
+            "search": "site:gov.cn 拓荆科技 招标 气体管路",
+            "reused": [],
+            "documents": []
+          }
+        },
+        {
+          "query": {
+            "issuer": "688409",
+            "form": "问询",
+            "terms": [
+              "拓荆科技",
+              "气体管路",
+              "富创精密",
+              "气体输送系统"
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#21597b8c8a8b0211144c9cbfb41c335ee891d27fe4dc82cd3e71ba0aef9c0580",
+          "matches": 6,
+          "attempts": 3,
+          "failures": 0,
+          "hits": [
+            "https://static.cninfo.com.cn/finalpage/2026-06-17/1225373852.PDF",
+            "https://static.cninfo.com.cn/finalpage/2026-06-17/1225373840.PDF"
+          ]
+        },
+        {
+          "query": {
+            "issuer": "688072",
+            "form": "招股说明书",
+            "terms": [
+              "富创精密",
+              "气体管路",
+              "气体输送系统"
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#b03e64400c50d7216a2570a5ca71a39c8f27c9a547b0d1bedbd397420469f6e9",
+          "matches": 1,
+          "attempts": 1,
+          "failures": 0,
+          "hits": [
+            "https://static.cninfo.com.cn/finalpage/2022-04-14/1212913465.PDF"
+          ]
+        },
+        {
+          "query": {
+            "issuer": "",
+            "form": "半导体气体管路",
+            "terms": [
+              "半导体气体管路",
+              "气体管路",
+              "富创精密",
+              "气体输送系统"
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#c2a890bbf3a6a53ab02ddc6c1794bf1c72ba45799fe9f59dcc5ba2cc18467114",
+          "matches": 0,
+          "attempts": 0,
+          "failures": 0,
+          "hits": []
+        }
+      ],
+      "state": "单方",
+      "finding": "富创精密在2026年6月17日发布的2025年年报问询回复中，列示向拓荆科技销售商品15,438.99万元，未列明品类。",
+      "gap": "所给材料未找到拓荆科技2021年具名列出富创精密为气体管路供应商的中标或成交公告；下一步查拓荆科技当年采购结果及标的明细。",
+      "lead": "",
+      "evidence": [
+        {
+          "code": "688409",
+          "issuer": "富创精密",
+          "title": "关于2025年年度报告的信息披露监管问询函的回复公告",
+          "date": "2026-06-17",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-06-17/1225373840.PDF",
+          "digest": "7faffce90e637631c6a7ae9abf4baac8cb5e619ce286011a30d456f3cb695793",
+          "page": 93,
+          "text": "一、出售商品/提供劳务的关联交易明细如下：单位：万元是否履行审批关联交易类关联交易定价关联交易定价是否公序号关联交易方程序以及信息必要性型原则金额允且合理披露义务拓荆科技股市场化定价方1销售商品15,438.99是是份有限公司式在算力需求持续扩张的行业大背景下，产业链北京亦盛精形成了算力需求爆发带动半导体行业产能扩销售商品及市场化定价方2密半导体有3,715.32是是张与技术升级，进而拉动半导体专用设备市场提供服务式限公司需求快速提升，最终驱动半导体金属精密零部件、气体传输系统等设备配套零部件产销放量上海广川科市场化定价方3销售商品2,619.72是是的正"
+        }
+      ]
+    },
+    {
+      "wave": 27,
+      "layer": "工厂",
+      "a": "688785",
+      "b": "688012",
+      "plan": {
+        "edge": 592,
+        "question": "截至2025年底，中微公司上海临港产业化基地是否已在项目文件载明的实际厂址正式投产刻蚀设备？厂房竣工或招标不算投产证据，也不据此认定恒运昌向该基地供货。",
+        "left": "招股说明书",
+        "right": "2025年年度报告",
+        "topic": "刻蚀设备装配",
+        "terms": [
+          "临港产业化基地",
+          "刻蚀设备",
+          "正式投产"
+        ],
+        "routes": [
+          {
+            "side": "右",
+            "kind": "招投标",
+            "keyword": "临港基地"
+          },
+          {
+            "side": "右",
+            "kind": "环评",
+            "keyword": "产业化基地"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "query": {
+            "issuer": "688012",
+            "form": "招投标",
+            "terms": [
+              "临港产业化基地",
+              "刻蚀设备",
+              "正式投产"
+            ]
+          },
+          "index": "https://www.so.com/s#6d906ca955cf5b7895ebbc54914ab8fa9acd51b426244ddc8b204a1170767c7e",
+          "matches": 0,
+          "attempts": 0,
+          "failures": 1,
+          "hits": [],
+          "details": {
+            "request": {
+              "issuer": "688012",
+              "subject": "中微公司",
+              "kind": "招投标",
+              "topic": "临港基地",
+              "terms": [
+                "临港产业化基地",
+                "刻蚀设备",
+                "正式投产"
+              ]
+            },
+            "search": "site:gov.cn 中微公司 招标 临港基地",
+            "reused": [],
+            "documents": []
+          }
+        },
+        {
+          "query": {
+            "issuer": "688012",
+            "form": "环评",
+            "terms": [
+              "临港产业化基地",
+              "刻蚀设备",
+              "正式投产"
+            ]
+          },
+          "index": "https://www.so.com/s#",
+          "matches": 0,
+          "attempts": 0,
+          "failures": 1,
+          "hits": [],
+          "details": {
+            "request": {
+              "issuer": "688012",
+              "subject": "中微公司",
+              "kind": "环评",
+              "topic": "产业化基地",
+              "terms": [
+                "临港产业化基地",
+                "刻蚀设备",
+                "正式投产"
+              ]
+            },
+            "search": "site:gov.cn 中微公司 环境影响 产业化基地",
+            "reused": [],
+            "documents": []
+          }
+        },
+        {
+          "query": {
+            "issuer": "688785",
+            "form": "招股说明书",
+            "terms": [
+              "临港产业化基地",
+              "刻蚀设备",
+              "正式投产"
+            ]
+          },
+          "index": "https://np-anotice-stock.eastmoney.com/api/security/ann#3926ae9038b31986953b10c42569f1a5c81a1e0de8ddfa2e29f939740e4ef6fa",
+          "matches": 0,
+          "attempts": 0,
+          "failures": 0,
+          "hits": []
+        },
+        {
+          "query": {
+            "issuer": "688012",
+            "form": "2025年年度报告",
+            "terms": [
+              "临港产业化基地",
+              "刻蚀设备",
+              "正式投产"
+            ]
+          },
+          "index": "https://np-anotice-stock.eastmoney.com/api/security/ann#41878feb45cc4b2fe2dc0b0fa21eb5937c53e5324d94c6e8c0b7d86c0ff3b864",
+          "matches": 1,
+          "attempts": 1,
+          "failures": 0,
+          "hits": [
+            "https://pdf.dfcfw.com/pdf/H2_AN202603301820874503_1.pdf"
+          ]
+        },
+        {
+          "query": {
+            "issuer": "",
+            "form": "刻蚀设备装配",
+            "terms": [
+              "刻蚀设备装配",
+              "临港产业化基地",
+              "刻蚀设备",
+              "正式投产"
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#58496943e950e5e36689865ccc5f290fa43e056c271c0be0ce13bc18a9a17368",
+          "matches": 22,
+          "attempts": 2,
+          "failures": 0,
+          "hits": [
+            "https://static.cninfo.com.cn/finalpage/2021-02-02/1209225115.PDF",
+            "https://static.cninfo.com.cn/finalpage/2022-03-15/1212567625.PDF"
+          ]
+        }
+      ],
+      "state": "单方",
+      "finding": "中微公司2025年年报披露，上海临港约18万平方米的生产和研发基地于2024年8月正式投入使用，但未说明刻蚀设备是否在该基地正式投产。",
+      "gap": "仍缺项目文件载明的厂址及该址截至2025年底的刻蚀设备投产记录。先核对中微公司项目文件，再查其下游客户的交付验收记录是否载明出厂地址；恒运昌供货亦未证实。",
+      "lead": "",
+      "evidence": [
+        {
+          "code": "688012",
+          "issuer": "中微公司",
+          "title": "中微公司:2025年年度报告",
+          "date": "2026-03-31",
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202603301820874503_1.pdf",
+          "digest": "2f8766fd826a3f261f3cf76dd0c37e5814aabf9a06c101d5ab218bd3041653c8",
+          "page": 48,
+          "text": "符合市场趋势和需求，与产业发展深度融合。各产品的研发成果均取得行业主流客户的认可，客户验证情况良好，巩固了公司产品的竞争优势。2、生产基地建设为更好地完善公司的产业链布局，进一步提升公司的产能规模和综合竞争实力，公司在上海临港新片区建设中微临港产业化基地及中微临港总部和研发中心，在南昌高新区建设中微南昌产业化基地，在广州建设华南总部研发及生产基地，在成都建设成都研发及生产基地暨西南总部项目。公司位于南昌的约14万平方米的生产和研发基地已于2023年7月正式投入使用；公司在上海临港的约18万平方米的生产和研发基地已于2024年8月正式投入使用，临港二期约20万平方米的生产和研发基地拟于2026年下半年开工建设；上海临港滴水湖畔约10万"
+        }
+      ]
+    },
+    {
+      "wave": 27,
+      "layer": "协作",
+      "a": "688072",
+      "b": "688249",
+      "plan": {
+        "edge": 17,
+        "question": "晶合集成《厂务系统升级项目工程监理》的公开招标附件，是否将拓荆科技具名列为拟接入厂务系统的PECVD设备制造商？仅列设备类别或公用工程需求，不算具名证据；列名也不代表已完成工艺验证。",
+        "left": "招股说明书",
+        "right": "问询",
+        "topic": "薄膜沉积设备",
+        "terms": [
+          "PECVD",
+          "拓荆科技",
+          "厂务系统升级",
+          "化学沉积设备"
+        ],
+        "routes": [
+          {
+            "side": "右",
+            "kind": "招投标",
+            "keyword": "设备接入"
+          },
+          {
+            "side": "左",
+            "kind": "客户认证",
+            "keyword": "PECVD"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "query": {
+            "issuer": "688249",
+            "form": "招投标",
+            "terms": [
+              "PECVD",
+              "拓荆科技",
+              "厂务系统升级",
+              "化学沉积设备"
+            ]
+          },
+          "index": "https://www.so.com/s#a3ae0d4e796c120e29bb7e370f4537838fce50e003277618e158dd04ca1c3b68",
+          "matches": 2,
+          "attempts": 2,
+          "failures": 1,
+          "hits": [
+            "https://ggzy.hefei.gov.cn/jyxx/002001/002001001/20241230/beb7caa9-d47e-4040-993e-23806f8f2972.html",
+            "https://ggzy.hefei.gov.cn/jyxx/002001/002001001/20250122/d4cf4e61-0813-4520-9388-081affc77b15.html"
+          ],
+          "details": {
+            "request": {
+              "issuer": "688249",
+              "subject": "晶合集成",
+              "kind": "招投标",
+              "topic": "设备接入",
+              "terms": [
+                "PECVD",
+                "拓荆科技",
+                "厂务系统升级",
+                "化学沉积设备"
+              ]
+            },
+            "search": "site:gov.cn 晶合集成 招标 设备接入",
+            "reused": [
+              "https://ggzy.hefei.gov.cn/jyxx/002001/002001001/20241230/beb7caa9-d47e-4040-993e-23806f8f2972.html",
+              "https://ggzy.hefei.gov.cn/jyxx/002001/002001001/20250122/d4cf4e61-0813-4520-9388-081affc77b15.html"
+            ],
+            "documents": [
+              {
+                "url": "https://ggzy.hefei.gov.cn/jyxx/002001/002001001/20241230/beb7caa9-d47e-4040-993e-23806f8f2972.html",
+                "digest": "5ee7ffccdfd678a8b6f43e277dbc392ac812ccdf631724b2b0642c63f647c90e",
+                "code": "web-ggzy.hefei.gov.cn",
+                "title": "晶合集成厂务系统升级项目工程监理_全国公共资源交易平台（安徽省·合肥市）"
+              },
+              {
+                "url": "https://ggzy.hefei.gov.cn/jyxx/002001/002001001/20250122/d4cf4e61-0813-4520-9388-081affc77b15.html",
+                "digest": "46c990c0620348211979910699f71d2f056b9f6b8ac7ea6fd9dc60424ee825e9",
+                "code": "web-ggzy.hefei.gov.cn",
+                "title": "晶合集成厂务系统升级项目工程监理（二次）_全国公共资源交易平台（安徽省·合肥市）"
+              }
+            ]
+          }
+        },
+        {
+          "query": {
+            "issuer": "688072",
+            "form": "客户认证",
+            "terms": [
+              "PECVD",
+              "拓荆科技",
+              "厂务系统升级",
+              "化学沉积设备"
+            ]
+          },
+          "index": "https://www.so.com/s#e2577b890556f2735a59c19be8dddf6ab00afc2f69213baa980078fde83321c3",
+          "matches": 12,
+          "attempts": 5,
+          "failures": 1,
+          "hits": [],
+          "details": {
+            "request": {
+              "issuer": "688072",
+              "subject": "拓荆科技",
+              "kind": "客户认证",
+              "topic": "PECVD",
+              "terms": [
+                "PECVD",
+                "拓荆科技",
+                "厂务系统升级",
+                "化学沉积设备"
+              ]
+            },
+            "search": "site:gov.cn 拓荆科技 客户验证 PECVD",
+            "reused": [],
+            "documents": []
+          }
+        },
+        {
+          "query": {
+            "issuer": "688072",
+            "form": "招股说明书",
+            "terms": [
+              "晶合集成",
+              "PECVD",
+              "拓荆科技",
+              "厂务系统升级",
+              "化学沉积设备"
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#b03e64400c50d7216a2570a5ca71a39c8f27c9a547b0d1bedbd397420469f6e9",
+          "matches": 1,
+          "attempts": 1,
+          "failures": 0,
+          "hits": [
+            "https://static.cninfo.com.cn/finalpage/2022-04-14/1212913465.PDF"
+          ]
+        },
+        {
+          "query": {
+            "issuer": "688249",
+            "form": "问询",
+            "terms": [
+              "拓荆科技",
+              "PECVD",
+              "厂务系统升级",
+              "化学沉积设备"
+            ]
+          },
+          "index": "https://np-anotice-stock.eastmoney.com/api/security/ann#e86643665f5d0c6d4d4ef333cc4d2d5cf717c32576fcf0edb9928a35fd1e79d3",
+          "matches": 0,
+          "attempts": 0,
+          "failures": 0,
+          "hits": []
+        },
+        {
+          "query": {
+            "issuer": "天钰科技",
+            "form": "年度报告",
+            "terms": [
+              "PECVD",
+              "拓荆科技",
+              "厂务系统升级",
+              "化学沉积设备"
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#c2a890bbf3a6a53ab02ddc6c1794bf1c72ba45799fe9f59dcc5ba2cc18467114",
+          "matches": 0,
+          "attempts": 0,
+          "failures": 0,
+          "hits": []
+        },
+        {
+          "query": {
+            "issuer": "",
+            "form": "薄膜沉积设备",
+            "terms": [
+              "薄膜沉积设备",
+              "PECVD",
+              "拓荆科技",
+              "厂务系统升级",
+              "化学沉积设备"
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#8d5830754bde6a5118ec619840c8f383f1acc2d7cf8bac3f37e8ddf6b09d1bab",
+          "matches": 27,
+          "attempts": 2,
+          "failures": 0,
+          "hits": [
+            "https://static.cninfo.com.cn/finalpage/2024-05-30/1220197773.PDF",
+            "https://static.cninfo.com.cn/finalpage/2025-11-28/1224832056.PDF"
+          ]
+        }
+      ],
+      "state": "单方",
+      "finding": "拓荆科技2025年11月28日募资说明修订稿将PECVD列为已形成的设备产品，但该披露不能证明晶合集成将其列为拟接入设备制造商。",
+      "gap": "所给招标摘录未见制造商名单。需查晶合集成原招标（2024AFFBZ03034）及二次招标的完整附件和设备接入清单；即使具名，也不代表已完成工艺验证。",
+      "lead": "",
+      "evidence": [
+        {
+          "code": "688072",
+          "issuer": "拓荆科技",
+          "title": "拓荆科技：关于本次募集资金投向属于科技创新领域的说明（修订稿）",
+          "date": "2025-11-28",
+          "url": "https://static.cninfo.com.cn/finalpage/2025-11-28/1224832056.PDF",
+          "digest": "730793dc75df1216973dc788c8dcfd43beabaa0f60a89902ccbd07e5358efaf9",
+          "page": 1,
+          "text": "中的相关用语具有与《拓荆科技股份有限公司2025年度向特定对象发行A股股票预案（修订稿）》中的释义相同的含义。一、公司主营业务公司主要从事高端半导体专用设备的研发、生产、销售与技术服务。自成立以来，公司始终坚持自主研发、自主创新，目前已形成PECVD、ALD、SACVD、HDPCVD、FlowableCVD等薄膜沉积设备产品，以及应用于三维集成领域的先进键合设备和配套的量检测设备产品，薄膜沉积设备产品已广泛应用于国内集成电路逻辑芯片、存储芯片等制造产线，先进键合设备和配套的量检测设备产品已在先进存储、图像传感器（CIS）等领域实现量产。二、项目方案概述及必要性、可行性分析本次向特定对象发行股票募集资金总额不超过人民币460,000."
+        }
+      ]
+    },
+    {
+      "wave": 27,
+      "layer": "技术演化",
+      "a": "688037",
+      "b": "002185",
+      "plan": {
+        "edge": 12,
+        "question": "以芯源微官网产品目录的涂胶显影设备分类为线索，对照其2019年和2020年年报，并按申请人反查专利原文：截至2020年底，其后道先进封装用厚胶涂覆工艺是否已完成晶圆试涂，并有实测膜厚记录？拟开发指标、未注明实测的专利实施例和发机统计均不算试涂证据，也不据此认定华天科技采用该工艺。",
+        "left": "年度报告",
+        "right": "2020年年度报告",
+        "topic": "封装厚胶涂覆",
+        "terms": [
+          "厚胶涂覆",
+          "涂胶显影",
+          "先进封装",
+          "膜厚均匀性"
+        ],
+        "routes": [
+          {
+            "side": "左",
+            "kind": "专利",
+            "keyword": "厚胶涂覆"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "query": {
+            "issuer": "688037",
+            "form": "专利",
+            "terms": [
+              "厚胶涂覆",
+              "涂胶显影",
+              "先进封装",
+              "膜厚均匀性"
+            ]
+          },
+          "index": "https://www.so.com/s#9346446753a1dbada834e4e7b3e7cd5c9a94810ba7fb3ec2e3826dc86c7b91bd",
+          "matches": 0,
+          "attempts": 0,
+          "failures": 1,
+          "hits": [],
+          "details": {
+            "request": {
+              "issuer": "688037",
+              "subject": "芯源微",
+              "kind": "专利",
+              "topic": "厚胶涂覆",
+              "terms": [
+                "厚胶涂覆",
+                "涂胶显影",
+                "先进封装",
+                "膜厚均匀性"
+              ]
+            },
+            "search": "site:finance.sina.com.cn 芯源微 专利 厚胶涂覆",
+            "reused": [],
+            "documents": []
+          }
+        },
+        {
+          "query": {
+            "issuer": "688037",
+            "form": "年度报告",
+            "terms": [
+              "厚胶涂覆",
+              "涂胶显影",
+              "先进封装",
+              "膜厚均匀性"
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#b3728159a48eb355eb0380a28daee0bb2388382296007f0257755f4011ac74c9",
+          "matches": 2,
+          "attempts": 2,
+          "failures": 0,
+          "hits": [
+            "https://static.cninfo.com.cn/finalpage/2026-04-18/1225120170.PDF",
+            "https://static.cninfo.com.cn/finalpage/2022-03-10/1212534414.PDF"
+          ]
+        },
+        {
+          "query": {
+            "issuer": "002185",
+            "form": "2020年年度报告",
+            "terms": [
+              "厚胶涂覆",
+              "涂胶显影",
+              "先进封装",
+              "膜厚均匀性"
+            ]
+          },
+          "index": "https://np-anotice-stock.eastmoney.com/api/security/ann#ae0201fee7f7f66d7ef833fece5b02c4a8332819b85f48b9f253ddf1e93fe710",
+          "matches": 1,
+          "attempts": 1,
+          "failures": 0,
+          "hits": [
+            "https://pdf.dfcfw.com/pdf/H2_AN202103291478085271_1.pdf"
+          ]
+        },
+        {
+          "query": {
+            "issuer": "",
+            "form": "封装厚胶涂覆",
+            "terms": [
+              "封装厚胶涂覆",
+              "厚胶涂覆",
+              "涂胶显影",
+              "先进封装",
+              "膜厚均匀性"
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#330ea124c8fa2ce2a35a158cd4ac61e4d9576b6579aba6f6b0d8f5e64445908d",
+          "matches": 26,
+          "attempts": 2,
+          "failures": 0,
+          "hits": [
+            "https://static.cninfo.com.cn/finalpage/2022-07-08/1213986727.PDF",
+            "https://static.cninfo.com.cn/finalpage/2021-11-20/1211640865.PDF"
+          ]
+        }
+      ],
+      "state": "单方",
+      "finding": "芯源微2025年年报第13页披露，其后道涂胶显影设备可涂敷高黏度PR、PI；该能力披露不能证实截至2020年底已完成厚胶晶圆试涂并实测膜厚。",
+      "gap": "所给材料缺芯源微官网目录、2019及2020年报和专利公开原文；下一步按芯源微申请人反查，核对2020年底前有明确日期的晶圆试涂及实测膜厚记录。",
+      "lead": "",
+      "evidence": [
+        {
+          "code": "688037",
+          "issuer": "芯源微",
+          "title": "芯源微2025年年度报告",
+          "date": "2026-04-18",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-18/1225120170.PDF",
+          "digest": "0c5a584a14dfa0e761d9ed6c5d267f0bf1eaa52c575c644785903b6a70acecf3",
+          "page": 13,
+          "text": "备前道物理清洗机适用于晶圆制造前段工艺（FEOL）与后段工艺（BEOL）进程中薄膜沉积、光刻、刻蚀等多道工艺前后晶圆表面颗粒的清洗去除，设备配置低损伤雾化清洗喷嘴与低损伤清洗毛刷，可广泛应用于国内前道晶圆制造领域。3、后道先进封装设备（1）涂胶显影设备、单片式湿法设备公司后道涂胶显影设备主要应用于先进封装技术BGA、Flip-Chip、WLCSP、CSP、2.5D、3D等涂胶显影工艺，可实现高黏度PR、PI涂敷及多种显影工艺。公司单片湿法设备包括清洗机、13/246"
+        }
+      ]
     }
   ],
+  "product": {
+    "selection": {
+      "model": "JD79657",
+      "product": "电子标签驱动芯片",
+      "reason": "天德钰自研，分辨率200×384，采用COG封装，2020年量产销售，用于2.66至3.52寸智能零售终端；晶圆代工厂、封测商和终端客户未知。",
+      "evidence": [
+        {
+          "code": "688252",
+          "issuer": "天德钰",
+          "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+          "date": "2022-09-22",
+          "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+          "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+          "page": 328,
+          "text": "产品2020年由于取得终端客户标案，销售收入占比由2019年的5.63%上升至31.20%，拉升发行人2020年ESLDRIVERIC产品整体毛利率。②发行人为顺应不断发展的国内新零售市场对电子标签驱动芯片产品需求上升的趋势，不断研发新产品，新产品JD79657产品于2020年开始量产销售，该产品分辨率为200*384，应用于2.66-3.52寸智能零售终端产品，分辨率较高，对应单价和单位成本较高。该产品2020年毛利率高于2019年主要原因为2019年处于推广期，采用低价策略进入市场，2020年进入量产出货阶段，定价提高。2）2021年毛利率上升的原因2021年较202"
+        },
+        {
+          "code": "688252",
+          "issuer": "天德钰",
+          "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+          "date": "2022-09-22",
+          "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+          "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+          "page": 144,
+          "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书公司已成功研发并批量出货多款电子标签驱动芯片，以满足不同客户及市场需求，公司主要型号电子标签驱动芯片的基本情况如下：产品型号分辨率应用尺寸（寸）封装方式应用领域JD79651176*2962.13-2.9COG智能零售JD79656128*2502.13COG智能零售JD79657200*3842.66-3.52COG智能零售智能零售、智慧办公、智JD79686800*6003.5-6COG慧医疗JD79653200*2001.31-1.54COG智能零售公司电子标签驱动芯片广泛应用于智能零"
+        }
+      ]
+    },
+    "steps": [
+      {
+        "round": 1,
+        "plan": {
+          "stage": "材料",
+          "question": "公开资料是否披露 JD79657 的 COG 贴装所用导电互连材料的牌号？",
+          "target": "688252",
+          "kind": "专利",
+          "form": "2022年招股说明书",
+          "terms": [
+            "COG",
+            "封装方式",
+            "电子标签驱动芯片",
+            "200*384"
+          ],
+          "topic": "COG异方性导电膜"
+        },
+        "scope": "旁证",
+        "finding": "所给资料未披露JD79657的COG导电互连材料牌号。新嘉联2008年7月TFT模组可研列出HITACHI的19.4 mm COG用各向异性导电膜，供应商栏为美迪，未列牌号。",
+        "gap": "查天德钰或电子标签模组厂的COG贴装物料清单、承认书，核对是否明确列出JD79657及导电互连材料牌号。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "002188",
+            "issuer": "*ST巴士",
+            "title": "新 嘉 联：TFT液晶显示模组技术改造项目（一期）可行性研究报告",
+            "date": "2008-07-19",
+            "url": "https://static.cninfo.com.cn/finalpage/2008-07-19/41375286.PDF",
+            "digest": "d531e64c599a8d842caee3cba9e3561182dc52eba25032ab18a2f3f8e313f01f",
+            "page": 41,
+            "text": "5-1表5-1TFT液晶显示模组材料表序号物料名称规格或型号数量单位供应商2.0″,176(RGB)×2201液晶显示屏1pcsLG.PHILPSLG-P；LH200Q03-TH02TFTDriver2驱动电路1pcsAVNETIC,COG,19.56*2.49mm3各向异性导电膜ACFHITACHI公司COG用19.4mm美迪4各向异性导电膜ACFHITACHITAB28.1mm美迪5保护胶TUFFY，HITACHI，BLUE0.1ml美迪3M公司，850B，BLACK，遮光胶6遮光胶带2片带，31*4.5mm"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "专利",
+              "terms": [
+                "JD79657",
+                "COG",
+                "封装方式",
+                "电子标签驱动芯片",
+                "200*384"
+              ]
+            },
+            "index": "https://www.so.com/s#dbaa5bc8c6c3b15c105badf173a996b401e8eb63afbfaf33bb7ba26f2b02338b",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "专利",
+                "issuer": "688252",
+                "subject": "天德钰",
+                "topic": "COG异方性导电膜",
+                "terms": [
+                  "JD79657",
+                  "COG",
+                  "封装方式",
+                  "电子标签驱动芯片",
+                  "200*384"
+                ]
+              },
+              "search": "site:finance.sina.com.cn 天德钰 专利 COG异方性导电膜",
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "2022年招股说明书",
+              "terms": [
+                "COG",
+                "封装方式",
+                "电子标签驱动芯片",
+                "200*384",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#a4d54fa5969b7c925fa7e000a97ba88c2fde6dec9ce01fc1988ef9ea56acbf1a",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "COG异方性导电膜",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "COG",
+                "封装方式",
+                "电子标签驱动芯片",
+                "200*384"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#79809937e91f6f5cc35d59b0ef8553f30f056055639e941281a99ab9d2deb775",
+            "matches": 31,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-07-26/1214129003.PDF",
+              "https://static.cninfo.com.cn/finalpage/2008-07-19/41375286.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "COG",
+                "封装方式",
+                "电子标签驱动芯片",
+                "200*384"
+              ]
+            },
+            "index": "archive#081835bd5ca162dc03d6421e3d1de38f150110cc1c3a7ce818e6dbc332039543",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          }
+        ],
+        "lead": "美迪"
+      },
+      {
+        "round": 1,
+        "plan": {
+          "stage": "设备",
+          "question": "哪一款 COG 绑定机有公开记录明确用于 JD79657 的贴装？",
+          "target": "688252",
+          "kind": "招投标",
+          "form": "2022年年度报告",
+          "terms": [
+            "封装方式",
+            "COG",
+            "批量出货",
+            "产品型号"
+          ],
+          "topic": "COG绑定机"
+        },
+        "scope": "旁证",
+        "finding": "正业科技公告披露，2016年9月24日向鸿展光电销售COG全自动绑定机；未披露机台型号，也未说明用于JD79657贴装。",
+        "gap": "查鸿展光电或相关模组厂公开的设备验收及贴装记录，核实是否有同一份记录明确列出JD79657与所用机台型号。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "300410",
+            "issuer": "正业科技",
+            "title": "正业科技：关于对2016年度部分日常关联交易补充确认的公告",
+            "date": "2017-07-12",
+            "url": "https://static.cninfo.com.cn/finalpage/2017-07-12/1203694998.PDF",
+            "digest": "7d5ee352207ead3a0a51e0d966e6dd6e1dd57c6257db54d2c70f52fbd5a390b7",
+            "page": 3,
+            "text": "月13日销售零部件水晶压条、FOG压头散热风扇鸿展光电2016年7月26日销售设备T-FOG全自动绑定机ACF底座、一体化压头、JM-711鸿展光电2016年8月17日销售零部件底座、离子风棒鸿展光电2016年9月16日销售零部件一体化压头COG全自动绑定机、FOG全自鸿展光电2016年9月24日销售设备动绑定机、LCD端子清洗机一体化压头、XY滑台、角度调鸿展光电2016年10月14日销售零部件节器一体化压头、自动线COG、FOG鸿展光电2016年11月16日销售零部件压头高精度全自动偏贴机、全自动鸿展光电2016年11月18日销售设备清洗机、全自动托盘上料机高精度全自动偏贴机、全自动鸿展光电2016年12月29日销售设备清洗机、"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "招投标",
+              "terms": [
+                "JD79657",
+                "封装方式",
+                "COG",
+                "批量出货",
+                "产品型号"
+              ]
+            },
+            "index": "https://www.so.com/s#089d916a3704d83b83f157521f4bf89a81c40d4385b106677bfd80b0ec29c293",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "招投标",
+                "issuer": "688252",
+                "subject": "天德钰",
+                "topic": "COG绑定机",
+                "terms": [
+                  "JD79657",
+                  "封装方式",
+                  "COG",
+                  "批量出货",
+                  "产品型号"
+                ]
+              },
+              "search": "site:gov.cn 天德钰 招标 COG绑定机",
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "2022年年度报告",
+              "terms": [
+                "封装方式",
+                "COG",
+                "批量出货",
+                "产品型号",
+                "JD79657"
+              ]
+            },
+            "index": "https://np-anotice-stock.eastmoney.com/api/security/ann#d0fc1277662f516dd939e3a2504fb72b91bded1a1128307bf4bd9466fa36a345",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "COG绑定机",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "封装方式",
+                "COG",
+                "批量出货",
+                "产品型号"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#75e05e7bb7f11b55a6787e51f6f61e46488655c2d63472e85c3594783b3aaecb",
+            "matches": 26,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2017-07-12/1203694998.PDF",
+              "https://static.cninfo.com.cn/finalpage/2015-08-26/1201491561.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "封装方式",
+                "COG",
+                "批量出货",
+                "产品型号"
+              ]
+            },
+            "index": "archive#081835bd5ca162dc03d6421e3d1de38f150110cc1c3a7ce818e6dbc332039543",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          }
+        ],
+        "lead": "鸿展光电"
+      },
+      {
+        "round": 1,
+        "plan": {
+          "stage": "工厂",
+          "question": "哪条晶圆代工产线有公开记录明确承接了 JD79657 的2020年量产？",
+          "target": "688249",
+          "kind": "环评",
+          "form": "2023年招股说明书",
+          "terms": [
+            "晶圆代工",
+            "产能预约合同",
+            "量产销售",
+            "2020年"
+          ],
+          "topic": "晶合集成与天德钰"
+        },
+        "scope": "旁证",
+        "finding": "未找到明确承接JD79657的产线。2015年晶合集成与力晶科技签署委托经营管理合约，并与力晶科技、合肥建投签署技术移转协议；晶合集成2020年12英寸晶圆代工年产能约26.62万片。",
+        "gap": "查天德钰上市问询回复及代工方量产公告，寻找同时列明JD79657、2020年量产时间和具体产线的记录。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688249",
+            "issuer": "晶合集成",
+            "title": "合肥晶合集成电路股份有限公司首次公开发行股票并在科创板上市招股说明书",
+            "date": "2023-04-26",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-04-26/1216593341.PDF",
+            "digest": "39f5d7253a614eb0ea56810394354340982e53933cb5d897bf4c5190346188cc",
+            "page": 17,
+            "text": "备的零配件，进而可能导致发行人面临关键设备采购不到位影响生产的风险。（二）发行人的第二大股东力晶科技对发行人技术研发、业务经营等方面的影响2015年，合肥市政府根据集成电路产业发展规划及“芯屏器合”的产业发展战略，拟引进国际知名企业合作设立晶圆代工厂，利用合肥市新型显示产业的协同效应，以显示驱动芯片为切入点，通过面板显示等终端应用带动芯片产业发展。2015年4月27日，合肥市人民政府与力晶科技签署《合作框架协议》。2015年10月，合肥建投与力晶科技签署了《投资参股协议》、公司与力晶科技签署了《委托经营管理合约》，公司与力晶科技、合肥建投签订《技术移转协议》。截至2018年10月，力晶科技持有发行人出资比例为41.28%；2020年"
+          },
+          {
+            "code": "688249",
+            "issuer": "晶合集成",
+            "title": "合肥晶合集成电路股份有限公司首次公开发行股票并在科创板上市招股说明书",
+            "date": "2023-04-26",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-04-26/1216593341.PDF",
+            "digest": "39f5d7253a614eb0ea56810394354340982e53933cb5d897bf4c5190346188cc",
+            "page": 39,
+            "text": "从二级市场买入本次发行的股票以支持股价，但该措施并不能保证防止股价下跌。中金公司在发行人股票上市后30个自然日之后或行使超额配售选择权后，将不再采取上述措施支持股价。四、发行人主营业务经营情况（一）发行人主营业务概况晶合集成主要从事12英寸晶圆代工业务，致力于研发并应用行业先进的工艺，为客户提供多种制程节点、不同工艺平台的晶圆代工服务。公司目前已实现150nm至90nm制程节点的12英寸晶圆代工平台的量产，正在进行55nm制程节点的12英寸晶圆代工平台的风险量产。公司所代工的产品被广泛应用于液晶面板、手机、消费电子等领域，获得了众多境内外知名半导体设计公司的认可。2020年度，公司12英寸晶圆代工年产能达约26.62万片；2022年"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688249",
+              "form": "环评",
+              "terms": [
+                "JD79657",
+                "晶圆代工",
+                "产能预约合同",
+                "量产销售",
+                "2020年"
+              ]
+            },
+            "index": "https://www.so.com/s#",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "环评",
+                "issuer": "688249",
+                "subject": "晶合集成",
+                "topic": "晶合集成与天德钰",
+                "terms": [
+                  "JD79657",
+                  "晶圆代工",
+                  "产能预约合同",
+                  "量产销售",
+                  "2020年"
+                ]
+              },
+              "search": "site:gov.cn 晶合集成 环境影响 晶合集成与天德钰",
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "688249",
+              "form": "2023年招股说明书",
+              "terms": [
+                "晶圆代工",
+                "产能预约合同",
+                "量产销售",
+                "2020年",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#c6ff791df0775f47b437cf9b646ec4c861c3f3b06282cd0165f92fc992cb0236",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2023-04-26/1216593341.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "晶合集成与天德钰",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "晶圆代工",
+                "产能预约合同",
+                "量产销售",
+                "2020年"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#b435bd93ccc395d2f378e0d6b9be6763379daf2e5056e7a63bafccdd0ac06c65",
+            "matches": 35,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2023-08-26/1217656513.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "晶圆代工",
+                "产能预约合同",
+                "量产销售",
+                "2020年"
+              ]
+            },
+            "index": "archive#081835bd5ca162dc03d6421e3d1de38f150110cc1c3a7ce818e6dbc332039543",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          }
+        ],
+        "lead": "力晶科技"
+      },
+      {
+        "round": 1,
+        "plan": {
+          "stage": "工艺",
+          "question": "公开资料能否确认 JD79657 量产所用的晶圆制造工艺节点？",
+          "target": "688252",
+          "kind": "专利",
+          "form": "2022年招股说明书",
+          "terms": [
+            "55纳米",
+            "预约范围",
+            "晶圆代工",
+            "电子标签驱动芯片"
+          ],
+          "topic": "显示驱动芯片工艺节点"
+        },
+        "scope": "企业",
+        "finding": "所给材料不能确认 JD79657 量产所用的晶圆制造工艺节点。天德钰2022年招股书仅在企业层面披露由晶圆生产企业负责制造，未将该型号与具体代工厂或工艺节点绑定。",
+        "gap": "查天德钰或晶圆代工方的工艺披露，寻找原文明确列出 JD79657 并直接注明其量产晶圆工艺节点的记录。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 22,
+            "text": "、设计和销售环节，产品生产及封装测试分别由晶圆生产及封装测试企业完成。公司目前拥有智能移动终端显示驱动芯片（DDIC，含触控与显示驱动集成芯片（TDDI））、摄像头音圈马达驱动芯片（VCMDriverIC）、快充协议芯片（QC/PDIC）和电子标签驱动芯片（ESLDriverIC）四类主要产品，广泛应用于手机、平板/智能音箱、智能穿戴、快充/移动电源、智能零售、智慧办公、智慧医疗等领域。报告期各期，公司主营业务收入分产品情况如下：单位：万元2021年度2020年度2019年度项目金额比例金额比例金额比例移动智能终端显示驱83,534.9374.87%44,603.2580.21%36,406.9678.67%动芯片摄像头音圈马达驱动"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "专利",
+              "terms": [
+                "JD79657",
+                "55纳米",
+                "预约范围",
+                "晶圆代工",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "https://www.so.com/s#dbaa5bc8c6c3b15c105badf173a996b401e8eb63afbfaf33bb7ba26f2b02338b",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "专利",
+                "issuer": "688252",
+                "subject": "天德钰",
+                "topic": "显示驱动芯片工艺节点",
+                "terms": [
+                  "JD79657",
+                  "55纳米",
+                  "预约范围",
+                  "晶圆代工",
+                  "电子标签驱动芯片"
+                ]
+              },
+              "search": "site:finance.sina.com.cn 天德钰 专利 显示驱动芯片工艺节点",
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "2022年招股说明书",
+              "terms": [
+                "55纳米",
+                "预约范围",
+                "晶圆代工",
+                "电子标签驱动芯片",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#a4d54fa5969b7c925fa7e000a97ba88c2fde6dec9ce01fc1988ef9ea56acbf1a",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "显示驱动芯片工艺节点",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "55纳米",
+                "预约范围",
+                "晶圆代工",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#edae763edd942036cbb266db776bbc87e1dc0846b4a58c7cbba8b10d277439a6",
+            "matches": 12,
+            "attempts": 3,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "55纳米",
+                "预约范围",
+                "晶圆代工",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#081835bd5ca162dc03d6421e3d1de38f150110cc1c3a7ce818e6dbc332039543",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          }
+        ],
+        "lead": ""
+      },
+      {
+        "round": 1,
+        "plan": {
+          "stage": "验证",
+          "question": "公开记录最早何时明确记载 JD79657 通过可靠性验证？",
+          "target": "688252",
+          "kind": "客户认证",
+          "form": "2022年招股说明书",
+          "terms": [
+            "试样验证",
+            "推广期",
+            "量产出货",
+            "电子标签驱动芯片"
+          ],
+          "topic": "电子标签驱动芯片可靠性验证"
+        },
+        "scope": "待查",
+        "finding": "",
+        "gap": "查天德钰早期科创板问询回复及产品认证公告，寻找同时明确写出JD79657、验证结论和披露日期的原文。",
+        "state": "读取不全",
+        "evidence": [],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "客户认证",
+              "terms": [
+                "JD79657",
+                "试样验证",
+                "推广期",
+                "量产出货",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "https://www.so.com/s#62aa4e3018579ed5018d67c7bf952a82cc8b80434d53c4fbd2a9da1fd1a12d1a",
+            "matches": 9,
+            "attempts": 5,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "客户认证",
+                "issuer": "688252",
+                "subject": "天德钰",
+                "topic": "电子标签驱动芯片可靠性验证",
+                "terms": [
+                  "JD79657",
+                  "试样验证",
+                  "推广期",
+                  "量产出货",
+                  "电子标签驱动芯片"
+                ]
+              },
+              "search": "site:gov.cn 天德钰 客户验证 电子标签驱动芯片可靠性验证",
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "2022年招股说明书",
+              "terms": [
+                "试样验证",
+                "推广期",
+                "量产出货",
+                "电子标签驱动芯片",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#a4d54fa5969b7c925fa7e000a97ba88c2fde6dec9ce01fc1988ef9ea56acbf1a",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "电子标签驱动芯片可靠性验证",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "试样验证",
+                "推广期",
+                "量产出货",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#9b72801c158d432a2936fa756b1a0c86b4f73a58bb751126d61041fd6ba13a70",
+            "matches": 27,
+            "attempts": 3,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "试样验证",
+                "推广期",
+                "量产出货",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#081835bd5ca162dc03d6421e3d1de38f150110cc1c3a7ce818e6dbc332039543",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          }
+        ],
+        "lead": ""
+      },
+      {
+        "round": 1,
+        "plan": {
+          "stage": "下游应用",
+          "question": "哪一款2.66至3.52寸智能零售电子标签有公开资料明确列出其采用 JD79657？",
+          "target": "688252",
+          "kind": "产品目录",
+          "form": "2022年招股说明书",
+          "terms": [
+            "智能零售终端",
+            "2.66-3.52寸",
+            "200*384",
+            "应用尺寸"
+          ],
+          "topic": "200*384电子价签"
+        },
+        "scope": "品类",
+        "finding": "天德钰2022年招股书披露，JD79657于2020年开始量产销售，应用于2.66至3.52寸智能零售终端；未披露具体电子标签品牌或型号。",
+        "gap": "查该尺寸段电子标签厂商的规格书或拆解报告，寻找在同一份资料中明确列出标签整机型号及其采用JD79657的证据。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 328,
+            "text": "0年ESLDRIVERIC产品整体毛利率。②发行人为顺应不断发展的国内新零售市场对电子标签驱动芯片产品需求上升的趋势，不断研发新产品，新产品JD79657产品于2020年开始量产销售，该产品分辨率为200*384，应用于2.66-3.52寸智能零售终端产品，分辨率较高，对应单价和单位成本较高。该产品2020年毛利率高于2019年主要原因为2019年处于推广期，采用低价策略进入市场，2020年进入量产出货阶段，定价提高。2）2021年毛利率上升的原因2021年较2020年毛利率上升14.44%，其中，单价变动对毛利率变动的影响为18.63%，单位成本对毛利率变动的影响为-4.19%。主要原因为：①受晶圆采购及封测成本上涨、市场供不应求"
+          },
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 144,
+            "text": "片，以满足不同客户及市场需求，公司主要型号电子标签驱动芯片的基本情况如下：产品型号分辨率应用尺寸（寸）封装方式应用领域JD79651176*2962.13-2.9COG智能零售JD79656128*2502.13COG智能零售JD79657200*3842.66-3.52COG智能零售智能零售、智慧办公、智JD79686800*6003.5-6COG慧医疗JD79653200*2001.31-1.54COG智能零售公司电子标签驱动芯片广泛应用于智能零售、智慧办公、智慧医疗等领域，具体应用图示如下：未来，公司将持续围绕移动智能终端进行产品升级及布局，致力于围绕移动智能终端提供多种关键芯片，成为移动智能终端显示驱动芯片领域的领先者。（三"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "产品目录",
+              "terms": [
+                "JD79657",
+                "智能零售终端",
+                "2.66-3.52寸",
+                "200*384",
+                "应用尺寸"
+              ]
+            },
+            "index": "https://www.tdytech.com/#2152c922b8cf392fa4106c16d8052e7dcf346b94e2c4aa76a672e79b94d1a3da",
+            "matches": 2,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://www.tdytech.com/",
+              "https://www.tdytech.com/ProductDetail/10911875.html"
+            ],
+            "details": {
+              "request": {
+                "kind": "产品目录",
+                "issuer": "688252",
+                "subject": "天德钰",
+                "topic": "200*384电子价签",
+                "terms": [
+                  "JD79657",
+                  "智能零售终端",
+                  "2.66-3.52寸",
+                  "200*384",
+                  "应用尺寸"
+                ]
+              },
+              "search": "200*384电子价签",
+              "reused": [
+                "https://www.tdytech.com/",
+                "https://www.tdytech.com/ProductDetail/10911875.html"
+              ],
+              "documents": [
+                {
+                  "url": "https://www.tdytech.com/",
+                  "digest": "87266ff56b7ba3b858645df9e3c79f2cbc2b76efd4da3dd10db30608e45e6c5b",
+                  "code": "688252",
+                  "title": "深圳天德钰科技股份有限公司"
+                },
+                {
+                  "url": "https://www.tdytech.com/ProductDetail/10911875.html",
+                  "digest": "28c766b45c19acdbc49f56c218950689760d93d0acbe3ba92574106f85568a6d",
+                  "code": "688252",
+                  "title": "深圳天德钰科技股份有限公司"
+                }
+              ]
+            }
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "2022年招股说明书",
+              "terms": [
+                "智能零售终端",
+                "2.66-3.52寸",
+                "200*384",
+                "应用尺寸",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#a4d54fa5969b7c925fa7e000a97ba88c2fde6dec9ce01fc1988ef9ea56acbf1a",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "200*384电子价签",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "智能零售终端",
+                "2.66-3.52寸",
+                "200*384",
+                "应用尺寸"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#4f107432086c39da113c55fd975e1f8caea0117cec88ccc68472f3524c3b8733",
+            "matches": 37,
+            "attempts": 3,
+            "failures": 0,
+            "hits": []
+          }
+        ],
+        "lead": ""
+      },
+      {
+        "round": 2,
+        "plan": {
+          "stage": "工厂",
+          "question": "是否有记录明确列出JD79657在2020年量产时使用的晶圆代工产线？",
+          "target": "688252",
+          "kind": "客户认证",
+          "form": "科创板上市审核问询回复",
+          "terms": [
+            "晶圆代工",
+            "量产销售",
+            "2020年",
+            "产能预约合同"
+          ],
+          "topic": "晶合集成 天德钰 晶圆代工"
+        },
+        "scope": "待查",
+        "finding": "",
+        "gap": "查天德钰2020年晶圆采购订单和量产批次追溯记录，核对该型号对应的代工厂、厂区和产线编号。",
+        "state": "读取不全",
+        "evidence": [],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "客户认证",
+              "terms": [
+                "JD79657",
+                "晶圆代工",
+                "量产销售",
+                "2020年",
+                "产能预约合同"
+              ]
+            },
+            "index": "https://www.so.com/s#62aa4e3018579ed5018d67c7bf952a82cc8b80434d53c4fbd2a9da1fd1a12d1a",
+            "matches": 9,
+            "attempts": 5,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "客户认证",
+                "issuer": "688252",
+                "subject": "天德钰",
+                "topic": "晶合集成 天德钰 晶圆代工",
+                "terms": [
+                  "JD79657",
+                  "晶圆代工",
+                  "量产销售",
+                  "2020年",
+                  "产能预约合同"
+                ]
+              },
+              "search": "site:gov.cn 天德钰 客户验证 晶合集成 天德钰 晶圆代工",
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "科创板上市审核问询回复",
+              "terms": [
+                "晶圆代工",
+                "量产销售",
+                "2020年",
+                "产能预约合同",
+                "JD79657"
+              ]
+            },
+            "index": "https://np-anotice-stock.eastmoney.com/api/security/ann#f67a11feced7be62b06d26b0d21638ac307b2a131440ca6bcb536cc7d7d2f609",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "晶合集成 天德钰 晶圆代工",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "晶圆代工",
+                "量产销售",
+                "2020年",
+                "产能预约合同"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#e6f088ebdb4ef3e6594d4c04207c171acbe1f58473e8f562373f283306b3f9c8",
+            "matches": 12,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2025-12-24/1224893023.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "晶圆代工",
+                "量产销售",
+                "2020年",
+                "产能预约合同"
+              ]
+            },
+            "index": "archive#081835bd5ca162dc03d6421e3d1de38f150110cc1c3a7ce818e6dbc332039543",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          }
+        ],
+        "lead": ""
+      },
+      {
+        "round": 2,
+        "plan": {
+          "stage": "设备",
+          "question": "鸿展光电是否有记录明确列出用于JD79657贴装的COG绑定机型号？",
+          "target": "鸿展光电",
+          "kind": "招投标",
+          "form": "年度报告",
+          "terms": [
+            "COG全自动绑定机",
+            "设备验收",
+            "贴装"
+          ],
+          "topic": "鸿展光电 正业科技 COG全自动绑定机"
+        },
+        "scope": "旁证",
+        "finding": "正业科技披露，2016年9月24日向鸿展光电销售COG全自动绑定机；该笔记录未列出该机型号，也未说明是否用于JD79657贴装。",
+        "gap": "查鸿展光电的JD79657贴装工单，再按工单设备编号核对设备台账中的绑定机型号。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "300410",
+            "issuer": "正业科技",
+            "title": "正业科技：关于对2016年度部分日常关联交易补充确认的公告",
+            "date": "2017-07-12",
+            "url": "https://static.cninfo.com.cn/finalpage/2017-07-12/1203694998.PDF",
+            "digest": "7d5ee352207ead3a0a51e0d966e6dd6e1dd57c6257db54d2c70f52fbd5a390b7",
+            "page": 3,
+            "text": "月13日销售零部件水晶压条、FOG压头散热风扇鸿展光电2016年7月26日销售设备T-FOG全自动绑定机ACF底座、一体化压头、JM-711鸿展光电2016年8月17日销售零部件底座、离子风棒鸿展光电2016年9月16日销售零部件一体化压头COG全自动绑定机、FOG全自鸿展光电2016年9月24日销售设备动绑定机、LCD端子清洗机一体化压头、XY滑台、角度调鸿展光电2016年10月14日销售零部件节器一体化压头、自动线COG、FOG鸿展光电2016年11月16日销售零部件压头高精度全自动偏贴机、全自动鸿展光电2016年11月18日销售设备清洗机、全自动托盘上料机高精度全自动偏贴机、全自动鸿展光电2016年12月29日销售设备清洗机、"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "鸿展光电",
+              "form": "招投标",
+              "terms": [
+                "JD79657",
+                "COG全自动绑定机",
+                "设备验收",
+                "贴装"
+              ]
+            },
+            "index": "https://www.so.com/s#adf0aa245054476eb173667dbd86184222f25dba76886aa0841ba9394f1657e6",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "招投标",
+                "issuer": "鸿展光电",
+                "subject": "鸿展光电",
+                "topic": "鸿展光电 正业科技 COG全自动绑定机",
+                "terms": [
+                  "JD79657",
+                  "COG全自动绑定机",
+                  "设备验收",
+                  "贴装"
+                ]
+              },
+              "search": "site:gov.cn 鸿展光电 招标 鸿展光电 正业科技 COG全自动绑定机",
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "鸿展光电",
+              "form": "年度报告",
+              "terms": [
+                "COG全自动绑定机",
+                "设备验收",
+                "贴装",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#c2a890bbf3a6a53ab02ddc6c1794bf1c72ba45799fe9f59dcc5ba2cc18467114",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "鸿展光电 正业科技 COG全自动绑定机",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "COG全自动绑定机",
+                "设备验收",
+                "贴装"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#13ddfba6b1098f3617ae2fad4fa813d4a57eb7a530c80357ef161ab8f8abc76b",
+            "matches": 7,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2017-07-12/1203694998.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "COG全自动绑定机",
+                "设备验收",
+                "贴装"
+              ]
+            },
+            "index": "archive#081835bd5ca162dc03d6421e3d1de38f150110cc1c3a7ce818e6dbc332039543",
+            "matches": 0,
+            "attempts": 1,
+            "failures": 0,
+            "hits": []
+          }
+        ],
+        "lead": "鸿展光电"
+      },
+      {
+        "round": 2,
+        "plan": {
+          "stage": "下游应用",
+          "question": "欣泰亚洲的公开资料是否列出明确采用JD79657的电子标签整机型号？",
+          "target": "nc1d7f1c2686b17",
+          "kind": "产品目录",
+          "form": "2022年招股说明书",
+          "terms": [
+            "智能零售终端",
+            "应用尺寸",
+            "2.66-3.52寸",
+            "电子标签驱动芯片"
+          ],
+          "topic": "欣泰亚洲 电子标签"
+        },
+        "scope": "品类",
+        "finding": "所给材料未见欣泰亚洲列出明确采用JD79657的电子标签整机型号。清越科技披露，天德钰于2022年将供货经销商由三诺科技换为欣泰亚洲，由后者供应电子纸模组驱动芯片，但未披露芯片料号。",
+        "gap": "查欣泰亚洲的产品目录及清越科技的电子纸模组规格书，寻找明确将JD79657与电子标签整机型号对应的披露。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688496",
+            "issuer": "清越科技",
+            "title": "清越科技：清越科技关于2023年年度报告信息披露监管问询函回复的公告",
+            "date": "2024-07-06",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-07-06/1220542553.PDF",
+            "digest": "69d1369c3c7dfb272dc48a19e225f2507886aa0bba3a9e4c1b84b89334c6fbe2",
+            "page": 30,
+            "text": "公司提供PMOLED驱动芯片，2023年供货金额下降，退出前五大供应商，但仍为公司前十大供应商。2022年与2021年相比，前五大供应商中新增欣泰亚洲、恒诚科技，减少了三諾科技、深圳真识。三诺科技、欣泰亚洲均系向公司提供电子纸驱动芯片的深圳天德钰（原天钰，简称天德钰）授权经销商，在公司与其合作的过程中，通常在公司提出采购规模、账期等需求后，由天德钰指定其授权经销商与公司交易，因此合作期间发生过更换供应商的情形。2022年天德钰将其授权经销商由三诺科技变更为欣泰亚洲。深圳真识、恒诚科技系同一实际控制人张志彤实际控制，是公司TFT阵列基板的主要供应商，2022年公司改变采购渠道，采购的品牌经销商由深圳真识变为恒诚科技。公司2023年主要"
+          },
+          {
+            "code": "688496",
+            "issuer": "清越科技",
+            "title": "清越科技：清越科技关于2023年年度报告信息披露监管问询函回复的公告",
+            "date": "2024-07-06",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-07-06/1220542553.PDF",
+            "digest": "69d1369c3c7dfb272dc48a19e225f2507886aa0bba3a9e4c1b84b89334c6fbe2",
+            "page": 31,
+            "text": "发展成为涵盖元器件分销、设计链服务、是否万元，排名第7。2023年全年交供应链协同配套和产业数据服务的总和服务供应易额1,771.68万元，排名第4。商。中国电子器材为晶门科技授权经销商，2023年采购晶门科技芯片5.65亿美元。欣泰亚洲为天德钰授权经销商，代理其向公司供应电子纸模组驱动芯片。天德钰公开文件中披天德钰的代理商从三诺科技变露，欣泰亚洲为联强国际集团（Synnex更为欣泰亚洲。公司2021年开驱动芯片、TechnologyInternationalCorporation）的间接控股2始跟欣泰亚洲交易，2022年全是否欣泰亚洲2011年经销TFT阵列基子公司，联强国际集团是全球第二大、亚太第一年交易额6,666.96万元，"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "nc1d7f1c2686b17",
+              "form": "产品目录",
+              "terms": [
+                "JD79657",
+                "智能零售终端",
+                "应用尺寸",
+                "2.66-3.52寸",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "https://www.so.com/s#",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "产品目录",
+                "issuer": "nc1d7f1c2686b17",
+                "subject": "欣泰亚洲",
+                "topic": "欣泰亚洲 电子标签",
+                "terms": [
+                  "JD79657",
+                  "智能零售终端",
+                  "应用尺寸",
+                  "2.66-3.52寸",
+                  "电子标签驱动芯片"
+                ]
+              },
+              "search": "欣泰亚洲 电子标签",
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "欣泰亚洲",
+              "form": "2022年招股说明书",
+              "terms": [
+                "智能零售终端",
+                "应用尺寸",
+                "2.66-3.52寸",
+                "电子标签驱动芯片",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#c2a890bbf3a6a53ab02ddc6c1794bf1c72ba45799fe9f59dcc5ba2cc18467114",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "欣泰亚洲 电子标签",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "智能零售终端",
+                "应用尺寸",
+                "2.66-3.52寸",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#89647d7dfeb9ec5d803c86a182a56153afa68367ff573c21b67c5cd4eebf9f24",
+            "matches": 37,
+            "attempts": 3,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2024-07-06/1220542553.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "智能零售终端",
+                "应用尺寸",
+                "2.66-3.52寸",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#081835bd5ca162dc03d6421e3d1de38f150110cc1c3a7ce818e6dbc332039543",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          }
+        ],
+        "lead": ""
+      },
+      {
+        "round": 3,
+        "plan": {
+          "stage": "材料",
+          "question": "清越科技招股说明书的具名供应商采购表将哪家企业列为电子纸模组用电子纸膜片的供应商？",
+          "target": "688496",
+          "kind": "产品目录",
+          "form": "2022年招股说明书",
+          "terms": [
+            "电子纸膜片",
+            "电子纸模组",
+            "主要供应商",
+            "采购内容"
+          ],
+          "topic": "电子纸膜片"
+        },
+        "scope": "品类",
+        "finding": "2023年4月20日，广发证券持续督导报告确认，元太科技向清越科技供应电子纸模组所用的电子纸膜片。",
+        "gap": "所给摘录未包含清越科技招股说明书的具名采购表；需查原表核对供应商全称及采购期间，并查模组用料清单确认是否关联JD79657。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688496",
+            "issuer": "清越科技",
+            "title": "清越科技：广发证券股份有限公司关于苏州清越光电科技股份有限公司2022年度持续督导跟踪报告",
+            "date": "2023-04-20",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-04-20/1216479417.PDF",
+            "digest": "1be09bd6790804e13699d8f81c16682b3a3ab64359bda9ac1e7f936da5559010",
+            "page": 5,
+            "text": "泛、供应链整合力度不够等不利因素，导致毛利率不达预期。若未来公司不能持续拓展和丰富客户群体、加强供应链资源整合力度不够而导致成本不能有效降低、产能利用率不能有效提升等，公司电子纸模组业务毛利率可能面临不能有效提升甚至长期低水平的情形。同时，电子纸膜片为公司电子纸模组产品的主要原材料之一，元太科技是全球电子纸膜的主要供应商，鉴于电子纸行业目前的市场格局与发展态势，目前由元太科技供应的关键原材料电子纸膜在短期内尚缺少可靠的替代供应渠道。公司对于电子纸模组产品主要原材料之一电子纸膜片供应商元太科技存在较大依赖。若未来公司不能持续与元太科技保持良好的合作关系，导致电子纸膜的供应得不到保障，则会对公司电子纸模组业务造成较大不利影响。硅基OLE"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688496",
+              "form": "产品目录",
+              "terms": [
+                "JD79657",
+                "电子纸膜片",
+                "电子纸模组",
+                "主要供应商",
+                "采购内容"
+              ]
+            },
+            "index": "https://www.so.com/s#",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "产品目录",
+                "issuer": "688496",
+                "subject": "清越科技",
+                "topic": "电子纸膜片",
+                "terms": [
+                  "JD79657",
+                  "电子纸膜片",
+                  "电子纸模组",
+                  "主要供应商",
+                  "采购内容"
+                ]
+              },
+              "search": "电子纸膜片",
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "688496",
+              "form": "2022年招股说明书",
+              "terms": [
+                "电子纸膜片",
+                "电子纸模组",
+                "主要供应商",
+                "采购内容",
+                "JD79657"
+              ]
+            },
+            "index": "https://np-anotice-stock.eastmoney.com/api/security/ann#ca8d90de22c49b7fe94b1cd85e1c3e351bcbe6d06b14950af94940999d35979c",
+            "matches": 4,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://pdf.dfcfw.com/pdf/H2_AN202212221581303044_1.pdf",
+              "https://pdf.dfcfw.com/pdf/H2_AN202211111580163701_1.pdf"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "电子纸膜片",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "电子纸膜片",
+                "电子纸模组",
+                "主要供应商",
+                "采购内容"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#fc16666b44bf8f65e9098de41be88e8da2bf123fd18ed13aefc1641ad97486df",
+            "matches": 29,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2014-04-26/63928932.PDF",
+              "https://static.cninfo.com.cn/finalpage/2023-04-20/1216479417.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "主要采购内容",
+                "原材料",
+                "供应商",
+                "晶圆",
+                "基板",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#081835bd5ca162dc03d6421e3d1de38f150110cc1c3a7ce818e6dbc332039543",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          }
+        ],
+        "lead": "元太科技"
+      },
+      {
+        "round": 3,
+        "plan": {
+          "stage": "设备",
+          "question": "清越科技电子纸模组产线的设备清单是否披露了用于芯片贴装的COG邦定机型号？",
+          "target": "688496",
+          "kind": "环评",
+          "form": "2022年招股说明书",
+          "terms": [
+            "邦定机",
+            "电子纸模组",
+            "主要设备",
+            "COG"
+          ],
+          "topic": "邦定机"
+        },
+        "scope": "待查",
+        "finding": "",
+        "gap": "所给材料未见该产线设备清单。下一步查义乌清越模组项目一期环评设备表、采购招标或验收附件，核对邦定机型号及供应商。",
+        "state": "读取不全",
+        "evidence": [],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688496",
+              "form": "环评",
+              "terms": [
+                "JD79657",
+                "邦定机",
+                "电子纸模组",
+                "主要设备",
+                "COG"
+              ]
+            },
+            "index": "https://www.so.com/s#",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "环评",
+                "issuer": "688496",
+                "subject": "清越科技",
+                "topic": "邦定机",
+                "terms": [
+                  "JD79657",
+                  "邦定机",
+                  "电子纸模组",
+                  "主要设备",
+                  "COG"
+                ]
+              },
+              "search": "site:gov.cn 清越科技 环境影响 邦定机",
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "688496",
+              "form": "2022年招股说明书",
+              "terms": [
+                "邦定机",
+                "电子纸模组",
+                "主要设备",
+                "COG",
+                "JD79657"
+              ]
+            },
+            "index": "https://np-anotice-stock.eastmoney.com/api/security/ann#ca8d90de22c49b7fe94b1cd85e1c3e351bcbe6d06b14950af94940999d35979c",
+            "matches": 4,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://pdf.dfcfw.com/pdf/H2_AN202212221581303044_1.pdf",
+              "https://pdf.dfcfw.com/pdf/H2_AN202211111580163701_1.pdf"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "邦定机",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "邦定机",
+                "电子纸模组",
+                "主要设备",
+                "COG"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#ccb12b0803c3a7c96568f9f78ea955e852efba6a2dd2672fa38137f4388fbcee",
+            "matches": 40,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2016-03-25/1202075363.PDF",
+              "https://static.cninfo.com.cn/finalpage/2023-09-28/1217980603.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "设备名称",
+                "测试设备",
+                "机器设备",
+                "检测设备",
+                "研发设备",
+                "测试机",
+                "测试平台",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#081835bd5ca162dc03d6421e3d1de38f150110cc1c3a7ce818e6dbc332039543",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          }
+        ],
+        "lead": ""
+      },
+      {
+        "round": 3,
+        "plan": {
+          "stage": "下游应用",
+          "question": "天德钰2022年招股说明书的客户销售明细是否将电子标签驱动芯片列为向三诺科技(香港)销售的产品？",
+          "target": "688252",
+          "kind": "产品目录",
+          "form": "2022年招股说明书",
+          "terms": [
+            "销售内容",
+            "主要客户",
+            "三诺科技(香港)",
+            "电子标签驱动芯片"
+          ],
+          "topic": "三诺科技"
+        },
+        "scope": "品类",
+        "finding": "是。天德钰2022年招股说明书将电子标签驱动芯片列为2021年向三诺科技（香港）有限公司销售的产品之一；该品类与移动智能终端显示驱动芯片合计销售5,464.32万元。",
+        "gap": "表中未拆分电子标签驱动芯片的销售额，也未列具体型号；可查双方订单或出货明细，确认是否包含JD79657。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 186,
+            "text": "6.392.49%2是南京群志动芯片86.820.19%小计3,051.316.57%摄像头音圈马达驱动3MCNEX933.432.01%否芯片POWERLOGICS摄像头音圈马达驱动4711.531.53%否CO.,LTD.芯片5无锡威峰电子标签驱动芯片513.371.11%否合计8,785.4918.93%注：群创光电为间接持有发行人5%以上股份的股东，佛山群志、南京群志为其控股子公司；无锡夏普、SharpHongKongLimited均为日本夏普集团控制的企业,日本夏普集团为间接持有发行人5%以上股份的股东鸿海精密的关联企业。2、代理模式单位：万元与发行人序收入客户名称销售内容收入金额是否存在号占比关联关系2021年PRIME"
+          },
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 187,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书与发行人序收入客户名称销售内容收入金额是否存在号占比关联关系三诺科技（香港）有移动智能终端显示驱动芯片、电55,464.324.90%否限公司子标签驱动芯片合计80,607.4172.25%2020年移动智能终端显示驱动芯片及1高照国际有限公司8,724.0315.55%否配套材料、电子标签驱动芯片移动智能终端显示驱动芯片及2欧显光电有限公司8,555.3115.25%否配套材料、电子标签驱动芯片PRIME-MATIC"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "产品目录",
+              "terms": [
+                "JD79657",
+                "销售内容",
+                "主要客户",
+                "三诺科技(香港)",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "https://www.tdytech.com/#2152c922b8cf392fa4106c16d8052e7dcf346b94e2c4aa76a672e79b94d1a3da",
+            "matches": 2,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://www.tdytech.com/",
+              "https://www.tdytech.com/ProductDetail/10911875.html"
+            ],
+            "details": {
+              "request": {
+                "kind": "产品目录",
+                "issuer": "688252",
+                "subject": "天德钰",
+                "topic": "三诺科技",
+                "terms": [
+                  "JD79657",
+                  "销售内容",
+                  "主要客户",
+                  "三诺科技(香港)",
+                  "电子标签驱动芯片"
+                ]
+              },
+              "search": "三诺科技",
+              "reused": [
+                "https://www.tdytech.com/",
+                "https://www.tdytech.com/ProductDetail/10911875.html"
+              ],
+              "documents": [
+                {
+                  "url": "https://www.tdytech.com/",
+                  "digest": "87266ff56b7ba3b858645df9e3c79f2cbc2b76efd4da3dd10db30608e45e6c5b",
+                  "code": "688252",
+                  "title": "深圳天德钰科技股份有限公司"
+                },
+                {
+                  "url": "https://www.tdytech.com/ProductDetail/10911875.html",
+                  "digest": "28c766b45c19acdbc49f56c218950689760d93d0acbe3ba92574106f85568a6d",
+                  "code": "688252",
+                  "title": "深圳天德钰科技股份有限公司"
+                }
+              ]
+            }
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "2022年招股说明书",
+              "terms": [
+                "销售内容",
+                "主要客户",
+                "三诺科技(香港)",
+                "电子标签驱动芯片",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#a4d54fa5969b7c925fa7e000a97ba88c2fde6dec9ce01fc1988ef9ea56acbf1a",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "三诺科技",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "销售内容",
+                "主要客户",
+                "三诺科技(香港)",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#a4ce5f4092e5ee2b1ae15f91154e53606d5fd50ec353adc623c06e3eb59181ef",
+            "matches": 38,
+            "attempts": 3,
+            "failures": 0,
+            "hits": []
+          }
+        ],
+        "lead": "三诺科技"
+      },
+      {
+        "round": 4,
+        "plan": {
+          "stage": "工厂",
+          "question": "天德钰2022年招股说明书的具名供应商采购表中，哪些企业被列为封测服务供应商？",
+          "target": "688252",
+          "kind": "招投标",
+          "form": "2022年招股说明书",
+          "terms": [
+            "封测",
+            "主要供应商",
+            "采购内容",
+            "封装方式"
+          ],
+          "topic": "封装测试"
+        },
+        "scope": "企业",
+        "finding": "天德钰2022年招股说明书的2021年度前五大供应商采购表中，新汇成、江苏汇成光电有限公司均被列为向天德钰提供封装测试服务的供应商。",
+        "gap": "表中未披露对应型号及厂区；可查天德钰或封测方的型号级委外封测记录。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 189,
+            "text": "9%-8.33%（三）主要能源供应情况公司从事芯片的研发及销售，不从事具体生产工作，所需能源主要为日常经营使用的少量水电，由当地相关部门配套供应，报告期内供应稳定。（四）前五大供应商采购情况1、前五大供应商情况公司主要采购内容为原材料晶圆及封装测试服务，主要供应商为晶圆制造企业及封装测试企业。报告期各期，公司前五大供应商情况如下：单位：万元序号供应商名称主要采购内容采购金额（万元）占比2021年度1合肥晶合集成电路股份有限公司晶圆34,501.1354.70%新汇成封装测试5,165.518.19%2江苏汇成光电有限公司封装测试580.430.92%小计5,745.949.11%InterhubTechnologyCo.,Ltd.晶"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "招投标",
+              "terms": [
+                "JD79657",
+                "封测",
+                "主要供应商",
+                "采购内容",
+                "封装方式"
+              ]
+            },
+            "index": "https://www.so.com/s#089d916a3704d83b83f157521f4bf89a81c40d4385b106677bfd80b0ec29c293",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "招投标",
+                "issuer": "688252",
+                "subject": "天德钰",
+                "topic": "封装测试",
+                "terms": [
+                  "JD79657",
+                  "封测",
+                  "主要供应商",
+                  "采购内容",
+                  "封装方式"
+                ]
+              },
+              "search": "site:gov.cn 天德钰 招标 封装测试",
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "2022年招股说明书",
+              "terms": [
+                "封测",
+                "主要供应商",
+                "采购内容",
+                "封装方式",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#a4d54fa5969b7c925fa7e000a97ba88c2fde6dec9ce01fc1988ef9ea56acbf1a",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "封装测试",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "封测",
+                "主要供应商",
+                "采购内容",
+                "封装方式"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#a04fe6bb5c06c91e85a0b15a31a410140cf3520607d4bbcc8a4fcd8fc93de80a",
+            "matches": 30,
+            "attempts": 3,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "封装测试",
+                "供应商名称",
+                "晶圆",
+                "采购金额",
+                "代工",
+                "产线",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#081835bd5ca162dc03d6421e3d1de38f150110cc1c3a7ce818e6dbc332039543",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "电子标签驱动芯片",
+              "terms": [
+                "天德钰",
+                "电子标签驱动芯片",
+                "封测",
+                "主要供应商",
+                "采购内容",
+                "封装方式"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#a4b40f95a27f24d587c9d7b6a321e796792f1a9708016953afd6901ee74b69e2",
+            "matches": 30,
+            "attempts": 3,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2026-04-23/1225166347.PDF"
+            ]
+          }
+        ],
+        "lead": "新汇成"
+      },
+      {
+        "round": 4,
+        "plan": {
+          "stage": "材料",
+          "question": "元太科技是否在自身披露中注明向清越科技供应的电子纸膜片所属产品系列？",
+          "target": "元太科技",
+          "kind": "产品目录",
+          "form": "年度报告",
+          "terms": [
+            "电子纸膜片",
+            "电子纸模组",
+            "清越科技"
+          ],
+          "topic": "清越科技"
+        },
+        "scope": "品类",
+        "finding": "广发证券2023年4月披露，元太科技向清越科技供应电子纸膜片，清越科技将其用作电子纸模组的主要原材料之一。",
+        "gap": "现有材料未收录元太科技自身披露；待查其公告或产品资料，确认是否注明供清越科技的膜片系列。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688496",
+            "issuer": "清越科技",
+            "title": "清越科技：广发证券股份有限公司关于苏州清越光电科技股份有限公司2022年度持续督导跟踪报告",
+            "date": "2023-04-20",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-04-20/1216479417.PDF",
+            "digest": "1be09bd6790804e13699d8f81c16682b3a3ab64359bda9ac1e7f936da5559010",
+            "page": 5,
+            "text": "泛、供应链整合力度不够等不利因素，导致毛利率不达预期。若未来公司不能持续拓展和丰富客户群体、加强供应链资源整合力度不够而导致成本不能有效降低、产能利用率不能有效提升等，公司电子纸模组业务毛利率可能面临不能有效提升甚至长期低水平的情形。同时，电子纸膜片为公司电子纸模组产品的主要原材料之一，元太科技是全球电子纸膜的主要供应商，鉴于电子纸行业目前的市场格局与发展态势，目前由元太科技供应的关键原材料电子纸膜在短期内尚缺少可靠的替代供应渠道。公司对于电子纸模组产品主要原材料之一电子纸膜片供应商元太科技存在较大依赖。若未来公司不能持续与元太科技保持良好的合作关系，导致电子纸膜的供应得不到保障，则会对公司电子纸模组业务造成较大不利影响。硅基OLE"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "元太科技",
+              "form": "产品目录",
+              "terms": [
+                "JD79657",
+                "电子纸膜片",
+                "电子纸模组",
+                "清越科技"
+              ]
+            },
+            "index": "https://www.so.com/s#",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "产品目录",
+                "issuer": "元太科技",
+                "subject": "元太科技",
+                "topic": "清越科技",
+                "terms": [
+                  "JD79657",
+                  "电子纸膜片",
+                  "电子纸模组",
+                  "清越科技"
+                ]
+              },
+              "search": "清越科技",
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "元太科技",
+              "form": "年度报告",
+              "terms": [
+                "电子纸膜片",
+                "电子纸模组",
+                "清越科技",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#9bb015cab9bc68445ea6ec8ef96fbd7a4ecf2e5f9af61e98de453067b32228bc",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "清越科技",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "电子纸膜片",
+                "电子纸模组",
+                "清越科技"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#8fc29c7f38a4e61a0edb8913802562d959d481a59fb32b88f46e4faccf11bb4a",
+            "matches": 35,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2024-04-25/1219804582.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "主要采购内容",
+                "原材料",
+                "供应商",
+                "晶圆",
+                "基板",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#081835bd5ca162dc03d6421e3d1de38f150110cc1c3a7ce818e6dbc332039543",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          }
+        ],
+        "lead": "元太科技"
+      },
+      {
+        "round": 4,
+        "plan": {
+          "stage": "验证",
+          "question": "清越科技是否披露过2022年改由欣泰亚洲供货后的电子纸模组驱动芯片导入验证记录？",
+          "target": "688496",
+          "kind": "客户认证",
+          "form": "2022年上市审核问询回复",
+          "terms": [
+            "导入",
+            "驱动芯片",
+            "电子纸模组",
+            "供货经销商"
+          ],
+          "topic": "欣泰亚洲"
+        },
+        "scope": "品类",
+        "finding": "广发证券在清越科技2022年度持续督导报告中记载，清越科技结合膜片改进驱动IC和TFT背板方案，四色电子纸模组通过性能及可靠性测试，样品已送交客户。",
+        "gap": "现有材料未见欣泰亚洲供货后驱动芯片的导入验证记录。待查清越科技2022年供应商变更资料及测试报告，核对芯片型号、送样批次和结果。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688496",
+            "issuer": "清越科技",
+            "title": "清越科技：广发证券股份有限公司关于苏州清越光电科技股份有限公司2022年度持续督导跟踪报告",
+            "date": "2023-04-20",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-04-20/1216479417.PDF",
+            "digest": "1be09bd6790804e13699d8f81c16682b3a3ab64359bda9ac1e7f936da5559010",
+            "page": 27,
+            "text": "艺技术改进，结合膜四色电子片、驱动IC、TFT背板方案技实现四色电子纸模组技术开发，产品电子标签、智39纸模组技76161.6861.68行业先进术改进，实现四色电子纸技术通过相关性能和可靠性测试要求。能办公类应用术开发开发。目前样品已送样客户端27"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688496",
+              "form": "客户认证",
+              "terms": [
+                "JD79657",
+                "导入",
+                "驱动芯片",
+                "电子纸模组",
+                "供货经销商"
+              ]
+            },
+            "index": "https://www.so.com/s#e093455ad6ed9f8e86243de76f99c2a4fea71d0369aa72d0d68dfb988536dcd2",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 2,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "客户认证",
+                "issuer": "688496",
+                "subject": "清越科技",
+                "topic": "欣泰亚洲",
+                "terms": [
+                  "JD79657",
+                  "导入",
+                  "驱动芯片",
+                  "电子纸模组",
+                  "供货经销商"
+                ]
+              },
+              "search": "site:gov.cn 清越科技 客户验证 欣泰亚洲",
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "688496",
+              "form": "2022年上市审核问询回复",
+              "terms": [
+                "导入",
+                "驱动芯片",
+                "电子纸模组",
+                "供货经销商",
+                "JD79657"
+              ]
+            },
+            "index": "https://np-anotice-stock.eastmoney.com/api/security/ann#ca8d90de22c49b7fe94b1cd85e1c3e351bcbe6d06b14950af94940999d35979c",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "欣泰亚洲",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "导入",
+                "驱动芯片",
+                "电子纸模组",
+                "供货经销商"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#24311a0ba39fe4ea0fea89cc3f31622942a3fdd39d0908093a11c7491c833dfb",
+            "matches": 5,
+            "attempts": 3,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "688496",
+              "form": "原文回查",
+              "terms": [
+                "可靠性",
+                "验证",
+                "试产",
+                "认证",
+                "测试",
+                "客户",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#771f75a0dfdfa82e141da19b9c916d825983a93b6fc71ee6a5838ee2442715ee",
+            "matches": 2,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2023-04-20/1216479417.PDF",
+              "https://static.cninfo.com.cn/finalpage/2024-07-06/1220542553.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "清越科技",
+              "terms": [
+                "天德钰",
+                "电子标签驱动芯片",
+                "导入",
+                "驱动芯片",
+                "电子纸模组",
+                "供货经销商"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#8fc29c7f38a4e61a0edb8913802562d959d481a59fb32b88f46e4faccf11bb4a",
+            "matches": 35,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2024-04-25/1219804582.PDF"
+            ]
+          }
+        ],
+        "lead": ""
+      },
+      {
+        "round": 5,
+        "plan": {
+          "stage": "下游应用",
+          "question": "天德钰招股说明书的2020年度主要客户销售明细中，哪些具名客户的销售内容明确列有电子标签驱动芯片？",
+          "target": "688252",
+          "kind": "产品目录",
+          "form": "2022年招股说明书",
+          "terms": [
+            "销售内容",
+            "主要客户",
+            "电子标签驱动芯片",
+            "2020年"
+          ],
+          "topic": "电子标签驱动"
+        },
+        "scope": "品类",
+        "finding": "天德钰招股说明书2020年度代理销售明细中，高照国际有限公司、欧显光电有限公司的销售内容均明确列有电子标签驱动芯片。",
+        "gap": "摘录未列具体型号及终端使用方；查招股说明书完整的2020年度客户表及两家客户的采购披露，核实是否涉及JD79657。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 187,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书与发行人序收入客户名称销售内容收入金额是否存在号占比关联关系三诺科技（香港）有移动智能终端显示驱动芯片、电55,464.324.90%否限公司子标签驱动芯片合计80,607.4172.25%2020年移动智能终端显示驱动芯片及1高照国际有限公司8,724.0315.55%否配套材料、电子标签驱动芯片移动智能终端显示驱动芯片及2欧显光电有限公司8,555.3115.25%否配套材料、电子标签驱动芯片PRIME-MATIC"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "产品目录",
+              "terms": [
+                "JD79657",
+                "销售内容",
+                "主要客户",
+                "电子标签驱动芯片",
+                "2020年"
+              ]
+            },
+            "index": "https://www.tdytech.com/#2152c922b8cf392fa4106c16d8052e7dcf346b94e2c4aa76a672e79b94d1a3da",
+            "matches": 2,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://www.tdytech.com/",
+              "https://www.tdytech.com/ProductDetail/10911875.html"
+            ],
+            "details": {
+              "request": {
+                "kind": "产品目录",
+                "issuer": "688252",
+                "subject": "天德钰",
+                "topic": "电子标签驱动",
+                "terms": [
+                  "JD79657",
+                  "销售内容",
+                  "主要客户",
+                  "电子标签驱动芯片",
+                  "2020年"
+                ]
+              },
+              "search": "电子标签驱动",
+              "reused": [
+                "https://www.tdytech.com/",
+                "https://www.tdytech.com/ProductDetail/10911875.html"
+              ],
+              "documents": [
+                {
+                  "url": "https://www.tdytech.com/",
+                  "digest": "87266ff56b7ba3b858645df9e3c79f2cbc2b76efd4da3dd10db30608e45e6c5b",
+                  "code": "688252",
+                  "title": "深圳天德钰科技股份有限公司"
+                },
+                {
+                  "url": "https://www.tdytech.com/ProductDetail/10911875.html",
+                  "digest": "28c766b45c19acdbc49f56c218950689760d93d0acbe3ba92574106f85568a6d",
+                  "code": "688252",
+                  "title": "深圳天德钰科技股份有限公司"
+                }
+              ]
+            }
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "2022年招股说明书",
+              "terms": [
+                "销售内容",
+                "主要客户",
+                "电子标签驱动芯片",
+                "2020年",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#a4d54fa5969b7c925fa7e000a97ba88c2fde6dec9ce01fc1988ef9ea56acbf1a",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "电子标签驱动",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "销售内容",
+                "主要客户",
+                "电子标签驱动芯片",
+                "2020年"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#2efe8feb091e5069dd2266c920979e6372bd86333282c98e2e1ab3c9b4595d12",
+            "matches": 26,
+            "attempts": 3,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2026-04-23/1225166347.PDF",
+              "https://static.cninfo.com.cn/finalpage/2020-04-15/1207506255.PDF"
+            ]
+          }
+        ],
+        "lead": "高照国际"
+      },
+      {
+        "round": 5,
+        "plan": {
+          "stage": "工厂",
+          "question": "新汇成自身披露的厂区分工中，哪些厂区承担显示驱动芯片的封装测试？",
+          "target": "新汇成",
+          "kind": "环评",
+          "form": "2022年招股说明书",
+          "terms": [
+            "封装测试",
+            "显示驱动芯片",
+            "江苏汇成光电有限公司",
+            "厂区"
+          ],
+          "topic": "江苏汇成"
+        },
+        "scope": "企业",
+        "finding": "汇成股份2022年报披露其主营显示驱动芯片全制程封测，江苏汇成光电为并表子公司。天德钰招股书列明，2021年向新汇成、江苏汇成光电采购封测服务。",
+        "gap": "现有材料未披露厂区分工。查汇成股份招股书的生产基地及工序分工，再查天德钰委外工单确认JD79657的承接厂区。",
+        "state": "互补",
+        "evidence": [
+          {
+            "code": "688403",
+            "issuer": "汇成股份",
+            "title": "汇成股份：汇成股份2022年年度报告",
+            "date": "2023-04-21",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-04-21/1216498724.PDF",
+            "digest": "1410ec4c4bf84ed7cfa77f9224488c358b30caa9cc6016269c1b4c76a5f1da20",
+            "page": 152,
+            "text": "售条件的流通股份：A股717,666,976股；无限售条件的流通股份A股117,186,305股。公司股票已于2022年8月18日在上海证券交易所科创板挂牌交易。本公司属计算机、通信和其他电子设备制造业行业。公司主营业务为显示驱动芯片的先进封装测试服务。本财务报表业经公司2023年4月20日第一届董事会第十四次会议批准对外报出。2.合并财务报表范围√适用□不适用本公司将江苏汇成光电有限公司（以下简称江苏汇成公司）1家子公司纳入报告期合并财务报表范围，情况详见第十节财务报告之九、“在其他主体中的权益”。四、财务报表的编制基础1.编制基础本公司财务报表以持续经营为编制基础。2.持续经营√适用□不适用本公司不存在导致对报告期末起12个月内"
+          },
+          {
+            "code": "688403",
+            "issuer": "汇成股份",
+            "title": "汇成股份：汇成股份2022年年度报告",
+            "date": "2023-04-21",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-04-21/1216498724.PDF",
+            "digest": "1410ec4c4bf84ed7cfa77f9224488c358b30caa9cc6016269c1b4c76a5f1da20",
+            "page": 14,
+            "text": "向，加快购置机台设备扩产产能。截至本报告期末，除补充流动资金外，公司募投项目累计已投入募集资金51,925.51万元。二、报告期内公司所从事的主要业务、经营模式、行业情况及研发情况说明(一)主要业务、主要产品或服务情况公司是集成电路高端先进封装测试服务商，目前聚焦于显示驱动芯片领域，具有领先的行业地位。公司主营业务以前段金凸块制造为核心，并综合晶圆测试及后段玻璃覆晶封装和薄膜覆晶封装环节，形成显示驱动芯片全制程封装测试综合服务能力。公司的封装测试服务主要应用于LCD、AMOLED等各类主流面板的显示驱动芯片，所封装测试的芯片系日常使用的智能手机、智能穿戴、高清电视、笔记本电脑、平板电脑等各类终端产品得以实现画面显示的核心部件。公司目"
+          },
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 189,
+            "text": "9%-8.33%（三）主要能源供应情况公司从事芯片的研发及销售，不从事具体生产工作，所需能源主要为日常经营使用的少量水电，由当地相关部门配套供应，报告期内供应稳定。（四）前五大供应商采购情况1、前五大供应商情况公司主要采购内容为原材料晶圆及封装测试服务，主要供应商为晶圆制造企业及封装测试企业。报告期各期，公司前五大供应商情况如下：单位：万元序号供应商名称主要采购内容采购金额（万元）占比2021年度1合肥晶合集成电路股份有限公司晶圆34,501.1354.70%新汇成封装测试5,165.518.19%2江苏汇成光电有限公司封装测试580.430.92%小计5,745.949.11%InterhubTechnologyCo.,Ltd.晶"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "新汇成",
+              "form": "环评",
+              "terms": [
+                "JD79657",
+                "封装测试",
+                "显示驱动芯片",
+                "江苏汇成光电有限公司",
+                "厂区"
+              ]
+            },
+            "index": "https://www.so.com/s#",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "环评",
+                "issuer": "新汇成",
+                "subject": "新汇成",
+                "topic": "江苏汇成",
+                "terms": [
+                  "JD79657",
+                  "封装测试",
+                  "显示驱动芯片",
+                  "江苏汇成光电有限公司",
+                  "厂区"
+                ]
+              },
+              "search": "site:gov.cn 新汇成 环境影响 江苏汇成",
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "新汇成",
+              "form": "2022年招股说明书",
+              "terms": [
+                "封装测试",
+                "显示驱动芯片",
+                "江苏汇成光电有限公司",
+                "厂区",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#c2a890bbf3a6a53ab02ddc6c1794bf1c72ba45799fe9f59dcc5ba2cc18467114",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "江苏汇成",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "封装测试",
+                "显示驱动芯片",
+                "江苏汇成光电有限公司",
+                "厂区"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#49081377cea8cd1e7d6480d8c7972b3c562142b3f3f5ba3dcaaef81b913bd7ef",
+            "matches": 35,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2023-04-21/1216498724.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "封装测试",
+                "供应商名称",
+                "晶圆",
+                "采购金额",
+                "代工",
+                "产线",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#081835bd5ca162dc03d6421e3d1de38f150110cc1c3a7ce818e6dbc332039543",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          }
+        ],
+        "lead": "江苏汇成公司"
+      },
+      {
+        "round": 6,
+        "plan": {
+          "stage": "下游应用",
+          "question": "天德钰2020年度具名客户销售明细中，哪些直销客户的销售内容明确列有电子标签驱动芯片？",
+          "target": "688252",
+          "kind": "产品目录",
+          "form": "2022年招股说明书",
+          "terms": [
+            "销售内容",
+            "直销客户",
+            "电子标签驱动芯片",
+            "2020年"
+          ],
+          "topic": "电子标签驱动"
+        },
+        "scope": "待查",
+        "finding": "",
+        "gap": "现有2020年摘录属代理模式。查招股书第185—186页完整直销表确认客户，再查客户采购料号能否对应JD79657。",
+        "state": "未找到",
+        "evidence": [],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "产品目录",
+              "terms": [
+                "JD79657",
+                "销售内容",
+                "直销客户",
+                "电子标签驱动芯片",
+                "2020年"
+              ]
+            },
+            "index": "https://www.tdytech.com/#2152c922b8cf392fa4106c16d8052e7dcf346b94e2c4aa76a672e79b94d1a3da",
+            "matches": 2,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://www.tdytech.com/",
+              "https://www.tdytech.com/ProductDetail/10911875.html"
+            ],
+            "details": {
+              "request": {
+                "kind": "产品目录",
+                "issuer": "688252",
+                "subject": "天德钰",
+                "topic": "电子标签驱动",
+                "terms": [
+                  "JD79657",
+                  "销售内容",
+                  "直销客户",
+                  "电子标签驱动芯片",
+                  "2020年"
+                ]
+              },
+              "search": "电子标签驱动",
+              "reused": [
+                "https://www.tdytech.com/",
+                "https://www.tdytech.com/ProductDetail/10911875.html"
+              ],
+              "documents": [
+                {
+                  "url": "https://www.tdytech.com/",
+                  "digest": "87266ff56b7ba3b858645df9e3c79f2cbc2b76efd4da3dd10db30608e45e6c5b",
+                  "code": "688252",
+                  "title": "深圳天德钰科技股份有限公司"
+                },
+                {
+                  "url": "https://www.tdytech.com/ProductDetail/10911875.html",
+                  "digest": "28c766b45c19acdbc49f56c218950689760d93d0acbe3ba92574106f85568a6d",
+                  "code": "688252",
+                  "title": "深圳天德钰科技股份有限公司"
+                }
+              ]
+            }
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "2022年招股说明书",
+              "terms": [
+                "销售内容",
+                "直销客户",
+                "电子标签驱动芯片",
+                "2020年",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#a4d54fa5969b7c925fa7e000a97ba88c2fde6dec9ce01fc1988ef9ea56acbf1a",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "电子标签驱动",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "销售内容",
+                "直销客户",
+                "电子标签驱动芯片",
+                "2020年"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#2efe8feb091e5069dd2266c920979e6372bd86333282c98e2e1ab3c9b4595d12",
+            "matches": 26,
+            "attempts": 3,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2026-04-23/1225166347.PDF",
+              "https://static.cninfo.com.cn/finalpage/2020-04-15/1207506255.PDF"
+            ]
+          }
+        ],
+        "lead": ""
+      },
+      {
+        "round": 6,
+        "plan": {
+          "stage": "设备",
+          "question": "义乌清越电子纸模组项目一期采购的COG邦定机由哪家企业供应？",
+          "target": "688496",
+          "kind": "招投标",
+          "form": "年度报告",
+          "terms": [
+            "邦定机",
+            "义乌清越",
+            "电子纸模组",
+            "COG"
+          ],
+          "topic": "义乌清越"
+        },
+        "scope": "待查",
+        "finding": "",
+        "gap": "查义乌清越电子纸模组项目一期的设备采购合同、中标公告或验收清单，确认COG邦定机的供应商和采购时间。",
+        "state": "读取不全",
+        "evidence": [],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688496",
+              "form": "招投标",
+              "terms": [
+                "JD79657",
+                "邦定机",
+                "义乌清越",
+                "电子纸模组",
+                "COG"
+              ]
+            },
+            "index": "https://www.so.com/s#bbaf8f8a34470a723ea6fd3839b6da20d2b44a6ba6f78ade23a87ce7587bbabe",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "招投标",
+                "issuer": "688496",
+                "subject": "清越科技",
+                "topic": "义乌清越",
+                "terms": [
+                  "JD79657",
+                  "邦定机",
+                  "义乌清越",
+                  "电子纸模组",
+                  "COG"
+                ]
+              },
+              "search": "site:gov.cn 清越科技 招标 义乌清越",
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "688496",
+              "form": "年度报告",
+              "terms": [
+                "邦定机",
+                "义乌清越",
+                "电子纸模组",
+                "COG",
+                "JD79657"
+              ]
+            },
+            "index": "https://np-anotice-stock.eastmoney.com/api/security/ann#e8ee14d88ca5fae60b9238326b781aaea2d6321b52ac48050ec72a55186d15e4",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "义乌清越",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "邦定机",
+                "义乌清越",
+                "电子纸模组",
+                "COG"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#91d6590b4145cb793b07267460faf77149267753ec037919991a9a8400d99263",
+            "matches": 38,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2024-04-25/1219804582.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "688496",
+              "form": "原文回查",
+              "terms": [
+                "设备名称",
+                "测试设备",
+                "机器设备",
+                "检测设备",
+                "研发设备",
+                "测试机",
+                "测试平台",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#771f75a0dfdfa82e141da19b9c916d825983a93b6fc71ee6a5838ee2442715ee",
+            "matches": 1,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2024-07-06/1220542553.PDF"
+            ]
+          }
+        ],
+        "lead": ""
+      },
+      {
+        "round": 7,
+        "plan": {
+          "stage": "下游应用",
+          "question": "补查天德钰2022年招股说明书第185—186页及相邻页的完整直销表：2020年哪些具名直销客户的销售内容明确列有电子标签驱动芯片？",
+          "target": "688252",
+          "kind": "产品目录",
+          "form": "2022年招股说明书",
+          "terms": [
+            "直销客户",
+            "销售内容",
+            "电子标签驱动芯片",
+            "2020年"
+          ],
+          "topic": "电子标签驱动"
+        },
+        "scope": "品类",
+        "finding": "天德钰2022年招股书第186页直销续表列明：天德钰向无锡威峰销售电子标签驱动芯片。",
+        "gap": "第187页2020年条目属代理模式。需补查第185—186页完整直销表，确认无锡威峰所属年度及2020年客户名单，再查采购记录核对JD79657。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 186,
+            "text": "6.392.49%2是南京群志动芯片86.820.19%小计3,051.316.57%摄像头音圈马达驱动3MCNEX933.432.01%否芯片POWERLOGICS摄像头音圈马达驱动4711.531.53%否CO.,LTD.芯片5无锡威峰电子标签驱动芯片513.371.11%否合计8,785.4918.93%注：群创光电为间接持有发行人5%以上股份的股东，佛山群志、南京群志为其控股子公司；无锡夏普、SharpHongKongLimited均为日本夏普集团控制的企业,日本夏普集团为间接持有发行人5%以上股份的股东鸿海精密的关联企业。2、代理模式单位：万元与发行人序收入客户名称销售内容收入金额是否存在号占比关联关系2021年PRIME"
+          },
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 187,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书与发行人序收入客户名称销售内容收入金额是否存在号占比关联关系三诺科技（香港）有移动智能终端显示驱动芯片、电55,464.324.90%否限公司子标签驱动芯片合计80,607.4172.25%2020年移动智能终端显示驱动芯片及1高照国际有限公司8,724.0315.55%否配套材料、电子标签驱动芯片移动智能终端显示驱动芯片及2欧显光电有限公司8,555.3115.25%否配套材料、电子标签驱动芯片PRIME-MATIC"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "产品目录",
+              "terms": [
+                "JD79657",
+                "直销客户",
+                "销售内容",
+                "电子标签驱动芯片",
+                "2020年"
+              ]
+            },
+            "index": "https://www.tdytech.com/#2152c922b8cf392fa4106c16d8052e7dcf346b94e2c4aa76a672e79b94d1a3da",
+            "matches": 2,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://www.tdytech.com/",
+              "https://www.tdytech.com/ProductDetail/10911875.html"
+            ],
+            "details": {
+              "request": {
+                "kind": "产品目录",
+                "issuer": "688252",
+                "subject": "天德钰",
+                "topic": "电子标签驱动",
+                "terms": [
+                  "JD79657",
+                  "直销客户",
+                  "销售内容",
+                  "电子标签驱动芯片",
+                  "2020年"
+                ]
+              },
+              "search": "电子标签驱动",
+              "reused": [
+                "https://www.tdytech.com/",
+                "https://www.tdytech.com/ProductDetail/10911875.html"
+              ],
+              "documents": [
+                {
+                  "url": "https://www.tdytech.com/",
+                  "digest": "87266ff56b7ba3b858645df9e3c79f2cbc2b76efd4da3dd10db30608e45e6c5b",
+                  "code": "688252",
+                  "title": "深圳天德钰科技股份有限公司"
+                },
+                {
+                  "url": "https://www.tdytech.com/ProductDetail/10911875.html",
+                  "digest": "28c766b45c19acdbc49f56c218950689760d93d0acbe3ba92574106f85568a6d",
+                  "code": "688252",
+                  "title": "深圳天德钰科技股份有限公司"
+                }
+              ]
+            }
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "2022年招股说明书",
+              "terms": [
+                "直销客户",
+                "销售内容",
+                "电子标签驱动芯片",
+                "2020年",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#a4d54fa5969b7c925fa7e000a97ba88c2fde6dec9ce01fc1988ef9ea56acbf1a",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "电子标签驱动",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "直销客户",
+                "销售内容",
+                "电子标签驱动芯片",
+                "2020年"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#2efe8feb091e5069dd2266c920979e6372bd86333282c98e2e1ab3c9b4595d12",
+            "matches": 26,
+            "attempts": 3,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2026-04-23/1225166347.PDF",
+              "https://static.cninfo.com.cn/finalpage/2020-04-15/1207506255.PDF"
+            ]
+          }
+        ],
+        "lead": "无锡威峰"
+      },
+      {
+        "round": 7,
+        "plan": {
+          "stage": "设备",
+          "question": "江苏汇成光电有限公司自身披露的项目设备表中，显示驱动芯片晶圆测试工序列明了哪些测试机类型？仅记录企业设备口径，不绑定JD79657。",
+          "target": "江苏汇成光电有限公司",
+          "kind": "环评",
+          "form": "2022年招股说明书",
+          "terms": [
+            "测试机",
+            "晶圆测试",
+            "设备清单",
+            "显示驱动芯片"
+          ],
+          "topic": "江苏汇成"
+        },
+        "scope": "企业",
+        "finding": "汇成股份于2023年4月21日披露的2022年年报中，列有面向显示驱动芯片封测的晶圆测试设备自动除尘与降温机构设计项目。",
+        "gap": "现有材料未提供江苏汇成光电有限公司的项目设备表；需查其原表及相邻页，核对晶圆测试工序列明的测试机类型。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688403",
+            "issuer": "汇成股份",
+            "title": "汇成股份：汇成股份2022年年度报告",
+            "date": "2023-04-21",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-04-21/1216498724.PDF",
+            "digest": "1410ec4c4bf84ed7cfa77f9224488c358b30caa9cc6016269c1b4c76a5f1da20",
+            "page": 22,
+            "text": "2022年年度报告先进晶圆测试设备自动除尘工艺设计与通过设置洁净装置，达到测试显示驱动芯片封8750.00484.87484.87国内领先降温机构设计开发环境优化，提高良率测领域通过研究新空洞检测工序技术,显示驱动芯片、先进领域封装一种金凸块空工艺设计与提高效率,新产品研发中的空洞图像处理芯片、9800.0081.7081.70国内领先洞检测方式开发可靠度流程大幅缩短，缩短研新能源车载芯片发时间等领域通过调整添加剂的比"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "江苏汇成光电有限公司",
+              "form": "环评",
+              "terms": [
+                "JD79657",
+                "测试机",
+                "晶圆测试",
+                "设备清单",
+                "显示驱动芯片"
+              ]
+            },
+            "index": "https://www.so.com/s#",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "环评",
+                "issuer": "江苏汇成光电有限公司",
+                "subject": "江苏汇成光电有限公司",
+                "topic": "江苏汇成",
+                "terms": [
+                  "JD79657",
+                  "测试机",
+                  "晶圆测试",
+                  "设备清单",
+                  "显示驱动芯片"
+                ]
+              },
+              "search": "site:gov.cn 江苏汇成光电有限公司 环境影响 江苏汇成",
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "江苏汇成光电有限公司",
+              "form": "2022年招股说明书",
+              "terms": [
+                "测试机",
+                "晶圆测试",
+                "设备清单",
+                "显示驱动芯片",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#c2a890bbf3a6a53ab02ddc6c1794bf1c72ba45799fe9f59dcc5ba2cc18467114",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "江苏汇成",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "测试机",
+                "晶圆测试",
+                "设备清单",
+                "显示驱动芯片"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#49081377cea8cd1e7d6480d8c7972b3c562142b3f3f5ba3dcaaef81b913bd7ef",
+            "matches": 35,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2023-04-21/1216498724.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "设备名称",
+                "测试设备",
+                "机器设备",
+                "检测设备",
+                "研发设备",
+                "测试机",
+                "测试平台",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#081835bd5ca162dc03d6421e3d1de38f150110cc1c3a7ce818e6dbc332039543",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          }
+        ],
+        "lead": ""
+      },
+      {
+        "round": 7,
+        "plan": {
+          "stage": "材料",
+          "question": "清越科技2022年招股说明书的具名供应商采购表中，哪些报告期明确列有向元太科技采购电子纸膜片的记录？",
+          "target": "688496",
+          "kind": "产品目录",
+          "form": "2022年招股说明书",
+          "terms": [
+            "电子纸膜片",
+            "主要供应商",
+            "采购内容",
+            "元太科技"
+          ],
+          "topic": "元太科技"
+        },
+        "scope": "品类",
+        "finding": "广发证券2023年4月20日披露的持续督导报告确认，元太科技向清越科技供应电子纸膜片，清越科技将其用作电子纸模组的主要原材料之一。",
+        "gap": "所给招股书摘录未含清越科技的具名供应商采购表，无法确认列有该采购记录的报告期。需查原表及相邻页，并另查型号级用料记录。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688496",
+            "issuer": "清越科技",
+            "title": "清越科技：广发证券股份有限公司关于苏州清越光电科技股份有限公司2022年度持续督导跟踪报告",
+            "date": "2023-04-20",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-04-20/1216479417.PDF",
+            "digest": "1be09bd6790804e13699d8f81c16682b3a3ab64359bda9ac1e7f936da5559010",
+            "page": 5,
+            "text": "泛、供应链整合力度不够等不利因素，导致毛利率不达预期。若未来公司不能持续拓展和丰富客户群体、加强供应链资源整合力度不够而导致成本不能有效降低、产能利用率不能有效提升等，公司电子纸模组业务毛利率可能面临不能有效提升甚至长期低水平的情形。同时，电子纸膜片为公司电子纸模组产品的主要原材料之一，元太科技是全球电子纸膜的主要供应商，鉴于电子纸行业目前的市场格局与发展态势，目前由元太科技供应的关键原材料电子纸膜在短期内尚缺少可靠的替代供应渠道。公司对于电子纸模组产品主要原材料之一电子纸膜片供应商元太科技存在较大依赖。若未来公司不能持续与元太科技保持良好的合作关系，导致电子纸膜的供应得不到保障，则会对公司电子纸模组业务造成较大不利影响。硅基OLE"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688496",
+              "form": "产品目录",
+              "terms": [
+                "JD79657",
+                "电子纸膜片",
+                "主要供应商",
+                "采购内容",
+                "元太科技"
+              ]
+            },
+            "index": "https://www.so.com/s#",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "产品目录",
+                "issuer": "688496",
+                "subject": "清越科技",
+                "topic": "元太科技",
+                "terms": [
+                  "JD79657",
+                  "电子纸膜片",
+                  "主要供应商",
+                  "采购内容",
+                  "元太科技"
+                ]
+              },
+              "search": "元太科技",
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "688496",
+              "form": "2022年招股说明书",
+              "terms": [
+                "电子纸膜片",
+                "主要供应商",
+                "采购内容",
+                "元太科技",
+                "JD79657"
+              ]
+            },
+            "index": "https://np-anotice-stock.eastmoney.com/api/security/ann#ca8d90de22c49b7fe94b1cd85e1c3e351bcbe6d06b14950af94940999d35979c",
+            "matches": 4,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://pdf.dfcfw.com/pdf/H2_AN202212221581303044_1.pdf",
+              "https://pdf.dfcfw.com/pdf/H2_AN202211111580163701_1.pdf"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "元太科技",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "电子纸膜片",
+                "主要供应商",
+                "采购内容",
+                "元太科技"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#10a244d4bc502e074108505692d0d059b64dfde5f2694cbd11487c803ae7082b",
+            "matches": 34,
+            "attempts": 3,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2021-04-21/1209737159.PDF",
+              "https://static.cninfo.com.cn/finalpage/2010-03-26/57730032.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "主要采购内容",
+                "原材料",
+                "供应商",
+                "晶圆",
+                "基板",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#081835bd5ca162dc03d6421e3d1de38f150110cc1c3a7ce818e6dbc332039543",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          }
+        ],
+        "lead": "元太科技"
+      },
+      {
+        "round": 8,
+        "plan": {
+          "stage": "下游应用",
+          "question": "天德钰2022年招股说明书第185—186页的完整直销表中，无锡威峰的电子标签驱动芯片销售记录归属哪个年度？",
+          "target": "688252",
+          "kind": "产品目录",
+          "form": "2022年招股说明书",
+          "terms": [
+            "直销客户",
+            "无锡威峰",
+            "销售内容",
+            "电子标签驱动芯片"
+          ],
+          "topic": "无锡威峰"
+        },
+        "scope": "品类",
+        "finding": "按销售收入占比交叉核算，该记录归属2019年度。天德钰向直销客户无锡威峰销售电子标签驱动芯片，收入513.37万元，占当年收入1.11%。",
+        "gap": "补查招股说明书第185页的直销年度表头作直接确认，再查无锡威峰的采购披露，核实是否涉及JD79657。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 186,
+            "text": "1,156.392.49%2是南京群志动芯片86.820.19%小计3,051.316.57%摄像头音圈马达驱动3MCNEX933.432.01%否芯片POWERLOGICS摄像头音圈马达驱动4711.531.53%否CO.,LTD.芯片5无锡威峰电子标签驱动芯片513.371.11%否合计8,785.4918.93%注：群创光电为间接持有发行人5%以上股份的股东，佛山群志、南京群志为其控股子公司；无锡夏普、SharpHongKongLimited均为日本夏普集团控制的企业,日本夏普集团为间接持有发行人5%以上股份的股东鸿海精密的关联企业。2、代理模式单位：万元与发行人序收入客户名称销售内容收入金额是否存在号占比关联关系2021年P"
+          },
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 187,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书与发行人序收入客户名称销售内容收入金额是否存在号占比关联关系三诺科技（香港）有移动智能终端显示驱动芯片、电55,464.324.90%否限公司子标签驱动芯片合计80,607.4172.25%2020年移动智能终端显示驱动芯片及1高照国际有限公司8,724.0315.55%否配套材料、电子标签驱动芯片移动智能终端显示驱动芯片及2欧显光电有限公司8,555.3115.25%否配套材料、电子标签驱动芯片PRIME-MATIC"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "产品目录",
+              "terms": [
+                "JD79657",
+                "直销客户",
+                "无锡威峰",
+                "销售内容",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "https://www.tdytech.com/#2152c922b8cf392fa4106c16d8052e7dcf346b94e2c4aa76a672e79b94d1a3da",
+            "matches": 2,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://www.tdytech.com/",
+              "https://www.tdytech.com/ProductDetail/10911875.html"
+            ],
+            "details": {
+              "request": {
+                "kind": "产品目录",
+                "issuer": "688252",
+                "subject": "天德钰",
+                "topic": "无锡威峰",
+                "terms": [
+                  "JD79657",
+                  "直销客户",
+                  "无锡威峰",
+                  "销售内容",
+                  "电子标签驱动芯片"
+                ]
+              },
+              "search": "无锡威峰",
+              "reused": [
+                "https://www.tdytech.com/",
+                "https://www.tdytech.com/ProductDetail/10911875.html"
+              ],
+              "documents": [
+                {
+                  "url": "https://www.tdytech.com/",
+                  "digest": "87266ff56b7ba3b858645df9e3c79f2cbc2b76efd4da3dd10db30608e45e6c5b",
+                  "code": "688252",
+                  "title": "深圳天德钰科技股份有限公司"
+                },
+                {
+                  "url": "https://www.tdytech.com/ProductDetail/10911875.html",
+                  "digest": "28c766b45c19acdbc49f56c218950689760d93d0acbe3ba92574106f85568a6d",
+                  "code": "688252",
+                  "title": "深圳天德钰科技股份有限公司"
+                }
+              ]
+            }
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "2022年招股说明书",
+              "terms": [
+                "直销客户",
+                "无锡威峰",
+                "销售内容",
+                "电子标签驱动芯片",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#a4d54fa5969b7c925fa7e000a97ba88c2fde6dec9ce01fc1988ef9ea56acbf1a",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "无锡威峰",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "直销客户",
+                "无锡威峰",
+                "销售内容",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#7fe802b855427155fd49715f3964ef41707e98d8f71459ec566b8a1030144584",
+            "matches": 38,
+            "attempts": 3,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2023-05-20/1216864486.PDF"
+            ]
+          }
+        ],
+        "lead": "无锡威峰"
+      },
+      {
+        "round": 8,
+        "plan": {
+          "stage": "设备",
+          "question": "江苏汇成光电的项目设备表将晶圆测试工序所用设备列为何种测试机？",
+          "target": "688403",
+          "kind": "环评",
+          "form": "2022年招股说明书",
+          "terms": [
+            "晶圆测试",
+            "主要生产设备",
+            "测试机",
+            "江苏汇成光电"
+          ],
+          "topic": "江苏汇成"
+        },
+        "scope": "企业",
+        "finding": "汇成股份招股书披露，江苏汇成光电于2021年新增测试机台，相关折旧等费用推高了当年8吋晶圆测试的单位制造费用。",
+        "gap": "查江苏汇成光电的项目环评设备表，核实晶圆测试工序所列测试机的具体类别、供应商，以及是否用于JD79657。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688403",
+            "issuer": "汇成股份",
+            "title": "688403:汇成股份首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-08-12",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN202208111577128893_1.pdf",
+            "digest": "23cbb5bc738cbc76fe37558b9014962ee088264dbe24bf3f7b60fc093ceca599",
+            "page": 263,
+            "text": "的单位制造费用情况如下：8吋CP2021年度2020年度2019年度单位制造费用（元/片）87.2682.67105.3612吋CP2021年度2020年度2019年度单位制造费用（元/片）368.04431.27609.942019年8吋晶圆测试单位折旧较高。2020年度，随着合肥封测基地产量增长以及扬州封测基地的部分设备折旧到期，8吋晶圆测试单位制造费用整体下降。2021年度，江苏汇成新增测试机台产生的折旧，以及设备增加导致的电费和维修保养等费用的增长使得当期8吋晶圆测试单位制造费用有所上涨。报告期内，12吋晶圆测试的单位制造费用呈下降趋势，主要系合肥封测基地12吋产量增长产生规模效应所致。③玻璃覆晶封装单位：万元2021年度2"
+          },
+          {
+            "code": "688403",
+            "issuer": "汇成股份",
+            "title": "汇成股份：汇成股份2022年年度报告",
+            "date": "2023-04-21",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-04-21/1216498724.PDF",
+            "digest": "1410ec4c4bf84ed7cfa77f9224488c358b30caa9cc6016269c1b4c76a5f1da20",
+            "page": 5,
+            "text": "2022年年度报告第一节释义一、释义在本报告书中，除非文义另有所指，下列词语具有如下含义：常用词语释义公司、本公司、汇成股份指合肥新汇成微电子股份有限公司子公司/江苏汇成/江苏指江苏汇成光电有限公司汇成公司联咏科技股份有限公司，中国台湾上市公司，股票代码为联咏科技指3034.TW，公司客户天钰科技股份有限公司，中国台湾上市公司，股票代码：天钰科技指4961.TW，公司客户瑞鼎科技股份有限公司，中国台湾上市公司，股票代码：瑞鼎科技指3592.TWO，公司客户HimaxTechnologiesInc，奇景光电股份有限公司，美股上市奇景光电指公司，股票代码为：HIMX.O，公司"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688403",
+              "form": "环评",
+              "terms": [
+                "JD79657",
+                "晶圆测试",
+                "主要生产设备",
+                "测试机",
+                "江苏汇成光电"
+              ]
+            },
+            "index": "https://www.so.com/s#",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 1,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "环评",
+                "issuer": "688403",
+                "subject": "汇成股份",
+                "topic": "江苏汇成",
+                "terms": [
+                  "JD79657",
+                  "晶圆测试",
+                  "主要生产设备",
+                  "测试机",
+                  "江苏汇成光电"
+                ]
+              },
+              "search": "site:gov.cn 汇成股份 环境影响 江苏汇成",
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "688403",
+              "form": "2022年招股说明书",
+              "terms": [
+                "晶圆测试",
+                "主要生产设备",
+                "测试机",
+                "江苏汇成光电",
+                "JD79657"
+              ]
+            },
+            "index": "https://np-anotice-stock.eastmoney.com/api/security/ann#b2bf376b460b4ddd58b1ca2106b4e51ba952aa5d9867c5645f8c1944760af182",
+            "matches": 4,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://pdf.dfcfw.com/pdf/H2_AN202208111577128893_1.pdf",
+              "https://pdf.dfcfw.com/pdf/H2_AN202207131576112075_1.pdf"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "江苏汇成",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "晶圆测试",
+                "主要生产设备",
+                "测试机",
+                "江苏汇成光电"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#49081377cea8cd1e7d6480d8c7972b3c562142b3f3f5ba3dcaaef81b913bd7ef",
+            "matches": 35,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2023-04-21/1216498724.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "688403",
+              "form": "原文回查",
+              "terms": [
+                "设备名称",
+                "测试设备",
+                "机器设备",
+                "检测设备",
+                "研发设备",
+                "测试机",
+                "测试平台",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#cc2a30518749bf1c80984a97d75cb97a9fb7f7429dc8629888c4f104909cfe1e",
+            "matches": 4,
+            "attempts": 4,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-08-12/1214276795.PDF",
+              "https://static.cninfo.com.cn/finalpage/2023-04-21/1216498724.PDF",
+              "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+              "https://static.cninfo.com.cn/finalpage/2023-05-31/1216946227.PDF"
+            ]
+          }
+        ],
+        "lead": "江苏汇成"
+      },
+      {
+        "round": 9,
+        "plan": {
+          "stage": "下游应用",
+          "question": "天德钰招股说明书第185—186页的直销表表头，是否确认无锡威峰的电子标签驱动芯片销售记录归属2019年度？",
+          "target": "688252",
+          "kind": "产品目录",
+          "form": "2022年招股说明书",
+          "terms": [
+            "直销",
+            "无锡威峰",
+            "销售内容",
+            "电子标签驱动芯片",
+            "2019年"
+          ],
+          "topic": "无锡威峰"
+        },
+        "scope": "品类",
+        "finding": "确认。招股书第185页的直销表续至第186页，无锡威峰列在“2019年”分组、切换至“代理模式”之前。天德钰当年向无锡威峰直销电子标签驱动芯片513.37万元。",
+        "gap": "直销表未披露具体型号及终端用途；下一步查无锡威峰2019年采购或产品资料，核实是否涉及JD79657及其用途。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 185,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书的数据，其与深圳市合芯科技有限公司的实际控制人为兄弟关系且业务联系紧密，出于谨慎性原则将二者合并披露，下同。报告期内，公司不存在向单个客户销售比例超过销售总额50%的情形。上述客户中，无锡夏普、SharpHongKongLimited、群创光电、佛山群志、南京群志为公司关联方，其关联关系详见本招股说明书“第七节公司治理与独立性”之“九、关联方与关联交易”之“（一）关联方及关联关系”。报告期各期，公司不同销售模式下前五大客户情况如下：1、直销模式单位：万元与发行人是序收入收入客户名称销售内容否存在关联号金额占比关系2021年移动智能终端显示驱南通晶与电子科技有限1动芯片（触控与显示4,770.874.28%否公司整合芯片）群创光电1,845.971.65%南京群志移动智能终端显示驱569.770.51%2是佛山群志动芯片300.160.27%小计2,715.902.43%深圳传音控股股份有限移动智能终端显示驱3805.200.72%否公司动芯片4元太科技电子标签驱动芯片800.530.72%否摄像头音圈马达驱动5PartronCo.,ltd.570.380.51%否芯片合计9,662.888.66%2020年群创光电2,604.644.64%佛山群志移动智能终端显示驱838.681.50%1是南京群志动芯片2.900.01%小计3,446.226.15%移动智能终端显示驱2无锡夏普3,241.955.78%是动芯片POWERLOGICSCO.,摄像头音圈马达驱动3757.421.35%否LTD.芯片摄像头音圈马达驱动4CAMMSYS547.040.98%否芯片5元太科技电子标签驱动芯片427.380.76%否1-1-185"
+          },
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 186,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书与发行人是序收入收入客户名称销售内容否存在关联号金额占比关系合计8,420.0115.02%2019年无锡夏普3,521.467.59%SharpHongKong移动智能终端显示驱154.390.12%是Limited动芯片小计3,575.857.71%佛山群志1,808.103.89%群创光电移动智能终端显示驱1,156.392.49%2是南京群志动芯片86.820.19%小计3,051.316.57%摄像头音圈马达驱动3MCNEX933.432.01%否芯片POWERLOGICS摄像头音圈马达驱动4711.531.53%否CO.,LTD.芯片5无锡威峰电子标签驱动芯片513.371.11%否合计8,785.4918.93%注：群创光电为间接持有发行人5%以上股份的股东，佛山群志、南京群志为其控股子公司；无锡夏普、SharpHongKongLimited均为日本夏普集团控制的企业,日本夏普集团为间接持有发行人5%以上股份的股东鸿海精密的关联企业。2、代理模式单位：万元与发行人序收入客户名称销售内容收入金额是否存在号占比关联关系2021年PRIME-MATIC23,075.3720.68%（H.K.)LIMITED深圳市合芯科技有限移动智能终端显示驱动芯片（含1938.170.84%否公司触控与显示整合芯片）小计24,013.5321.52%移动智能终端显示驱动芯片（含触控与显示整合芯片）、摄像头2欣泰亚洲有限公司23,066.6420.67%否音圈马达驱动芯片、电子标签驱动芯片移动智能终端显示驱动芯片（含3高照国际有限公司触控与显示整合芯片）、电子标16,021.4414.36%否签驱动芯片移动智能终端显示驱动芯片（含4欧显光电有限公司12,041.4810.79%否触控与显示整合芯片）1-1-186"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "产品目录",
+              "terms": [
+                "JD79657",
+                "直销",
+                "无锡威峰",
+                "销售内容",
+                "电子标签驱动芯片",
+                "2019年"
+              ]
+            },
+            "index": "https://www.tdytech.com/#2152c922b8cf392fa4106c16d8052e7dcf346b94e2c4aa76a672e79b94d1a3da",
+            "matches": 2,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://www.tdytech.com/",
+              "https://www.tdytech.com/ProductDetail/10911875.html"
+            ],
+            "details": {
+              "request": {
+                "kind": "产品目录",
+                "issuer": "688252",
+                "subject": "天德钰",
+                "topic": "无锡威峰",
+                "terms": [
+                  "JD79657",
+                  "直销",
+                  "无锡威峰",
+                  "销售内容",
+                  "电子标签驱动芯片",
+                  "2019年"
+                ]
+              },
+              "search": "无锡威峰",
+              "reused": [
+                "https://www.tdytech.com/",
+                "https://www.tdytech.com/ProductDetail/10911875.html"
+              ],
+              "documents": [
+                {
+                  "url": "https://www.tdytech.com/",
+                  "digest": "87266ff56b7ba3b858645df9e3c79f2cbc2b76efd4da3dd10db30608e45e6c5b",
+                  "code": "688252",
+                  "title": "深圳天德钰科技股份有限公司"
+                },
+                {
+                  "url": "https://www.tdytech.com/ProductDetail/10911875.html",
+                  "digest": "28c766b45c19acdbc49f56c218950689760d93d0acbe3ba92574106f85568a6d",
+                  "code": "688252",
+                  "title": "深圳天德钰科技股份有限公司"
+                }
+              ]
+            }
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "2022年招股说明书",
+              "terms": [
+                "直销",
+                "无锡威峰",
+                "销售内容",
+                "电子标签驱动芯片",
+                "2019年",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#a4d54fa5969b7c925fa7e000a97ba88c2fde6dec9ce01fc1988ef9ea56acbf1a",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "无锡威峰",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "直销",
+                "无锡威峰",
+                "销售内容",
+                "电子标签驱动芯片",
+                "2019年"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#7fe802b855427155fd49715f3964ef41707e98d8f71459ec566b8a1030144584",
+            "matches": 38,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2023-05-20/1216864486.PDF",
+              "https://static.cninfo.com.cn/finalpage/2026-03-28/1225040409.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "电子标签驱动芯片",
+                "销售内容",
+                "客户名称",
+                "直销",
+                "模组",
+                "经销商",
+                "销售金额"
+              ]
+            },
+            "index": "archive#42553aae602f5158937deeefc5b8f43612cc919793bfd207cf9af10e619ed137",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          }
+        ],
+        "lead": "无锡威峰"
+      },
+      {
+        "round": 9,
+        "plan": {
+          "stage": "验证",
+          "question": "无锡威峰是否公开披露过天德钰电子标签驱动芯片的样品测试结果？",
+          "target": "无锡威峰",
+          "kind": "客户认证",
+          "form": "年度报告",
+          "terms": [
+            "可靠性测试",
+            "送样",
+            "电子标签驱动芯片",
+            "天德钰"
+          ],
+          "topic": "天德钰"
+        },
+        "scope": "待查",
+        "finding": "",
+        "gap": "查无锡威峰官网及公开技术资料，核对送样日期、完整型号、测试项目和结论。现有材料未见无锡威峰披露该品类的样品测试结果。",
+        "state": "读取不全",
+        "evidence": [],
+        "checks": [
+          {
+            "query": {
+              "issuer": "无锡威峰",
+              "form": "客户认证",
+              "terms": [
+                "JD79657",
+                "可靠性测试",
+                "送样",
+                "电子标签驱动芯片",
+                "天德钰"
+              ]
+            },
+            "index": "https://www.so.com/s#d56fd0ce3dead87ca1b65b3bd9017466a1ce273c4b4ab6cde077d11efab58a64",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 2,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "客户认证",
+                "issuer": "无锡威峰",
+                "subject": "无锡威峰",
+                "topic": "天德钰",
+                "terms": [
+                  "JD79657",
+                  "可靠性测试",
+                  "送样",
+                  "电子标签驱动芯片",
+                  "天德钰"
+                ]
+              },
+              "search": "site:gov.cn 无锡威峰 客户验证 天德钰",
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "无锡威峰",
+              "form": "年度报告",
+              "terms": [
+                "可靠性测试",
+                "送样",
+                "电子标签驱动芯片",
+                "天德钰",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#c2a890bbf3a6a53ab02ddc6c1794bf1c72ba45799fe9f59dcc5ba2cc18467114",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "天德钰",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "可靠性测试",
+                "送样",
+                "电子标签驱动芯片",
+                "天德钰"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#cdcdab3512888322ff907d99e986c97caa1ea68495ae8fbbcadbe706ec6aea9d",
+            "matches": 37,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2026-11-06/1225658756.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "可靠性",
+                "验证",
+                "试产",
+                "认证",
+                "测试",
+                "客户",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#081835bd5ca162dc03d6421e3d1de38f150110cc1c3a7ce818e6dbc332039543",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "无锡威峰",
+              "terms": [
+                "天德钰",
+                "电子标签驱动芯片",
+                "可靠性测试",
+                "送样",
+                "电子标签驱动芯片",
+                "天德钰"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#7fe802b855427155fd49715f3964ef41707e98d8f71459ec566b8a1030144584",
+            "matches": 38,
+            "attempts": 3,
+            "failures": 0,
+            "hits": []
+          }
+        ],
+        "lead": ""
+      },
+      {
+        "round": 9,
+        "plan": {
+          "stage": "工厂",
+          "question": "汇成股份的具名客户销售明细是否列明江苏汇成光电为天德钰封装测试业务的承接主体之一？",
+          "target": "688403",
+          "kind": "客户认证",
+          "form": "2022年招股说明书",
+          "terms": [
+            "封装测试",
+            "主要客户",
+            "天德钰",
+            "江苏汇成光电"
+          ],
+          "topic": "江苏汇成"
+        },
+        "scope": "企业",
+        "finding": "天德钰招股书的2021年度供应商采购表列明，江苏汇成光电向天德钰提供封装测试服务，采购额580.43万元；同表另列新汇成。",
+        "gap": "所给材料未见汇成股份对应的具名客户销售明细。查其上市问询回复中的直销、代理分表，并核对JD79657的封测承接主体。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 189,
+            "text": "9%-8.33%（三）主要能源供应情况公司从事芯片的研发及销售，不从事具体生产工作，所需能源主要为日常经营使用的少量水电，由当地相关部门配套供应，报告期内供应稳定。（四）前五大供应商采购情况1、前五大供应商情况公司主要采购内容为原材料晶圆及封装测试服务，主要供应商为晶圆制造企业及封装测试企业。报告期各期，公司前五大供应商情况如下：单位：万元序号供应商名称主要采购内容采购金额（万元）占比2021年度1合肥晶合集成电路股份有限公司晶圆34,501.1354.70%新汇成封装测试5,165.518.19%2江苏汇成光电有限公司封装测试580.430.92%小计5,745.949.11%InterhubTechnologyCo.,Ltd.晶"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688403",
+              "form": "客户认证",
+              "terms": [
+                "JD79657",
+                "封装测试",
+                "主要客户",
+                "天德钰",
+                "江苏汇成光电"
+              ]
+            },
+            "index": "https://www.so.com/s#8d77d478ef1c46fdeb18caf9cbd6565c0e2b6a383564f666a302ac3bc145e9b4",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 2,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "客户认证",
+                "issuer": "688403",
+                "subject": "汇成股份",
+                "topic": "江苏汇成",
+                "terms": [
+                  "JD79657",
+                  "封装测试",
+                  "主要客户",
+                  "天德钰",
+                  "江苏汇成光电"
+                ]
+              },
+              "search": "site:gov.cn 汇成股份 客户验证 江苏汇成",
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "688403",
+              "form": "2022年招股说明书",
+              "terms": [
+                "封装测试",
+                "主要客户",
+                "天德钰",
+                "江苏汇成光电",
+                "JD79657"
+              ]
+            },
+            "index": "https://np-anotice-stock.eastmoney.com/api/security/ann#b2bf376b460b4ddd58b1ca2106b4e51ba952aa5d9867c5645f8c1944760af182",
+            "matches": 4,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://pdf.dfcfw.com/pdf/H2_AN202208111577128893_1.pdf",
+              "https://pdf.dfcfw.com/pdf/H2_AN202207131576112075_1.pdf"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "江苏汇成",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "封装测试",
+                "主要客户",
+                "天德钰",
+                "江苏汇成光电"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#49081377cea8cd1e7d6480d8c7972b3c562142b3f3f5ba3dcaaef81b913bd7ef",
+            "matches": 35,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2023-04-21/1216498724.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "688403",
+              "form": "原文回查",
+              "terms": [
+                "封装测试",
+                "供应商名称",
+                "晶圆",
+                "采购金额",
+                "代工",
+                "产线",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#5bd6f1a0024a5655605bf896409e266d171e43ae07ecbc892961b95669ecd20e",
+            "matches": 4,
+            "attempts": 4,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2023-04-21/1216498724.PDF",
+              "https://pdf.dfcfw.com/pdf/H2_AN202208111577128893_1.pdf",
+              "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+              "https://static.cninfo.com.cn/finalpage/2023-05-31/1216946227.PDF"
+            ]
+          }
+        ],
+        "lead": "新汇成"
+      },
+      {
+        "round": 10,
+        "plan": {
+          "stage": "下游应用",
+          "question": "天德钰招股说明书的2020年直销表及相邻续页中，除元太科技外，还有哪些具名客户的销售内容列有电子标签驱动芯片？",
+          "target": "688252",
+          "kind": "产品目录",
+          "form": "2022年招股说明书",
+          "terms": [
+            "直销",
+            "销售内容",
+            "电子标签驱动芯片",
+            "2020年"
+          ],
+          "topic": "元太科技"
+        },
+        "scope": "品类",
+        "finding": "天德钰2020年前五大直销客户中，仅元太科技的销售内容列有电子标签驱动芯片。续页的无锡威峰是2019年同品类直销客户；高照国际有限公司、欧显光电有限公司属于2020年代理模式。",
+        "gap": "查天德钰2020年完整直销明细及客户采购记录，核实前五名之外是否有同品类客户，以及哪些客户采购了JD79657。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 185,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书的数据，其与深圳市合芯科技有限公司的实际控制人为兄弟关系且业务联系紧密，出于谨慎性原则将二者合并披露，下同。报告期内，公司不存在向单个客户销售比例超过销售总额50%的情形。上述客户中，无锡夏普、SharpHongKongLimited、群创光电、佛山群志、南京群志为公司关联方，其关联关系详见本招股说明书“第七节公司治理与独立性”之“九、关联方与关联交易”之“（一）关联方及关联关系”。报告期各期，公司不同销售模式下前五大客户情况如下：1、直销模式单位：万元与发行人是序收入收入客户名称销售内容否存在关联号金额占比关系2021年移动智能终端显示驱南通晶与电子科技有限1动芯片（触控与显示4,770.874.28%否公司整合芯片）群创光电1,845.971.65%南京群志移动智能终端显示驱569.770.51%2是佛山群志动芯片300.160.27%小计2,715.902.43%深圳传音控股股份有限移动智能终端显示驱3805.200.72%否公司动芯片4元太科技电子标签驱动芯片800.530.72%否摄像头音圈马达驱动5PartronCo.,ltd.570.380.51%否芯片合计9,662.888.66%2020年群创光电2,604.644.64%佛山群志移动智能终端显示驱838.681.50%1是南京群志动芯片2.900.01%小计3,446.226.15%移动智能终端显示驱2无锡夏普3,241.955.78%是动芯片POWERLOGICSCO.,摄像头音圈马达驱动3757.421.35%否LTD.芯片摄像头音圈马达驱动4CAMMSYS547.040.98%否芯片5元太科技电子标签驱动芯片427.380.76%否1-1-185"
+          },
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 186,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书与发行人是序收入收入客户名称销售内容否存在关联号金额占比关系合计8,420.0115.02%2019年无锡夏普3,521.467.59%SharpHongKong移动智能终端显示驱154.390.12%是Limited动芯片小计3,575.857.71%佛山群志1,808.103.89%群创光电移动智能终端显示驱1,156.392.49%2是南京群志动芯片86.820.19%小计3,051.316.57%摄像头音圈马达驱动3MCNEX933.432.01%否芯片POWERLOGICS摄像头音圈马达驱动4711.531.53%否CO.,LTD.芯片5无锡威峰电子标签驱动芯片513.371.11%否合计8,785.4918.93%注：群创光电为间接持有发行人5%以上股份的股东，佛山群志、南京群志为其控股子公司；无锡夏普、SharpHongKongLimited均为日本夏普集团控制的企业,日本夏普集团为间接持有发行人5%以上股份的股东鸿海精密的关联企业。2、代理模式单位：万元与发行人序收入客户名称销售内容收入金额是否存在号占比关联关系2021年PRIME-MATIC23,075.3720.68%（H.K.)LIMITED深圳市合芯科技有限移动智能终端显示驱动芯片（含1938.170.84%否公司触控与显示整合芯片）小计24,013.5321.52%移动智能终端显示驱动芯片（含触控与显示整合芯片）、摄像头2欣泰亚洲有限公司23,066.6420.67%否音圈马达驱动芯片、电子标签驱动芯片移动智能终端显示驱动芯片（含3高照国际有限公司触控与显示整合芯片）、电子标16,021.4414.36%否签驱动芯片移动智能终端显示驱动芯片（含4欧显光电有限公司12,041.4810.79%否触控与显示整合芯片）1-1-186"
+          },
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 187,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书与发行人序收入客户名称销售内容收入金额是否存在号占比关联关系三诺科技（香港）有移动智能终端显示驱动芯片、电55,464.324.90%否限公司子标签驱动芯片合计80,607.4172.25%2020年移动智能终端显示驱动芯片及1高照国际有限公司8,724.0315.55%否配套材料、电子标签驱动芯片移动智能终端显示驱动芯片及2欧显光电有限公司8,555.3115.25%否配套材料、电子标签驱动芯片PRIME-MATIC"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "产品目录",
+              "terms": [
+                "JD79657",
+                "直销",
+                "销售内容",
+                "电子标签驱动芯片",
+                "2020年"
+              ]
+            },
+            "index": "https://www.tdytech.com/#2152c922b8cf392fa4106c16d8052e7dcf346b94e2c4aa76a672e79b94d1a3da",
+            "matches": 2,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://www.tdytech.com/",
+              "https://www.tdytech.com/ProductDetail/10911875.html"
+            ],
+            "details": {
+              "request": {
+                "kind": "产品目录",
+                "issuer": "688252",
+                "subject": "天德钰",
+                "topic": "元太科技",
+                "terms": [
+                  "JD79657",
+                  "直销",
+                  "销售内容",
+                  "电子标签驱动芯片",
+                  "2020年"
+                ]
+              },
+              "search": "元太科技",
+              "reused": [
+                "https://www.tdytech.com/",
+                "https://www.tdytech.com/ProductDetail/10911875.html"
+              ],
+              "documents": [
+                {
+                  "url": "https://www.tdytech.com/",
+                  "digest": "87266ff56b7ba3b858645df9e3c79f2cbc2b76efd4da3dd10db30608e45e6c5b",
+                  "code": "688252",
+                  "title": "深圳天德钰科技股份有限公司"
+                },
+                {
+                  "url": "https://www.tdytech.com/ProductDetail/10911875.html",
+                  "digest": "28c766b45c19acdbc49f56c218950689760d93d0acbe3ba92574106f85568a6d",
+                  "code": "688252",
+                  "title": "深圳天德钰科技股份有限公司"
+                }
+              ]
+            }
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "2022年招股说明书",
+              "terms": [
+                "直销",
+                "销售内容",
+                "电子标签驱动芯片",
+                "2020年",
+                "JD79657"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query#a4d54fa5969b7c925fa7e000a97ba88c2fde6dec9ce01fc1988ef9ea56acbf1a",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "元太科技",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "直销",
+                "销售内容",
+                "电子标签驱动芯片",
+                "2020年"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#10a244d4bc502e074108505692d0d059b64dfde5f2694cbd11487c803ae7082b",
+            "matches": 34,
+            "attempts": 2,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2021-10-28/1211400668.PDF",
+              "https://static.cninfo.com.cn/finalpage/2010-03-26/57730032.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "688252",
+              "form": "原文回查",
+              "terms": [
+                "电子标签驱动芯片",
+                "销售内容",
+                "客户名称",
+                "直销",
+                "模组",
+                "经销商",
+                "销售金额"
+              ]
+            },
+            "index": "archive#420b66fb366ed37d274b3459ff5df6348e7f235dfa20ca863fb6b3761c491666",
+            "matches": 1,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF"
+            ]
+          }
+        ],
+        "lead": "无锡威峰"
+      },
+      {
+        "round": 10,
+        "plan": {
+          "stage": "工厂",
+          "question": "汇成股份的上市审核问询回复中，是否有具名客户销售明细将天德钰列在某一具体封测服务类别下？",
+          "target": "688403",
+          "kind": "客户认证",
+          "form": "上市审核问询回复",
+          "terms": [
+            "封装测试",
+            "主要客户",
+            "销售收入",
+            "天德钰",
+            "晶圆测试"
+          ],
+          "topic": "天德钰"
+        },
+        "scope": "企业",
+        "finding": "天德钰招股书的2021年度供应商表列明：新汇成向天德钰提供封装测试服务，采购额5,165.51万元。",
+        "gap": "所给材料未含汇成股份上市审核问询回复。补查其具名销售表及相邻页，核对期间、直销或代理及具体封测类别；JD79657归属待查。",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 189,
+            "text": "9%-8.33%（三）主要能源供应情况公司从事芯片的研发及销售，不从事具体生产工作，所需能源主要为日常经营使用的少量水电，由当地相关部门配套供应，报告期内供应稳定。（四）前五大供应商采购情况1、前五大供应商情况公司主要采购内容为原材料晶圆及封装测试服务，主要供应商为晶圆制造企业及封装测试企业。报告期各期，公司前五大供应商情况如下：单位：万元序号供应商名称主要采购内容采购金额（万元）占比2021年度1合肥晶合集成电路股份有限公司晶圆34,501.1354.70%新汇成封装测试5,165.518.19%2江苏汇成光电有限公司封装测试580.430.92%小计5,745.949.11%InterhubTechnologyCo.,Ltd.晶"
+          }
+        ],
+        "checks": [
+          {
+            "query": {
+              "issuer": "688403",
+              "form": "客户认证",
+              "terms": [
+                "JD79657",
+                "封装测试",
+                "主要客户",
+                "销售收入",
+                "天德钰",
+                "晶圆测试"
+              ]
+            },
+            "index": "https://www.so.com/s#8d77d478ef1c46fdeb18caf9cbd6565c0e2b6a383564f666a302ac3bc145e9b4",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 2,
+            "hits": [],
+            "details": {
+              "request": {
+                "kind": "客户认证",
+                "issuer": "688403",
+                "subject": "汇成股份",
+                "topic": "天德钰",
+                "terms": [
+                  "JD79657",
+                  "封装测试",
+                  "主要客户",
+                  "销售收入",
+                  "天德钰",
+                  "晶圆测试"
+                ]
+              },
+              "search": "site:gov.cn 汇成股份 客户验证 天德钰",
+              "reused": [],
+              "documents": []
+            }
+          },
+          {
+            "query": {
+              "issuer": "688403",
+              "form": "上市审核问询回复",
+              "terms": [
+                "封装测试",
+                "主要客户",
+                "销售收入",
+                "天德钰",
+                "晶圆测试",
+                "JD79657"
+              ]
+            },
+            "index": "https://np-anotice-stock.eastmoney.com/api/security/ann#01cf017964a16885d8e1da5cb75d3fa964d245fd09c00ef9a881b046f1c26b39",
+            "matches": 0,
+            "attempts": 0,
+            "failures": 0,
+            "hits": []
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "天德钰",
+              "terms": [
+                "JD79657",
+                "天德钰",
+                "封装测试",
+                "主要客户",
+                "销售收入",
+                "天德钰",
+                "晶圆测试"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#cdcdab3512888322ff907d99e986c97caa1ea68495ae8fbbcadbe706ec6aea9d",
+            "matches": 37,
+            "attempts": 1,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2026-11-06/1225658756.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "688403",
+              "form": "原文回查",
+              "terms": [
+                "封装测试",
+                "供应商名称",
+                "晶圆",
+                "采购金额",
+                "代工",
+                "产线",
+                "电子标签驱动芯片"
+              ]
+            },
+            "index": "archive#5bd6f1a0024a5655605bf896409e266d171e43ae07ecbc892961b95669ecd20e",
+            "matches": 4,
+            "attempts": 4,
+            "failures": 0,
+            "hits": [
+              "https://static.cninfo.com.cn/finalpage/2023-04-21/1216498724.PDF",
+              "https://pdf.dfcfw.com/pdf/H2_AN202208111577128893_1.pdf",
+              "https://static.cninfo.com.cn/finalpage/2024-04-20/1219705975.PDF",
+              "https://static.cninfo.com.cn/finalpage/2023-05-31/1216946227.PDF"
+            ]
+          },
+          {
+            "query": {
+              "issuer": "",
+              "form": "汇成股份",
+              "terms": [
+                "天德钰",
+                "电子标签驱动芯片",
+                "封装测试",
+                "主要客户",
+                "销售收入",
+                "天德钰",
+                "晶圆测试"
+              ]
+            },
+            "index": "https://www.cninfo.com.cn/new/fulltextSearch/full#68a5a0ef9edac13f8362ad49e608e509f6a272abad26f5e77976034b544b0b7c",
+            "matches": 38,
+            "attempts": 3,
+            "failures": 0,
+            "hits": []
+          }
+        ],
+        "lead": "新汇成"
+      }
+    ],
+    "links": [
+      {
+        "from": "JD79657",
+        "to": "COG",
+        "item": "天德钰2022年招股说明书列示该型号采用COG封装，未指明封装方。",
+        "scope": "型号",
+        "stage": "工艺",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 144,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书公司已成功研发并批量出货多款电子标签驱动芯片，以满足不同客户及市场需求，公司主要型号电子标签驱动芯片的基本情况如下：产品型号分辨率应用尺寸（寸）封装方式应用领域JD79651176*2962.13-2.9COG智能零售JD79656128*2502.13COG智能零售JD79657200*3842.66-3.52COG智能零售智能零售、智慧办公、智JD79686800*6003.5-6COG慧医疗JD79653200*2001.31-1.54COG智能零售公司电子标签驱动芯片广泛应用于智能零"
+          }
+        ]
+      },
+      {
+        "from": "JD79657",
+        "to": "智能零售",
+        "item": "天德钰研发，分辨率200*384，用于2.66-3.52寸智能零售终端；2019年推广，2020年量产销售。",
+        "scope": "型号",
+        "stage": "下游应用",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 328,
+            "text": "产品2020年由于取得终端客户标案，销售收入占比由2019年的5.63%上升至31.20%，拉升发行人2020年ESLDRIVERIC产品整体毛利率。②发行人为顺应不断发展的国内新零售市场对电子标签驱动芯片产品需求上升的趋势，不断研发新产品，新产品JD79657产品于2020年开始量产销售，该产品分辨率为200*384，应用于2.66-3.52寸智能零售终端产品，分辨率较高，对应单价和单位成本较高。该产品2020年毛利率高于2019年主要原因为2019年处于推广期，采用低价策略进入市场，2020年进入量产出货阶段，定价提高。2）2021年毛利率上升的原因2021年较202"
+          },
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 144,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书公司已成功研发并批量出货多款电子标签驱动芯片，以满足不同客户及市场需求，公司主要型号电子标签驱动芯片的基本情况如下：产品型号分辨率应用尺寸（寸）封装方式应用领域JD79651176*2962.13-2.9COG智能零售JD79656128*2502.13COG智能零售JD79657200*3842.66-3.52COG智能零售智能零售、智慧办公、智JD79686800*6003.5-6COG慧医疗JD79653200*2001.31-1.54COG智能零售公司电子标签驱动芯片广泛应用于智能零"
+          }
+        ]
+      },
+      {
+        "from": "合肥晶合集成电路股份有限公司",
+        "to": "天德钰",
+        "item": "2021年度采购晶圆34,501.13万元，未披露对应产品类别。",
+        "scope": "企业",
+        "stage": "工厂",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 189,
+            "text": "9%-8.33%（三）主要能源供应情况公司从事芯片的研发及销售，不从事具体生产工作，所需能源主要为日常经营使用的少量水电，由当地相关部门配套供应，报告期内供应稳定。（四）前五大供应商采购情况1、前五大供应商情况公司主要采购内容为原材料晶圆及封装测试服务，主要供应商为晶圆制造企业及封装测试企业。报告期各期，公司前五大供应商情况如下：单位：万元序号供应商名称主要采购内容采购金额（万元）占比2021年度1合肥晶合集成电路股份有限公司晶圆34,501.1354.70%新汇成封装测试5,165.518.19%2江苏汇成光电有限公司封装测试580.430.92%小计5,745.949.11%InterhubTechnologyCo.,Ltd.晶"
+          }
+        ]
+      },
+      {
+        "from": "新汇成",
+        "to": "天德钰",
+        "item": "2021年度采购封装测试服务5,165.51万元，未披露对应产品类别。",
+        "scope": "企业",
+        "stage": "工厂",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 189,
+            "text": "9%-8.33%（三）主要能源供应情况公司从事芯片的研发及销售，不从事具体生产工作，所需能源主要为日常经营使用的少量水电，由当地相关部门配套供应，报告期内供应稳定。（四）前五大供应商采购情况1、前五大供应商情况公司主要采购内容为原材料晶圆及封装测试服务，主要供应商为晶圆制造企业及封装测试企业。报告期各期，公司前五大供应商情况如下：单位：万元序号供应商名称主要采购内容采购金额（万元）占比2021年度1合肥晶合集成电路股份有限公司晶圆34,501.1354.70%新汇成封装测试5,165.518.19%2江苏汇成光电有限公司封装测试580.430.92%小计5,745.949.11%InterhubTechnologyCo.,Ltd.晶"
+          }
+        ]
+      },
+      {
+        "from": "江苏汇成",
+        "to": "天德钰",
+        "item": "2021年度采购封装测试服务580.43万元，未披露对应产品类别。",
+        "scope": "企业",
+        "stage": "工厂",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 189,
+            "text": "9%-8.33%（三）主要能源供应情况公司从事芯片的研发及销售，不从事具体生产工作，所需能源主要为日常经营使用的少量水电，由当地相关部门配套供应，报告期内供应稳定。（四）前五大供应商采购情况1、前五大供应商情况公司主要采购内容为原材料晶圆及封装测试服务，主要供应商为晶圆制造企业及封装测试企业。报告期各期，公司前五大供应商情况如下：单位：万元序号供应商名称主要采购内容采购金额（万元）占比2021年度1合肥晶合集成电路股份有限公司晶圆34,501.1354.70%新汇成封装测试5,165.518.19%2江苏汇成光电有限公司封装测试580.430.92%小计5,745.949.11%InterhubTechnologyCo.,Ltd.晶"
+          }
+        ]
+      },
+      {
+        "from": "测试机台",
+        "to": "江苏汇成",
+        "item": "2021年度新增测试机台，推高8吋晶圆测试单位制造费用；未披露用于电子标签驱动芯片。",
+        "scope": "企业",
+        "stage": "设备",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688403",
+            "issuer": "汇成股份",
+            "title": "688403:汇成股份首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-08-12",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN202208111577128893_1.pdf",
+            "digest": "23cbb5bc738cbc76fe37558b9014962ee088264dbe24bf3f7b60fc093ceca599",
+            "page": 263,
+            "text": "的单位制造费用情况如下：8吋CP2021年度2020年度2019年度单位制造费用（元/片）87.2682.67105.3612吋CP2021年度2020年度2019年度单位制造费用（元/片）368.04431.27609.942019年8吋晶圆测试单位折旧较高。2020年度，随着合肥封测基地产量增长以及扬州封测基地的部分设备折旧到期，8吋晶圆测试单位制造费用整体下降。2021年度，江苏汇成新增测试机台产生的折旧，以及设备增加导致的电费和维修保养等费用的增长使得当期8吋晶圆测试单位制造费用有所上涨。报告期内，12吋晶圆测试的单位制造费用呈下降趋势，主要系合肥封测基地12吋产量增长产生规模效应所致。③玻璃覆晶封装单位：万元2021年度2"
+          }
+        ]
+      },
+      {
+        "from": "天德钰",
+        "to": "无锡威峰",
+        "item": "2019年直销电子标签驱动芯片，收入513.37万元。",
+        "scope": "品类",
+        "stage": "下游应用",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 186,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书与发行人是序收入收入客户名称销售内容否存在关联号金额占比关系合计8,420.0115.02%2019年无锡夏普3,521.467.59%SharpHongKong移动智能终端显示驱154.390.12%是Limited动芯片小计3,575.857.71%佛山群志1,808.103.89%群创光电移动智能终端显示驱1,156.392.49%2是南京群志动芯片86.820.19%小计3,051.316.57%摄像头音圈马达驱动3MCNEX933.432.01%否芯片POWERLOGICS摄像头音圈马达驱动4711.531.53%否CO.,LTD.芯片5无锡威峰电子标签驱动芯片513.371.11%否合计8,785.4918.93%注：群创光电为间接持有发行人5%以上股份的股东，佛山群志、南京群志为其控股子公司；无锡夏普、SharpHongKongLimited均为日本夏普集团控制的企业,日本夏普集团为间接持有发行人5%以上股份的股东鸿海精密的关联企业。2、代理模式单位：万元与发行人序收入客户名称销售内容收入金额是否存在号占比关联关系2021年PRIME-MATIC23,075.3720.68%（H.K.)LIMITED深圳市合芯科技有限移动智能终端显示驱动芯片（含1938.170.84%否公司触控与显示整合芯片）小计24,013.5321.52%移动智能终端显示驱动芯片（含触控与显示整合芯片）、摄像头2欣泰亚洲有限公司23,066.6420.67%否音圈马达驱动芯片、电子标签驱动芯片移动智能终端显示驱动芯片（含3高照国际有限公司触控与显示整合芯片）、电子标16,021.4414.36%否签驱动芯片移动智能终端显示驱动芯片（含4欧显光电有限公司12,041.4810.79%否触控与显示整合芯片）1-1-186"
+          }
+        ]
+      },
+      {
+        "from": "天德钰",
+        "to": "元太科技",
+        "item": "2020年直销电子标签驱动芯片，收入427.38万元。",
+        "scope": "品类",
+        "stage": "下游应用",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 185,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书的数据，其与深圳市合芯科技有限公司的实际控制人为兄弟关系且业务联系紧密，出于谨慎性原则将二者合并披露，下同。报告期内，公司不存在向单个客户销售比例超过销售总额50%的情形。上述客户中，无锡夏普、SharpHongKongLimited、群创光电、佛山群志、南京群志为公司关联方，其关联关系详见本招股说明书“第七节公司治理与独立性”之“九、关联方与关联交易”之“（一）关联方及关联关系”。报告期各期，公司不同销售模式下前五大客户情况如下：1、直销模式单位：万元与发行人是序收入收入客户名称销售内容否存在关联号金额占比关系2021年移动智能终端显示驱南通晶与电子科技有限1动芯片（触控与显示4,770.874.28%否公司整合芯片）群创光电1,845.971.65%南京群志移动智能终端显示驱569.770.51%2是佛山群志动芯片300.160.27%小计2,715.902.43%深圳传音控股股份有限移动智能终端显示驱3805.200.72%否公司动芯片4元太科技电子标签驱动芯片800.530.72%否摄像头音圈马达驱动5PartronCo.,ltd.570.380.51%否芯片合计9,662.888.66%2020年群创光电2,604.644.64%佛山群志移动智能终端显示驱838.681.50%1是南京群志动芯片2.900.01%小计3,446.226.15%移动智能终端显示驱2无锡夏普3,241.955.78%是动芯片POWERLOGICSCO.,摄像头音圈马达驱动3757.421.35%否LTD.芯片摄像头音圈马达驱动4CAMMSYS547.040.98%否芯片5元太科技电子标签驱动芯片427.380.76%否1-1-185"
+          }
+        ]
+      },
+      {
+        "from": "天德钰",
+        "to": "高照国际有限公司",
+        "item": "2020年代理模式销售品类含电子标签驱动芯片，未单列该品类金额。",
+        "scope": "品类",
+        "stage": "下游应用",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 187,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书与发行人序收入客户名称销售内容收入金额是否存在号占比关联关系三诺科技（香港）有移动智能终端显示驱动芯片、电55,464.324.90%否限公司子标签驱动芯片合计80,607.4172.25%2020年移动智能终端显示驱动芯片及1高照国际有限公司8,724.0315.55%否配套材料、电子标签驱动芯片移动智能终端显示驱动芯片及2欧显光电有限公司8,555.3115.25%否配套材料、电子标签驱动芯片PRIME-MATIC"
+          }
+        ]
+      },
+      {
+        "from": "天德钰",
+        "to": "欧显光电有限公司",
+        "item": "2020年代理模式销售品类含电子标签驱动芯片；2021年所列销售内容不含该品类。",
+        "scope": "品类",
+        "stage": "下游应用",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 187,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书与发行人序收入客户名称销售内容收入金额是否存在号占比关联关系三诺科技（香港）有移动智能终端显示驱动芯片、电55,464.324.90%否限公司子标签驱动芯片合计80,607.4172.25%2020年移动智能终端显示驱动芯片及1高照国际有限公司8,724.0315.55%否配套材料、电子标签驱动芯片移动智能终端显示驱动芯片及2欧显光电有限公司8,555.3115.25%否配套材料、电子标签驱动芯片PRIME-MATIC"
+          },
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 186,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书与发行人是序收入收入客户名称销售内容否存在关联号金额占比关系合计8,420.0115.02%2019年无锡夏普3,521.467.59%SharpHongKong移动智能终端显示驱154.390.12%是Limited动芯片小计3,575.857.71%佛山群志1,808.103.89%群创光电移动智能终端显示驱1,156.392.49%2是南京群志动芯片86.820.19%小计3,051.316.57%摄像头音圈马达驱动3MCNEX933.432.01%否芯片POWERLOGICS摄像头音圈马达驱动4711.531.53%否CO.,LTD.芯片5无锡威峰电子标签驱动芯片513.371.11%否合计8,785.4918.93%注：群创光电为间接持有发行人5%以上股份的股东，佛山群志、南京群志为其控股子公司；无锡夏普、SharpHongKongLimited均为日本夏普集团控制的企业,日本夏普集团为间接持有发行人5%以上股份的股东鸿海精密的关联企业。2、代理模式单位：万元与发行人序收入客户名称销售内容收入金额是否存在号占比关联关系2021年PRIME-MATIC23,075.3720.68%（H.K.)LIMITED深圳市合芯科技有限移动智能终端显示驱动芯片（含1938.170.84%否公司触控与显示整合芯片）小计24,013.5321.52%移动智能终端显示驱动芯片（含触控与显示整合芯片）、摄像头2欣泰亚洲有限公司23,066.6420.67%否音圈马达驱动芯片、电子标签驱动芯片移动智能终端显示驱动芯片（含3高照国际有限公司触控与显示整合芯片）、电子标16,021.4414.36%否签驱动芯片移动智能终端显示驱动芯片（含4欧显光电有限公司12,041.4810.79%否触控与显示整合芯片）1-1-186"
+          }
+        ]
+      },
+      {
+        "from": "天德钰",
+        "to": "三诺科技",
+        "item": "2021年代理模式销售含电子标签驱动芯片；清越科技披露其为天德钰授权经销商。",
+        "scope": "品类",
+        "stage": "下游应用",
+        "state": "互补",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 186,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书与发行人是序收入收入客户名称销售内容否存在关联号金额占比关系合计8,420.0115.02%2019年无锡夏普3,521.467.59%SharpHongKong移动智能终端显示驱154.390.12%是Limited动芯片小计3,575.857.71%佛山群志1,808.103.89%群创光电移动智能终端显示驱1,156.392.49%2是南京群志动芯片86.820.19%小计3,051.316.57%摄像头音圈马达驱动3MCNEX933.432.01%否芯片POWERLOGICS摄像头音圈马达驱动4711.531.53%否CO.,LTD.芯片5无锡威峰电子标签驱动芯片513.371.11%否合计8,785.4918.93%注：群创光电为间接持有发行人5%以上股份的股东，佛山群志、南京群志为其控股子公司；无锡夏普、SharpHongKongLimited均为日本夏普集团控制的企业,日本夏普集团为间接持有发行人5%以上股份的股东鸿海精密的关联企业。2、代理模式单位：万元与发行人序收入客户名称销售内容收入金额是否存在号占比关联关系2021年PRIME-MATIC23,075.3720.68%（H.K.)LIMITED深圳市合芯科技有限移动智能终端显示驱动芯片（含1938.170.84%否公司触控与显示整合芯片）小计24,013.5321.52%移动智能终端显示驱动芯片（含触控与显示整合芯片）、摄像头2欣泰亚洲有限公司23,066.6420.67%否音圈马达驱动芯片、电子标签驱动芯片移动智能终端显示驱动芯片（含3高照国际有限公司触控与显示整合芯片）、电子标16,021.4414.36%否签驱动芯片移动智能终端显示驱动芯片（含4欧显光电有限公司12,041.4810.79%否触控与显示整合芯片）1-1-186"
+          },
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 187,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书与发行人序收入客户名称销售内容收入金额是否存在号占比关联关系三诺科技（香港）有移动智能终端显示驱动芯片、电55,464.324.90%否限公司子标签驱动芯片合计80,607.4172.25%2020年移动智能终端显示驱动芯片及1高照国际有限公司8,724.0315.55%否配套材料、电子标签驱动芯片移动智能终端显示驱动芯片及2欧显光电有限公司8,555.3115.25%否配套材料、电子标签驱动芯片PRIME-MATIC"
+          },
+          {
+            "code": "688496",
+            "issuer": "清越科技",
+            "title": "清越科技：清越科技关于2023年年度报告信息披露监管问询函回复的公告",
+            "date": "2024-07-06",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-07-06/1220542553.PDF",
+            "digest": "69d1369c3c7dfb272dc48a19e225f2507886aa0bba3a9e4c1b84b89334c6fbe2",
+            "page": 30,
+            "text": "公司提供PMOLED驱动芯片，2023年供货金额下降，退出前五大供应商，但仍为公司前十大供应商。2022年与2021年相比，前五大供应商中新增欣泰亚洲、恒诚科技，减少了三諾科技、深圳真识。三诺科技、欣泰亚洲均系向公司提供电子纸驱动芯片的深圳天德钰（原天钰，简称天德钰）授权经销商，在公司与其合作的过程中，通常在公司提出采购规模、账期等需求后，由天德钰指定其授权经销商与公司交易，因此合作期间发生过更换供应商的情形。2022年天德钰将其授权经销商由三诺科技变更为欣泰亚洲。深圳真识、恒诚科技系同一实际控制人张志彤实际控制，是公司TFT阵列基板的主要供应商，2022年公司改变采购渠道，采购的品牌经销商由深圳真识变为恒诚科技。公司2023年主要"
+          }
+        ]
+      },
+      {
+        "from": "天德钰",
+        "to": "欣泰亚洲",
+        "item": "2021年代理模式销售含电子标签驱动芯片；清越科技披露其为天德钰授权经销商。",
+        "scope": "品类",
+        "stage": "下游应用",
+        "state": "互补",
+        "evidence": [
+          {
+            "code": "688252",
+            "issuer": "天德钰",
+            "title": "天德钰首次公开发行股票并在科创板上市招股说明书",
+            "date": "2022-09-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-09-22/1214641592.PDF",
+            "digest": "e8606bbeb1b91a249aee50a71df1da77198a6489f8323d89b55dc21fe1a7eb79",
+            "page": 186,
+            "text": "深圳天德钰科技股份有限公司首次公开发行股票并在科创板上市招股说明书与发行人是序收入收入客户名称销售内容否存在关联号金额占比关系合计8,420.0115.02%2019年无锡夏普3,521.467.59%SharpHongKong移动智能终端显示驱154.390.12%是Limited动芯片小计3,575.857.71%佛山群志1,808.103.89%群创光电移动智能终端显示驱1,156.392.49%2是南京群志动芯片86.820.19%小计3,051.316.57%摄像头音圈马达驱动3MCNEX933.432.01%否芯片POWERLOGICS摄像头音圈马达驱动4711.531.53%否CO.,LTD.芯片5无锡威峰电子标签驱动芯片513.371.11%否合计8,785.4918.93%注：群创光电为间接持有发行人5%以上股份的股东，佛山群志、南京群志为其控股子公司；无锡夏普、SharpHongKongLimited均为日本夏普集团控制的企业,日本夏普集团为间接持有发行人5%以上股份的股东鸿海精密的关联企业。2、代理模式单位：万元与发行人序收入客户名称销售内容收入金额是否存在号占比关联关系2021年PRIME-MATIC23,075.3720.68%（H.K.)LIMITED深圳市合芯科技有限移动智能终端显示驱动芯片（含1938.170.84%否公司触控与显示整合芯片）小计24,013.5321.52%移动智能终端显示驱动芯片（含触控与显示整合芯片）、摄像头2欣泰亚洲有限公司23,066.6420.67%否音圈马达驱动芯片、电子标签驱动芯片移动智能终端显示驱动芯片（含3高照国际有限公司触控与显示整合芯片）、电子标16,021.4414.36%否签驱动芯片移动智能终端显示驱动芯片（含4欧显光电有限公司12,041.4810.79%否触控与显示整合芯片）1-1-186"
+          },
+          {
+            "code": "688496",
+            "issuer": "清越科技",
+            "title": "清越科技：清越科技关于2023年年度报告信息披露监管问询函回复的公告",
+            "date": "2024-07-06",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-07-06/1220542553.PDF",
+            "digest": "69d1369c3c7dfb272dc48a19e225f2507886aa0bba3a9e4c1b84b89334c6fbe2",
+            "page": 30,
+            "text": "公司提供PMOLED驱动芯片，2023年供货金额下降，退出前五大供应商，但仍为公司前十大供应商。2022年与2021年相比，前五大供应商中新增欣泰亚洲、恒诚科技，减少了三諾科技、深圳真识。三诺科技、欣泰亚洲均系向公司提供电子纸驱动芯片的深圳天德钰（原天钰，简称天德钰）授权经销商，在公司与其合作的过程中，通常在公司提出采购规模、账期等需求后，由天德钰指定其授权经销商与公司交易，因此合作期间发生过更换供应商的情形。2022年天德钰将其授权经销商由三诺科技变更为欣泰亚洲。深圳真识、恒诚科技系同一实际控制人张志彤实际控制，是公司TFT阵列基板的主要供应商，2022年公司改变采购渠道，采购的品牌经销商由深圳真识变为恒诚科技。公司2023年主要"
+          }
+        ]
+      },
+      {
+        "from": "三诺科技",
+        "to": "清越科技",
+        "item": "2021年供应电子纸驱动芯片；2022年天德钰将该采购渠道的指定经销商改为欣泰亚洲。",
+        "scope": "品类",
+        "stage": "下游应用",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688496",
+            "issuer": "清越科技",
+            "title": "清越科技：清越科技关于2023年年度报告信息披露监管问询函回复的公告",
+            "date": "2024-07-06",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-07-06/1220542553.PDF",
+            "digest": "69d1369c3c7dfb272dc48a19e225f2507886aa0bba3a9e4c1b84b89334c6fbe2",
+            "page": 30,
+            "text": "公司提供PMOLED驱动芯片，2023年供货金额下降，退出前五大供应商，但仍为公司前十大供应商。2022年与2021年相比，前五大供应商中新增欣泰亚洲、恒诚科技，减少了三諾科技、深圳真识。三诺科技、欣泰亚洲均系向公司提供电子纸驱动芯片的深圳天德钰（原天钰，简称天德钰）授权经销商，在公司与其合作的过程中，通常在公司提出采购规模、账期等需求后，由天德钰指定其授权经销商与公司交易，因此合作期间发生过更换供应商的情形。2022年天德钰将其授权经销商由三诺科技变更为欣泰亚洲。深圳真识、恒诚科技系同一实际控制人张志彤实际控制，是公司TFT阵列基板的主要供应商，2022年公司改变采购渠道，采购的品牌经销商由深圳真识变为恒诚科技。公司2023年主要"
+          }
+        ]
+      },
+      {
+        "from": "欣泰亚洲",
+        "to": "清越科技",
+        "item": "代理供应天德钰电子纸模组驱动芯片；双方2021年开始交易，2022年接替三诺科技。",
+        "scope": "品类",
+        "stage": "下游应用",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688496",
+            "issuer": "清越科技",
+            "title": "清越科技：清越科技关于2023年年度报告信息披露监管问询函回复的公告",
+            "date": "2024-07-06",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-07-06/1220542553.PDF",
+            "digest": "69d1369c3c7dfb272dc48a19e225f2507886aa0bba3a9e4c1b84b89334c6fbe2",
+            "page": 30,
+            "text": "公司提供PMOLED驱动芯片，2023年供货金额下降，退出前五大供应商，但仍为公司前十大供应商。2022年与2021年相比，前五大供应商中新增欣泰亚洲、恒诚科技，减少了三諾科技、深圳真识。三诺科技、欣泰亚洲均系向公司提供电子纸驱动芯片的深圳天德钰（原天钰，简称天德钰）授权经销商，在公司与其合作的过程中，通常在公司提出采购规模、账期等需求后，由天德钰指定其授权经销商与公司交易，因此合作期间发生过更换供应商的情形。2022年天德钰将其授权经销商由三诺科技变更为欣泰亚洲。深圳真识、恒诚科技系同一实际控制人张志彤实际控制，是公司TFT阵列基板的主要供应商，2022年公司改变采购渠道，采购的品牌经销商由深圳真识变为恒诚科技。公司2023年主要"
+          },
+          {
+            "code": "688496",
+            "issuer": "清越科技",
+            "title": "清越科技：清越科技关于2023年年度报告信息披露监管问询函回复的公告",
+            "date": "2024-07-06",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-07-06/1220542553.PDF",
+            "digest": "69d1369c3c7dfb272dc48a19e225f2507886aa0bba3a9e4c1b84b89334c6fbe2",
+            "page": 31,
+            "text": "发展成为涵盖元器件分销、设计链服务、是否万元，排名第7。2023年全年交供应链协同配套和产业数据服务的总和服务供应易额1,771.68万元，排名第4。商。中国电子器材为晶门科技授权经销商，2023年采购晶门科技芯片5.65亿美元。欣泰亚洲为天德钰授权经销商，代理其向公司供应电子纸模组驱动芯片。天德钰公开文件中披天德钰的代理商从三诺科技变露，欣泰亚洲为联强国际集团（Synnex更为欣泰亚洲。公司2021年开驱动芯片、TechnologyInternationalCorporation）的间接控股2始跟欣泰亚洲交易，2022年全是否欣泰亚洲2011年经销TFT阵列基子公司，联强国际集团是全球第二大、亚太第一年交易额6,666.96万元，"
+          }
+        ]
+      },
+      {
+        "from": "元太科技",
+        "to": "清越科技",
+        "item": "2022年度持续督导报告披露，元太科技供应电子纸模组所需的主要原材料电子纸膜片。",
+        "scope": "品类",
+        "stage": "材料",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688496",
+            "issuer": "清越科技",
+            "title": "清越科技：广发证券股份有限公司关于苏州清越光电科技股份有限公司2022年度持续督导跟踪报告",
+            "date": "2023-04-20",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-04-20/1216479417.PDF",
+            "digest": "1be09bd6790804e13699d8f81c16682b3a3ab64359bda9ac1e7f936da5559010",
+            "page": 5,
+            "text": "泛、供应链整合力度不够等不利因素，导致毛利率不达预期。若未来公司不能持续拓展和丰富客户群体、加强供应链资源整合力度不够而导致成本不能有效降低、产能利用率不能有效提升等，公司电子纸模组业务毛利率可能面临不能有效提升甚至长期低水平的情形。同时，电子纸膜片为公司电子纸模组产品的主要原材料之一，元太科技是全球电子纸膜的主要供应商，鉴于电子纸行业目前的市场格局与发展态势，目前由元太科技供应的关键原材料电子纸膜在短期内尚缺少可靠的替代供应渠道。公司对于电子纸模组产品主要原材料之一电子纸膜片供应商元太科技存在较大依赖。若未来公司不能持续与元太科技保持良好的合作关系，导致电子纸膜的供应得不到保障，则会对公司电子纸模组业务造成较大不利影响。硅基OLE"
+          }
+        ]
+      },
+      {
+        "from": "四色电子纸模组",
+        "to": "客户端",
+        "item": "清越科技2022年度督导材料披露，产品通过相关性能和可靠性测试，样品已送样客户端。",
+        "scope": "品类",
+        "stage": "验证",
+        "state": "单方",
+        "evidence": [
+          {
+            "code": "688496",
+            "issuer": "清越科技",
+            "title": "清越科技：广发证券股份有限公司关于苏州清越光电科技股份有限公司2022年度持续督导跟踪报告",
+            "date": "2023-04-20",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-04-20/1216479417.PDF",
+            "digest": "1be09bd6790804e13699d8f81c16682b3a3ab64359bda9ac1e7f936da5559010",
+            "page": 27,
+            "text": "艺技术改进，结合膜四色电子片、驱动IC、TFT背板方案技实现四色电子纸模组技术开发，产品电子标签、智39纸模组技76161.6861.68行业先进术改进，实现四色电子纸技术通过相关性能和可靠性测试要求。能办公类应用术开发开发。目前样品已送样客户端27"
+          }
+        ]
+      }
+    ],
+    "rounds": 10
+  },
   "trails": [
     {
       "a": "688409",

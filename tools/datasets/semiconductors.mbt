@@ -114,80 +114,221 @@ fn validate_research(atlas : Json, research : Json) -> Unit raise {
       fail("Invalid research anchor or missing pages")
     }
     high = w
-    // Only receipts produced before or during this question can back it.
-    for check in @rt.array(note, "checks") {
-      guard check
-        is {
-          "details": {
-            "documents": Array(docs),
-            "request": { "kind": String(kind), .. },
-            ..
-          },
-          "hits": Array(hits),
-          ..
-        } else {
-        continue
-      }
-      guard kind
-        is ("产品目录"
-        | "环评"
-        | "招投标"
-        | "客户认证"
-        | "论文"
-        | "专利") else {
-        fail("Unknown material")
-      }
-      for d in docs {
-        guard d
-          is {
-            "url": String(u),
-            "digest": String(hash),
-            "code": String(code),
-            ..
-          } &&
-          hits.contains(Json(u)) &&
-          @rt.matches(u, "^https://[A-Za-z0-9.-]+/[^\\s<>]*$") &&
-          !hash.is_empty() else {
-          fail("Missing MoonFind receipt")
-        }
-        origins.insert(Json([kind, code, u, hash]).stringify())
-      }
-    }
-    let issuers = Set([])
-    let files = Set([])
-    for source in refs {
-      guard source
-        is {
-          "code": String(code),
-          "issuer": String(_),
-          "digest": String(digest),
-          "url": String(u),
-          "page": Number(p, ..),
-          "text": String(s),
-          ..
-        } &&
-        p >= 1.0 &&
-        p.floor() == p &&
-        !s.is_blank() &&
-        !digest.is_empty() &&
-        (
-          u.has_prefix("https://static.cninfo.com.cn/finalpage/") ||
-          u.has_prefix("https://pdf.dfcfw.com/pdf/") ||
-          origins.contains(
-            Json([@rt.text(source, "kind"), code, u, digest]).stringify(),
-          )
-        ) else {
-        fail("Missing source or page")
-      }
-      issuers.insert(code)
-      files.insert(digest)
-    }
-    if state is ("互证" | "互补" | "冲突") &&
-      (issuers.length() < 2 || files.length() < 2) {
-      fail("Repeated source")
-    }
+    validate_chip_evidence(note, refs, state, origins)
   }
   guard high == last else { fail("Incomplete research wave") }
+  validate_product(@rt.get(research, "product"))
+}
+
+///|
+fn validate_chip_evidence(
+  note : Json,
+  refs : Array[Json],
+  state : String,
+  origins : Set[String],
+) -> Unit raise {
+  // Only receipts produced before or during this question can back it.
+  for check in @rt.array(note, "checks") {
+    guard check
+      is {
+        "details": {
+          "documents": Array(docs),
+          "request": { "kind": String(kind), .. },
+          ..
+        },
+        "hits": Array(hits),
+        ..
+      } else {
+      continue
+    }
+    guard kind
+      is ("产品目录"
+      | "环评"
+      | "招投标"
+      | "客户认证"
+      | "论文"
+      | "专利") else {
+      fail("Unknown material")
+    }
+    for d in docs {
+      guard d
+        is {
+          "url": String(u),
+          "digest": String(hash),
+          "code": String(code),
+          ..
+        } &&
+        hits.contains(Json(u)) &&
+        @rt.matches(u, "^https://[A-Za-z0-9.-]+/[^\\s<>]*$") &&
+        !hash.is_empty() else {
+        fail("Missing MoonFind receipt")
+      }
+      origins.insert(Json([kind, code, u, hash]).stringify())
+    }
+  }
+  let issuers = Set([])
+  let files = Set([])
+  for source in refs {
+    guard source
+      is {
+        "code": String(code),
+        "issuer": String(_),
+        "digest": String(digest),
+        "url": String(u),
+        "page": Number(p, ..),
+        "text": String(s),
+        ..
+      } &&
+      p >= 1.0 &&
+      p.floor() == p &&
+      !s.is_blank() &&
+      !digest.is_empty() &&
+      (
+        u.has_prefix("https://static.cninfo.com.cn/finalpage/") ||
+        u.has_prefix("https://pdf.dfcfw.com/pdf/") ||
+        origins.contains(
+          Json([@rt.text(source, "kind"), code, u, digest]).stringify(),
+        )
+      ) else {
+      fail("Missing source or page")
+    }
+    issuers.insert(code)
+    files.insert(digest)
+  }
+  if state is ("互证" | "互补" | "冲突") &&
+    (issuers.length() < 2 || files.length() < 2) {
+    fail("Repeated source")
+  }
+}
+
+///|
+fn validate_product(product : Json) -> Unit raise {
+  if product is Null {
+    return
+  }
+  guard product
+    is {
+      "selection": { "model": String(model), "evidence": Array(initial), .. },
+      "steps": Array(steps),
+      "rounds": Number(last, ..),
+      ..
+    } &&
+    @rt.matches(model, "^[A-Za-z0-9._-]{3,32}$") &&
+    initial.length() > 0 &&
+    initial.iter().all(s => @rt.text(s, "text").contains(model)) else {
+    fail("Missing cited part number")
+  }
+  let origins = Set([])
+  validate_chip_evidence(
+    @rt.get(product, "selection"),
+    initial,
+    "单方",
+    origins,
+  )
+  let mut high = 0.0
+  let quotes = Set([ for s in initial => s.stringify() ])
+  let pages = Set([ for s in initial => @rt.text(s, "url") ])
+  for step in steps {
+    guard step
+      is {
+        "round": Number(n, ..),
+        "scope": String(scope),
+        "plan": {
+          "stage": "材料"
+          | "设备"
+          | "工厂"
+          | "工艺"
+          | "验证"
+          | "下游应用",
+          ..
+        },
+        "state": String(state),
+        "evidence": Array(refs),
+        "finding": String(finding),
+        ..
+      } &&
+      n >= 1.0 &&
+      n.floor() == n &&
+      n >= high &&
+      n <= high + 1.0 &&
+      refs.is_empty() == finding.is_empty() &&
+      (scope == "待查") == refs.is_empty() else {
+      fail("Invalid product step")
+    }
+    for check in @rt.array(step, "checks") {
+      for hit in @rt.array(check, "hits") {
+        if hit is String(u) {
+          pages.insert(u)
+        }
+      }
+    }
+    validate_chip_evidence(step, refs, state, origins)
+    let exact = Set([])
+    for s in refs {
+      if scope != "旁证" {
+        quotes.insert(s.stringify())
+      }
+      guard pages.contains(@rt.text(s, "url")) else {
+        fail("Unretrieved product reference")
+      }
+      if @rt.matches(
+          @rt.text(s, "text"),
+          "(^|[^A-Za-z0-9_-])" +
+          model.replace_all(old=".", new="\\.") +
+          "([^A-Za-z0-9_-]|[0-9]{2,5}\\*|$)",
+        ) {
+        exact.insert(@rt.text(s, "code"))
+      }
+    }
+    if scope == "型号" &&
+      (exact.is_empty() || (state == "互证" && exact.length() < 2)) {
+      fail("Another model or only one direct disclosure")
+    }
+    high = n
+  }
+  guard high == last else { fail("Incomplete product research") }
+  for link in @rt.array(product, "links") {
+    guard link
+      is {
+        "from": String(a),
+        "to": String(b),
+        "state": String(result),
+        "evidence": Array(refs),
+        "scope": String(scope),
+        ..
+      } &&
+      a != b &&
+      refs.length() > 0 &&
+      refs.iter().all(s => quotes.contains(s.stringify())) else {
+      fail("Uncited product relation")
+    }
+    validate_chip_evidence(link, refs, result, origins)
+    let supporting = refs.filter(s => {
+      let names = @rt.text(s, "issuer") +
+        " " +
+        @rt.text(s, "title") +
+        " " +
+        @rt.text(s, "text")
+      names.contains(a) &&
+      names.contains(b) &&
+      (
+        scope != "型号" ||
+        @rt.matches(
+          @rt.text(s, "text"),
+          "(^|[^A-Za-z0-9_-])" +
+          model.replace_all(old=".", new="\\.") +
+          "([^A-Za-z0-9_-]|[0-9]{2,5}\\*|$)",
+        )
+      )
+    })
+    if supporting.is_empty() ||
+      (
+        result == "互证" &&
+        Set([ for s in supporting => @rt.text(s, "code") ]).length() < 2
+      ) {
+      fail("Unbound cooperation")
+    }
+  }
 }
 
 ///|

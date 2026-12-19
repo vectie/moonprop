@@ -150,3 +150,21 @@ rejected_facts_count: 0
 wiki_pages_changed_count: 3
 book_changed: yes
 ```
+
+## 2026-12-20 00:33 CST · JD79657 semiconductor collaboration map
+
+- Recorded [six stages and outstanding questions](./queries/cn-semiconductors.md) from ten product rounds after wave 27. Only the packaging and intended use explicitly name the part. Two distributor links have complementary disclosures from the designer and a module maker. Preserved four unrelated leads in the investigation history and kept the previous transaction matrix unchanged.
+- The product journal cites eight distinct texts. Of 25 candidate URLs outside the earlier search results, three new filings support mapped links. One separately inspected display catalogue adds a manual lead. Counts include this extra source. Six findings correspond to the six stage rows.
+
+```text
+standing_goal_decision: update
+delta_score: 64
+new_source_count: 4
+next_check_hint: normal
+checked_sources_count: 9
+new_sources_found: 26
+accepted_facts_count: 6
+rejected_facts_count: 0
+wiki_pages_changed_count: 3
+book_changed: yes
+```

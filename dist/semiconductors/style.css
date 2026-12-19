@@ -70,3 +70,11 @@ footer{padding:8px 0 22px;font-size:12px;flex-wrap:wrap}
 nav{gap:clamp(10px,1.6vw,22px)}
 @media(max-width:1050px){.brand span{display:none}.search{max-width:220px}}
 @media(max-width:650px){nav{display:grid;grid-template-columns:repeat(3,auto);gap:0 16px;justify-content:space-between}nav a{text-align:center;line-height:22px}.note .head{gap:4px}.note .head small{width:100%}.note h3{font-size:15px}}
+.network{overflow-x:auto}
+.product-graph{display:grid;gap:5%;padding:18px}
+.product-graph .stack{flex-direction:column}
+.product-graph .node{flex:none}
+.product-graph .node strong{font-size:14px}
+.three .node .pair{width:100%}
+.three .node p{font-size:14px;margin-top:6px}
+.flow details summary p{font-weight:400;color:var(--ink)}

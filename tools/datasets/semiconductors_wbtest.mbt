@@ -102,3 +102,57 @@ test "external evidence must be on a previously read page, including a corporate
     }
   }
 }
+
+///|
+test "product projection preserves page ownership, exact parts and the difference between context and an edge" {
+  let url = "https://static.cninfo.com.cn/finalpage/2024-04-26/1.PDF"
+  let source : Json = {
+    "code": "688001",
+    "issuer": "某甲",
+    "page": 1,
+    "title": "招股书",
+    "url": url,
+    "digest": "a",
+    "text": "芯片AX300使用COG",
+  }
+  let sel : Json = { "model": "AX300", "evidence": [source] }
+  let link : Json = {
+    "scope": "型号",
+    "stage": "工艺",
+    "state": "单方",
+    "from": "AX300",
+    "to": "COG",
+    "evidence": [source],
+  }
+  let product : Json = {
+    "selection": sel,
+    "links": [link],
+    "steps": [],
+    "rounds": 0,
+  }
+  validate_product(product)
+  let suffix = @rt.merge(source, { "text": "AX300C使用COG" })
+  let step : Json = {
+    "round": 1,
+    "scope": "型号",
+    "plan": { "stage": "工艺" },
+    "state": "单方",
+    "evidence": [suffix],
+    "finding": "型号混用",
+  }
+  for
+    bad in [
+      @rt.merge(product, { "links": [@rt.merge(link, { "to": "别家" })] }),
+      @rt.merge(product, { "links": [@rt.merge(link, { "state": "互证" })] }),
+      @rt.merge(product, { "rounds": 1, "steps": [step] }),
+      @rt.merge(product, {
+        "links": [@rt.merge(link, { "evidence": [suffix] })],
+      }),
+    ] {
+    try validate_product(bad) catch {
+      _ => continue
+    } noraise {
+      _ => fail("Unbound model or customer")
+    }
+  }
+}
