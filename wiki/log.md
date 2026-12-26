@@ -296,3 +296,8 @@ book_changed: yes
 
 - [Rounds 9 to 11](queries/cn-semiconductors.md#未覆盖记录与采集器复查) added 54 checks and 54 excerpts. Of the original 48 unanswered rows, four gained their first field evidence. Kept 15 excerpts about possible additions separate.
 - Published the [MoonFind reader history](../public/semiconductors/index.html#fabs/traces?field=采集器) and links to the rows it helped document. Verified all 292 excerpts against the cached filings or government packets, counting mirrored pages once.
+
+## 2026-12-26 14:27 CST · Wafer atlas experiments and independent evidence
+
+- [Rounds 12–16](queries/cn-semiconductors.md#研究改进与独立补证) added 75 checks and 37 excerpts. Following issuer and project names filled five fields across two original Hefei rows. Of the 76 entries, 42 still need a first field.
+- [Research decisions](../public/semiconductors/index.html#fabs/traces?field=研究改进) compare MoonFind's exclusive gains with results from simultaneous research. Two generated interfaces ran against actual disclosures. Across five trials the batch earned no new fields. Verified all 329 excerpts against source documents or government packets and queued outstanding project and phase questions.

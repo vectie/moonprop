@@ -99,13 +99,22 @@ function rowChecks(study,row){
 }
 function readerTrace(c){
  const a=c.learning
- const result=a.revision?'MoonBit '+E(a.revision)+' · '+a.passed+' 个样例通过':'未采用采集器'
+ const result=a.revision?'MoonBit '+E(a.revision)+' · '+a.passed+' 个样例通过':a.failed?'接口未通过实测':a.route==='寻找新来源'?'':'未采用采集器'
+ const gain=a.outcome
+ const title=gain?E(a.route)+' · 首次补证 '+gain.newRows.length+' 条 · 新增 '+gain.newFields.length+' 个字段':
+  c.rows.length+' 条待核 · '+c.pages+' 页送审 · '+a.answered.length+' 条新增证据'
  const target=a.expected?' / '+a.expected:''
- const evidence=a.answered.map(i=>'<a href="#fabs/review?row='+i+'">'+E(owner[i].name+' · '+baseline[i].name)+'</a>').join('　')
+ const fields=new Map()
+ for(const [i,f] of gain?.newFields||[])fields.set(i,[...(fields.get(i)||[]),f])
+ const evidence=(gain?[...fields.keys()]:a.answered).map(i=>'<a href="#fabs/review?row='+i+'">'+E(owner[i].name+' · '+baseline[i].name+(fields.has(i)?'　'+fields.get(i).join('、'):''))+'</a>').join('　')
+ const compared=(a.compared||[]).map(([i,via])=>'<p>同期其他路径补证　<a href="#fabs/review?row='+i+'">'+E(owner[i].name+' · '+baseline[i].name)+'</a>　'+E(via)+'</p>').join('')
+ const note=gain?'<p>'+c.rows.length+' 条待核，'+c.pages+' 页送审'+(a.archive?'，其中 '+a.archive+' 页来自存量文件':'')+'。扣除已有字段和同期其他路径的结果后，'+E(gain.verdict)+'。'+
+   (gain.candidatePages?'<a href="#fabs/leads">另有 '+gain.candidatePages+' 页增补线索</a>。':'')+
+   (gain.disputedRows?gain.disputedRows+' 条差异待核。':'')+'</p>'+compared:''
  const history=a.history.map((h,i)=>'<div class="fab-trace"><span>'+(i+1)+' · '+E(h.action)+'　'+E(h.status)+(h.passed?' · '+h.passed+' 个样例通过':'')+'</span><span>'+
   (h.gain==null?'':'盲测净命中 '+h.gain+target)+'</span><span>'+(h.recovered==null?'':'模拟漏读净命中 '+h.recovered+target)+'</span></div>').join('')
- return '<details class="panel fab-brief"><summary>第 '+a.round+' 轮　'+c.rows.length+' 条待核 · '+c.pages+' 页送审 · '+a.answered.length+' 条新增证据　<small>'+result+'</small></summary>'+
-  '<div class="inset">'+(evidence?'<p>'+evidence+'</p>':'')+(a.gap?'<p>'+E(a.gap)+'</p>':'')+'<p>已存 '+a.originals+' 份原件，'+a.hits.filter(Boolean).length+' 条有候选正文。'+
+ return '<details class="panel fab-brief"><summary>第 '+a.round+' 轮　'+title+(result?'　<small>'+result+'</small>':'')+'</summary>'+
+  '<div class="inset">'+note+(evidence?'<p>'+evidence+'</p>':'')+(a.gap?'<p>'+E(a.gap)+'</p>':'')+'<p>已存 '+a.originals+' 份原件，'+a.hits.filter(Boolean).length+' 条有候选正文。'+
   (c.failures?c.failures+' 次读取失败。':'')+'</p>'+(a.search.length?'<p class="sub">'+a.search.map(E).join('　')+'</p>':'')+'</div>'+history+'</details>'
 }
 function studyPage(scope,q,study){
@@ -116,8 +125,8 @@ function studyPage(scope,q,study){
  const focus=scope==='review'&&baseline[row]
  const trace=scope==='traces'
  const columns=['厂址','产线','产能','工艺','进度']
- const options=trace?['有正文','无命中','读取不全',...(study.checks.some(c=>c.learning)?['采集器']:[])]:[...columns,'差异',...(scope==='review'?['待补证']:[])]
- const field=options.includes(q.get('field'))?q.get('field'):''
+ const options=trace?['有正文','无命中','读取不全',...(study.checks.some(c=>c.learning)?['研究改进']:[])]:[...columns,'差异',...(scope==='review'?['待补证']:[])]
+ const field=trace&&q.get('field')==='采集器'?'研究改进':options.includes(q.get('field'))?q.get('field'):''
  const picked=q.get('city')||''
  const city=scope==='leads'&&cities.some(c=>c.name===picked)?picked:''
  const relevant=study.facts.filter(f=>scope==='review'?f.row>=0:f.row===-1&&(!city||f.city===city))
@@ -127,7 +136,7 @@ function studyPage(scope,q,study){
    '<a href="#fabs/'+scope+'?field='+encodeURIComponent(t)+(city?'&amp;city='+encodeURIComponent(city):'')+'"'+(field===t?' class="active"':'')+'>'+(t||'全部')+(scope==='review'?'　'+count(t):'')+'</a>').join('')+
    (city?'<a href="#fabs/leads">查看全部城市</a>':'')+'</div>'
  if(trace){
-   const items=study.checks.filter(c=>!field||(field==='采集器'?c.learning:field==='有正文'?c.pages:field==='读取不全'?c.failures:!c.pages&&!c.failures))
+   const items=study.checks.filter(c=>!field||(field==='研究改进'?c.learning:field==='有正文'?c.pages:field==='读取不全'?c.failures:!c.pages&&!c.failures))
    const readers=items.filter(c=>c.learning).reverse().map(readerTrace).join('')
    const rows=items.filter(c=>!c.learning).map(c=>'<div class="fab-trace"><span>'+E(c.via)+'</span><span>'+E(c.term)+'</span><small>'+(c.pages?c.pages+' 页命中':c.failures?'未读到正文':'无命中')+(c.failures?' · '+c.failures+' 次读取失败':'')+'</small></div>').join('')
    return header+filter+readers+(rows?'<div class="panel">'+rows+'</div>':readers?'':'<p class="panel inset">暂无此类检索记录。</p>')

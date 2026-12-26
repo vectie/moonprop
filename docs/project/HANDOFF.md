@@ -1,5 +1,9 @@
 # MoonProp Engineering Handoff
 
+## 2026-12-26 · [Research decisions](cn-semiconductors/README.md)
+
+MoonFind can submit pages without a collector when it chooses source discovery or a generated query interface. Keep the old filter link working. Verify the program digest and compare claimed gains to accepted fields in earlier and parallel reads. An upstream lead can fill a row while the batch has zero exclusive gains.
+
 ## 2026-12-26 · Batch reader results
 
 The batch page total can be positive while individual names have no candidate pages. Project per-question counts in atlas order. A name match can cover several cities. Count field evidence only after attribution, excluding discrepancies. Verify the reader revision against its saved program before publishing. Keep source code and test diagnostics in the journal and lazy-load only the summary in the map.

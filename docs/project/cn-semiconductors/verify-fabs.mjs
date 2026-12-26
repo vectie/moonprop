@@ -55,9 +55,19 @@ assert.match(render('traces'),/下游 · /)
 const sessions=study.checks.filter(c=>c.learning)
 if(sessions.length){
   const diagnostics=render('traces?field=采集器')
-  assert.doesNotMatch(diagnostics,/上游 · |fn collect\(/)
+  assert.equal(diagnostics,render('traces?field=研究改进'))
+  assert.doesNotMatch(diagnostics,/上游 · |fn collect\(|fn decode\(|fn params\(/)
   for(const s of sessions){
     if(s.learning.revision)assert(diagnostics.includes(s.learning.revision))
+    if(s.learning.route){
+      const {route,outcome}=s.learning
+      assert(diagnostics.includes(route+' · 首次补证 '+outcome.newRows.length+' 条 · 新增 '+outcome.newFields.length+' 个字段'))
+      for(const [r] of outcome.newFields)assert(diagnostics.includes('#fabs/review?row='+r+'"'))
+      for(const [r] of s.learning.compared){
+        assert(!outcome.newRows.includes(r))
+        assert(diagnostics.includes('#fabs/review?row='+r+'"'))
+      }
+    }
     assert(diagnostics.includes('第 '+s.learning.round+' 轮'))
     for(const r of s.learning.answered)assert(diagnostics.includes('#fabs/review?row='+r+'"'))
     assert.equal(s.rows.length,s.learning.hits.length)

@@ -8,10 +8,10 @@ const read=path=>JSON.parse(fs.readFileSync(path,'utf8'))
 
 // Keep source code and diagnostics in the journal. Only the review summary
 // travels to the map. A selector hit does not establish a plant fact.
-function checkView({query:q,pages,failures,learning},round,facts){
+function checkView({query:q,pages,failures,learning},round,facts,known){
   const check={via:q.via,term:q.form,rows:q.rows,pages,failures}
   if(!learning)return check
-  const {inspection:a,task,collector,history,trials}=learning
+  const {inspection:a,task,collector,history,trials,outcome}=learning
   assert.equal(a.coverage.length,q.rows.length)
   // The same filing can be served under multiple disclosure IDs. MoonTown
   // reviews each (digest, physical page) once, regardless of URL.
@@ -21,17 +21,42 @@ function checkView({query:q,pages,failures,learning},round,facts){
     assert(collector.verified&&collector.language==='MoonBit')
     assert.equal(collector.passed,collector.program.tests.length)
     assert.equal(collector.revision,hash(JSON.stringify(collector.program)))
-  }else assert.equal(pages,0)
+  }else if(!a.route||a.route==='改进采集器')assert.equal(pages,0)
   const used=facts.filter(f=>sent.has(f.source.digest+':'+f.source.page))
+  if(a.route){
+    assert(['改进采集器','开发接口','寻找新来源'].includes(a.route))
+    assert.equal(outcome.route,a.route)
+    assert.equal(new Set(outcome.newFields.map(([r,f])=>r+':'+f)).size,outcome.newFields.length)
+    for(const [row,field] of outcome.newFields){
+      assert(row>=0&&field!=='差异'&&!known.has(row+':'+field))
+      assert(used.some(f=>f.row===row&&f.field===field))
+      assert(!facts.some(f=>f.row===row&&f.field===field&&!sent.has(f.source.digest+':'+f.source.page)))
+    }
+    assert.deepEqual([...new Set(outcome.newFields.map(([r])=>r).filter(r=>q.rows.includes(r)))].sort(),[...outcome.newRows].sort())
+    if(a.adapter?.program){
+      assert.equal(a.route,'开发接口')
+      assert.equal(a.adapter.passed,a.adapter.program.tests.length)
+      assert.equal(a.adapter.revision,hash(JSON.stringify(a.adapter.program)))
+    }else if(a.route==='开发接口')assert.equal(pages,0)
+  }
+  const program=collector||a.adapter
+  const resolved=q.rows.filter(r=>facts.some(f=>f.row===r&&f.field!=='差异'))
+  const compared=outcome&&resolved.filter(r=>!outcome.newRows.includes(r)).map(r=>{
+    const rowFacts=facts.filter(f=>f.row===r&&f.field!=='差异')
+    const other=rowFacts.find(f=>!sent.has(f.source.digest+':'+f.source.page))
+    return [r,other?.via||'多路共同取证']
+  })
+  const labels={full:'公告全文',history:'历史公告',issuer:'按发行人查询'}
   check.learning={
     round,expected:task?.expected,
-    answered:q.rows.filter(row=>used.some(f=>f.row===row&&f.field!=='差异')),
-    hits:a.coverage.map(([,n])=>n),gap:task?.gap||a.diagnosis,originals:a.originals,
-    revision:collector?.revision.slice(0,10),passed:collector?.passed,
-    search:(trials||[]).map(t=>(t.kind||'公告')+' · '+t.query),
-    history:(history||[]).map(({action,accepted,error,gain,recovered,passed,revision})=>({
+    answered:outcome?.newRows??q.rows.filter(row=>used.some(f=>f.row===row&&f.field!=='差异')),
+    hits:a.coverage.map(([,n])=>n),gap:a.route?a.diagnosis:task?.gap||a.diagnosis,originals:a.originals,
+    route:a.route,outcome,compared,archive:a.archivePages?.length,failed:!!a.adapter?.error||undefined,
+    revision:program?.revision?.slice(0,10),passed:program?.passed,
+    search:[...new Set((trials||[]).filter(t=>t.query).map(t=>(labels[t.kind]||t.kind||'公告')+' · '+t.query))],
+    history:(a.adapter?.history||history||[]).map(({action,accepted,error,gain,recovered,passed,revision})=>({
       action,passed,gain,recovered,status:error?'测试未通过':accepted===false?'未采用':
-        revision===collector?.revision?'采用':'已更新'
+        revision===program?.revision?'采用':'未沿用'
     }))
   }
   return check
@@ -101,7 +126,7 @@ export function fabStudy(data, path, publish, audit=false) {
         if(f.scope==='量产')assert(!/风险量产|计划投产|预计投产/.test(s.text))
       }
       if(s.kind){
-        assert(['环评','环保验收','排污许可'].includes(s.kind)&&url.hostname.endsWith('.gov.cn'))
+        assert(['环评','环保验收','排污许可','政府公开'].includes(s.kind)&&url.hostname.endsWith('.gov.cn'))
         if(publish&&(audit||i>=start)){
           projects??=projectDocuments(publish)
           const excerpts=projects.get([s.url,s.digest,s.page].join('|'))
@@ -123,7 +148,12 @@ export function fabStudy(data, path, publish, audit=false) {
     }
   }
   const checks=journal.waves.flatMap(w=>w.checks)
-  const summary=journal.waves.flatMap((w,i)=>w.checks.map(c=>checkView(c,i+1,w.facts)))
+  const known=new Set()
+  const summary=journal.waves.flatMap((w,i)=>{
+    const results=w.checks.map(c=>checkView(c,i+1,w.facts,known))
+    for(const f of w.facts)known.add(f.row+':'+f.field)
+    return results
+  })
   if(publish&&!audit){
     fs.writeFileSync(path+'.part',JSON.stringify(journal,null,2)+'\n')
     fs.renameSync(path+'.part',path)
