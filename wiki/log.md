@@ -311,3 +311,8 @@ book_changed: yes
 
 - [Rounds 24–30](queries/cn-semiconductors.md#连续零收益后的方法试验) added 51 checks, 42 distinct documents and 47 excerpts. Forty of 76 entries now have field evidence. Thirty-six still need a first citation.
 - [Method trials](../public/semiconductors/index.html#fabs/traces?field=研究改进) show which attempts failed and which brought new evidence. The new program located the planned Qingdao site in an engineering contract. Rereading an existing disclosure added process evidence for Pengxinxu separately.
+
+## 2026-12-27 00:44 CST · Wafer host comparisons
+
+- [Rounds 31–38](queries/cn-semiconductors.md#研究宿主对照试验) added 58 checks, 74 distinct documents and 28 excerpts. 41 of 76 rows have evidence for at least one field. Replaying rounds 34 and 35 excluded two spurious addresses, supplier flow rates and unsupported project schedules.
+- [Host comparisons](../public/semiconductors/index.html#fabs/traces?field=研究改进) recorded four failed builds and two live ties. Both candidates were rolled back. Round 38 tried a method revision and fell back to the reviewed program after four failed drafts.

@@ -1,5 +1,9 @@
 # MoonProp Engineering Handoff
 
+## 2026-12-27 · [Paired host reviews](../../wiki/queries/cn-semiconductors.md#研究宿主对照试验)
+
+Host comparisons have two disclosure counters and a single deduplicated reading list. Check both arms against the page set and compare fields across pages before computing the decision. A failed build can leave a valid control run with new citations.
+
 ## 2026-12-26 · [Research method trials](../../wiki/queries/cn-semiconductors.md#连续零收益后的方法试验)
 
 One method can return both new web material and disclosure pages. A site subtotal can be lower than the batch gain. Check the remaining credited fields against physical filings and compare the method digest separately from the collector. Keep failed attempts visible without assigning them evidence.

@@ -56,7 +56,7 @@ const sessions=study.checks.filter(c=>c.learning)
 if(sessions.length){
   const diagnostics=render('traces?field=采集器')
   assert.equal(diagnostics,render('traces?field=研究改进'))
-  assert.doesNotMatch(diagnostics,/上游 · |fn collect\(|fn decode\(|fn params\(|fn explore\(/)
+  assert.doesNotMatch(diagnostics,/上游 · |fn collect\(|fn decode\(|fn params\(|fn explore\(|fn drive\(/)
   for(const s of sessions){
     if(s.learning.revision)assert(diagnostics.includes(s.learning.revision))
     if(s.learning.route){
@@ -76,6 +76,11 @@ if(sessions.length){
         else assert.equal(fromSites,outcome.newFields.length)
       }
       assert(diagnostics.includes(route+' · 首次补证 '+outcome.newRows.length+' 条 · 新增 '+outcome.newFields.length+' 个字段'))
+      if(outcome.host){
+        const v=outcome.host
+        assert(diagnostics.includes('研究宿主　'+v.decision+' · 生效版本 '+v.active.slice(0,10)))
+        if(s.learning.experiment.host.executed)assert(diagnostics.includes('候选版 '+v.candidate.slice(0,10)+' 独有 '+v.added.length+' 个字段，对照版独有 '+v.lost.length+' 个'))
+      }
       for(const [r] of outcome.newFields)assert(diagnostics.includes('#fabs/review?row='+r+'"'))
       for(const [r] of s.learning.compared){
         assert(!outcome.newRows.includes(r))

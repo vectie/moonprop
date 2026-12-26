@@ -100,6 +100,12 @@ function rowChecks(study,row){
 function readerTrace(c){
  const a=c.learning
  const x=a.experiment
+ const host=x?.host,v=a.outcome?.host
+ const arm=(name,s)=>'<p class="sub">'+name+'　'+s.indexed+' 条索引，取得 '+s.opened+' 份原件，送审 '+s.returned+' 页'+
+   (s.jobs.length?'　'+s.jobs.map(E).join('、'):'')+'</p>'
+ const comparison=host?'<p>研究宿主　'+E(v.decision)+' · 生效版本 '+E(v.active.slice(0,10))+'</p>'+
+   (host.executed?'<p>候选版 '+E(v.candidate.slice(0,10))+' 独有 '+v.added.length+' 个字段，对照版独有 '+v.lost.length+' 个，两版共有 '+v.common.length+' 个。</p>':'')+
+   arm('对照版',host.control)+(host.trial?arm('候选版',host.trial):''):''
  const strategy=x?'<p>'+(x.streak?'此前连续 '+x.streak+' 轮无独立新增。':'')+'拟试验　'+E(x.change)+'</p><p>'+E(x.goal)+'</p>'+
    (x.prior?'<p class="sub">前一版本　'+E(x.prior)+'</p>':'')+(x.files!=null?'<p>披露索引 '+x.indexed+' 条，选中 '+x.selected+' 份，取得 '+x.files+' 份原件。</p>':''):''
  const result=a.revision?'MoonBit '+E(a.revision)+' · '+a.passed+' 个样例通过':a.failed?(x?'研究方法未通过实测':'接口未通过实测'):a.route==='寻找新来源'?'':'未采用采集器'
@@ -125,8 +131,8 @@ function readerTrace(c){
  const history=a.history.map((h,i)=>'<div class="fab-trace"><span>'+(i+1)+' · '+E(h.action)+'　'+(h.cause?E(h.cause):E(h.status))+(h.passed?' · '+h.passed+' 个样例通过':'')+'</span><span>'+
   (h.gain==null?'':'盲测净命中 '+h.gain+target)+'</span><span>'+(h.recovered==null?'':'模拟漏读净命中 '+h.recovered+target)+'</span></div>').join('')
  return '<details class="panel fab-brief"><summary>第 '+a.round+' 轮　'+title+(result?'　<small>'+result+'</small>':'')+'</summary>'+
-  '<div class="inset">'+note+(evidence?'<p>'+evidence+'</p>':'')+(a.gap?'<p>'+E(a.gap)+'</p>':'')+strategy+'<p>已存 '+a.originals+' 份原件，'+a.hits.filter(Boolean).length+' 条有候选正文。'+
-  (c.failures?c.failures+' 次读取失败。':'')+'</p>'+(a.search.length?'<p class="sub">'+a.search.map(E).join('　')+'</p>':'')+
+  '<div class="inset">'+note+(evidence?'<p>'+evidence+'</p>':'')+comparison+(a.gap?'<p>'+E(a.gap)+'</p>':'')+strategy+'<p>已存 '+a.originals+' 份原件，'+a.hits.filter(Boolean).length+' 条有候选正文。'+
+  (c.failures?c.failures+' 次读取失败。':'')+'</p>'+(!host&&a.search.length?'<p class="sub">'+a.search.map(E).join('　')+'</p>':'')+
   (sites?'<details><summary>发布机构与入口依据</summary>'+sites+'</details>':'')+'</div>'+history+'</details>'
 }
 function studyPage(scope,q,study){

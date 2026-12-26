@@ -6,6 +6,47 @@ import {createHash} from 'node:crypto'
 const hash=s=>createHash('sha256').update(s).digest('hex')
 const read=path=>JSON.parse(fs.readFileSync(path,'utf8'))
 
+// Reconstruct the paired result from reviewed physical pages. Two different
+// filings can still prove the same field, so compare fields after deduplication.
+function hostComparison(a,outcome,trials,used){
+  const h=a.host,v=outcome.host
+  assert.equal(h.engine,a.method.revision)
+  assert.equal(h.parent,hash(JSON.stringify(h.current)))
+  assert.equal(v.parent,h.parent)
+  assert.equal(v.candidate,h.candidate?.revision||'')
+  if(h.candidate){
+    assert(h.planned&&v.candidate!==h.parent)
+    assert.equal(v.candidate,hash(JSON.stringify(h.candidate.program)))
+    assert(h.candidate.program.code.join('\n').includes('fn drive('))
+  }
+  if(h.executed)assert(h.candidate&&h.trial)
+  else assert(!h.trial&&h.trialPages.length===0)
+  const keys=outcome.newFields.map(([r,f])=>r+':'+f)
+  const arm=(stats,pages)=>{
+    assert.equal(new Set(pages).size,pages.length)
+    for(const p of pages)assert(a.pages.includes(p))
+    if(stats){
+      assert.equal(stats.returned,pages.length)
+      assert(stats.jobs.length<=6&&stats.jobs.every(job=>h.queue.includes(job)))
+      assert(stats.indexed>=stats.selected&&stats.selected>=stats.opened&&stats.selected<=10&&stats.returned<=48)
+    }
+    return new Set(used.filter(f=>pages.includes(f.source.digest+':'+f.source.page))
+      .map(f=>f.row+':'+f.field).filter(k=>keys.includes(k)))
+  }
+  assert.deepEqual(trials.filter(t=>Number.isInteger(t.indexed)),[h.control,...(h.trial?[h.trial]:[])])
+  const control=arm(h.control,h.controlPages),trial=arm(h.trial,h.trialPages)
+  const unique=[...new Set([...h.controlPages,...h.trialPages])]
+  assert.equal(unique.length+trials.filter(t=>t.returned===true).length,a.pages.length)
+  const added=[...trial].filter(k=>!control.has(k)),lost=h.executed?[...control].filter(k=>!trial.has(k)):[]
+  for(const [name,values] of Object.entries({added,lost,common:[...control].filter(k=>trial.has(k))})){
+    assert.deepEqual(v[name].map(([r,f])=>r+':'+f).sort(),values.sort())
+  }
+  const keep=h.executed&&added.length>lost.length
+  assert.equal(v.active,keep?v.candidate:v.parent)
+  assert.equal(v.decision,!h.planned?'沿用宿主':!h.executed?'试跑失败':keep?'保留修改':'撤销修改')
+  return {control:h.control,trial:h.trial,executed:h.executed}
+}
+
 // Keep source code and diagnostics in the journal. Only the review summary
 // travels to the map. A selector hit does not establish a plant fact.
 function checkView({query:q,pages,failures,learning},round,facts,known){
@@ -41,6 +82,7 @@ function checkView({query:q,pages,failures,learning},round,facts,known){
   }
   const evolving=a.route==='改进研究方法'
   const attempt=evolving&&trials.find(t=>Number.isInteger(t.indexed))
+  let host
   if(evolving){
     assert(Number.isInteger(a.zeroStreak)&&a.zeroStreak>=0)
     if(a.method){
@@ -50,7 +92,8 @@ function checkView({query:q,pages,failures,learning},round,facts,known){
       assert.equal(m.passed,m.program.tests.length)
       assert(history.some(h=>h.accepted&&h.revision===m.revision))
       assert(attempt&&attempt.indexed>=attempt.selected&&attempt.selected>=attempt.opened)
-      assert.equal(attempt.returned+trials.filter(t=>t.returned===true).length,pages)
+      if(a.host)host=hostComparison(a,outcome,trials,used)
+      else assert.equal(attempt.returned+trials.filter(t=>t.returned===true).length,pages)
     }else assert.equal(pages,0)
   }
   const program=collector||a.adapter||a.method
@@ -102,8 +145,8 @@ function checkView({query:q,pages,failures,learning},round,facts,known){
   const labels={full:'公告全文',history:'历史公告',issuer:'按发行人查询'}
   check.learning={
     round,expected:task?.expected,publishers,
-    experiment:evolving?{streak:a.zeroStreak,change:a.change,goal:a.goal,
-      indexed:attempt?.indexed,selected:attempt?.selected,files:attempt?.opened,
+    experiment:evolving?{host,streak:a.zeroStreak,change:a.change,goal:a.goal,
+      indexed:attempt?.indexed,selected:attempt?.selected,files:host?undefined:attempt?.opened,
       prior:a.previousMethod?.slice(0,10)||undefined}:undefined,
     answered:outcome?.newRows??q.rows.filter(row=>used.some(f=>f.row===row&&f.field!=='差异')),
     hits:a.coverage.map(([,n])=>n),gap:a.route?a.diagnosis:task?.gap||a.diagnosis,originals:a.originals,
@@ -112,7 +155,7 @@ function checkView({query:q,pages,failures,learning},round,facts,known){
     search:[...new Set((trials||[]).filter(t=>t.query).map(t=>(labels[t.kind]||t.kind||'公告')+' · '+t.query))],
     history:(a.adapter?.history||history||[]).map(({action,accepted,error,gain,recovered,passed,revision,cause})=>({
       action,passed,gain,recovered,cause,status:cause?'':error?(action==='实跑方法'?'执行失败':'测试未通过'):accepted===false?'未采用':
-        revision===program?.revision?'采用':'未沿用'
+        revision===outcome?.host?.candidate?outcome.host.decision:revision===program?.revision?'采用':'未沿用'
     }))
   }
   return check
@@ -129,6 +172,14 @@ function verifyMethod(learning,publish,targets){
   const packet=JSON.parse(bytes)
   for(const k of ['inspection','trials','history'])assert.deepEqual(packet[k],learning[k])
   assert.deepEqual(read(join(dir,'outcome.json')),learning.outcome)
+  if(a.host){
+    assert.equal(request.hostTrials,true)
+    for(const id of [a.host.parent,a.host.candidate?.revision].filter(Boolean)){
+      assert.match(id,/^[a-f0-9]{64}$/)
+      const version=join(dirname(publish),'find/origins/hosts/versions',id+'.json')
+      assert.equal(hash(fs.readFileSync(version)),id)
+    }
+  }
   if(a.method){
     assert.match(a.method.revision,/^[a-f0-9]{64}$/)
     const version=join(dirname(publish),'find/origins/methods/versions',a.method.revision+'.json')
