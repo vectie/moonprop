@@ -1,3 +1,5 @@
+<img align="right" src="assets/moonprop.svg" width="88" height="88" alt="MoonProp" />
+
 # MoonProp Executable Book
 
 [English](README.md) | [Product Contract](docs/PRODUCT_CONTRACT.md)
