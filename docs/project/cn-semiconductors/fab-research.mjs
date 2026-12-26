@@ -24,7 +24,7 @@ function checkView({query:q,pages,failures,learning},round,facts,known){
   }else if(!a.route||a.route==='改进采集器')assert.equal(pages,0)
   const used=facts.filter(f=>sent.has(f.source.digest+':'+f.source.page))
   if(a.route){
-    assert(['改进采集器','开发接口','寻找新来源','发现发布机构'].includes(a.route))
+    assert(['改进采集器','开发接口','寻找新来源','发现发布机构','改进研究方法'].includes(a.route))
     assert.equal(outcome.route,a.route)
     assert.equal(new Set(outcome.newFields.map(([r,f])=>r+':'+f)).size,outcome.newFields.length)
     for(const [row,field] of outcome.newFields){
@@ -39,9 +39,23 @@ function checkView({query:q,pages,failures,learning},round,facts,known){
       assert.equal(a.adapter.revision,hash(JSON.stringify(a.adapter.program)))
     }else if(a.route==='开发接口')assert.equal(pages,0)
   }
-  const program=collector||a.adapter
+  const evolving=a.route==='改进研究方法'
+  const attempt=evolving&&trials.find(t=>Number.isInteger(t.indexed))
+  if(evolving){
+    assert(Number.isInteger(a.zeroStreak)&&a.zeroStreak>=0)
+    if(a.method){
+      const m=a.method
+      assert(m.verified&&m.language==='MoonBit'&&m.program.code.join('\n').includes('fn explore('))
+      assert.equal(m.revision,hash(JSON.stringify(m.program)))
+      assert.equal(m.passed,m.program.tests.length)
+      assert(history.some(h=>h.accepted&&h.revision===m.revision))
+      assert(attempt&&attempt.indexed>=attempt.selected&&attempt.selected>=attempt.opened)
+      assert.equal(attempt.returned+trials.filter(t=>t.returned===true).length,pages)
+    }else assert.equal(pages,0)
+  }
+  const program=collector||a.adapter||a.method
   let publishers
-  if(a.route==='发现发布机构'){
+  if(a.route==='发现发布机构'||evolving){
     assert.equal(a.publishers.length,outcome.sources.length)
     const credit=[]
     publishers=a.publishers.map(({host,via,page},i)=>{
@@ -49,11 +63,11 @@ function checkView({query:q,pages,failures,learning},round,facts,known){
       assert.equal(new URL('https://'+host+'/').host,host)
       const score=outcome.sources[i]
       assert.equal(score.host,host)
-      const reads=trials.filter(t=>new URL(t.url).hostname===host)
+      const reads=trials.filter(t=>t.url&&new URL(t.url).hostname===host)
       const forms=reads.filter(t=>t.format&&t.label?.includes('GET'))
       for(const t of forms){
         assert.equal(new URL(t.url).protocol,'https:')
-        assert(reads.some(parent=>parent.url===t.parent&&parent.interfaces?.includes(t.url)))
+        assert(trials.some(parent=>parent.url===t.parent&&parent.interfaces?.includes(t.url)))
       }
       assert.equal(score.reads,reads.length)
       assert.equal(score.failed,reads.filter(t=>t.failure).length)
@@ -65,9 +79,19 @@ function checkView({query:q,pages,failures,learning},round,facts,known){
         title:reads.find(t=>t.title)?.title,formats:[...new Set(reads.map(t=>t.format).filter(Boolean))],
         requests:[...new Set(forms.map(t=>t.url))]}
     })
+    if(evolving){
+      for(const [r,f] of outcome.newFields){
+        if(!credit.includes(r+':'+f)){
+          assert(used.some(x=>x.row===r&&x.field===f&&!x.source.kind))
+          credit.push(r+':'+f)
+        }
+      }
+      assert.equal(publishers.reduce((n,p)=>n+p.pages,0),trials.filter(t=>t.returned===true).length)
+    }else{
+      assert.equal(publishers.reduce((n,p)=>n+p.pages,0),pages)
+      if(pages)assert(collector)
+    }
     assert.deepEqual(credit.sort(),outcome.newFields.map(([r,f])=>r+':'+f).sort())
-    assert.equal(publishers.reduce((n,p)=>n+p.pages,0),pages)
-    if(pages)assert(collector)
   }
   const resolved=q.rows.filter(r=>facts.some(f=>f.row===r&&f.field!=='差异'))
   const compared=outcome&&resolved.filter(r=>!outcome.newRows.includes(r)).map(r=>{
@@ -78,17 +102,38 @@ function checkView({query:q,pages,failures,learning},round,facts,known){
   const labels={full:'公告全文',history:'历史公告',issuer:'按发行人查询'}
   check.learning={
     round,expected:task?.expected,publishers,
+    experiment:evolving?{streak:a.zeroStreak,change:a.change,goal:a.goal,
+      indexed:attempt?.indexed,selected:attempt?.selected,files:attempt?.opened,
+      prior:a.previousMethod?.slice(0,10)||undefined}:undefined,
     answered:outcome?.newRows??q.rows.filter(row=>used.some(f=>f.row===row&&f.field!=='差异')),
     hits:a.coverage.map(([,n])=>n),gap:a.route?a.diagnosis:task?.gap||a.diagnosis,originals:a.originals,
-    route:a.route,outcome,compared,archive:a.archivePages?.length,failed:!!a.adapter?.error||undefined,
+    route:a.route,outcome,compared,archive:a.archivePages?.length,failed:!!a.adapter?.error||(evolving&&!a.method)||undefined,
     revision:program?.revision?.slice(0,10),passed:program?.passed,
     search:[...new Set((trials||[]).filter(t=>t.query).map(t=>(labels[t.kind]||t.kind||'公告')+' · '+t.query))],
-    history:(a.adapter?.history||history||[]).map(({action,accepted,error,gain,recovered,passed,revision})=>({
-      action,passed,gain,recovered,status:error?'测试未通过':accepted===false?'未采用':
+    history:(a.adapter?.history||history||[]).map(({action,accepted,error,gain,recovered,passed,revision,cause})=>({
+      action,passed,gain,recovered,cause,status:cause?'':error?(action==='实跑方法'?'执行失败':'测试未通过'):accepted===false?'未采用':
         revision===program?.revision?'采用':'未沿用'
     }))
   }
   return check
+}
+
+function verifyMethod(learning,publish,targets){
+  const a=learning.inspection
+  assert.match(a.session,/^[a-f0-9]{64}$/)
+  const dir=join(dirname(publish),'find/origins/collections',a.session)
+  const request=read(join(dir,'request.json'))
+  assert.deepEqual(request.targetIds,targets)
+  const bytes=fs.readFileSync(join(dir,'packet.json'))
+  assert.equal(hash(bytes),fs.readFileSync(join(dir,'packet.json.sha256'),'utf8'))
+  const packet=JSON.parse(bytes)
+  for(const k of ['inspection','trials','history'])assert.deepEqual(packet[k],learning[k])
+  assert.deepEqual(read(join(dir,'outcome.json')),learning.outcome)
+  if(a.method){
+    assert.match(a.method.revision,/^[a-f0-9]{64}$/)
+    const version=join(dirname(publish),'find/origins/methods/versions',a.method.revision+'.json')
+    assert.equal(hash(fs.readFileSync(version)),a.method.revision)
+  }
 }
 
 function verifyPublication(wave,s,publish,reopen){
@@ -169,6 +214,9 @@ export function fabStudy(data, path, publish, audit=false) {
         assert(c.learning)
         assert.deepEqual(c.query.rows,[...unanswered])
         assert.deepEqual(c.query.terms,c.query.rows.map(id=>seeds[id].name))
+        if(publish&&(audit||i>=start)&&c.learning.inspection.route==='改进研究方法'){
+          verifyMethod(c.learning,publish,c.query.rows)
+        }
       }
     }
     for(const f of wave.facts)if(f.field!=='差异')unanswered.delete(f.row)

@@ -306,3 +306,8 @@ book_changed: yes
 
 - [Rounds 17–23](queries/cn-semiconductors.md#发布机构与原文复读) added 59 checks and 58 excerpts. Five original rows gained their first field and 37 remain without evidence. Four rows still have evidence for all five fields.
 - [Research decisions](../public/semiconductors/index.html#fabs/traces?field=研究改进) link publishers to their original citations and show gains per site. Rereading one SMIC page with its line labels added four addresses. Other routes added eight fields. The audit covered 387 excerpts. Pending review separates planned projects, pilot lines and operating sites.
+
+## 2026-12-26 23:44 CST · Wafer research method trials
+
+- [Rounds 24–30](queries/cn-semiconductors.md#连续零收益后的方法试验) added 51 checks, 42 distinct documents and 47 excerpts. Forty of 76 entries now have field evidence. Thirty-six still need a first citation.
+- [Method trials](../public/semiconductors/index.html#fabs/traces?field=研究改进) show which attempts failed and which brought new evidence. The new program located the planned Qingdao site in an engineering contract. Rereading an existing disclosure added process evidence for Pengxinxu separately.

@@ -56,19 +56,24 @@ const sessions=study.checks.filter(c=>c.learning)
 if(sessions.length){
   const diagnostics=render('traces?field=采集器')
   assert.equal(diagnostics,render('traces?field=研究改进'))
-  assert.doesNotMatch(diagnostics,/上游 · |fn collect\(|fn decode\(|fn params\(/)
+  assert.doesNotMatch(diagnostics,/上游 · |fn collect\(|fn decode\(|fn params\(|fn explore\(/)
   for(const s of sessions){
     if(s.learning.revision)assert(diagnostics.includes(s.learning.revision))
     if(s.learning.route){
       const {route,outcome}=s.learning
-      if(s.learning.publishers){
+      if(s.learning.experiment?.streak)assert(diagnostics.includes('此前连续 '+s.learning.experiment.streak+' 轮无独立新增'))
+      const x=s.learning.experiment
+      if(x?.files!=null)assert(diagnostics.includes('披露索引 '+x.indexed+' 条，选中 '+x.selected+' 份，取得 '+x.files+' 份原件'))
+      if(s.learning.publishers?.length){
         assert(diagnostics.includes('发布机构与入口依据'))
         for(const p of s.learning.publishers){
           assert(diagnostics.includes('>'+p.host+'</a>'))
           assert(diagnostics.includes(p.via.replaceAll('&','&amp;')))
           if(p.requests.length)assert(diagnostics.includes(p.requests[0].replaceAll('&','&amp;')))
         }
-        assert.equal(s.learning.publishers.reduce((sum,p)=>sum+p.fields,0),outcome.newFields.length)
+        const fromSites=s.learning.publishers.reduce((sum,p)=>sum+p.fields,0)
+        if(s.learning.experiment)assert(fromSites<=outcome.newFields.length)
+        else assert.equal(fromSites,outcome.newFields.length)
       }
       assert(diagnostics.includes(route+' · 首次补证 '+outcome.newRows.length+' 条 · 新增 '+outcome.newFields.length+' 个字段'))
       for(const [r] of outcome.newFields)assert(diagnostics.includes('#fabs/review?row='+r+'"'))

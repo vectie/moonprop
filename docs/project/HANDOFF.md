@@ -1,5 +1,9 @@
 # MoonProp Engineering Handoff
 
+## 2026-12-26 · [Research method trials](../../wiki/queries/cn-semiconductors.md#连续零收益后的方法试验)
+
+One method can return both new web material and disclosure pages. A site subtotal can be lower than the batch gain. Check the remaining credited fields against physical filings and compare the method digest separately from the collector. Keep failed attempts visible without assigning them evidence.
+
 ## 2026-12-26 · [Unregistered publishing sites](../../wiki/queries/cn-semiconductors.md#发布机构与原文复读)
 
 The citation that led to a publisher and the document that supports a field can differ. For a new publication reopen both the checksummed packet and cached source, then compare the excerpt against the normalized rows. Repeated reads of one site can expose new lines without increasing the unique document count. Keep project leads separate from original map coverage.

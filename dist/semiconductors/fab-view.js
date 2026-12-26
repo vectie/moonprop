@@ -99,7 +99,10 @@ function rowChecks(study,row){
 }
 function readerTrace(c){
  const a=c.learning
- const result=a.revision?'MoonBit '+E(a.revision)+' · '+a.passed+' 个样例通过':a.failed?'接口未通过实测':a.route==='寻找新来源'?'':'未采用采集器'
+ const x=a.experiment
+ const strategy=x?'<p>'+(x.streak?'此前连续 '+x.streak+' 轮无独立新增。':'')+'拟试验　'+E(x.change)+'</p><p>'+E(x.goal)+'</p>'+
+   (x.prior?'<p class="sub">前一版本　'+E(x.prior)+'</p>':'')+(x.files!=null?'<p>披露索引 '+x.indexed+' 条，选中 '+x.selected+' 份，取得 '+x.files+' 份原件。</p>':''):''
+ const result=a.revision?'MoonBit '+E(a.revision)+' · '+a.passed+' 个样例通过':a.failed?(x?'研究方法未通过实测':'接口未通过实测'):a.route==='寻找新来源'?'':'未采用采集器'
  const gain=a.outcome
  const sites=(a.publishers||[]).map(p=>{
    const state=p.pages?p.pages+' 页送审 · 新增 '+p.fields+' 个字段':
@@ -119,10 +122,10 @@ function readerTrace(c){
  const note=gain?'<p>'+c.rows.length+' 条待核，'+c.pages+' 页送审'+(a.archive?'，其中 '+a.archive+' 页来自存量文件':'')+'。扣除已有字段和同期其他路径的结果后，'+E(gain.verdict)+'。'+
    (gain.candidatePages?'<a href="#fabs/leads">另有 '+gain.candidatePages+' 页增补线索</a>。':'')+
    (gain.disputedRows?gain.disputedRows+' 条差异待核。':'')+'</p>'+compared:''
- const history=a.history.map((h,i)=>'<div class="fab-trace"><span>'+(i+1)+' · '+E(h.action)+'　'+E(h.status)+(h.passed?' · '+h.passed+' 个样例通过':'')+'</span><span>'+
+ const history=a.history.map((h,i)=>'<div class="fab-trace"><span>'+(i+1)+' · '+E(h.action)+'　'+(h.cause?E(h.cause):E(h.status))+(h.passed?' · '+h.passed+' 个样例通过':'')+'</span><span>'+
   (h.gain==null?'':'盲测净命中 '+h.gain+target)+'</span><span>'+(h.recovered==null?'':'模拟漏读净命中 '+h.recovered+target)+'</span></div>').join('')
  return '<details class="panel fab-brief"><summary>第 '+a.round+' 轮　'+title+(result?'　<small>'+result+'</small>':'')+'</summary>'+
-  '<div class="inset">'+note+(evidence?'<p>'+evidence+'</p>':'')+(a.gap?'<p>'+E(a.gap)+'</p>':'')+'<p>已存 '+a.originals+' 份原件，'+a.hits.filter(Boolean).length+' 条有候选正文。'+
+  '<div class="inset">'+note+(evidence?'<p>'+evidence+'</p>':'')+(a.gap?'<p>'+E(a.gap)+'</p>':'')+strategy+'<p>已存 '+a.originals+' 份原件，'+a.hits.filter(Boolean).length+' 条有候选正文。'+
   (c.failures?c.failures+' 次读取失败。':'')+'</p>'+(a.search.length?'<p class="sub">'+a.search.map(E).join('　')+'</p>':'')+
   (sites?'<details><summary>发布机构与入口依据</summary>'+sites+'</details>':'')+'</div>'+history+'</details>'
 }
