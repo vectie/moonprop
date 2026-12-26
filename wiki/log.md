@@ -291,3 +291,8 @@ book_changed: yes
 
 - Published [rounds 5 through 8](../public/semiconductors/index.html#fabs/review) with 67 additional checks and 44 excerpts. Six original rows now have a site or project location. Two additional rows gained their first field evidence.
 - Checked the journal against cached filings and government packets. Kept environmental planning figures, commissioning and risk production separate in the [comparison](queries/cn-semiconductors.md#项目选址与投产复查). Queued five possible map discrepancies and 48 uncovered rows.
+
+## 2026-12-26 11:54 CST · Unanswered wafer atlas entries
+
+- [Rounds 9 to 11](queries/cn-semiconductors.md#未覆盖记录与采集器复查) added 54 checks and 54 excerpts. Of the original 48 unanswered rows, four gained their first field evidence. Kept 15 excerpts about possible additions separate.
+- Published the [MoonFind reader history](../public/semiconductors/index.html#fabs/traces?field=采集器) and links to the rows it helped document. Verified all 292 excerpts against the cached filings or government packets, counting mirrored pages once.

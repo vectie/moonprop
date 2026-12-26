@@ -11265,6 +11265,4722 @@
         }
       ],
       "rejected": 6
+    },
+    {
+      "day": "2026-12-26",
+      "checks": [
+        {
+          "query": {
+            "via": "附件复查 · 长沙三安",
+            "issuer": "长沙三安",
+            "form": "环评",
+            "terms": [
+              "三安",
+              "长沙",
+              "建设内容",
+              "实际建设",
+              "生产规模",
+              "生产工艺",
+              "产能",
+              "投产"
+            ],
+            "rows": [
+              26
+            ]
+          },
+          "index": "https://www.so.com/s#dcb6cc640baf940d11859667ae824c55b5a8a3360f04f689796150d673ac38d8",
+          "matches": 9,
+          "attempts": 5,
+          "failures": 3,
+          "documents": [
+            "945bad434ace9ebc7c1c668369b9073ed5709d5fb90b21a9396c7165292095b8",
+            "471cfc5a2061c035adc94dab17822ee640231c75ff130ee58e9d95da432530f9"
+          ],
+          "pages": 5
+        },
+        {
+          "query": {
+            "via": "投产追查 · 长沙三安",
+            "issuer": "长沙三安",
+            "form": "环保验收",
+            "terms": [
+              "三安",
+              "长沙",
+              "生产地址",
+              "生产线",
+              "验收",
+              "排污许可",
+              "投产"
+            ],
+            "rows": [
+              26
+            ]
+          },
+          "index": "https://www.so.com/s#cdfdefa740e70c26cb8f43c5a60fedfe8eafba195e5481e2fe745591b4211751",
+          "matches": 7,
+          "attempts": 5,
+          "failures": 5,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "已读文档 · 对照项目进度",
+            "issuer": "",
+            "form": "投产复查",
+            "terms": [
+              "三安"
+            ],
+            "rows": [
+              26
+            ]
+          },
+          "index": "archive#0d02c227440c68a3bf4d1490d99b637774b9011ba905c3786888c3b47baac27e",
+          "matches": 7,
+          "attempts": 236,
+          "failures": 0,
+          "documents": [
+            "b942bd70230b47e023cde7a2069f42c417aa9e7c9db7fcdf836e2227dd1af22f",
+            "5f2431a7d876bbf334a95f860ded7c37a4939b9e33baf82e56b3a3823ee8295e",
+            "f1dc1c1b427dff425299cccd0d72b9daead8ba1801fbc9d69695dea4b1348d19",
+            "10d883ddf1999b20994ddf916b6c52d975f38c3189070bc5e401611e61b2545e",
+            "ab7021ec2f2b016334b4d13c9e13afc8e8647943d4e95270f4744dcb3e41cbc9",
+            "a93bb90baf19b0b39b1b375e962e140afca1856b14e43dca89e5cbec77a6722b",
+            "cb7983bf3d49a50b3070ce6cf9651c9f2535cd834d3367328449633c9a787cca"
+          ],
+          "pages": 13
+        },
+        {
+          "query": {
+            "via": "索引复查 · 上海",
+            "issuer": "",
+            "form": "新进芯",
+            "terms": [
+              "新进芯",
+              "上海",
+              "晶圆",
+              "投产",
+              "生产线",
+              "片/月",
+              "量产",
+              "英寸"
+            ],
+            "rows": [
+              52
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 30,
+          "attempts": 0,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "索引复查 · 上海",
+            "issuer": "",
+            "form": "新微",
+            "terms": [
+              "新微",
+              "上海",
+              "晶圆",
+              "投产",
+              "生产线",
+              "片/月",
+              "量产",
+              "英寸"
+            ],
+            "rows": [
+              53
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 35,
+          "attempts": 0,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "索引复查 · 杭州",
+            "issuer": "",
+            "form": "富芯",
+            "terms": [
+              "富芯",
+              "杭州",
+              "晶圆",
+              "投产",
+              "生产线",
+              "片/月",
+              "量产",
+              "英寸"
+            ],
+            "rows": [
+              55
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 30,
+          "attempts": 0,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "索引复查 · 广州",
+            "issuer": "",
+            "form": "奥松电子",
+            "terms": [
+              "奥松电子",
+              "广州",
+              "晶圆",
+              "投产",
+              "生产线",
+              "片/月",
+              "量产",
+              "英寸"
+            ],
+            "rows": [
+              61
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 10,
+          "attempts": 3,
+          "failures": 2,
+          "documents": [
+            "8e6f06bc93ef065c21f3a7cb0d9ac1efb7c0143c8da2cf6e7b29e7a992265a4a"
+          ],
+          "pages": 1
+        },
+        {
+          "query": {
+            "via": "原图待补证 · 交叉查证",
+            "issuer": "",
+            "form": "批量查证",
+            "terms": [
+              "中芯北京",
+              "中芯北方",
+              "中芯京城",
+              "泰科天润",
+              "长鑫集电",
+              "永芯科技",
+              "海创微元",
+              "中芯天津",
+              "SK海力士",
+              "芯恩",
+              "芯恩",
+              "比亚迪半导体",
+              "三星",
+              "德州仪器",
+              "华虹成都",
+              "万国",
+              "长江存储",
+              "楚兴技术",
+              "比亚迪",
+              "中车时代",
+              "福建晋华",
+              "联芯",
+              "台积电",
+              "长鑫一期",
+              "长鑫二期",
+              "晶合新线",
+              "SK海力士",
+              "中车时代",
+              "中芯上海",
+              "华虹宏力",
+              "台积电",
+              "积塔临港",
+              "中芯东方",
+              "积塔临港",
+              "新进芯",
+              "新微",
+              "长鑫闳科",
+              "富芯",
+              "芯联集成",
+              "比亚迪",
+              "旺荣",
+              "奥松电子",
+              "增芯科技",
+              "芯粤能",
+              "深圳深爱",
+              "基本半导体",
+              "光茂科技",
+              "英诺赛科"
+            ],
+            "rows": [
+              0,
+              1,
+              2,
+              5,
+              6,
+              8,
+              9,
+              10,
+              12,
+              13,
+              14,
+              15,
+              16,
+              18,
+              19,
+              21,
+              23,
+              25,
+              27,
+              28,
+              29,
+              30,
+              34,
+              35,
+              36,
+              37,
+              38,
+              41,
+              42,
+              44,
+              46,
+              47,
+              49,
+              51,
+              52,
+              53,
+              54,
+              55,
+              57,
+              58,
+              59,
+              61,
+              62,
+              63,
+              68,
+              70,
+              74,
+              75
+            ]
+          },
+          "index": "collection#719639aa702eb4c3026c7e9295882a94e191ce919dabc06d6aca02aa24bf2bb6",
+          "matches": 1239,
+          "attempts": 8,
+          "failures": 14,
+          "documents": [
+            "a979a5f67056086dcb1b2dc256596f7566ec3390494c829eb7fdec3b4b8e834c",
+            "a4093d7ab76e32ab25ef6648dec54f187bfc438c727aa8ba7d4397c48b73b3c5",
+            "cc80e2da446108d2e18f9d040fa328384879f786dbb2ab9fd46339bb3a6fce1e",
+            "cb7983bf3d49a50b3070ce6cf9651c9f2535cd834d3367328449633c9a787cca",
+            "a93bb90baf19b0b39b1b375e962e140afca1856b14e43dca89e5cbec77a6722b",
+            "17e0515608a75396f244e2bfe6b86381ea70646c070e5eff4ef6f2b206736644",
+            "e703cfc8ecf59e6f00cd615187b15d7407ac229b949a1ce6f16fddcc7ddf242e",
+            "45d44a3ba21ec96fb9d0c0ce414d58dd4ad1157967f3a129edea5bf353866bca",
+            "d7aade767dc7d5b74c39e26b459038fe77020ade02f8fc7874804df67ce9e779",
+            "e957fb6891444de6b54eb8393a75555684403f37c6bb9155898d22fe34e0462a",
+            "f1dc1c1b427dff425299cccd0d72b9daead8ba1801fbc9d69695dea4b1348d19",
+            "b53dbe2ea6b093daa667a32fa871d69752e7d4e73964bcebf8a3496eae18e6f8",
+            "10d883ddf1999b20994ddf916b6c52d975f38c3189070bc5e401611e61b2545e",
+            "6015337a810e3100ba28c05fc85ca4af876422fefcefecdb88cf0a8217a73aeb",
+            "b16fd990283b17e32f834c418956478d6420fdba6caf6a2189c3a455c49def63",
+            "dceda57d208a7f639158625b4397538f2deb2aba4ed38ae025482f3040112362",
+            "0719e8d7bccfdc470e47daa04fd23b96a5a44d61efe801d0079a196dd4039294",
+            "fdcb66daa8394f290aea486c2db5cb7142105e5a030f11b78c8b3ceaf14a3ebc",
+            "502e44c72804ccec698fa1dbf0ea5ea353f2e38e7b0a28a6f97db6894c961c5b",
+            "9cade67e6480300df1e9eea89a12e65a21b3ea9459bbcde195996b752aae0934",
+            "65fc9df4311329938b7bbd29daf55f332ce2b7e5e258be88e8e1f46826f84585",
+            "4c8ad38630182c3020644478d119ad239061f650b92d82ed0f8be19f767dd6a9",
+            "ab7021ec2f2b016334b4d13c9e13afc8e8647943d4e95270f4744dcb3e41cbc9",
+            "42feb6db7a6d5340dc6a2291a4d72330e5105c9d63a14bd6d54291bbe69d85e0",
+            "2a1a6a34cf9e1fb250c13c2cb94af6cf2baf1a908b129dccf69ed78d649b0876",
+            "ea6bcdd3c26c23c22521a57865c25d5438dd6a4a5b75d6406469652e3a97f2b8",
+            "b8e3cccf861a140a627b3849e014de7d9572f06344bd8b6ca021b2d81b87aa09",
+            "400911e2307548775d184a989910e853e5b6a8f1be4cdb5f6b036162a20d7de3",
+            "c738ac0e233beac807b1f268d5f114143d5976e81ee7440b8642848c95371f48",
+            "7c4465fc237dec0dd089dee31c643bb6e62a36e747540ec81b5054504d2983ff",
+            "73df24358b918c7ad70010eba8f5a2f56ebbb9e938c961fdd8dffd01a7f76511",
+            "b80abe3825b323dd50e31d4d7a01626a1db5a99d90192a6853c908262970d8d4",
+            "ae3ddcf0ebf5e6cbf1f89fff6fb9c7a5fa4dbc45fb3787e2ec88f58c5d52582f",
+            "c182eb362121e749c4ce0ed4f86623034f54baf0868e616fbe34804df465126f"
+          ],
+          "pages": 64,
+          "learning": {
+            "inspection": {
+              "coverage": [
+                [
+                  35,
+                  3
+                ],
+                [
+                  50,
+                  4
+                ],
+                [
+                  36,
+                  2
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  29,
+                  5
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  30,
+                  4
+                ],
+                [
+                  67,
+                  7
+                ],
+                [
+                  22,
+                  5
+                ],
+                [
+                  22,
+                  5
+                ],
+                [
+                  13,
+                  4
+                ],
+                [
+                  930,
+                  7
+                ],
+                [
+                  63,
+                  7
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  44,
+                  0
+                ],
+                [
+                  92,
+                  6
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  94,
+                  7
+                ],
+                [
+                  12,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  103,
+                  5
+                ],
+                [
+                  172,
+                  8
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  67,
+                  7
+                ],
+                [
+                  12,
+                  0
+                ],
+                [
+                  33,
+                  3
+                ],
+                [
+                  147,
+                  6
+                ],
+                [
+                  172,
+                  8
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  36,
+                  5
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  63,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  8,
+                  0
+                ],
+                [
+                  585,
+                  6
+                ],
+                [
+                  94,
+                  7
+                ],
+                [
+                  19,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  5,
+                  0
+                ],
+                [
+                  17,
+                  3
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  8,
+                  2
+                ]
+              ],
+              "originals": 236,
+              "selected": 136,
+              "sample": 34,
+              "pages": [
+                "a979a5f67056086dcb1b2dc256596f7566ec3390494c829eb7fdec3b4b8e834c:84",
+                "a4093d7ab76e32ab25ef6648dec54f187bfc438c727aa8ba7d4397c48b73b3c5:21",
+                "cc80e2da446108d2e18f9d040fa328384879f786dbb2ab9fd46339bb3a6fce1e:18",
+                "cb7983bf3d49a50b3070ce6cf9651c9f2535cd834d3367328449633c9a787cca:14",
+                "a93bb90baf19b0b39b1b375e962e140afca1856b14e43dca89e5cbec77a6722b:32",
+                "17e0515608a75396f244e2bfe6b86381ea70646c070e5eff4ef6f2b206736644:58",
+                "cc80e2da446108d2e18f9d040fa328384879f786dbb2ab9fd46339bb3a6fce1e:17",
+                "e703cfc8ecf59e6f00cd615187b15d7407ac229b949a1ce6f16fddcc7ddf242e:14",
+                "45d44a3ba21ec96fb9d0c0ce414d58dd4ad1157967f3a129edea5bf353866bca:18",
+                "17e0515608a75396f244e2bfe6b86381ea70646c070e5eff4ef6f2b206736644:159",
+                "d7aade767dc7d5b74c39e26b459038fe77020ade02f8fc7874804df67ce9e779:117",
+                "e957fb6891444de6b54eb8393a75555684403f37c6bb9155898d22fe34e0462a:141",
+                "17e0515608a75396f244e2bfe6b86381ea70646c070e5eff4ef6f2b206736644:149",
+                "cc80e2da446108d2e18f9d040fa328384879f786dbb2ab9fd46339bb3a6fce1e:63",
+                "f1dc1c1b427dff425299cccd0d72b9daead8ba1801fbc9d69695dea4b1348d19:24",
+                "d7aade767dc7d5b74c39e26b459038fe77020ade02f8fc7874804df67ce9e779:92",
+                "a4093d7ab76e32ab25ef6648dec54f187bfc438c727aa8ba7d4397c48b73b3c5:29",
+                "b53dbe2ea6b093daa667a32fa871d69752e7d4e73964bcebf8a3496eae18e6f8:20",
+                "10d883ddf1999b20994ddf916b6c52d975f38c3189070bc5e401611e61b2545e:14",
+                "a4093d7ab76e32ab25ef6648dec54f187bfc438c727aa8ba7d4397c48b73b3c5:28",
+                "6015337a810e3100ba28c05fc85ca4af876422fefcefecdb88cf0a8217a73aeb:58",
+                "b16fd990283b17e32f834c418956478d6420fdba6caf6a2189c3a455c49def63:225",
+                "6015337a810e3100ba28c05fc85ca4af876422fefcefecdb88cf0a8217a73aeb:158",
+                "cc80e2da446108d2e18f9d040fa328384879f786dbb2ab9fd46339bb3a6fce1e:64",
+                "dceda57d208a7f639158625b4397538f2deb2aba4ed38ae025482f3040112362:17",
+                "d7aade767dc7d5b74c39e26b459038fe77020ade02f8fc7874804df67ce9e779:98",
+                "0719e8d7bccfdc470e47daa04fd23b96a5a44d61efe801d0079a196dd4039294:60",
+                "a93bb90baf19b0b39b1b375e962e140afca1856b14e43dca89e5cbec77a6722b:37",
+                "fdcb66daa8394f290aea486c2db5cb7142105e5a030f11b78c8b3ceaf14a3ebc:19",
+                "502e44c72804ccec698fa1dbf0ea5ea353f2e38e7b0a28a6f97db6894c961c5b:30",
+                "9cade67e6480300df1e9eea89a12e65a21b3ea9459bbcde195996b752aae0934:226",
+                "6015337a810e3100ba28c05fc85ca4af876422fefcefecdb88cf0a8217a73aeb:148",
+                "cc80e2da446108d2e18f9d040fa328384879f786dbb2ab9fd46339bb3a6fce1e:72",
+                "65fc9df4311329938b7bbd29daf55f332ce2b7e5e258be88e8e1f46826f84585:6",
+                "0719e8d7bccfdc470e47daa04fd23b96a5a44d61efe801d0079a196dd4039294:90",
+                "d7aade767dc7d5b74c39e26b459038fe77020ade02f8fc7874804df67ce9e779:100",
+                "4c8ad38630182c3020644478d119ad239061f650b92d82ed0f8be19f767dd6a9:74",
+                "ab7021ec2f2b016334b4d13c9e13afc8e8647943d4e95270f4744dcb3e41cbc9:29",
+                "a93bb90baf19b0b39b1b375e962e140afca1856b14e43dca89e5cbec77a6722b:49",
+                "b53dbe2ea6b093daa667a32fa871d69752e7d4e73964bcebf8a3496eae18e6f8:183",
+                "fdcb66daa8394f290aea486c2db5cb7142105e5a030f11b78c8b3ceaf14a3ebc:130",
+                "0719e8d7bccfdc470e47daa04fd23b96a5a44d61efe801d0079a196dd4039294:150",
+                "42feb6db7a6d5340dc6a2291a4d72330e5105c9d63a14bd6d54291bbe69d85e0:20",
+                "17e0515608a75396f244e2bfe6b86381ea70646c070e5eff4ef6f2b206736644:157",
+                "b53dbe2ea6b093daa667a32fa871d69752e7d4e73964bcebf8a3496eae18e6f8:327",
+                "2a1a6a34cf9e1fb250c13c2cb94af6cf2baf1a908b129dccf69ed78d649b0876:28",
+                "d7aade767dc7d5b74c39e26b459038fe77020ade02f8fc7874804df67ce9e779:32",
+                "b53dbe2ea6b093daa667a32fa871d69752e7d4e73964bcebf8a3496eae18e6f8:247",
+                "0719e8d7bccfdc470e47daa04fd23b96a5a44d61efe801d0079a196dd4039294:82",
+                "b53dbe2ea6b093daa667a32fa871d69752e7d4e73964bcebf8a3496eae18e6f8:184",
+                "ea6bcdd3c26c23c22521a57865c25d5438dd6a4a5b75d6406469652e3a97f2b8:19",
+                "b8e3cccf861a140a627b3849e014de7d9572f06344bd8b6ca021b2d81b87aa09:8",
+                "4c8ad38630182c3020644478d119ad239061f650b92d82ed0f8be19f767dd6a9:80",
+                "400911e2307548775d184a989910e853e5b6a8f1be4cdb5f6b036162a20d7de3:40",
+                "b53dbe2ea6b093daa667a32fa871d69752e7d4e73964bcebf8a3496eae18e6f8:187",
+                "ea6bcdd3c26c23c22521a57865c25d5438dd6a4a5b75d6406469652e3a97f2b8:129",
+                "c738ac0e233beac807b1f268d5f114143d5976e81ee7440b8642848c95371f48:25",
+                "7c4465fc237dec0dd089dee31c643bb6e62a36e747540ec81b5054504d2983ff:16",
+                "9cade67e6480300df1e9eea89a12e65a21b3ea9459bbcde195996b752aae0934:197",
+                "73df24358b918c7ad70010eba8f5a2f56ebbb9e938c961fdd8dffd01a7f76511:128",
+                "b80abe3825b323dd50e31d4d7a01626a1db5a99d90192a6853c908262970d8d4:13",
+                "ae3ddcf0ebf5e6cbf1f89fff6fb9c7a5fa4dbc45fb3787e2ec88f58c5d52582f:28",
+                "c182eb362121e749c4ce0ed4f86623034f54baf0868e616fbe34804df465126f:23",
+                "b16fd990283b17e32f834c418956478d6420fdba6caf6a2189c3a455c49def63:196"
+              ],
+              "search": [
+                "武汉楚兴集成电路项目环评",
+                "合肥长鑫存储一期竣工环保验收",
+                "合肥晶合集成晶圆扩产项目环评",
+                "上海积塔半导体特色工艺生产线验收",
+                "上海新进芯微电子建设项目环评",
+                "上海长鑫闳科集成电路项目环评",
+                "广州奥松传感器晶圆生产线环评",
+                "深圳深爱半导体股份有限公司环评验收"
+              ]
+            },
+            "task": {
+              "owner": "MoonFind",
+              "id": "1daa03b5b5fdc269b46d587f24eadbb2a4fea8e61f77007d4098de09b6799ec9",
+              "gap": "按列重扫串行表格，核对正文、附录及批复文号。按实施主体、厂址和期次分开核验晶圆尺寸、工艺及月产能口径；区分规划、获批、验收与实际量产。供应商披露仅作追查线索，不把厂务施工当作投产证据。",
+              "query": {
+                "kind": "批量查证",
+                "subject": "中国大陆晶圆制造厂",
+                "issuer": "",
+                "topic": "核实各厂址、产线、产能、制造工艺和实际投产阶段。沿上下游补查未列厂区和新线，不研究商业机会。",
+                "terms": [
+                  "中芯北京",
+                  "中芯北方",
+                  "中芯京城",
+                  "泰科天润",
+                  "长鑫集电",
+                  "永芯科技",
+                  "海创微元",
+                  "中芯天津",
+                  "SK海力士",
+                  "芯恩",
+                  "芯恩",
+                  "比亚迪半导体",
+                  "三星",
+                  "德州仪器",
+                  "华虹成都",
+                  "万国",
+                  "长江存储",
+                  "楚兴技术",
+                  "比亚迪",
+                  "中车时代",
+                  "福建晋华",
+                  "联芯",
+                  "台积电",
+                  "长鑫一期",
+                  "长鑫二期",
+                  "晶合新线",
+                  "SK海力士",
+                  "中车时代",
+                  "中芯上海",
+                  "华虹宏力",
+                  "台积电",
+                  "积塔临港",
+                  "中芯东方",
+                  "积塔临港",
+                  "新进芯",
+                  "新微",
+                  "长鑫闳科",
+                  "富芯",
+                  "芯联集成",
+                  "比亚迪",
+                  "旺荣",
+                  "奥松电子",
+                  "增芯科技",
+                  "芯粤能",
+                  "深圳深爱",
+                  "基本半导体",
+                  "光茂科技",
+                  "英诺赛科"
+                ]
+              },
+              "baseline": 0,
+              "expected": 6,
+              "expand": [
+                "环评批复",
+                "环保验收",
+                "厂务动力系统",
+                "二次配装机"
+              ],
+              "context": 6,
+              "query_more": "晶圆制造项目竣工环保验收",
+              "rescan": true
+            },
+            "history": [
+              {
+                "action": "编写",
+                "reason": "先按公告标题筛选可行性、方案和项目资料，再选含厂址、产线或产能等线索的原文，最后补充有项目线索的问询和反馈。API 摘要只用于判断相关性，不作为标题或投产证据。诊断独立复扫 MISS，跳过 HIT，并补查批复、建设地点和厂务线索。两种模式只返回索引。",
+                "error": "Failure: research/datasets/moonbit_reader.mbt:102:5-107:6@vectie/moonfind FAILED: [moonfind/reader] test collect_wbtest.mbt:8 (\"sample 1\") failed: collect_wbtest.mbt:11:3-11:65@moonfind/reader FAILED: `false` is not true\nTotal tests: 6, passed: 5, failed: 1.\n"
+              },
+              {
+                "action": "修订",
+                "reason": "正常采集先排相关项目公告，再排含厂址、产线、产能或投产阶段的正文，最后排有工程线索的问询与反馈材料。API 只读取标题和摘要类字段，不让文件名或其他字段触发入选。复核单独检查 MISS，补扫批复、附录和厂务等线索，跳过 HIT；厂务材料只用于追查，不视为投产证据。保留六条旧回归并新增两条，未运行测试。",
+                "revision": "48fb1c44fdcd091c136a51422be0d1a4f23e1924c55e4afa7aab2b0fd29d6cf2",
+                "passed": 8,
+                "verified": true,
+                "accepted": true,
+                "gain": 3,
+                "recovered": 4,
+                "repairs": 1,
+                "linked": 10
+              },
+              {
+                "action": "修订",
+                "reason": "API 只读公告标题和正文预览字段，不让文件名或链接触发命中。先选项目资料，再选有厂址、产线、产能或阶段线索的原文，最后补查有制造线索的问询与反馈。自检独立重扫 MISS，允许用厂务和洁净室线索追回资料，但不把施工当作投产。保留旧版八条回归，并新增字段变体正反例。",
+                "revision": "6f3e56c1ab0de90e1e040822a37f590718bd7377788f55a369b22fa7eaf31d1b",
+                "passed": 10,
+                "verified": true,
+                "accepted": true,
+                "gain": 4,
+                "recovered": 5,
+                "repairs": 1,
+                "linked": 10
+              }
+            ],
+            "collector": {
+              "revision": "6f3e56c1ab0de90e1e040822a37f590718bd7377788f55a369b22fa7eaf31d1b",
+              "language": "MoonBit",
+              "passed": 10,
+              "verified": true,
+              "program": {
+                "code": [
+                  "fn norm(line : String) -> String { let s = line.replace_all(old=\" \",new=\"\")",
+                  "  s.replace_all(old=\"　\",new=\"\").replace_all(old=\"\\n\",new=\"\").replace_all(old=\"\\r\",new=\"\").replace_all(old=\"\\t\",new=\"\").replace_all(old=\"\\\\n\",new=\"\").replace_all(old=\"<p>\",new=\"\").replace_all(old=\"<br>\",new=\"\").replace_all(old=\"<br/>\",new=\"\").replace_all(old=\"［\",new=\"[\").replace_all(old=\"］\",new=\"]\").replace_all(old=\"ＡＰＩ\",new=\"api\").replace_all(old=\"ａｐｉ\",new=\"api\").replace_all(old=\"／\",new=\"/\").replace_all(old=\"：\",new=\":\").replace_all(old=\"＂\",new=\"\\\"\").replace_all(old=\"&quot;\",new=\"\\\"\").to_lower() }",
+                  "fn field(s : String, ks : Array[String]) -> String { let mut p = \"\"; let mut hit = false; for x in s.split(\"\\\"\") { let q = x.to_string(); if hit { return q }; hit = q == \":\" && ks.any(k => p == k); p = q.replace_all(old=\"_\",new=\"\") }; \"\" }",
+                  "fn fab(s : String, ts : Array[String]) -> Bool { [\"晶圆\",\"晶圓\",\"晶园\",\"晶元\",\"集成电路\",\"wafer\",\"碳化硅\",\"存储器\",\"存储技术\"].any(k => s.contains(k)) || ts.any(k => { let w = norm(k); w != \"\" && s.contains(w) }) }",
+                  "fn e(s : String) -> Bool { [\"厂址\",\"厂区\",\"建设地点\",\"产线\",\"生产线\",\"片/月\",\"月产\",\"设计产能\",\"生产规模\",\"工艺节点\",\"纳米\",\"试产\",\"试生产\",\"投产\",\"量产\",\"扩产\",\"环评\",\"验收\"].any(k => s.contains(k)) }",
+                  "fn d(s : String) -> Bool { [\"可行性\",\"方案\",\"项目\",\"批复\",\"环评\",\"验收\",\"技改\"].any(k => s.contains(k)) }",
+                  "fn l(s : String) -> Bool { [\"厂务\",\"无尘室\",\"洁净室\",\"输变电\",\"fullscal\"].any(k => s.contains(k)) }",
+                  "fn q(s : String) -> Bool { [\"问询\",\"反馈\",\"招股\",\"核查意见\"].any(k => s.contains(k)) }",
+                  "fn b(s : String) -> Bool { [\"年度报告\",\"年报\",\"年報\",\"利润分配\",\"回购\",\"股权激励\",\"董事换届\"].any(k => s.contains(k)) }",
+                  "fn audit(s : String, t : String, v : String, ts : Array[String]) -> Bool {",
+                  "  s.has_prefix(\"miss[\") && fab(t + \" \" + v,ts) && (if t == \"\" { e(v) || l(v) } else { ((d(t) || e(t)) && fab(t,ts)) || ((d(t) || q(t)) && (e(v) || l(v) || d(v))) || (fab(v,ts) && d(v) && e(v)) }) }",
+                  "fn collect(rows : Array[String], terms : Array[String], links : Bool, depth : Int) -> Array[Int] {",
+                  "  let out : Array[Int] = []",
+                  "  for r in 0..<3 { for i, line in rows { let s = norm(line); let a = s.has_prefix(\"[api]\") || s.has_prefix(\"miss[api]\")",
+                  "    let t = if a { field(s,[\"announcementtitle\",\"announcementname\",\"title\",\"noticetitle\",\"noticename\",\"documenttitle\",\"doctitle\",\"公告标题\",\"公告名称\",\"标题\"]) } else { \"\" }",
+                  "    let v = if a { field(s,[\"preview\",\"summary\",\"snippet\",\"abstract\",\"excerpt\",\"description\",\"content\",\"text\",\"摘要\",\"正文\"]) } else { s }",
+                  "    if a && (t == \"\" || b(t)) { continue }",
+                  "    if links { if r == 0 && audit(s,t,v,terms) { out.push(i) }; continue }",
+                  "    let w = t + \" \" + v; if fab(w,terms) && ((r == 0 && a && !q(t) && (d(t) || e(t)) && (fab(t,terms) || e(v))) || (r == 1 && !a && e(v)) || (r == 2 && a && q(t) && (e(w) || l(v) || d(v)))) { out.push(i) }",
+                  "  } }; out }"
+                ],
+                "tests": [
+                  {
+                    "html": "<p>[表格] 虚构样例：北湾厂二期　12英寸晶 圆产线，月产4万片，处于试产阶段。</p>",
+                    "expect": "月产4万片，处于试产阶段"
+                  },
+                  {
+                    "html": "<p>[API] {\"noticeTitle\":\"晶圆制造二期项目可行性研究报告\",\"summary\":\"拟建生产线\"}</p>",
+                    "expect": "晶圆制造二期项目可行性研究报告"
+                  },
+                  {
+                    "html": "<p>[OCR] 西河厂 8 吋晶园线已投产，设计产能为３万片／月。</p>",
+                    "expect": "西河厂 8 吋晶园线已投产"
+                  },
+                  {
+                    "html": "<p>[API] {\"announcementTitle\":\"董事换届公告\",\"preview\":\"晶圆项目可行性研究报告\"}</p>",
+                    "expect": ""
+                  },
+                  {
+                    "html": "<p>[PDF] 主要子公司分析：某集成电路制造企业的总资产、营业收入及净利润。</p>",
+                    "expect": ""
+                  },
+                  {
+                    "html": "<p>[PDF] 无关文本</p>",
+                    "expect": ""
+                  },
+                  {
+                    "html": "<p>［ＡＰＩ］ {&quot;notice_title&quot;:&quot;碳化硅晶圆产线扩建方案&quot;,&quot;summary&quot;:&quot;尚未开工&quot;}</p>",
+                    "expect": "碳化硅晶圆产线扩建方案"
+                  },
+                  {
+                    "html": "<p>[API] {\"announcementTitle\":\"办公楼改造项目方案\",\"fileName\":\"晶圆制造厂月产能验收.pdf\",\"summary\":\"更换办公楼照明\"}</p>",
+                    "expect": ""
+                  },
+                  {
+                    "html": "<p>[API] {\"document_title\":\"第二轮审核问询回复\",\"excerpt\":\"存储技术基地Ｆ区：晶 圆制造项目洁净室工程\"}</p>",
+                    "expect": "晶 圆制造项目洁净室工程"
+                  },
+                  {
+                    "html": "<p>[API] {\"notice_name\":\"第二轮审核反馈回复\",\"fileName\":\"晶圆制造项目.pdf\",\"description\":\"按规定组织竣工环保验收\"}</p>",
+                    "expect": ""
+                  }
+                ]
+              }
+            },
+            "trials": [
+              {
+                "url": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+                "status": "接口读取失败",
+                "rows": 0,
+                "query": "武汉楚兴集成电路项目环评",
+                "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "url": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+                "status": "已查接口",
+                "rows": 40,
+                "query": "合肥长鑫存储一期竣工环保验收",
+                "digest": "1d67de9b7e88fd76da09771dd2c011f4bcec35d9c661e7bf8f889dedc29908ec"
+              },
+              {
+                "url": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+                "status": "接口读取失败",
+                "rows": 0,
+                "query": "合肥晶合集成晶圆扩产项目环评",
+                "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "url": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+                "status": "接口读取失败",
+                "rows": 0,
+                "query": "上海积塔半导体特色工艺生产线验收",
+                "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "url": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+                "status": "接口读取失败",
+                "rows": 0,
+                "query": "上海新进芯微电子建设项目环评",
+                "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "url": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+                "status": "接口读取失败",
+                "rows": 0,
+                "query": "上海长鑫闳科集成电路项目环评",
+                "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "url": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+                "status": "接口读取失败",
+                "rows": 0,
+                "query": "广州奥松传感器晶圆生产线环评",
+                "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "url": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+                "status": "接口读取失败",
+                "rows": 0,
+                "query": "深圳深爱半导体股份有限公司环评验收",
+                "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              }
+            ],
+            "error": ""
+          }
+        },
+        {
+          "query": {
+            "via": "已读文档 · 生产地点",
+            "issuer": "",
+            "form": "厂址复查",
+            "terms": [
+              "晶圆厂",
+              "英寸",
+              "晶圆制造",
+              "芯片制造",
+              "功率半导体",
+              "晶圆代工",
+              "8吋",
+              "12吋"
+            ],
+            "rows": []
+          },
+          "index": "archive#719639aa702eb4c3026c7e9295882a94e191ce919dabc06d6aca02aa24bf2bb6",
+          "matches": 116,
+          "attempts": 236,
+          "failures": 0,
+          "documents": [
+            "096146e62cd30f978b436cfc5ec9b216f09443bc73740f69cb6a51733b812575",
+            "0ef70bbe6013650c936ee9d7745358b8cde9412aa5bcd1ccec2075b23d5fe1f6",
+            "7de876ee730100ed76e3056f75632221d446d200ebc7f8b24f8ecd65e74b6aff",
+            "17e0515608a75396f244e2bfe6b86381ea70646c070e5eff4ef6f2b206736644",
+            "6015337a810e3100ba28c05fc85ca4af876422fefcefecdb88cf0a8217a73aeb",
+            "55f2bdac72e843dd621d57d8a0c4395b69abcd97fddea20148333d0e3def545e",
+            "a93bb90baf19b0b39b1b375e962e140afca1856b14e43dca89e5cbec77a6722b",
+            "8c29d25c138de07da63886c790f3f03ab11402359bcb1d291defd36fe3f6c2d0",
+            "f4e8b2933a83338c3a4f80981af5be0247b7c5c7d3d06a90c37ec5a58d5d4cc6",
+            "89234bc88ed5406c6aecf253f380c8e11e7191801540676efba8b08d1c7782d6",
+            "b65216bed62f542b1ad573db655174b120498d21641ccbd05af3c06793ef2f8a",
+            "400911e2307548775d184a989910e853e5b6a8f1be4cdb5f6b036162a20d7de3",
+            "d25faf6b9d69ab7855ee9db6735446b5073172413a21fd7c5c939f6056da1bd6",
+            "18970d325f46d2d0770f1f6d6545ecb5160c54e5e1bb5fa7feb553a8e86dadf3",
+            "98b281f51617fb611222df8f830723627dde17e800d01b5a296ae171111c888e",
+            "b68430fd7168fd7baf2094d58a78ac828b3449dc3dbced19cb1bf373fe980ef5",
+            "ac7a40ce040bfe04a4462380bbaf05b7d684e521939f69be133b6045974bc061",
+            "f1dc1c1b427dff425299cccd0d72b9daead8ba1801fbc9d69695dea4b1348d19"
+          ],
+          "pages": 52
+        },
+        {
+          "query": {
+            "via": "上游 · 京仪装备 → 长鑫科技",
+            "issuer": "688652",
+            "form": "年度报告",
+            "terms": [
+              "长鑫科技",
+              "晶圆厂",
+              "晶圆制造",
+              "代工",
+              "产线",
+              "万片",
+              "投产"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+          "matches": 1,
+          "attempts": 1,
+          "failures": 1,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "上游 · 中科飞测 → 中芯国际",
+            "issuer": "688361",
+            "form": "年度报告",
+            "terms": [
+              "中芯国际",
+              "晶圆厂",
+              "晶圆制造",
+              "代工",
+              "产线",
+              "万片",
+              "投产"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+          "matches": 3,
+          "attempts": 2,
+          "failures": 0,
+          "documents": [
+            "d39751156182be301d3366b46a3d8701ae67878705ca08ae94aaf6e22772133d",
+            "cff23550743608bd0b916fd6a6deb53d5f02062d5f5f659f091b2d873cf2734e"
+          ],
+          "pages": 18
+        },
+        {
+          "query": {
+            "via": "下游 · 中芯国际 → 中科蓝讯",
+            "issuer": "688332",
+            "form": "年度报告",
+            "terms": [
+              "中芯国际",
+              "晶圆厂",
+              "晶圆制造",
+              "代工",
+              "产线",
+              "万片",
+              "投产"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+          "matches": 4,
+          "attempts": 3,
+          "failures": 2,
+          "documents": [
+            "773d354834ad49b08692b15428e70c5bb6f9e3dd1a976e8db384a9a371c35d11"
+          ],
+          "pages": 5
+        },
+        {
+          "query": {
+            "via": "下游 · 晶合集成 → 新相微",
+            "issuer": "688593",
+            "form": "年度报告",
+            "terms": [
+              "晶合集成",
+              "晶圆厂",
+              "晶圆制造",
+              "代工",
+              "产线",
+              "万片",
+              "投产"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+          "matches": 2,
+          "attempts": 2,
+          "failures": 0,
+          "documents": [
+            "dada597e2f1af23042885f53b9a924a29eb1c5ff7fd096a298e88e22dc7b6662",
+            "917e4ac2519f2365184902420158ceb2f9c0d36a70c3cfde9b60c5eb5bcffcf7"
+          ],
+          "pages": 15
+        },
+        {
+          "query": {
+            "via": "追读 · 士兰微 → 士兰集华",
+            "issuer": "",
+            "form": "士兰集华",
+            "terms": [
+              "士兰集华",
+              "晶圆",
+              "生产线",
+              "万片",
+              "产能",
+              "投产",
+              "工艺",
+              "厂区"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 38,
+          "attempts": 1,
+          "failures": 0,
+          "documents": [
+            "8c29d25c138de07da63886c790f3f03ab11402359bcb1d291defd36fe3f6c2d0"
+          ],
+          "pages": 6
+        },
+        {
+          "query": {
+            "via": "追读 · 民德电子 → 捷捷微电",
+            "issuer": "",
+            "form": "捷捷微电",
+            "terms": [
+              "捷捷微电",
+              "晶圆",
+              "生产线",
+              "万片",
+              "产能",
+              "投产",
+              "工艺",
+              "厂区"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 40,
+          "attempts": 3,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "追读 · 士兰微 → 士兰集昕",
+            "issuer": "",
+            "form": "士兰集昕",
+            "terms": [
+              "士兰集昕",
+              "晶圆",
+              "生产线",
+              "万片",
+              "产能",
+              "投产",
+              "工艺",
+              "厂区"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 36,
+          "attempts": 1,
+          "failures": 0,
+          "documents": [
+            "8b2aad6fd2bf49e56e1240a4c6780aef282884377639c9bb9feb124d00192122"
+          ],
+          "pages": 4
+        },
+        {
+          "query": {
+            "via": "追读 · 沪硅产业 → 武汉三维",
+            "issuer": "",
+            "form": "武汉三维",
+            "terms": [
+              "武汉三维",
+              "晶圆",
+              "生产线",
+              "万片",
+              "产能",
+              "投产",
+              "工艺",
+              "厂区"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 37,
+          "attempts": 3,
+          "failures": 2,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "追读 · 士兰微 → 士兰集成",
+            "issuer": "",
+            "form": "士兰集成",
+            "terms": [
+              "士兰集成",
+              "晶圆",
+              "生产线",
+              "万片",
+              "产能",
+              "投产",
+              "工艺",
+              "厂区"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 38,
+          "attempts": 1,
+          "failures": 0,
+          "documents": [
+            "f4e8b2933a83338c3a4f80981af5be0247b7c5c7d3d06a90c37ec5a58d5d4cc6"
+          ],
+          "pages": 9
+        },
+        {
+          "query": {
+            "via": "追读 · 恒玄科技 → 恒玄科技",
+            "issuer": "",
+            "form": "恒玄科技",
+            "terms": [
+              "恒玄科技",
+              "晶圆",
+              "生产线",
+              "万片",
+              "产能",
+              "投产",
+              "工艺",
+              "厂区"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 37,
+          "attempts": 2,
+          "failures": 0,
+          "documents": [
+            "b74ea62d78bdc83a12d34f680b8dc3185e55a2951296011cd241a4a1ddafa53b"
+          ],
+          "pages": 2
+        },
+        {
+          "query": {
+            "via": "环评 · 株洲中车时代",
+            "issuer": "株洲中车时代",
+            "form": "环评",
+            "terms": [
+              "中车时代",
+              "株洲",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              28
+            ]
+          },
+          "index": "https://www.so.com/s#75b76d3f1e12aa5671a8c3c75986f1a4019f6d7cfb9467a8ca8a920104263468",
+          "matches": 7,
+          "attempts": 5,
+          "failures": 2,
+          "documents": [
+            "418dfc1f21dba906f64df3650edd097e6a7305e4156c88b6158ce634cb9649f7",
+            "e86bb509249eca7cc24cdef3d5cdc276ebbe5b7ea7e5336a3b8db1e4523b8382"
+          ],
+          "pages": 2
+        },
+        {
+          "query": {
+            "via": "环评 · 厦门联芯",
+            "issuer": "厦门联芯",
+            "form": "环评",
+            "terms": [
+              "联芯",
+              "厦门",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              30
+            ]
+          },
+          "index": "https://www.so.com/s#4731478832fd62d04f0b9643529e0dd6249b64f1b0774cc33c9f49aa180dd423",
+          "matches": 2,
+          "attempts": 2,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "环评 · 南京台积电",
+            "issuer": "南京台积电",
+            "form": "环评",
+            "terms": [
+              "台积电",
+              "南京",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              34
+            ]
+          },
+          "index": "https://www.so.com/s#efbcc77e3c8b35bc09f2653db86fd45a6cf4b0f03e5733da3eb218ea7cad3986",
+          "matches": 6,
+          "attempts": 5,
+          "failures": 2,
+          "documents": [
+            "c6da4a887dd27cb55d1cc796d5b2619592b358576b98866cf96512c1e8963f9b",
+            "950d2e79ff44a8dbc6784a71736557502d201dd0ab1d0f603f3a0dbe2b96fbdc"
+          ],
+          "pages": 2
+        }
+      ],
+      "facts": [
+        {
+          "row": -1,
+          "city": "成都",
+          "site": "成都比亚迪12寸晶圆厂房",
+          "field": "产线",
+          "scope": "其他",
+          "source": {
+            "code": "000032",
+            "issuer": "深桑达Ａ",
+            "title": "深桑达Ａ：深桑达与中信建投关于深桑达申请向特定对象发行股票的第二轮审核问询函之回复",
+            "date": "2024-08-21",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-08-21/1220926006.PDF",
+            "digest": "a4093d7ab76e32ab25ef6648dec54f187bfc438c727aa8ba7d4397c48b73b3c5",
+            "page": 28,
+            "text": "成都比亚迪12寸晶圆厂房"
+          },
+          "via": "原图待补证 · 交叉查证 / 批量查证"
+        },
+        {
+          "row": 69,
+          "city": "深圳",
+          "site": "深圳润鹏12吋线",
+          "field": "产线",
+          "scope": "其他",
+          "source": {
+            "code": "000032",
+            "issuer": "深桑达Ａ",
+            "title": "深桑达Ａ：深桑达与中信建投关于深桑达申请向特定对象发行股票的第二轮审核问询函之回复",
+            "date": "2024-08-21",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-08-21/1220926006.PDF",
+            "digest": "a4093d7ab76e32ab25ef6648dec54f187bfc438c727aa8ba7d4397c48b73b3c5",
+            "page": 28,
+            "text": "深圳润鹏12吋线工艺设备"
+          },
+          "via": "原图待补证 · 交叉查证 / 批量查证"
+        },
+        {
+          "row": 4,
+          "city": "北京",
+          "site": "北京8英寸MEMS国际代工线",
+          "field": "进度",
+          "scope": "现场",
+          "source": {
+            "code": "300456",
+            "issuer": "赛微电子",
+            "title": "2021年年度报告",
+            "date": "2022-03-31",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-03-31/1212750252.PDF",
+            "digest": "f1dc1c1b427dff425299cccd0d72b9daead8ba1801fbc9d69695dea4b1348d19",
+            "page": 24,
+            "text": "北京8英寸MEMS国际代工线已建成运营"
+          },
+          "via": "已读文档 · 对照项目进度 / 投产复查"
+        },
+        {
+          "row": 64,
+          "city": "广州",
+          "site": "粤芯四期（第三工厂）",
+          "field": "产能",
+          "scope": "规划",
+          "source": {
+            "code": "300656",
+            "issuer": "民德电子",
+            "title": "民德电子：立信会计师事务所（特殊普通合伙）对关于深圳市民德电子科技股份有限公司申请向特定对象发行股票的审核问询函的回复",
+            "date": "2026-08-03",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-03/1225454414.PDF",
+            "digest": "400911e2307548775d184a989910e853e5b6a8f1be4cdb5f6b036162a20d7de3",
+            "page": 9,
+            "text": "2026年1月，粤芯四期（第三工厂）项目正式启动，总投资约粤芯四期12英252亿元，规划建设月产4万片的12英寸数模混合特色工艺生寸项目；12英寸产线，工艺节点覆盖65nm至22nm，预计2029年底建成"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": 64,
+          "city": "广州",
+          "site": "粤芯四期（第三工厂）",
+          "field": "工艺",
+          "scope": "规划",
+          "source": {
+            "code": "300656",
+            "issuer": "民德电子",
+            "title": "民德电子：立信会计师事务所（特殊普通合伙）对关于深圳市民德电子科技股份有限公司申请向特定对象发行股票的审核问询函的回复",
+            "date": "2026-08-03",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-03/1225454414.PDF",
+            "digest": "400911e2307548775d184a989910e853e5b6a8f1be4cdb5f6b036162a20d7de3",
+            "page": 9,
+            "text": "规划建设月产4万片的12英寸数模混合特色工艺生寸项目；12英寸产线，工艺节点覆盖65nm至22nm，预计2029年底建成"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": -1,
+          "city": "杭州",
+          "site": "士兰集昕",
+          "field": "产线",
+          "scope": "现场",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司2023年年度报告",
+            "date": "2024-04-09",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-04-09/1219536759.PDF",
+            "digest": "f4e8b2933a83338c3a4f80981af5be0247b7c5c7d3d06a90c37ec5a58d5d4cc6",
+            "page": 17,
+            "text": "集成电路和分立器件8吋芯片产量、销量、库存量为士兰集昕的数据。"
+          },
+          "via": "追读 · 士兰微 → 士兰集成 / 士兰集成"
+        },
+        {
+          "row": -1,
+          "city": "杭州",
+          "site": "士兰集成",
+          "field": "产线",
+          "scope": "现场",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司2023年年度报告",
+            "date": "2024-04-09",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-04-09/1219536759.PDF",
+            "digest": "f4e8b2933a83338c3a4f80981af5be0247b7c5c7d3d06a90c37ec5a58d5d4cc6",
+            "page": 17,
+            "text": "上表中的集成电路与器件5吋、6吋芯片产量、销量、库存量为士兰集成的数据"
+          },
+          "via": "追读 · 士兰微 → 士兰集成 / 士兰集成"
+        },
+        {
+          "row": 31,
+          "city": "厦门",
+          "site": "士兰集科",
+          "field": "产线",
+          "scope": "在建",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司2026年半年度报告",
+            "date": "2026-08-25",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497134.PDF",
+            "digest": "096146e62cd30f978b436cfc5ec9b216f09443bc73740f69cb6a51733b812575",
+            "page": 34,
+            "text": "2026年上半年，公司继续推进士兰明镓“6英寸SiC功率器件芯片生产线项目”、成都士兰“汽车半导体封装项目（一期）”、士兰集科“12英寸功率半导体芯片制造生产线三期项目”、士兰集宏“8英寸SiC功率器件芯片制造生产线项目（一期）”和士兰集华“12英寸高端模拟集成电路芯片生产线项目（一期）”等重要项目建设"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": 32,
+          "city": "厦门",
+          "site": "士兰集宏",
+          "field": "产线",
+          "scope": "在建",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司2026年半年度报告",
+            "date": "2026-08-25",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497134.PDF",
+            "digest": "096146e62cd30f978b436cfc5ec9b216f09443bc73740f69cb6a51733b812575",
+            "page": 34,
+            "text": "2026年上半年，公司继续推进士兰明镓“6英寸SiC功率器件芯片生产线项目”、成都士兰“汽车半导体封装项目（一期）”、士兰集科“12英寸功率半导体芯片制造生产线三期项目”、士兰集宏“8英寸SiC功率器件芯片制造生产线项目（一期）”和士兰集华“12英寸高端模拟集成电路芯片生产线项目（一期）”等重要项目建设"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": -1,
+          "city": "杭州",
+          "site": "杭州士兰集昕",
+          "field": "产线",
+          "scope": "现场",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司2026年半年度报告",
+            "date": "2026-08-25",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497134.PDF",
+            "digest": "096146e62cd30f978b436cfc5ec9b216f09443bc73740f69cb6a51733b812575",
+            "page": 19,
+            "text": "加快拓展杭州士兰集昕8吋集成电路芯片生产线上MEMS工艺的产能"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": -1,
+          "city": "",
+          "site": "8吋芯片生产线二期项目",
+          "field": "产线",
+          "scope": "其他",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司关于前次募集资金使用情况报告的公告",
+            "date": "2023-03-31",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-03-31/1216272925.PDF",
+            "digest": "8b2aad6fd2bf49e56e1240a4c6780aef282884377639c9bb9feb124d00192122",
+            "page": 2,
+            "text": "8吋芯片生产线二期项目实施主体为子公司士兰集昕公司"
+          },
+          "via": "追读 · 士兰微 → 士兰集昕 / 士兰集昕"
+        },
+        {
+          "row": 26,
+          "city": "长沙",
+          "site": "湖南三安",
+          "field": "产能",
+          "scope": "实际产能",
+          "source": {
+            "code": "600703",
+            "issuer": "三安光电",
+            "title": "三安光电：三安光电股份有限公司2025年年度报告",
+            "date": "2026-04-25",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225193540.PDF",
+            "digest": "5f2431a7d876bbf334a95f860ded7c37a4939b9e33baf82e56b3a3823ee8295e",
+            "page": 37,
+            "text": "6吋碳化硅配套产能16,000片/月"
+          },
+          "via": "已读文档 · 对照项目进度 / 投产复查"
+        },
+        {
+          "row": -1,
+          "city": "长沙",
+          "site": "湖南三安",
+          "field": "产能",
+          "scope": "实际产能",
+          "source": {
+            "code": "600703",
+            "issuer": "三安光电",
+            "title": "三安光电：三安光电股份有限公司2025年年度报告",
+            "date": "2026-04-25",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225193540.PDF",
+            "digest": "5f2431a7d876bbf334a95f860ded7c37a4939b9e33baf82e56b3a3823ee8295e",
+            "page": 37,
+            "text": "8吋碳化硅配套产能1,000片/月"
+          },
+          "via": "已读文档 · 对照项目进度 / 投产复查"
+        },
+        {
+          "row": 31,
+          "city": "厦门",
+          "site": "厦门士兰集科微电子有限公司一期",
+          "field": "产能",
+          "scope": "规划",
+          "source": {
+            "code": "688037",
+            "issuer": "芯源微",
+            "title": "芯源微：芯源微2020年年度报告",
+            "date": "2021-03-20",
+            "url": "https://static.cninfo.com.cn/finalpage/2021-03-20/1209419262.PDF",
+            "digest": "d25faf6b9d69ab7855ee9db6735446b5073172413a21fd7c5c939f6056da1bd6",
+            "page": 17,
+            "text": "2020年12月23日，厦门士兰集科微电子有限公司一期正式投产。一期生产线是士兰微旗下第一座12英寸晶圆生产工厂，全部达产后将达到月产能4万片。"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": 43,
+          "city": "上海",
+          "site": "中芯南方",
+          "field": "产能",
+          "scope": "规划",
+          "source": {
+            "code": "688037",
+            "issuer": "芯源微",
+            "title": "芯源微：芯源微2020年年度报告",
+            "date": "2021-03-20",
+            "url": "https://static.cninfo.com.cn/finalpage/2021-03-20/1209419262.PDF",
+            "digest": "d25faf6b9d69ab7855ee9db6735446b5073172413a21fd7c5c939f6056da1bd6",
+            "page": 16,
+            "text": "根据规划，2020年达到月产能6000片，2021年达到月产能9000片，最终满载达到每月产能35000片的目标"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": 66,
+          "city": "深圳",
+          "site": "中芯深圳",
+          "field": "工艺",
+          "scope": "规划",
+          "source": {
+            "code": "688106",
+            "issuer": "金宏气体",
+            "title": "金宏气体：金宏气体：关于金宏气体股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函的回复（修订稿）（2022年年报数据更新版）",
+            "date": "2023-04-26",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-04-26/1216592872.PDF",
+            "digest": "cc80e2da446108d2e18f9d040fa328384879f786dbb2ab9fd46339bb3a6fce1e",
+            "page": 17,
+            "text": "成立中芯深圳，投资23.5亿美元，规划12英寸生产线，重点生产28nm芯片"
+          },
+          "via": "原图待补证 · 交叉查证 / 批量查证"
+        },
+        {
+          "row": 49,
+          "city": "上海",
+          "site": "中芯东方",
+          "field": "产线",
+          "scope": "规划",
+          "source": {
+            "code": "688106",
+            "issuer": "金宏气体",
+            "title": "金宏气体：金宏气体：关于金宏气体股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函的回复（修订稿）（2022年年报数据更新版）",
+            "date": "2023-04-26",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-04-26/1216592872.PDF",
+            "digest": "cc80e2da446108d2e18f9d040fa328384879f786dbb2ab9fd46339bb3a6fce1e",
+            "page": 17,
+            "text": "2021年中芯东方在上海临港投资88.7亿美元建造12英寸28nm晶圆厂"
+          },
+          "via": "原图待补证 · 交叉查证 / 批量查证"
+        },
+        {
+          "row": 66,
+          "city": "深圳",
+          "site": "中芯深圳",
+          "field": "产线",
+          "scope": "规划",
+          "source": {
+            "code": "688106",
+            "issuer": "金宏气体",
+            "title": "金宏气体：金宏气体：关于金宏气体股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函的回复（修订稿）（2022年年报数据更新版）",
+            "date": "2023-04-26",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-04-26/1216592872.PDF",
+            "digest": "cc80e2da446108d2e18f9d040fa328384879f786dbb2ab9fd46339bb3a6fce1e",
+            "page": 17,
+            "text": "成立中芯深圳，投资23.5亿美元，规划12英寸生产线"
+          },
+          "via": "原图待补证 · 交叉查证 / 批量查证"
+        },
+        {
+          "row": -1,
+          "city": "西安",
+          "site": "第二座NAND生产工厂",
+          "field": "产线",
+          "scope": "规划",
+          "source": {
+            "code": "688106",
+            "issuer": "金宏气体",
+            "title": "金宏气体：金宏气体：关于金宏气体股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函的回复（修订稿）（2022年年报数据更新版）",
+            "date": "2023-04-26",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-04-26/1216592872.PDF",
+            "digest": "cc80e2da446108d2e18f9d040fa328384879f786dbb2ab9fd46339bb3a6fce1e",
+            "page": 18,
+            "text": "并规划新建第二座NAND生产工厂。"
+          },
+          "via": "原图待补证 · 交叉查证 / 批量查证"
+        },
+        {
+          "row": 16,
+          "city": "西安",
+          "site": "西安三星",
+          "field": "进度",
+          "scope": "现场",
+          "source": {
+            "code": "688106",
+            "issuer": "金宏气体",
+            "title": "金宏气体：金宏气体：关于金宏气体股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函的回复（修订稿）（2022年年报数据更新版）",
+            "date": "2023-04-26",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-04-26/1216592872.PDF",
+            "digest": "cc80e2da446108d2e18f9d040fa328384879f786dbb2ab9fd46339bb3a6fce1e",
+            "page": 18,
+            "text": "三星位于西安的NAND产线于2022年完成扩建"
+          },
+          "via": "原图待补证 · 交叉查证 / 批量查证"
+        },
+        {
+          "row": 2,
+          "city": "北京",
+          "site": "中芯京城",
+          "field": "产线",
+          "scope": "规划",
+          "source": {
+            "code": "688106",
+            "issuer": "金宏气体",
+            "title": "金宏气体：金宏气体：关于金宏气体股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函的回复（修订稿）（2022年年报数据更新版）",
+            "date": "2023-04-26",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-04-26/1216592872.PDF",
+            "digest": "cc80e2da446108d2e18f9d040fa328384879f786dbb2ab9fd46339bb3a6fce1e",
+            "page": 17,
+            "text": "设立中芯京城，投资76亿美元建造12寸晶圆及芯片封装厂，2020年项目分多期建设"
+          },
+          "via": "原图待补证 · 交叉查证 / 批量查证"
+        },
+        {
+          "row": 2,
+          "city": "北京",
+          "site": "中芯京城",
+          "field": "产能",
+          "scope": "规划",
+          "source": {
+            "code": "688106",
+            "issuer": "金宏气体",
+            "title": "金宏气体：金宏气体：关于金宏气体股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函的回复（修订稿）（2022年年报数据更新版）",
+            "date": "2023-04-26",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-04-26/1216592872.PDF",
+            "digest": "cc80e2da446108d2e18f9d040fa328384879f786dbb2ab9fd46339bb3a6fce1e",
+            "page": 17,
+            "text": "设立中芯京城，投资76亿美元建造12寸晶圆及芯片封装厂，2020年项目分多期建设，其中一期项目建成后将达成每月约10万片12英寸晶圆产能。"
+          },
+          "via": "原图待补证 · 交叉查证 / 批量查证"
+        },
+        {
+          "row": 66,
+          "city": "深圳",
+          "site": "中芯深圳",
+          "field": "产能",
+          "scope": "规划",
+          "source": {
+            "code": "688106",
+            "issuer": "金宏气体",
+            "title": "金宏气体：金宏气体：关于金宏气体股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函的回复（修订稿）（2022年年报数据更新版）",
+            "date": "2023-04-26",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-04-26/1216592872.PDF",
+            "digest": "cc80e2da446108d2e18f9d040fa328384879f786dbb2ab9fd46339bb3a6fce1e",
+            "page": 17,
+            "text": "成立中芯深圳，投资23.5亿美元，规划12英寸生产线，重点生产28nm芯片，生产线建成之后，规划月产能为4万片；"
+          },
+          "via": "原图待补证 · 交叉查证 / 批量查证"
+        },
+        {
+          "row": 49,
+          "city": "上海",
+          "site": "中芯东方",
+          "field": "工艺",
+          "scope": "规划",
+          "source": {
+            "code": "688106",
+            "issuer": "金宏气体",
+            "title": "金宏气体：金宏气体：关于金宏气体股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函的回复（修订稿）（2022年年报数据更新版）",
+            "date": "2023-04-26",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-04-26/1216592872.PDF",
+            "digest": "cc80e2da446108d2e18f9d040fa328384879f786dbb2ab9fd46339bb3a6fce1e",
+            "page": 17,
+            "text": "2021年中芯东方在上海临港投资88.7亿美元建造12英寸28nm晶圆厂"
+          },
+          "via": "原图待补证 · 交叉查证 / 批量查证"
+        },
+        {
+          "row": 12,
+          "city": "大连",
+          "site": "SK海力士",
+          "field": "进度",
+          "scope": "在建",
+          "source": {
+            "code": "688106",
+            "issuer": "金宏气体",
+            "title": "金宏气体：金宏气体：关于金宏气体股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函的回复（修订稿）（2022年年报数据更新版）",
+            "date": "2023-04-26",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-04-26/1216592872.PDF",
+            "digest": "cc80e2da446108d2e18f9d040fa328384879f786dbb2ab9fd46339bb3a6fce1e",
+            "page": 18,
+            "text": "SK海力士在大连新建NAND闪存工厂，项目已于2022年开工"
+          },
+          "via": "原图待补证 · 交叉查证 / 批量查证"
+        },
+        {
+          "row": -1,
+          "city": "北京",
+          "site": "燕东科技",
+          "field": "产线",
+          "scope": "规划",
+          "source": {
+            "code": "688172",
+            "issuer": "燕东微",
+            "title": "燕东微：关于北京燕东微电子股份有限公司向特定对象发行股票申请文件的审核问询函的回复",
+            "date": "2025-05-14",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-05-14/1223537280.PDF",
+            "digest": "7de876ee730100ed76e3056f75632221d446d200ebc7f8b24f8ecd65e74b6aff",
+            "page": 25,
+            "text": "项目前次募投项目本次募投项目产线类型12英寸产线12英寸产线实施主体燕东微全资子公司燕东科技燕东微控股子公司北电集成"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": -1,
+          "city": "北京",
+          "site": "65nm12英寸生产线",
+          "field": "产能",
+          "scope": "实际产能",
+          "source": {
+            "code": "688172",
+            "issuer": "燕东微",
+            "title": "2024年年度报告",
+            "date": "2025-04-26",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223323327.PDF",
+            "digest": "18970d325f46d2d0770f1f6d6545ecb5160c54e5e1bb5fa7feb553a8e86dadf3",
+            "page": 17,
+            "text": "截至2024年底，规划月产能4万片的65nm12英寸生产线实现了量产，装机月产能突破3万片"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": 4,
+          "city": "北京",
+          "site": "赛微电子",
+          "field": "差异",
+          "scope": "待复查",
+          "source": {
+            "code": "300456",
+            "issuer": "赛微电子",
+            "title": "2021年年度报告",
+            "date": "2022-03-31",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-03-31/1212750252.PDF",
+            "digest": "f1dc1c1b427dff425299cccd0d72b9daead8ba1801fbc9d69695dea4b1348d19",
+            "page": 21,
+            "text": "在北京拥有一座处于建成运营初期、具备规模产能的MEMS晶圆工厂，内含一条8英寸产线；"
+          },
+          "via": "原图与披露对照"
+        },
+        {
+          "row": 7,
+          "city": "北京",
+          "site": "28nm12英寸生产线",
+          "field": "工艺",
+          "scope": "在建",
+          "source": {
+            "code": "688172",
+            "issuer": "燕东微",
+            "title": "2024年年度报告",
+            "date": "2025-04-26",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223323327.PDF",
+            "digest": "18970d325f46d2d0770f1f6d6545ecb5160c54e5e1bb5fa7feb553a8e86dadf3",
+            "page": 17,
+            "text": "在建的规划月产能为5万片的28nm12英寸生产线，产品主要面向显示驱动、数模混合、嵌入式MCU等领域，搭建28nm~55nmHV/MS/RF-CMOS等特色工艺平台"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": 7,
+          "city": "北京",
+          "site": "北电集成",
+          "field": "产线",
+          "scope": "规划",
+          "source": {
+            "code": "688172",
+            "issuer": "燕东微",
+            "title": "燕东微：关于北京燕东微电子股份有限公司向特定对象发行股票申请文件的审核问询函的回复",
+            "date": "2025-05-14",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-05-14/1223537280.PDF",
+            "digest": "7de876ee730100ed76e3056f75632221d446d200ebc7f8b24f8ecd65e74b6aff",
+            "page": 25,
+            "text": "项目前次募投项目本次募投项目产线类型12英寸产线12英寸产线实施主体燕东微全资子公司燕东科技燕东微控股子公司北电集成"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": 7,
+          "city": "北京",
+          "site": "北电集成",
+          "field": "工艺",
+          "scope": "规划",
+          "source": {
+            "code": "688172",
+            "issuer": "燕东微",
+            "title": "燕东微：关于北京燕东微电子股份有限公司向特定对象发行股票申请文件的审核问询函的回复",
+            "date": "2025-05-14",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-05-14/1223537280.PDF",
+            "digest": "7de876ee730100ed76e3056f75632221d446d200ebc7f8b24f8ecd65e74b6aff",
+            "page": 25,
+            "text": "项目前次募投项目本次募投项目产线类型12英寸产线12英寸产线实施主体燕东微全资子公司燕东科技燕东微控股子公司北电集成北京经济技术开发区经海四路51亦庄新城YZ00-0606街区0549地实施地点号块工艺节点90nm-65nm55nm-28nm"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": 49,
+          "city": "上海",
+          "site": "中芯东方",
+          "field": "产线",
+          "scope": "规划",
+          "source": {
+            "code": "688981",
+            "issuer": "中芯国际",
+            "title": "中芯国际：中芯国际2021年年度报告",
+            "date": "2022-03-31",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-03-31/1212750692.PDF",
+            "digest": "d7aade767dc7d5b74c39e26b459038fe77020ade02f8fc7874804df67ce9e779",
+            "page": 32,
+            "text": "中芯东方规划建设月产能为10万片的12英寸晶圆代工生产线项目"
+          },
+          "via": "原图待补证 · 交叉查证 / 批量查证"
+        },
+        {
+          "row": 49,
+          "city": "上海",
+          "site": "中芯东方",
+          "field": "产能",
+          "scope": "规划",
+          "source": {
+            "code": "688981",
+            "issuer": "中芯国际",
+            "title": "中芯国际：中芯国际2021年年度报告",
+            "date": "2022-03-31",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-03-31/1212750692.PDF",
+            "digest": "d7aade767dc7d5b74c39e26b459038fe77020ade02f8fc7874804df67ce9e779",
+            "page": 32,
+            "text": "中芯东方规划建设月产能为10万片的12英寸晶圆代工生产线项目"
+          },
+          "via": "原图待补证 · 交叉查证 / 批量查证"
+        },
+        {
+          "row": 49,
+          "city": "上海",
+          "site": "中芯东方",
+          "field": "工艺",
+          "scope": "规划",
+          "source": {
+            "code": "688981",
+            "issuer": "中芯国际",
+            "title": "中芯国际：中芯国际2021年年度报告",
+            "date": "2022-03-31",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-03-31/1212750692.PDF",
+            "digest": "d7aade767dc7d5b74c39e26b459038fe77020ade02f8fc7874804df67ce9e779",
+            "page": 32,
+            "text": "中芯东方规划建设月产能为10万片的12英寸晶圆代工生产线项目，聚焦于提供28纳米及以上技术节点的集成电路晶圆代工与技术服务。"
+          },
+          "via": "原图待补证 · 交叉查证 / 批量查证"
+        }
+      ],
+      "leads": [
+        {
+          "term": "北京长鑫二期",
+          "gap": "查无尘室工程对应的晶圆制造分期、生产地址和晶圆尺寸；工程进度不能替代产线投产证据。",
+          "source": {
+            "code": "000032",
+            "issuer": "深桑达Ａ",
+            "title": "深桑达Ａ：深桑达与中信建投关于深桑达申请向特定对象发行股票的第二轮审核问询函之回复",
+            "date": "2024-08-21",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-08-21/1220926006.PDF",
+            "digest": "a4093d7ab76e32ab25ef6648dec54f187bfc438c727aa8ba7d4397c48b73b3c5",
+            "page": 21,
+            "text": "城分公司为：土建工移交滞后；业主需求变作面移交更滞后长鑫集电（北京）存储北京长鑫二期无尘室PC否86,872.0060,678.93基本一致尚未达到合同约定"
+          }
+        },
+        {
+          "term": "三安集成",
+          "gap": "查小尺寸设备实际交付的前道工厂、生产地址及晶圆尺寸，不能从设备适用范围推定客户工艺。",
+          "source": {
+            "code": "688037",
+            "issuer": "芯源微",
+            "title": "芯源微：芯源微2024年年度报告",
+            "date": "2025-04-26",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223330378.PDF",
+            "digest": "cb7983bf3d49a50b3070ce6cf9651c9f2535cd834d3367328449633c9a787cca",
+            "page": 14,
+            "text": "）化合物等小尺寸设备公司化合物等小尺寸设备近年来已作为主流机型批量应用于三安集成、华灿光电、乾照光电、北京赛微等国内一线大厂，已经成为客户端的主力量产设"
+          }
+        },
+        {
+          "term": "广州奥松电子有限公司",
+          "gap": "查云骏路17号受让厂房是否实际用于晶圆制造，以及对应的产线尺寸和投产阶段。",
+          "source": {
+            "code": "002833",
+            "issuer": "弘亚数控",
+            "title": "弘亚数控：关于出售部分闲置房产的进展公告",
+            "date": "2017-12-23",
+            "url": "https://static.cninfo.com.cn/finalpage/2017-12-23/1204251357.PDF",
+            "digest": "8e6f06bc93ef065c21f3a7cb0d9ac1efb7c0143c8da2cf6e7b29e7a992265a4a",
+            "page": 1,
+            "text": "编第二栋房产”）分别作价人民币6,150万元、人民币2,600万元出售给广州奥松电子有限公司（以下简称“奥松有限”），交易价格参照广州市同类资产市场价格，并经双方协"
+          }
+        },
+        {
+          "term": "浙江创芯",
+          "gap": "缺可定位到单一晶圆厂的生产地址、晶圆尺寸及工艺节点；客户名单中的制程范围不能归给该厂。",
+          "source": {
+            "code": "688721",
+            "issuer": "龙图光罩",
+            "title": "龙图光罩：关于深圳市龙图光罩股份有限公司向特定对象发行股票申请文件的审核问询函的回复报告",
+            "date": "2026-05-28",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-05-28/1225334440.PDF",
+            "digest": "a93bb90baf19b0b39b1b375e962e140afca1856b14e43dca89e5cbec77a6722b",
+            "page": 32,
+            "text": "华润微、士兰微、积塔半导体、粤芯半导体、芯联集成、燕东微、比亚迪半导体、浙江创芯集成电路有限公司等大型晶圆厂建立了良好的合作关系，上述厂商覆盖了40nm"
+          }
+        },
+        {
+          "term": "青岛芯恩Fab-C项目",
+          "gap": "缺Fab-C的晶圆尺寸及与地图两条产线的对应关系；工艺废气处理设备交付验收不能证明晶圆厂投产。",
+          "source": {
+            "code": "603324",
+            "issuer": "盛剑科技",
+            "title": "盛剑科技：中汇会计师事务所（特殊普通合伙）关于上海证券交易所《关于上海盛剑科技股份有限公司向不特定对象发行可转换公司债券申请文件的审核问询函》有关财务问题回复的专项说明",
+            "date": "2025-04-30",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223416229.PDF",
+            "digest": "0719e8d7bccfdc470e47daa04fd23b96a5a44d61efe801d0079a196dd4039294",
+            "page": 60,
+            "text": "统收入占主营业务收入的比例由76.31%下降至65.40%。2022年，青岛芯恩Fab-C项目（工艺废气处理设备）集中在第三季度交付验收，使得第三季度销售收入较高，第"
+          }
+        },
+        {
+          "term": "武汉弘芯",
+          "gap": "反查环评、竣工验收及项目后续公告，核实厂址、分期和晶圆尺寸，并确认是否曾通线投片或已停建；工程付款条款不证明实际进度。",
+          "source": {
+            "code": "603929",
+            "issuer": "亚翔集成",
+            "title": "亚翔集成：关于上海证券交易所对公司2019年半年度报告的事后审核问询函的回复公告",
+            "date": "2019-08-21",
+            "url": "https://static.cninfo.com.cn/finalpage/2019-08-21/1206549109.PDF",
+            "digest": "502e44c72804ccec698fa1dbf0ea5ea353f2e38e7b0a28a6f97db6894c961c5b",
+            "page": 30,
+            "text": "0%结算2019年5月司款5%，保固款5%预付款20%，进度款60%，月武汉弘芯半导体制造有限公18,506.51结40天，验收款10%结算2019年5"
+          }
+        },
+        {
+          "term": "芯未半导体",
+          "gap": "反查生产项目环评，核实晶圆背面加工线的所在地及配套关系，确认是否还有前道晶圆制造产线。",
+          "source": {
+            "code": "301717",
+            "issuer": "超纯应材",
+            "title": "超纯应材：主承销商关于参与战略配售投资者的专项核查报告",
+            "date": "2026-07-30",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-07-30/1225447099.PDF",
+            "digest": "2a1a6a34cf9e1fb250c13c2cb94af6cf2baf1a908b129dccf69ed78d649b0876",
+            "page": 28,
+            "text": "先进封装厂商）、京东方（新型显示面板厂商）、海光信息（GPU芯片厂商）、芯未半导体（功率半导体厂商）、华虹宏力（晶圆制造厂商）等高能级项目。超纯应材在刻蚀"
+          }
+        },
+        {
+          "term": "立昂微",
+          "gap": "反查已建成的6英寸砷化镓射频芯片商业化产线的实际厂名及生产地址。",
+          "source": {
+            "code": "605358",
+            "issuer": "立昂微",
+            "title": "立昂微：立昂微2025年年度报告",
+            "date": "2026-04-28",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225214695.PDF",
+            "digest": "7c4465fc237dec0dd089dee31c643bb6e62a36e747540ec81b5054504d2983ff",
+            "page": 16,
+            "text": "杭州立昂微电子股份有限公司2025年年度报告片的自主可控。公司车规级产品比例不断提"
+          }
+        },
+        {
+          "term": "上海华虹宏力",
+          "gap": "反查65nmCMOS工艺许可所对应的12英寸特色工艺生产线厂名、建设地块及分期，不以被许可方名称判定厂址。",
+          "source": {
+            "code": "688347",
+            "issuer": "华虹公司",
+            "title": "华虹公司：华虹公司首次公开发行股票并在科创板上市招股说明书",
+            "date": "2023-07-31",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-07-31/1217423536.PDF",
+            "digest": "73df24358b918c7ad70010eba8f5a2f56ebbb9e938c961fdd8dffd01a7f76511",
+            "page": 128,
+            "text": "书之“附表六：集成电路布图设计专有权情况”。5、被授权使用的主要技术许可上海华虹宏力与上海集成签订《技术许可协议》，上海集成将65nmCMOS工艺技术以非独"
+          }
+        },
+        {
+          "term": "士兰集昕",
+          "gap": "反查杭州8吋集成电路芯片生产线的环评或排污许可证，确认实际生产厂址，并核对8吋线与12吋线是否同址。",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司2023年年度报告",
+            "date": "2024-04-09",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-04-09/1219536759.PDF",
+            "digest": "f4e8b2933a83338c3a4f80981af5be0247b7c5c7d3d06a90c37ec5a58d5d4cc6",
+            "page": 35,
+            "text": "造及封装技术）继续全力推动特殊工艺研发、制造平台的产能拓展。加快在杭州士兰集昕8吋集成电路芯片生产线上多个先进的电路工艺平台、MEMS产品工艺技术平台"
+          }
+        },
+        {
+          "term": "士兰明镓",
+          "gap": "反查厦门6吋SiC功率器件芯片量产线的环评或验收公示，确认所在区、园区及具体厂址。",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司2023年年度报告",
+            "date": "2024-04-09",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-04-09/1219536759.PDF",
+            "digest": "f4e8b2933a83338c3a4f80981af5be0247b7c5c7d3d06a90c37ec5a58d5d4cc6",
+            "page": 35,
+            "text": "进电源管理芯片工艺技术平台的研发，进一步实施提量和扩产项目。加快推进厦门士兰明镓6吋SiC功率器件芯片量产线的产能释放。规划新建一条8吋SiC功率器件芯"
+          }
+        },
+        {
+          "term": "士兰集华",
+          "gap": "反查12英寸高端模拟集成电路芯片生产线的环评建设地点，确认所在城市和项目地块。",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司2025年年度报告",
+            "date": "2026-04-25",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225189603.PDF",
+            "digest": "8c29d25c138de07da63886c790f3f03ab11402359bcb1d291defd36fe3f6c2d0",
+            "page": 37,
+            "text": "步提升车规级模拟集成电路和IGBT、MOSFET等功率芯片产能；加快推进士兰集华12英寸高端模拟集成电路芯片生产线建设；加快拓展杭州士兰集昕8吋集成电路"
+          }
+        },
+        {
+          "term": "中芯宁波",
+          "gap": "反查晶圆制造项目环评的建设地点和项目概况，确认厂区、晶圆尺寸及分期。",
+          "source": {
+            "code": "688037",
+            "issuer": "芯源微",
+            "title": "芯源微：芯源微2020年年度报告",
+            "date": "2021-03-20",
+            "url": "https://static.cninfo.com.cn/finalpage/2021-03-20/1209419262.PDF",
+            "digest": "d25faf6b9d69ab7855ee9db6735446b5073172413a21fd7c5c939f6056da1bd6",
+            "page": 16,
+            "text": "、华天科技、通富微电、晶方科技、华灿光电、乾照光电、澳洋顺昌、中芯绍兴、中芯宁波等国内一线大厂。报告期内，公司通过借鉴前道产品的先进设计理念和技术，对后"
+          }
+        },
+        {
+          "term": "捷捷微电",
+          "gap": "核对8英寸功率半导体器件芯片产业化建设项目的完整名称、建设地点和对应厂区。",
+          "source": {
+            "code": "300656",
+            "issuer": "民德电子",
+            "title": "民德电子：立信会计师事务所（特殊普通合伙）对关于深圳市民德电子科技股份有限公司申请向特定对象发行股票的审核问询函的回复",
+            "date": "2026-08-03",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-03/1225454414.PDF",
+            "digest": "400911e2307548775d184a989910e853e5b6a8f1be4cdb5f6b036162a20d7de3",
+            "page": 9,
+            "text": "导体器件芯片持续投入8英寸功率半导体器件芯片产业化建设项目，截至2025捷捷微电60万片产业化建年末累计投入5.04亿元，项目进度32.34%。设项目2"
+          }
+        },
+        {
+          "term": "Fab8-P3",
+          "gap": "反查厂房建设项目的地块、晶圆尺寸和分期，确认是否属于地图所列中芯南方厂区。",
+          "source": {
+            "code": "601133",
+            "issuer": "柏诚股份",
+            "title": "2025年年度报告",
+            "date": "2026-04-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-22/1225139173.PDF",
+            "digest": "ac7a40ce040bfe04a4462380bbaf05b7d684e521939f69be133b6045974bc061",
+            "page": 53,
+            "text": "方集成电路制造有69,113.3059,522.131,249.990是Fab8-P3厂房建设项目厂务电力系统工程限公司成都京东方第8.6代AMOLED生产线"
+          }
+        },
+        {
+          "term": "中科蓝讯",
+          "gap": "缺少晶圆代工企业名称及实际流片厂区；需反查供应商或流片披露，并与封测委外区分。",
+          "source": {
+            "code": "688332",
+            "issuer": "中科蓝讯",
+            "title": "2025年年度报告",
+            "date": "2026-04-09",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-09/1225086477.PDF",
+            "digest": "773d354834ad49b08692b15428e70c5bb6f9e3dd1a976e8db384a9a371c35d11",
+            "page": 34,
+            "text": "深圳市中科蓝讯科技股份有限公司2025年年度报告新增重要非主营业务情况□适用√不适用("
+          }
+        },
+        {
+          "term": "利普芯微",
+          "gap": "供应商披露未说明供货环节，需核实是否自有晶圆制造厂，并查找生产地址、产线尺寸和投产状态。",
+          "source": {
+            "code": "688332",
+            "issuer": "中科蓝讯",
+            "title": "2025年年度报告",
+            "date": "2026-04-09",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-09/1225086477.PDF",
+            "digest": "773d354834ad49b08692b15428e70c5bb6f9e3dd1a976e8db384a9a371c35d11",
+            "page": 60,
+            "text": "公司普冉半导体(上海)股份29,425.635.93否有限公司四川遂宁市利普芯微35,959.533.75否电子有限公司通富微电子股份有限45,928."
+          }
+        },
+        {
+          "term": "士兰集华公司",
+          "gap": "股权投资披露未说明是否对应独立晶圆制造项目，需查项目备案或环评，确认建设地点、产线尺寸和分期。",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司2025年年度报告",
+            "date": "2026-04-25",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225189603.PDF",
+            "digest": "8c29d25c138de07da63886c790f3f03ab11402359bcb1d291defd36fe3f6c2d0",
+            "page": 28,
+            "text": "况分析对外股权投资总体分析√适用□不适用报告期内，公司拟与其他方共同投资士兰集华公司（详见公司于2025年10月20日披露的相关公告，公告编号：临2025-"
+          }
+        },
+        {
+          "term": "士兰集昕公司",
+          "gap": "已知其为8吋芯片生产线二期项目实施主体，仍需核实实际生产城市、厂址、二期产能和投产状态。",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司关于前次募集资金使用情况报告的公告",
+            "date": "2023-03-31",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-03-31/1216272925.PDF",
+            "digest": "8b2aad6fd2bf49e56e1240a4c6780aef282884377639c9bb9feb124d00192122",
+            "page": 2,
+            "text": "子公司士兰集成公司、成都士兰公司，8吋芯片生产线二期项目实施主体为子公司士兰集昕公司，特色功率模块及功率器件封装测试生产线项目实施主体为孙公司集佳科技公司，"
+          }
+        },
+        {
+          "term": "士兰集成",
+          "gap": "查5吋、6吋产线是否同址、各自产能及工艺平台，并核对原始年报表格的产量列。",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司2023年年度报告",
+            "date": "2024-04-09",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-04-09/1219536759.PDF",
+            "digest": "f4e8b2933a83338c3a4f80981af5be0247b7c5c7d3d06a90c37ec5a58d5d4cc6",
+            "page": 17,
+            "text": "片产销量情况说明上表中的集成电路与器件5吋、6吋芯片产量、销量、库存量为士兰集成的数据；集成电路和分立器件8吋芯片产量、销量、库存量为士兰集昕的数据。发"
+          }
+        }
+      ],
+      "rejected": 11
+    },
+    {
+      "day": "2026-12-26",
+      "checks": [
+        {
+          "query": {
+            "via": "投产追查 · 长沙三安",
+            "issuer": "长沙三安",
+            "form": "排污许可",
+            "terms": [
+              "三安",
+              "长沙",
+              "生产地址",
+              "生产线",
+              "验收",
+              "排污许可",
+              "投产"
+            ],
+            "rows": [
+              26
+            ]
+          },
+          "index": "https://www.so.com/s#4d20b2b12bc021e3ed71579368b2bad2d443cf831a4bdf84aeb67508518c71a1",
+          "matches": 6,
+          "attempts": 5,
+          "failures": 3,
+          "documents": [
+            "dbbdb46117e1d6626e979d8def22224acd7fa3735cfde6c33eaf9b6578f4f38a"
+          ],
+          "pages": 1
+        },
+        {
+          "query": {
+            "via": "索引复查 · 广州",
+            "issuer": "",
+            "form": "增芯科技",
+            "terms": [
+              "增芯科技",
+              "广州",
+              "晶圆",
+              "投产",
+              "生产线",
+              "片/月",
+              "量产",
+              "英寸"
+            ],
+            "rows": [
+              62
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 33,
+          "attempts": 0,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "索引复查 · 广州",
+            "issuer": "",
+            "form": "芯粤能",
+            "terms": [
+              "芯粤能",
+              "广州",
+              "晶圆",
+              "投产",
+              "生产线",
+              "片/月",
+              "量产",
+              "英寸"
+            ],
+            "rows": [
+              63
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 30,
+          "attempts": 0,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "索引复查 · 深圳",
+            "issuer": "",
+            "form": "深圳深爱",
+            "terms": [
+              "深圳深爱",
+              "深圳",
+              "晶圆",
+              "投产",
+              "生产线",
+              "片/月",
+              "量产",
+              "英寸"
+            ],
+            "rows": [
+              68
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 19,
+          "attempts": 0,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "索引复查 · 东莞",
+            "issuer": "",
+            "form": "光茂科技",
+            "terms": [
+              "光茂科技",
+              "东莞",
+              "晶圆",
+              "投产",
+              "生产线",
+              "片/月",
+              "量产",
+              "英寸"
+            ],
+            "rows": [
+              74
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 37,
+          "attempts": 0,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "原图待补证 · 交叉查证",
+            "issuer": "",
+            "form": "批量查证",
+            "terms": [
+              "中芯北京",
+              "中芯北方",
+              "泰科天润",
+              "长鑫集电",
+              "永芯科技",
+              "海创微元",
+              "中芯天津",
+              "芯恩",
+              "芯恩",
+              "比亚迪半导体",
+              "德州仪器",
+              "华虹成都",
+              "万国",
+              "长江存储",
+              "楚兴技术",
+              "比亚迪",
+              "中车时代",
+              "福建晋华",
+              "联芯",
+              "台积电",
+              "长鑫一期",
+              "长鑫二期",
+              "晶合新线",
+              "SK海力士",
+              "中车时代",
+              "中芯上海",
+              "华虹宏力",
+              "台积电",
+              "积塔临港",
+              "积塔临港",
+              "新进芯",
+              "新微",
+              "长鑫闳科",
+              "富芯",
+              "芯联集成",
+              "比亚迪",
+              "旺荣",
+              "奥松电子",
+              "增芯科技",
+              "芯粤能",
+              "深圳深爱",
+              "基本半导体",
+              "光茂科技",
+              "英诺赛科"
+            ],
+            "rows": [
+              0,
+              1,
+              5,
+              6,
+              8,
+              9,
+              10,
+              13,
+              14,
+              15,
+              18,
+              19,
+              21,
+              23,
+              25,
+              27,
+              28,
+              29,
+              30,
+              34,
+              35,
+              36,
+              37,
+              38,
+              41,
+              42,
+              44,
+              46,
+              47,
+              51,
+              52,
+              53,
+              54,
+              55,
+              57,
+              58,
+              59,
+              61,
+              62,
+              63,
+              68,
+              70,
+              74,
+              75
+            ]
+          },
+          "index": "collection#20d80ce0104dced52607fcaa72e2a2686b0903007413493816646163e26830cb",
+          "matches": 1200,
+          "attempts": 0,
+          "failures": 8,
+          "documents": [],
+          "pages": 0,
+          "learning": {
+            "inspection": {
+              "coverage": [
+                [
+                  32,
+                  0
+                ],
+                [
+                  46,
+                  0
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  28,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  26,
+                  0
+                ],
+                [
+                  17,
+                  0
+                ],
+                [
+                  17,
+                  0
+                ],
+                [
+                  11,
+                  0
+                ],
+                [
+                  55,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  44,
+                  0
+                ],
+                [
+                  85,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  89,
+                  0
+                ],
+                [
+                  12,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  98,
+                  0
+                ],
+                [
+                  164,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  59,
+                  0
+                ],
+                [
+                  12,
+                  0
+                ],
+                [
+                  30,
+                  0
+                ],
+                [
+                  137,
+                  0
+                ],
+                [
+                  164,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  63,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  9,
+                  0
+                ],
+                [
+                  578,
+                  0
+                ],
+                [
+                  89,
+                  0
+                ],
+                [
+                  19,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  5,
+                  0
+                ],
+                [
+                  14,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  6,
+                  0
+                ]
+              ],
+              "originals": 248,
+              "selected": 0,
+              "sample": 26,
+              "pages": [],
+              "search": [
+                "合肥睿力集成电路有限公司",
+                "合肥晶合集成电路股份有限公司",
+                "上海积塔半导体有限公司",
+                "上海新进芯微电子有限公司",
+                "长鑫闳科集成电路（上海）有限公司",
+                "广州奥松电子股份有限公司",
+                "深圳市深爱半导体有限公司",
+                "深圳基本半导体股份有限公司"
+              ],
+              "diagnosis": "上轮取回64页，仅4项有证据，另有14次读取失败。零页不等于无项目，可能是简称漏检、附件未取回或厂址混检。优先按法人补查零页项，区分环评规划、许可范围和实际投产。"
+            },
+            "task": {
+              "owner": "MoonFind",
+              "id": "198f5ce9c478c05d5ff92d4ee40485182bceb8e18b1db9f0890f58723980914f",
+              "gap": "按法人、厂址、期次和批复分别归档，复核双栏串读、跨页表头及附件漏采。沿供应商和工程项目补查漏列厂区；用环评核对地址、工艺和设计产能，用分期验收及运营披露区分试产、量产和实际产能，不把供货或获批当作投产。",
+              "query": {
+                "kind": "批量查证",
+                "subject": "中国大陆晶圆制造厂",
+                "issuer": "",
+                "topic": "核实各厂址、产线、产能、制造工艺和实际投产阶段。沿上下游补查未列厂区和新线，不研究商业机会。",
+                "terms": [
+                  "中芯北京",
+                  "中芯北方",
+                  "泰科天润",
+                  "长鑫集电",
+                  "永芯科技",
+                  "海创微元",
+                  "中芯天津",
+                  "芯恩",
+                  "芯恩",
+                  "比亚迪半导体",
+                  "德州仪器",
+                  "华虹成都",
+                  "万国",
+                  "长江存储",
+                  "楚兴技术",
+                  "比亚迪",
+                  "中车时代",
+                  "福建晋华",
+                  "联芯",
+                  "台积电",
+                  "长鑫一期",
+                  "长鑫二期",
+                  "晶合新线",
+                  "SK海力士",
+                  "中车时代",
+                  "中芯上海",
+                  "华虹宏力",
+                  "台积电",
+                  "积塔临港",
+                  "积塔临港",
+                  "新进芯",
+                  "新微",
+                  "长鑫闳科",
+                  "富芯",
+                  "芯联集成",
+                  "比亚迪",
+                  "旺荣",
+                  "奥松电子",
+                  "增芯科技",
+                  "芯粤能",
+                  "深圳深爱",
+                  "基本半导体",
+                  "光茂科技",
+                  "英诺赛科"
+                ]
+              },
+              "baseline": 0,
+              "expected": 6,
+              "expand": [
+                "建设地点",
+                "主要生产设备",
+                "设计产能",
+                "实际产能"
+              ],
+              "context": 6,
+              "query_more": "晶圆 环评 验收 设备招标",
+              "rescan": true
+            },
+            "history": [
+              {
+                "action": "复用",
+                "reason": "复核已安装的读取和自检策略",
+                "revision": "6f3e56c1ab0de90e1e040822a37f590718bd7377788f55a369b22fa7eaf31d1b",
+                "passed": 10,
+                "verified": false,
+                "accepted": false,
+                "gain": 0,
+                "recovered": 0,
+                "repairs": 0,
+                "linked": 0
+              },
+              {
+                "action": "修订",
+                "reason": "正常采集优先按 API 公告标题筛选项目资料，不用文件名或其他元数据代替标题。PDF 补查片数单位、前道工序、厂务工程和设备搬入等线索，避免仅因出现企业名就命中。独立复核只检查 MISS，以工序和工程线索交叉补判，不把供货、获批或设备进场视为投产。只合并单条记录内的断行，避免串接无关摘录。保留旧版十个回归样例，新增 PDF 正反例；未验证盲测命中数。",
+                "revision": "570489d28184e47a478f9186543860ecc00e056884b33ca7ad8a9d368288deeb",
+                "passed": 14,
+                "verified": false,
+                "accepted": false,
+                "gain": 0,
+                "recovered": 0,
+                "repairs": 0,
+                "linked": 0
+              },
+              {
+                "action": "修订",
+                "reason": "本版优先补足 PDF 漏读：提问词或企业名不单独构成命中，还需厂址、产线、产能、工艺或建设阶段线索；没有企业名时，也可凭前道工艺与规模、厂房等线索入选。API 只查标题和摘要类字段，不用附件名补足证据，优先返回项目类记录，再返回原文和其他有实质线索的 API。独立的 audit 跳过 HIT，额外复核 MISS 中的工程进度线索；入选只表示值得补采，不等于已经投产。保留旧版回归，盲测命中数尚未验证。",
+                "revision": "4068f7b84004aec1e1f8953f2400def2c833761a110e6b46db49b4e3eda74ea4",
+                "passed": 18,
+                "verified": false,
+                "accepted": false,
+                "gain": 0,
+                "recovered": 0,
+                "repairs": 0,
+                "linked": 0
+              },
+              {
+                "action": "修订",
+                "reason": "扩大 PDF 正文的识别范围：即使没有厂名，也可用前道工序、产线尺寸、片数单位和厂务工程等相互印证的线索筛选。API 仅从公告标题和正文类字段取信号，优先返回可行性、方案和项目资料，不把附件名当标题。独立自检只复核 MISS，并补查只露出工程进度的片段。保留旧版回归并新增用例；盲测命中数尚未验证。",
+                "revision": "3a7dca6886a69422beab209aa5020c27a67eb92de84753c03ced3595cfb31707",
+                "passed": 20,
+                "verified": false,
+                "accepted": false,
+                "gain": 0,
+                "recovered": 0,
+                "repairs": 0,
+                "linked": 0
+              }
+            ],
+            "collector": null,
+            "trials": [
+              {
+                "kind": "环保验收",
+                "query": "合肥睿力集成电路有限公司",
+                "rows": 0
+              },
+              {
+                "kind": "环评",
+                "query": "合肥晶合集成电路股份有限公司",
+                "rows": 0
+              },
+              {
+                "kind": "排污许可",
+                "query": "上海积塔半导体有限公司",
+                "rows": 0
+              },
+              {
+                "kind": "排污许可",
+                "query": "上海新进芯微电子有限公司",
+                "rows": 0
+              },
+              {
+                "kind": "环评",
+                "query": "长鑫闳科集成电路（上海）有限公司",
+                "rows": 0
+              },
+              {
+                "kind": "环保验收",
+                "query": "广州奥松电子股份有限公司",
+                "rows": 0
+              },
+              {
+                "kind": "排污许可",
+                "query": "深圳市深爱半导体有限公司",
+                "rows": 0
+              },
+              {
+                "kind": "环评",
+                "query": "深圳基本半导体股份有限公司",
+                "rows": 0
+              }
+            ],
+            "error": "抽取净命中 0，人为漏选复测净命中 0，目标 6。仍有盲点的资料类型 [\"[PDF]\",\"[PDF]\",\"[PDF]\",\"[PDF]\",\"[PDF]\",\"[PDF]\"]。诊断应找回遗漏并排除干扰。"
+          }
+        },
+        {
+          "query": {
+            "via": "选址复读 · 株洲中车时代",
+            "issuer": "株洲中车时代",
+            "form": "环评",
+            "terms": [
+              "中车时代",
+              "株洲",
+              "建设地点",
+              "厂址",
+              "位于",
+              "厂区",
+              "建设规模",
+              "生产线"
+            ],
+            "rows": [
+              28
+            ]
+          },
+          "index": "https://www.so.com/s#75b76d3f1e12aa5671a8c3c75986f1a4019f6d7cfb9467a8ca8a920104263468",
+          "matches": 8,
+          "attempts": 4,
+          "failures": 1,
+          "documents": [
+            "418dfc1f21dba906f64df3650edd097e6a7305e4156c88b6158ce634cb9649f7",
+            "5e81111454bd93bf96e40909ac30dc0dd6c338225754f9a0bfdafed204a74a13",
+            "e86bb509249eca7cc24cdef3d5cdc276ebbe5b7ea7e5336a3b8db1e4523b8382"
+          ],
+          "pages": 3
+        },
+        {
+          "query": {
+            "via": "选址复读 · 南京台积电",
+            "issuer": "南京台积电",
+            "form": "环评",
+            "terms": [
+              "台积电",
+              "南京",
+              "建设地点",
+              "厂址",
+              "位于",
+              "厂区",
+              "建设规模",
+              "生产线"
+            ],
+            "rows": [
+              34
+            ]
+          },
+          "index": "https://www.so.com/s#efbcc77e3c8b35bc09f2653db86fd45a6cf4b0f03e5733da3eb218ea7cad3986",
+          "matches": 6,
+          "attempts": 5,
+          "failures": 2,
+          "documents": [
+            "950d2e79ff44a8dbc6784a71736557502d201dd0ab1d0f603f3a0dbe2b96fbdc",
+            "c6da4a887dd27cb55d1cc796d5b2619592b358576b98866cf96512c1e8963f9b"
+          ],
+          "pages": 2
+        },
+        {
+          "query": {
+            "via": "环评 · 上海中芯东方",
+            "issuer": "上海中芯东方",
+            "form": "环评",
+            "terms": [
+              "中芯东方",
+              "上海",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              49
+            ]
+          },
+          "index": "https://www.so.com/s#fc33ddd8bd19c3e22c73575f05b6ce503cafb0ebb473a519b25e5283e6261790",
+          "matches": 5,
+          "attempts": 5,
+          "failures": 0,
+          "documents": [
+            "c69b37bedfe0f0e723acfe0fbfd4c462e2ccbbea0f6704fa4d6f01b01bfc172f"
+          ],
+          "pages": 1
+        },
+        {
+          "query": {
+            "via": "环评 · 北京中芯京城",
+            "issuer": "北京中芯京城",
+            "form": "环评",
+            "terms": [
+              "中芯京城",
+              "北京",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              2
+            ]
+          },
+          "index": "https://www.so.com/s#",
+          "matches": 0,
+          "attempts": 0,
+          "failures": 1,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "环评 · 大连SK海力士",
+            "issuer": "大连SK海力士",
+            "form": "环评",
+            "terms": [
+              "SK海力士",
+              "大连",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              12
+            ]
+          },
+          "index": "https://www.so.com/s#",
+          "matches": 0,
+          "attempts": 0,
+          "failures": 1,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "环评 · 上海格科微",
+            "issuer": "上海格科微",
+            "form": "环评",
+            "terms": [
+              "格科微",
+              "上海",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              50
+            ]
+          },
+          "index": "https://www.so.com/s#",
+          "matches": 0,
+          "attempts": 0,
+          "failures": 1,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "环评 · 深圳鹏芯微",
+            "issuer": "深圳鹏芯微",
+            "form": "环评",
+            "terms": [
+              "鹏芯微",
+              "深圳",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              73
+            ]
+          },
+          "index": "https://www.so.com/s#",
+          "matches": 0,
+          "attempts": 0,
+          "failures": 1,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "环评 · 合肥晶合新线",
+            "issuer": "合肥晶合新线",
+            "form": "环评",
+            "terms": [
+              "晶合新线",
+              "合肥",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              37
+            ]
+          },
+          "index": "https://www.so.com/s#",
+          "matches": 0,
+          "attempts": 0,
+          "failures": 1,
+          "documents": [],
+          "pages": 0
+        }
+      ],
+      "facts": [
+        {
+          "row": 49,
+          "city": "上海",
+          "site": "中芯国际临港12英寸晶圆代工生产线项目（一期）",
+          "field": "厂址",
+          "scope": "规划",
+          "source": {
+            "code": "web-www.lingang.gov.cn",
+            "issuer": "www.lingang.gov.cn",
+            "title": "首页 - 中国（上海）自由贸易试验区临港新片区管理委员会",
+            "date": "",
+            "url": "https://www.lingang.gov.cn/html/website/lg/index/government/gonggaogongshi/guihuagongshi/1883346289701220354.html",
+            "digest": "c69b37bedfe0f0e723acfe0fbfd4c462e2ccbbea0f6704fa4d6f01b01bfc172f",
+            "page": 1,
+            "text": "关于中芯国际临港12英寸晶圆代工生产线项目（一期）方案调整公示的说明依据上海市建设工程设计方案规划公示的规定，现对临港新片区XXCY-05单元控制性详细规划02街坊的项目设计方案调整将进行公示，敬请关注。一、公示内容：1、建设项目地址：位于书院镇，四至范围：东至Y5路，南至东大公路，西至规划路，北至定武路。",
+            "kind": "环评"
+          },
+          "via": "环评 · 上海中芯东方 / 环评"
+        },
+        {
+          "row": 49,
+          "city": "上海",
+          "site": "中芯国际临港12英寸晶圆代工生产线项目（一期）",
+          "field": "产线",
+          "scope": "规划",
+          "source": {
+            "code": "web-www.lingang.gov.cn",
+            "issuer": "www.lingang.gov.cn",
+            "title": "首页 - 中国（上海）自由贸易试验区临港新片区管理委员会",
+            "date": "",
+            "url": "https://www.lingang.gov.cn/html/website/lg/index/government/gonggaogongshi/guihuagongshi/1883346289701220354.html",
+            "digest": "c69b37bedfe0f0e723acfe0fbfd4c462e2ccbbea0f6704fa4d6f01b01bfc172f",
+            "page": 1,
+            "text": "2、项目名称：中芯国际临港12英寸晶圆代工生产线项目（一期）",
+            "kind": "环评"
+          },
+          "via": "环评 · 上海中芯东方 / 环评"
+        }
+      ],
+      "leads": [
+        {
+          "term": "湖南盛元半导体",
+          "gap": "反查云霞大道671号已建厂房的原项目环评和验收，确认是否曾有晶圆制造线；拟租用该厂房的云霞基地项目不属于晶圆制造。",
+          "source": {
+            "code": "web-zzjk.zhuzhou.gov.cn",
+            "issuer": "zzjk.zhuzhou.gov.cn",
+            "title": "株洲中车时代电气股份有限公司绿能分公司云霞基地建设 项目环境影响报告表审批前公示-株洲经开区、云龙示范区",
+            "date": "",
+            "url": "https://zzjk.zhuzhou.gov.cn/c11912/20260818/i2520885.html",
+            "digest": "418dfc1f21dba906f64df3650edd097e6a7305e4156c88b6158ce634cb9649f7",
+            "page": 1,
+            "text": "983万元租赁位于湖南省株洲市石峰区龙头铺街道龙头社区云霞大道671号的湖南盛元半导体有限公司已建厂房建设株洲中车时代电气股份有限公司绿能分公司云霞基地项目，",
+            "kind": "环评"
+          }
+        },
+        {
+          "term": "湖南三安半导体产业园",
+          "gap": "查器件晶圆制造项目的分期环评和投产披露，确认所述建成投产对应的厂址、晶圆尺寸和具体产线。",
+          "source": {
+            "code": "web-xzspj.changsha.gov.cn",
+            "issuer": "xzspj.changsha.gov.cn",
+            "title": "长沙市行政审批服务局：聚力“五好”园区建设 助力先进制造业发展-工作动态",
+            "date": "",
+            "url": "https://xzspj.changsha.gov.cn/zfxxgk/fdzdgknr/qtfdxx/gzdt1/202209/t20220908_10793101.html",
+            "digest": "dbbdb46117e1d6626e979d8def22224acd7fa3735cfde6c33eaf9b6578f4f38a",
+            "page": 1,
+            "text": "共同组成的综合服务“帮代办”团队，让精细化服务渗透项目推进全过程。为助力湖南三安半导体产业园实现“年内开工、年内竣工、年内投产、年内达效”，长沙高新区贴心建立三安办",
+            "kind": "排污许可"
+          }
+        },
+        {
+          "term": "株洲中车时代电气",
+          "gap": "查8英寸IGBT晶圆线的环评或验收，核对实际生产地址和分期；无损检测设备公示不能证明制造中心A1栋是晶圆厂。",
+          "source": {
+            "code": "web-sthjt.hunan.gov.cn",
+            "issuer": "sthjt.hunan.gov.cn",
+            "title": "株洲中车时代电气股份有限公司核技术利用扩建项目环境影响报告表拟审批公示 - 湖南省生态环境厅",
+            "date": "",
+            "url": "https://sthjt.hunan.gov.cn/sthjt/xxgk/xzgs/fsxm/hfshp/spyjgk_1/202402/t20240218_32861800.html",
+            "digest": "e86bb509249eca7cc24cdef3d5cdc276ebbe5b7ea7e5336a3b8db1e4523b8382",
+            "page": 1,
+            "text": "株洲中车时代电气股份有限公司核技术利用扩建项目环境影响报告表拟审批公示-湖南省生态环境厅",
+            "kind": "环评"
+          }
+        }
+      ],
+      "rejected": 0
+    },
+    {
+      "day": "2026-12-26",
+      "checks": [
+        {
+          "query": {
+            "via": "附件复查 · 上海中芯东方",
+            "issuer": "上海中芯东方",
+            "form": "环评",
+            "terms": [
+              "中芯东方",
+              "上海",
+              "建设内容",
+              "实际建设",
+              "生产规模",
+              "生产工艺",
+              "产能",
+              "投产"
+            ],
+            "rows": [
+              49
+            ]
+          },
+          "index": "https://www.so.com/s#fc33ddd8bd19c3e22c73575f05b6ce503cafb0ebb473a519b25e5283e6261790",
+          "matches": 5,
+          "attempts": 5,
+          "failures": 0,
+          "documents": [
+            "c69b37bedfe0f0e723acfe0fbfd4c462e2ccbbea0f6704fa4d6f01b01bfc172f"
+          ],
+          "pages": 1
+        },
+        {
+          "query": {
+            "via": "投产追查 · 上海中芯东方",
+            "issuer": "上海中芯东方",
+            "form": "环保验收",
+            "terms": [
+              "中芯东方",
+              "上海",
+              "生产地址",
+              "生产线",
+              "验收",
+              "排污许可",
+              "投产"
+            ],
+            "rows": [
+              49
+            ]
+          },
+          "index": "https://www.so.com/s#",
+          "matches": 0,
+          "attempts": 0,
+          "failures": 1,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "已读文档 · 对照项目进度",
+            "issuer": "",
+            "form": "投产复查",
+            "terms": [
+              "中芯东方"
+            ],
+            "rows": [
+              49
+            ]
+          },
+          "index": "archive#6aaf24c7b2a03f0ad970f2b20e5e95513541696b5384fec4a84a0209e4a1471c",
+          "matches": 1,
+          "attempts": 248,
+          "failures": 0,
+          "documents": [
+            "7aff276a71f5e19d8baf356c863a00b06e039bbb56cd18176466be05527c7f9a"
+          ],
+          "pages": 1
+        },
+        {
+          "query": {
+            "via": "原图待补证 · 交叉查证",
+            "issuer": "",
+            "form": "批量查证",
+            "terms": [
+              "中芯北京",
+              "中芯北方",
+              "泰科天润",
+              "长鑫集电",
+              "永芯科技",
+              "海创微元",
+              "中芯天津",
+              "芯恩",
+              "芯恩",
+              "比亚迪半导体",
+              "德州仪器",
+              "华虹成都",
+              "万国",
+              "长江存储",
+              "楚兴技术",
+              "比亚迪",
+              "中车时代",
+              "福建晋华",
+              "联芯",
+              "台积电",
+              "长鑫一期",
+              "长鑫二期",
+              "晶合新线",
+              "SK海力士",
+              "中车时代",
+              "中芯上海",
+              "华虹宏力",
+              "台积电",
+              "积塔临港",
+              "积塔临港",
+              "新进芯",
+              "新微",
+              "长鑫闳科",
+              "富芯",
+              "芯联集成",
+              "比亚迪",
+              "旺荣",
+              "奥松电子",
+              "增芯科技",
+              "芯粤能",
+              "深圳深爱",
+              "基本半导体",
+              "光茂科技",
+              "英诺赛科"
+            ],
+            "rows": [
+              0,
+              1,
+              5,
+              6,
+              8,
+              9,
+              10,
+              13,
+              14,
+              15,
+              18,
+              19,
+              21,
+              23,
+              25,
+              27,
+              28,
+              29,
+              30,
+              34,
+              35,
+              36,
+              37,
+              38,
+              41,
+              42,
+              44,
+              46,
+              47,
+              51,
+              52,
+              53,
+              54,
+              55,
+              57,
+              58,
+              59,
+              61,
+              62,
+              63,
+              68,
+              70,
+              74,
+              75
+            ]
+          },
+          "index": "collection#0b13aca97415d5bd3c84d1b67d6321cb97e1e227a701980f349d4a59a494d91b",
+          "matches": 1235,
+          "attempts": 2,
+          "failures": 9,
+          "documents": [
+            "a979a5f67056086dcb1b2dc256596f7566ec3390494c829eb7fdec3b4b8e834c",
+            "b53dbe2ea6b093daa667a32fa871d69752e7d4e73964bcebf8a3496eae18e6f8",
+            "234ef6617e9715ed0f798cbbf0a7d5652fd752b372ceaa89f562858063b9c334",
+            "fa4adf9eacd8d908f1735231c22ed0a70e4019c0a50e77759b34454d4f6a32f9",
+            "00e2a9eb380d0fc6cbdfc034889d62058bf23bb325979c9c9f540f8100963f8e",
+            "a805309d3e9b9706c8df879e11e491fbbf7c7aabcccaf30926206857b81dca6d",
+            "502e44c72804ccec698fa1dbf0ea5ea353f2e38e7b0a28a6f97db6894c961c5b",
+            "fbe73b3a85f948a82534203cff1fbef3be73fd99933e446216838f0e13d9c8fa",
+            "860749089953e06c160f0aa76e251a84b9cc92279aa894cd020cad7479672a58",
+            "73df24358b918c7ad70010eba8f5a2f56ebbb9e938c961fdd8dffd01a7f76511",
+            "67db4b1f67fcc58a1aa102a98473682f7d36106a0742d9a7c62e60693812c7de",
+            "b80abe3825b323dd50e31d4d7a01626a1db5a99d90192a6853c908262970d8d4",
+            "eb0d0dc904ca06403cf7f012bd37a16c1ae28f53e95f11ad200c3c346f850929",
+            "65fc9df4311329938b7bbd29daf55f332ce2b7e5e258be88e8e1f46826f84585",
+            "cb7983bf3d49a50b3070ce6cf9651c9f2535cd834d3367328449633c9a787cca",
+            "7e1a476cf612d96c75ac91a92b88f237de156b23116b1f5da1d2eba00025e90f",
+            "d2cb846cbce33374c567dd9a9e9b69f99a0151addd7ee162b12b275fc42941b3",
+            "ac7a40ce040bfe04a4462380bbaf05b7d684e521939f69be133b6045974bc061",
+            "7de876ee730100ed76e3056f75632221d446d200ebc7f8b24f8ecd65e74b6aff",
+            "6015337a810e3100ba28c05fc85ca4af876422fefcefecdb88cf0a8217a73aeb",
+            "17e0515608a75396f244e2bfe6b86381ea70646c070e5eff4ef6f2b206736644",
+            "e205e80e3f689674616e440ca738032cfc2071367e622b18c2b16ece058e66a8",
+            "8f6be5ff685b8f4d1c6c7b86c297d1a13211f8e205297c724a20aa69f00c4c13",
+            "1edbf412a811ba8bf3cc484dd5e10b596cd4eb9d0e2494b72fb97df80f5d5600",
+            "9cade67e6480300df1e9eea89a12e65a21b3ea9459bbcde195996b752aae0934",
+            "d7aade767dc7d5b74c39e26b459038fe77020ade02f8fc7874804df67ce9e779",
+            "10d883ddf1999b20994ddf916b6c52d975f38c3189070bc5e401611e61b2545e",
+            "f081ed46a1e9c08fc4f27cf3b00c442cd2293f3688aa595400c04af3add11909",
+            "233cf1dd1e676be67ea28f5c6b02b7a0393866ef531e6d05be9e3112829839bb",
+            "80a03cb4f1829f978c8092c762fd2c372efb564786cac6391282c0888405ee9d",
+            "cbac2213691f766ed9af2ca29d4c096719f42afbab9765fdd9ccd1668c27a840",
+            "98b281f51617fb611222df8f830723627dde17e800d01b5a296ae171111c888e",
+            "917e4ac2519f2365184902420158ceb2f9c0d36a70c3cfde9b60c5eb5bcffcf7",
+            "7aff276a71f5e19d8baf356c863a00b06e039bbb56cd18176466be05527c7f9a",
+            "d25faf6b9d69ab7855ee9db6735446b5073172413a21fd7c5c939f6056da1bd6",
+            "b68430fd7168fd7baf2094d58a78ac828b3449dc3dbced19cb1bf373fe980ef5",
+            "796679bf657f3b634453408e228186d653a7587ff3fa385c2af730b9514e1fef",
+            "dc65a0962f017f9219de8c992a24ff7cd42155e7c4c2838c1e31072afccfe679",
+            "b16fd990283b17e32f834c418956478d6420fdba6caf6a2189c3a455c49def63",
+            "ab7021ec2f2b016334b4d13c9e13afc8e8647943d4e95270f4744dcb3e41cbc9",
+            "d67f5d03a88ceca5e38b667b1800cefc926f6adb054c11685c394696e5d5ce5d",
+            "0bf146aa4bc9e0572e925119ff347d94afa99f00b9cbee595a323ea66f1af4a7",
+            "099fb3241cd5ef9066e1ed6971a8964b588ca813ee3efa6005ca241931ae81b7",
+            "9b06dffd21437be99fb7e9f952d01d174ffe063ddd3d2de243403be8ee84b2be",
+            "eb2a8e57bed62813491cea5de6a224f62caba25ba72c5fbde42c65e253e8e98a",
+            "08964326cec0e51e9b0cf2c48771829ca8de4d98ef878cdfceebeb68f029d3a2",
+            "a256d88d7a17180775fab12cac7a32a824a9fa427a02c94b8556a2d2ff061bee",
+            "3955c915e72602e6ccc337539d7c90ca5ae31e88d93d356195c6a86012e42232",
+            "763f6c027078acd4c5f362dfd7d7e1a40f1721d97a5452e8082703a703bcfa7b",
+            "18970d325f46d2d0770f1f6d6545ecb5160c54e5e1bb5fa7feb553a8e86dadf3"
+          ],
+          "pages": 63,
+          "learning": {
+            "inspection": {
+              "coverage": [
+                [
+                  32,
+                  8
+                ],
+                [
+                  46,
+                  6
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  28,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  26,
+                  6
+                ],
+                [
+                  17,
+                  5
+                ],
+                [
+                  17,
+                  5
+                ],
+                [
+                  11,
+                  0
+                ],
+                [
+                  56,
+                  6
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  46,
+                  6
+                ],
+                [
+                  85,
+                  8
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  91,
+                  6
+                ],
+                [
+                  12,
+                  5
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  98,
+                  6
+                ],
+                [
+                  169,
+                  8
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  60,
+                  5
+                ],
+                [
+                  12,
+                  5
+                ],
+                [
+                  30,
+                  8
+                ],
+                [
+                  137,
+                  6
+                ],
+                [
+                  169,
+                  8
+                ],
+                [
+                  0,
+                  5
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  63,
+                  2
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  14,
+                  1
+                ],
+                [
+                  578,
+                  7
+                ],
+                [
+                  91,
+                  6
+                ],
+                [
+                  19,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  5,
+                  0
+                ],
+                [
+                  14,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  6,
+                  0
+                ]
+              ],
+              "originals": 250,
+              "selected": 187,
+              "sample": 34,
+              "pages": [
+                "a979a5f67056086dcb1b2dc256596f7566ec3390494c829eb7fdec3b4b8e834c:81",
+                "b53dbe2ea6b093daa667a32fa871d69752e7d4e73964bcebf8a3496eae18e6f8:11",
+                "234ef6617e9715ed0f798cbbf0a7d5652fd752b372ceaa89f562858063b9c334:5",
+                "fa4adf9eacd8d908f1735231c22ed0a70e4019c0a50e77759b34454d4f6a32f9:6",
+                "00e2a9eb380d0fc6cbdfc034889d62058bf23bb325979c9c9f540f8100963f8e:7",
+                "a805309d3e9b9706c8df879e11e491fbbf7c7aabcccaf30926206857b81dca6d:50",
+                "502e44c72804ccec698fa1dbf0ea5ea353f2e38e7b0a28a6f97db6894c961c5b:17",
+                "fbe73b3a85f948a82534203cff1fbef3be73fd99933e446216838f0e13d9c8fa:5",
+                "860749089953e06c160f0aa76e251a84b9cc92279aa894cd020cad7479672a58:5",
+                "73df24358b918c7ad70010eba8f5a2f56ebbb9e938c961fdd8dffd01a7f76511:129",
+                "67db4b1f67fcc58a1aa102a98473682f7d36106a0742d9a7c62e60693812c7de:94",
+                "00e2a9eb380d0fc6cbdfc034889d62058bf23bb325979c9c9f540f8100963f8e:5",
+                "b80abe3825b323dd50e31d4d7a01626a1db5a99d90192a6853c908262970d8d4:4",
+                "eb0d0dc904ca06403cf7f012bd37a16c1ae28f53e95f11ad200c3c346f850929:3",
+                "65fc9df4311329938b7bbd29daf55f332ce2b7e5e258be88e8e1f46826f84585:5",
+                "cb7983bf3d49a50b3070ce6cf9651c9f2535cd834d3367328449633c9a787cca:6",
+                "7e1a476cf612d96c75ac91a92b88f237de156b23116b1f5da1d2eba00025e90f:5",
+                "d2cb846cbce33374c567dd9a9e9b69f99a0151addd7ee162b12b275fc42941b3:60",
+                "ac7a40ce040bfe04a4462380bbaf05b7d684e521939f69be133b6045974bc061:5",
+                "7de876ee730100ed76e3056f75632221d446d200ebc7f8b24f8ecd65e74b6aff:34",
+                "6015337a810e3100ba28c05fc85ca4af876422fefcefecdb88cf0a8217a73aeb:13",
+                "17e0515608a75396f244e2bfe6b86381ea70646c070e5eff4ef6f2b206736644:15",
+                "e205e80e3f689674616e440ca738032cfc2071367e622b18c2b16ece058e66a8:5",
+                "8f6be5ff685b8f4d1c6c7b86c297d1a13211f8e205297c724a20aa69f00c4c13:4",
+                "1edbf412a811ba8bf3cc484dd5e10b596cd4eb9d0e2494b72fb97df80f5d5600:5",
+                "17e0515608a75396f244e2bfe6b86381ea70646c070e5eff4ef6f2b206736644:5",
+                "9cade67e6480300df1e9eea89a12e65a21b3ea9459bbcde195996b752aae0934:15",
+                "d7aade767dc7d5b74c39e26b459038fe77020ade02f8fc7874804df67ce9e779:5",
+                "10d883ddf1999b20994ddf916b6c52d975f38c3189070bc5e401611e61b2545e:5",
+                "f081ed46a1e9c08fc4f27cf3b00c442cd2293f3688aa595400c04af3add11909:4",
+                "233cf1dd1e676be67ea28f5c6b02b7a0393866ef531e6d05be9e3112829839bb:24",
+                "80a03cb4f1829f978c8092c762fd2c372efb564786cac6391282c0888405ee9d:11",
+                "cbac2213691f766ed9af2ca29d4c096719f42afbab9765fdd9ccd1668c27a840:5",
+                "98b281f51617fb611222df8f830723627dde17e800d01b5a296ae171111c888e:4",
+                "917e4ac2519f2365184902420158ceb2f9c0d36a70c3cfde9b60c5eb5bcffcf7:6",
+                "b53dbe2ea6b093daa667a32fa871d69752e7d4e73964bcebf8a3496eae18e6f8:14",
+                "6015337a810e3100ba28c05fc85ca4af876422fefcefecdb88cf0a8217a73aeb:15",
+                "17e0515608a75396f244e2bfe6b86381ea70646c070e5eff4ef6f2b206736644:28",
+                "7aff276a71f5e19d8baf356c863a00b06e039bbb56cd18176466be05527c7f9a:5",
+                "d25faf6b9d69ab7855ee9db6735446b5073172413a21fd7c5c939f6056da1bd6:5",
+                "73df24358b918c7ad70010eba8f5a2f56ebbb9e938c961fdd8dffd01a7f76511:10",
+                "233cf1dd1e676be67ea28f5c6b02b7a0393866ef531e6d05be9e3112829839bb:56",
+                "80a03cb4f1829f978c8092c762fd2c372efb564786cac6391282c0888405ee9d:14",
+                "b68430fd7168fd7baf2094d58a78ac828b3449dc3dbced19cb1bf373fe980ef5:5",
+                "796679bf657f3b634453408e228186d653a7587ff3fa385c2af730b9514e1fef:5",
+                "dc65a0962f017f9219de8c992a24ff7cd42155e7c4c2838c1e31072afccfe679:4",
+                "17e0515608a75396f244e2bfe6b86381ea70646c070e5eff4ef6f2b206736644:48",
+                "b16fd990283b17e32f834c418956478d6420fdba6caf6a2189c3a455c49def63:15",
+                "a979a5f67056086dcb1b2dc256596f7566ec3390494c829eb7fdec3b4b8e834c:5",
+                "ab7021ec2f2b016334b4d13c9e13afc8e8647943d4e95270f4744dcb3e41cbc9:5",
+                "d67f5d03a88ceca5e38b667b1800cefc926f6adb054c11685c394696e5d5ce5d:10",
+                "233cf1dd1e676be67ea28f5c6b02b7a0393866ef531e6d05be9e3112829839bb:58",
+                "0bf146aa4bc9e0572e925119ff347d94afa99f00b9cbee595a323ea66f1af4a7:19",
+                "099fb3241cd5ef9066e1ed6971a8964b588ca813ee3efa6005ca241931ae81b7:5",
+                "fa4adf9eacd8d908f1735231c22ed0a70e4019c0a50e77759b34454d4f6a32f9:5",
+                "9b06dffd21437be99fb7e9f952d01d174ffe063ddd3d2de243403be8ee84b2be:3",
+                "eb2a8e57bed62813491cea5de6a224f62caba25ba72c5fbde42c65e253e8e98a:5",
+                "08964326cec0e51e9b0cf2c48771829ca8de4d98ef878cdfceebeb68f029d3a2:4",
+                "17e0515608a75396f244e2bfe6b86381ea70646c070e5eff4ef6f2b206736644:59",
+                "a256d88d7a17180775fab12cac7a32a824a9fa427a02c94b8556a2d2ff061bee:5",
+                "3955c915e72602e6ccc337539d7c90ca5ae31e88d93d356195c6a86012e42232:4",
+                "233cf1dd1e676be67ea28f5c6b02b7a0393866ef531e6d05be9e3112829839bb:24",
+                "763f6c027078acd4c5f362dfd7d7e1a40f1721d97a5452e8082703a703bcfa7b:18",
+                "18970d325f46d2d0770f1f6d6545ecb5160c54e5e1bb5fa7feb553a8e86dadf3:5"
+              ],
+              "search": [
+                "长鑫存储技术有限公司",
+                "12英寸晶圆制造二厂",
+                "特色工艺生产线项目",
+                "上海新进半导体制造有限公司",
+                "长鑫存储上海研发中心",
+                "奥松半导体",
+                "深圳市深爱半导体股份有限公司",
+                "深圳基本半导体有限公司"
+              ],
+              "diagnosis": "上轮8次读取失败，未取回正文；青岛芯恩和上海积塔临港各有重复条目。简称、分期名与申报名称可能不一致；零页不等于无项目，环评也不能证明已投产。"
+            },
+            "task": {
+              "owner": "MoonFind",
+              "id": "a3e4f1c4f83b794fe856d31ae2188a5f1e2955bd383796ba216a677b8e023eb3",
+              "gap": "防止PDF串栏将承包商、厂区和不同批复错配；按表头与跨页续表回核，检查公告索引能否打开正文及附件。用环评、排污许可、竣工验收和运营披露交叉核对厂址、产线、工艺与产能，区分设计产能、试生产和实际量产，不把配套工程当作投产。",
+              "query": {
+                "kind": "批量查证",
+                "subject": "中国大陆晶圆制造厂",
+                "issuer": "",
+                "topic": "核实各厂址、产线、产能、制造工艺和实际投产阶段。沿上下游补查未列厂区和新线，不研究商业机会。",
+                "terms": [
+                  "中芯北京",
+                  "中芯北方",
+                  "泰科天润",
+                  "长鑫集电",
+                  "永芯科技",
+                  "海创微元",
+                  "中芯天津",
+                  "芯恩",
+                  "芯恩",
+                  "比亚迪半导体",
+                  "德州仪器",
+                  "华虹成都",
+                  "万国",
+                  "长江存储",
+                  "楚兴技术",
+                  "比亚迪",
+                  "中车时代",
+                  "福建晋华",
+                  "联芯",
+                  "台积电",
+                  "长鑫一期",
+                  "长鑫二期",
+                  "晶合新线",
+                  "SK海力士",
+                  "中车时代",
+                  "中芯上海",
+                  "华虹宏力",
+                  "台积电",
+                  "积塔临港",
+                  "积塔临港",
+                  "新进芯",
+                  "新微",
+                  "长鑫闳科",
+                  "富芯",
+                  "芯联集成",
+                  "比亚迪",
+                  "旺荣",
+                  "奥松电子",
+                  "增芯科技",
+                  "芯粤能",
+                  "深圳深爱",
+                  "基本半导体",
+                  "光茂科技",
+                  "英诺赛科"
+                ]
+              },
+              "baseline": 0,
+              "expected": 6,
+              "expand": [
+                "建设地点",
+                "主要生产设备",
+                "设计产能",
+                "实际投产"
+              ],
+              "context": 6,
+              "query_more": "晶圆制造 环评 竣工验收",
+              "rescan": true
+            },
+            "history": [
+              {
+                "action": "复用",
+                "reason": "复核已安装的读取和自检策略",
+                "revision": "6f3e56c1ab0de90e1e040822a37f590718bd7377788f55a369b22fa7eaf31d1b",
+                "passed": 10,
+                "verified": true,
+                "accepted": true,
+                "gain": 1,
+                "recovered": 1,
+                "repairs": 0,
+                "linked": 2,
+                "diagnosis": {
+                  "取材": {
+                    "漏选": {
+                      "年报释义用于主体消歧检索": 1,
+                      "供应商工程表定位扩建项目原件": 1,
+                      "采购披露表定位分期配套工程原件": 1,
+                      "排污许可清单区分厂区证照": 1,
+                      "半年报索引补查设备及投产进度": 1
+                    },
+                    "误选": {}
+                  },
+                  "模拟漏读": {
+                    "漏选": {
+                      "年报释义用于主体消歧检索": 1,
+                      "供应商工程表定位扩建项目原件": 1,
+                      "采购披露表定位分期配套工程原件": 1,
+                      "排污许可清单区分厂区证照": 1,
+                      "半年报索引补查设备及投产进度": 1
+                    },
+                    "误选": {}
+                  }
+                }
+              },
+              {
+                "action": "修订",
+                "reason": "保留项目公告、原文和审核回复的筛选顺序，补收五类追查入口：报告释义、供应商扩建工程表、分期配套采购、厂区排污证照和半年报索引。API 只读取标题、摘要和链接字段；独立诊断只追回有相关信号的 MISS，跳过 HIT。入选仅表示值得回查原件，不代表确认厂址、产能或投产。",
+                "revision": "1b275290bd842268b6c7dba58fee69aaad28fd1ff55f6c62a48e79cdf9f99736",
+                "passed": 12,
+                "verified": true,
+                "accepted": true,
+                "gain": 3,
+                "recovered": 3,
+                "repairs": 0,
+                "linked": 10,
+                "diagnosis": {
+                  "取材": {
+                    "漏选": {
+                      "供应商工程表定位扩建项目原件": 1,
+                      "采购披露表定位分期配套工程原件": 1,
+                      "半年报索引补查设备及投产进度": 1
+                    },
+                    "误选": {}
+                  },
+                  "模拟漏读": {
+                    "漏选": {
+                      "供应商工程表定位扩建项目原件": 1,
+                      "采购披露表定位分期配套工程原件": 1,
+                      "半年报索引补查设备及投产进度": 1
+                    },
+                    "误选": {}
+                  }
+                }
+              },
+              {
+                "action": "修订",
+                "reason": "补查供应商工程表中的扩建条目、采购表中的分期配套工程，以及由公告标题、发行人、正文预览或附件定位的半年报入口。工程表和报告索引只作为回查线索，不据此确认厂址、产能或投产。诊断独立筛查 MISS，跳过 HIT；文件名不参与公告分类。",
+                "error": "Failure: research/datasets/moonbit_reader.mbt:102:5-107:6@vectie/moonfind FAILED: Error: [4086]\n   ╭─[ /private./collect.mbt:3:3 ]\n   │\n 3 │   s.replace_all(old=\" \",new=\"\").replace_all(old=\"\n   │   ───────────────────────┬───────────────────────  \n   │                          ╰───────────────────────── The labels new~ are required by this function, but not supplied.\n───╯\nError: [4139]\n   ╭─[ /private./collect.mbt:3:3 ]\n   │\n 3 │   s.replace_all(old=\" \",new=\"\").replace_all(old=\"\n   │   ───────────────────────┬───────────────────────  \n   │                          ╰───────────────────────── This expression has type String, its value cannot be implicitly ignored (hint: use `ignore(...)` or `let _ = ...` to explicitly ignore it).\n───╯\nError: [3001]\n   ╭─[ /private./collect.mbt:3:50 ]\n   │\n 3 │   s.replace_all(old=\" \",new=\"\").replace_all(old=\"\n   │                                                  │ \n   │                                                  ╰─ Lexing error: (unterminated string literal)\n───╯\nError: [3002]\n   ╭─[ /private./collect.mbt:3:50 ]\n   │\n 3 │   s.replace_all(old=\" \",new=\"\").replace_all(old=\"\n   │                                                  │ \n   │                                                  ╰─ Unexpected line break here, missing `,` or `)` at the end of this line.\n───╯\nError: [3002]\n   ╭─[ /private./collect.mbt:4:8 ]\n   │\n 4 │ \",new=\"\").replace_all(old=\"\n   │        ──────────┬─────────  \n   │                  ╰─────────── Parse error, unexpected token string, you m"
+              },
+              {
+                "action": "修订",
+                "reason": "修复换行转义，避免源码字符串被截断。API 只用标题和正文类字段判断相关性，文件名不参与匹配。正常采集优先选项目资料和直接原文；独立复核只补采 MISS，将释义、许可清单和配套工程视为追查入口，不当作投产证据。",
+                "revision": "3eb3fd0a4eb379a6bbd74db1af81a7814b4d46458b3ef1a5f3aee021e4ce623d",
+                "passed": 14,
+                "verified": true,
+                "accepted": false,
+                "gain": 3,
+                "recovered": 3,
+                "repairs": 0,
+                "linked": 10,
+                "diagnosis": {
+                  "取材": {
+                    "漏选": {
+                      "供应商工程表定位扩建项目原件": 1,
+                      "采购披露表定位分期配套工程原件": 1,
+                      "半年报索引补查设备及投产进度": 1
+                    },
+                    "误选": {}
+                  },
+                  "模拟漏读": {
+                    "漏选": {
+                      "供应商工程表定位扩建项目原件": 1,
+                      "采购披露表定位分期配套工程原件": 1,
+                      "半年报索引补查设备及投产进度": 1
+                    },
+                    "误选": {}
+                  }
+                }
+              }
+            ],
+            "collector": {
+              "revision": "1b275290bd842268b6c7dba58fee69aaad28fd1ff55f6c62a48e79cdf9f99736",
+              "language": "MoonBit",
+              "passed": 12,
+              "verified": true,
+              "program": {
+                "code": [
+                  "fn has(s : String, ks : Array[String]) -> Bool { ks.any(k => s.contains(k)) }",
+                  "fn norm(line : String) -> String { let s = line.replace_all(old=\" \",new=\"\")",
+                  "  s.replace_all(old=\"　\",new=\"\").replace_all(old=\"\\n\",new=\"\").replace_all(old=\"\\r\",new=\"\").replace_all(old=\"\\t\",new=\"\").replace_all(old=\"\\\\n\",new=\"\").replace_all(old=\"<p>\",new=\"\").replace_all(old=\"<br>\",new=\"\").replace_all(old=\"<br/>\",new=\"\").replace_all(old=\"［\",new=\"[\").replace_all(old=\"］\",new=\"]\").replace_all(old=\"ＡＰＩ\",new=\"api\").replace_all(old=\"ａｐｉ\",new=\"api\").replace_all(old=\"／\",new=\"/\").replace_all(old=\"：\",new=\":\").replace_all(old=\"＂\",new=\"\\\"\").replace_all(old=\"&quot;\",new=\"\\\"\").to_lower() }",
+                  "fn field(s : String, ks : Array[String]) -> String { let mut p = \"\"; let mut hit = false; for x in s.split(\"\\\"\") { let q = x.to_string(); if hit { return q }; hit = q == \":\" && ks.any(k => p == k); p = q.replace_all(old=\"_\",new=\"\").replace_all(old=\"-\",new=\"\") }; \"\" }",
+                  "fn fab(s : String, ts : Array[String]) -> Bool { has(s,[\"晶圆\",\"晶圓\",\"晶园\",\"晶元\",\"集成电路\",\"wafer\",\"碳化硅\",\"存储器\",\"存储技术\"]) || ts.any(k => { let w = norm(k); w != \"\" && s.contains(w) }) }",
+                  "fn e(s : String) -> Bool { has(s,[\"厂址\",\"厂区\",\"建设地点\",\"产线\",\"生产线\",\"片/月\",\"月产\",\"设计产能\",\"生产规模\",\"工艺节点\",\"纳米\",\"试产\",\"试生产\",\"投产\",\"量产\",\"扩产\",\"环评\",\"验收\"]) }",
+                  "fn d(s : String) -> Bool { has(s,[\"可行性\",\"方案\",\"项目\",\"批复\",\"环评\",\"验收\",\"技改\",\"扩建\"]) }",
+                  "fn l(s : String) -> Bool { has(s,[\"厂务\",\"无尘室\",\"洁净室\",\"输变电\",\"fullscal\"]) }",
+                  "fn q(s : String) -> Bool { has(s,[\"问询\",\"反馈\",\"招股\",\"核查意见\"]) }",
+                  "fn g(s : String) -> Bool { let mut n = 0; let mut seen = false; for x in s.split(\"指\") { let v = x.to_string(); if seen && v.contains(\"公司\") && !has(v,[\"指标\",\"指定\"]) && !v.has_prefix(\"标\") && !v.has_prefix(\"定\") { n += 1 }; seen = true }; n >= 2 || (s.contains(\"释义\") && n == 1) }",
+                  "fn clue(s : String) -> Bool { g(s) || (has(s,[\"排污许可\",\"排汚许可\"]) && has(s,[\"证号\",\"编号\",\"有效期\",\"厂区\",\"清单\",\"发证\",\"单位名称\"])) || (s.contains(\"重点排污单位\") && has(s,[\"下属\",\"子公司\",\"清单\"])) || (has(s,[\"扩建\",\"扩产\"]) && has(s,[\"供应商\",\"工程名称\",\"项目名称\",\"承包\",\"合同金额\"])) || (s.contains(\"工程\") && s.contains(\"账龄\") && has(s,[\"项目）\",\"项目)\"])) || (s.contains(\"配套\") && has(s,[\"采购\",\"合同\"]) && has(s,[\"一期\",\"二期\",\"三期\",\"分期\"])) }",
+                  "fn b(t : String) -> Bool { has(t,[\"年度报告\",\"年报\",\"年報\",\"利润分配\",\"回购\",\"股权激励\",\"董事换届\"]) }",
+                  "fn report(s : String, t : String, v : String, ts : Array[String]) -> Bool { if has(t,[\"半年度报告\",\"半年报\"]) { g(v) || e(v) || (v.contains(\"设备\") && has(v,[\"搬入\",\"安装\",\"调试\",\"到货\"])) || (fab(t,ts) && !has(t,[\"摘要\",\"更正\",\"提示\"]) && field(s,[\"adjuncturl\",\"attachmenturl\",\"pdfurl\",\"downloadurl\",\"url\"]) != \"\") } else { has(t,[\"年度报告\",\"年报\",\"年報\"]) && g(v) } }",
+                  "fn audit(s : String, t : String, v : String, ts : Array[String]) -> Bool { s.has_prefix(\"miss[\") && fab(t + v,ts) && (if s.has_prefix(\"miss[api]\") { t != \"\" && (report(s,t,v,ts) || (!b(t) && (clue(v) || ((d(t) || e(t)) && fab(t,ts)) || ((d(t) || q(t)) && (e(t + v) || l(v) || d(v))) || (fab(v,ts) && d(v) && e(v))))) } else { e(v) || l(v) || clue(v) }) }",
+                  "fn collect(rows : Array[String], terms : Array[String], links : Bool, depth : Int) -> Array[Int] {",
+                  "  let out : Array[Int] = []; let n = if links { 1 } else { 4 }; for r in 0..<n { for i, line in rows { let s = norm(line); let a = s.has_prefix(\"[api]\") || s.has_prefix(\"miss[api]\")",
+                  "    let t = if a { field(s,[\"announcementtitle\",\"announcementname\",\"title\",\"noticetitle\",\"noticename\",\"documenttitle\",\"doctitle\",\"公告标题\",\"公告名称\",\"标题\"]) } else { \"\" }",
+                  "    let v = if a { field(s,[\"preview\",\"summary\",\"snippet\",\"abstract\",\"excerpt\",\"description\",\"content\",\"text\",\"摘要\",\"正文\"]) } else { s }",
+                  "    if links { if audit(s,t,v,terms) { out.push(i) }; continue }; let w = t + v; if !fab(w,terms) || (a && t == \"\") { continue }",
+                  "    let p = if !a { if e(v) { 1 } else if clue(v) { 3 } else { -1 } } else if !b(t) && !q(t) && (d(t) || e(t)) && (fab(t,terms) || e(v)) { 0 } else if !b(t) && q(t) && (e(w) || l(v) || d(v)) { 2 } else if report(s,t,v,terms) || (!b(t) && clue(v)) { 3 } else { -1 }; if p == r { out.push(i) } } }; out }"
+                ],
+                "tests": [
+                  {
+                    "html": "<p>[PDF] 采购披露表：晶 圆厂二期配套工程，采购内容为洁净动力站施工。</p>",
+                    "expect": "二期配套工程"
+                  },
+                  {
+                    "html": "<p>[PDF] 晶圆厂客户应收账龄表：某工程公司，余额120万元。</p>",
+                    "expect": ""
+                  },
+                  {
+                    "html": "<p>[表格] 虚构样例：北湾厂二期　12英寸晶 圆产线，月产4万片，处于试产阶段。</p>",
+                    "expect": "月产4万片，处于试产阶段"
+                  },
+                  {
+                    "html": "<p>[API] {\"noticeTitle\":\"晶圆制造二期项目可行性研究报告\",\"summary\":\"拟建生产线\"}</p>",
+                    "expect": "晶圆制造二期项目可行性研究报告"
+                  },
+                  {
+                    "html": "<p>[OCR] 西河厂 8 吋晶园线已投产，设计产能为３万片／月。</p>",
+                    "expect": "西河厂 8 吋晶园线已投产"
+                  },
+                  {
+                    "html": "<p>[API] {\"announcementTitle\":\"董事换届公告\",\"preview\":\"晶圆项目可行性研究报告\"}</p>",
+                    "expect": ""
+                  },
+                  {
+                    "html": "<p>[PDF] 主要子公司分析：某集成电路制造企业的总资产、营业收入及净利润。</p>",
+                    "expect": ""
+                  },
+                  {
+                    "html": "<p>[PDF] 无关文本</p>",
+                    "expect": ""
+                  },
+                  {
+                    "html": "<p>［ＡＰＩ］ {&quot;notice_title&quot;:&quot;碳化硅晶圆产线扩建方案&quot;,&quot;summary&quot;:&quot;尚未开工&quot;}</p>",
+                    "expect": "碳化硅晶圆产线扩建方案"
+                  },
+                  {
+                    "html": "<p>[API] {\"announcementTitle\":\"办公楼改造项目方案\",\"fileName\":\"晶圆制造厂月产能验收.pdf\",\"summary\":\"更换办公楼照明\"}</p>",
+                    "expect": ""
+                  },
+                  {
+                    "html": "<p>[API] {\"document_title\":\"第二轮审核问询回复\",\"excerpt\":\"存储技术基地Ｆ区：晶 圆制造项目洁净室工程\"}</p>",
+                    "expect": "晶 圆制造项目洁净室工程"
+                  },
+                  {
+                    "html": "<p>[API] {\"notice_name\":\"第二轮审核反馈回复\",\"fileName\":\"晶圆制造项目.pdf\",\"description\":\"按规定组织竣工环保验收\"}</p>",
+                    "expect": ""
+                  }
+                ]
+              }
+            },
+            "trials": [
+              {
+                "kind": "环保验收",
+                "query": "长鑫存储技术有限公司",
+                "rows": 0
+              },
+              {
+                "kind": "环评",
+                "query": "12英寸晶圆制造二厂",
+                "rows": 0
+              },
+              {
+                "kind": "环保验收",
+                "query": "特色工艺生产线项目",
+                "rows": 0
+              },
+              {
+                "kind": "排污许可",
+                "query": "上海新进半导体制造有限公司",
+                "rows": 0
+              },
+              {
+                "url": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+                "status": "已查接口",
+                "rows": 36,
+                "query": "长鑫存储上海研发中心",
+                "digest": "90fad2868d7d6616c30c472d211e66fdad7279d215077cddf5b91bfa147159f1"
+              },
+              {
+                "kind": "环评",
+                "query": "奥松半导体",
+                "rows": 0
+              },
+              {
+                "kind": "排污许可",
+                "query": "深圳市深爱半导体股份有限公司",
+                "rows": 0
+              },
+              {
+                "url": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+                "status": "接口读取失败",
+                "rows": 0,
+                "query": "深圳基本半导体有限公司",
+                "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              }
+            ],
+            "error": ""
+          }
+        },
+        {
+          "query": {
+            "via": "已读文档 · 生产地点",
+            "issuer": "",
+            "form": "厂址复查",
+            "terms": [
+              "晶圆厂",
+              "英寸",
+              "晶圆制造",
+              "芯片制造",
+              "功率半导体",
+              "晶圆代工",
+              "8吋",
+              "12吋"
+            ],
+            "rows": []
+          },
+          "index": "archive#0b13aca97415d5bd3c84d1b67d6321cb97e1e227a701980f349d4a59a494d91b",
+          "matches": 122,
+          "attempts": 250,
+          "failures": 0,
+          "documents": [
+            "096146e62cd30f978b436cfc5ec9b216f09443bc73740f69cb6a51733b812575",
+            "0ef70bbe6013650c936ee9d7745358b8cde9412aa5bcd1ccec2075b23d5fe1f6",
+            "7de876ee730100ed76e3056f75632221d446d200ebc7f8b24f8ecd65e74b6aff",
+            "17e0515608a75396f244e2bfe6b86381ea70646c070e5eff4ef6f2b206736644",
+            "6015337a810e3100ba28c05fc85ca4af876422fefcefecdb88cf0a8217a73aeb",
+            "55f2bdac72e843dd621d57d8a0c4395b69abcd97fddea20148333d0e3def545e",
+            "a93bb90baf19b0b39b1b375e962e140afca1856b14e43dca89e5cbec77a6722b",
+            "8c29d25c138de07da63886c790f3f03ab11402359bcb1d291defd36fe3f6c2d0",
+            "f4e8b2933a83338c3a4f80981af5be0247b7c5c7d3d06a90c37ec5a58d5d4cc6",
+            "89234bc88ed5406c6aecf253f380c8e11e7191801540676efba8b08d1c7782d6",
+            "b65216bed62f542b1ad573db655174b120498d21641ccbd05af3c06793ef2f8a",
+            "400911e2307548775d184a989910e853e5b6a8f1be4cdb5f6b036162a20d7de3",
+            "d25faf6b9d69ab7855ee9db6735446b5073172413a21fd7c5c939f6056da1bd6",
+            "18970d325f46d2d0770f1f6d6545ecb5160c54e5e1bb5fa7feb553a8e86dadf3",
+            "98b281f51617fb611222df8f830723627dde17e800d01b5a296ae171111c888e",
+            "b68430fd7168fd7baf2094d58a78ac828b3449dc3dbced19cb1bf373fe980ef5",
+            "ac7a40ce040bfe04a4462380bbaf05b7d684e521939f69be133b6045974bc061",
+            "f1dc1c1b427dff425299cccd0d72b9daead8ba1801fbc9d69695dea4b1348d19"
+          ],
+          "pages": 52
+        },
+        {
+          "query": {
+            "via": "上游 · 西安奕材 → 晶合集成",
+            "issuer": "688783",
+            "form": "年度报告",
+            "terms": [
+              "晶合集成",
+              "晶圆厂",
+              "晶圆制造",
+              "代工",
+              "产线",
+              "万片",
+              "投产"
+            ],
+            "rows": []
+          },
+          "index": "https://np-anotice-stock.eastmoney.com/api/security/ann",
+          "matches": 1,
+          "attempts": 1,
+          "failures": 0,
+          "documents": [
+            "00e2a9eb380d0fc6cbdfc034889d62058bf23bb325979c9c9f540f8100963f8e"
+          ],
+          "pages": 9
+        },
+        {
+          "query": {
+            "via": "上游 · 华海诚科 → 扬杰科技",
+            "issuer": "688535",
+            "form": "年度报告",
+            "terms": [
+              "扬杰科技",
+              "晶圆厂",
+              "晶圆制造",
+              "代工",
+              "产线",
+              "万片",
+              "投产"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+          "matches": 3,
+          "attempts": 2,
+          "failures": 0,
+          "documents": [
+            "8b159d835ae5e595766a2f4048d6710491abfcd4e711bf12e4bf6d095ba8ac34",
+            "76f7b025fa0e257a173da5b16dbb9cff7d12d2a4e056df9a11ada8890356cdfa"
+          ],
+          "pages": 16
+        },
+        {
+          "query": {
+            "via": "下游 · 华润微 → 必易微",
+            "issuer": "688045",
+            "form": "年度报告",
+            "terms": [
+              "华润微",
+              "晶圆厂",
+              "晶圆制造",
+              "代工",
+              "产线",
+              "万片",
+              "投产"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+          "matches": 1,
+          "attempts": 1,
+          "failures": 0,
+          "documents": [
+            "f0df00a1868837cc9a8814b7fbe16b1e0ac77a75ec3d98e38d25f2023586a30e"
+          ],
+          "pages": 7
+        },
+        {
+          "query": {
+            "via": "下游 · 晶合集成 → 天德钰",
+            "issuer": "688252",
+            "form": "年度报告",
+            "terms": [
+              "晶合集成",
+              "晶圆厂",
+              "晶圆制造",
+              "代工",
+              "产线",
+              "万片",
+              "投产"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+          "matches": 4,
+          "attempts": 3,
+          "failures": 2,
+          "documents": [
+            "42278cf2f1774ef5e2d5245ef6d2e2c30d7c3fbf0f362ee4d3273a4a0bddaa32"
+          ],
+          "pages": 4
+        },
+        {
+          "query": {
+            "via": "追读 · 芯源微 → 中芯宁波",
+            "issuer": "",
+            "form": "中芯宁波",
+            "terms": [
+              "中芯宁波",
+              "晶圆",
+              "生产线",
+              "万片",
+              "产能",
+              "投产",
+              "工艺",
+              "厂区"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 29,
+          "attempts": 3,
+          "failures": 1,
+          "documents": [
+            "bd27379f67a3cfb9d34a9dbafbeb3091157816ca189ea45c0a3f7dcc8804fd0d"
+          ],
+          "pages": 4
+        },
+        {
+          "query": {
+            "via": "追读 · 中科蓝讯 → 利普芯微",
+            "issuer": "",
+            "form": "利普芯微",
+            "terms": [
+              "利普芯微",
+              "晶圆",
+              "生产线",
+              "万片",
+              "产能",
+              "投产",
+              "工艺",
+              "厂区"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 39,
+          "attempts": 3,
+          "failures": 1,
+          "documents": [
+            "4e8de321817e18891957bcd760eac4dd42b40210a7bac4e48c4b1f4f0750d16c"
+          ],
+          "pages": 2
+        },
+        {
+          "query": {
+            "via": "追读 · 兴福电子 → 长鑫科技集团",
+            "issuer": "",
+            "form": "长鑫科技集团",
+            "terms": [
+              "长鑫科技集团",
+              "晶圆",
+              "生产线",
+              "万片",
+              "产能",
+              "投产",
+              "工艺",
+              "厂区"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 29,
+          "attempts": 1,
+          "failures": 0,
+          "documents": [
+            "b53dbe2ea6b093daa667a32fa871d69752e7d4e73964bcebf8a3496eae18e6f8"
+          ],
+          "pages": 9
+        },
+        {
+          "query": {
+            "via": "追读 · 中科蓝讯 → 中科蓝讯",
+            "issuer": "",
+            "form": "中科蓝讯",
+            "terms": [
+              "中科蓝讯",
+              "晶圆",
+              "生产线",
+              "万片",
+              "产能",
+              "投产",
+              "工艺",
+              "厂区"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 40,
+          "attempts": 2,
+          "failures": 1,
+          "documents": [
+            "63c51421f37284eab755ab45a7168450250486850a9fd55d708297dc411cf607"
+          ],
+          "pages": 2
+        },
+        {
+          "query": {
+            "via": "追读 · 中巨芯 → 华虹半导体制造（无锡）",
+            "issuer": "",
+            "form": "华虹半导体制造（无锡）",
+            "terms": [
+              "华虹半导体制造（无锡）",
+              "晶圆",
+              "生产线",
+              "万片",
+              "产能",
+              "投产",
+              "工艺",
+              "厂区"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 0,
+          "attempts": 0,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "追读 · 中微公司 → 中芯国际集成电路制造（上海）",
+            "issuer": "",
+            "form": "中芯国际集成电路制造（上海）",
+            "terms": [
+              "中芯国际集成电路制造（上海）",
+              "晶圆",
+              "生产线",
+              "万片",
+              "产能",
+              "投产",
+              "工艺",
+              "厂区"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 0,
+          "attempts": 0,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "环评 · 北京中芯北方",
+            "issuer": "北京中芯北方",
+            "form": "环评",
+            "terms": [
+              "中芯北方",
+              "北京",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              1
+            ]
+          },
+          "index": "https://www.so.com/s#",
+          "matches": 0,
+          "attempts": 0,
+          "failures": 1,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "环评 · 北京泰科天润",
+            "issuer": "北京泰科天润",
+            "form": "环评",
+            "terms": [
+              "泰科天润",
+              "北京",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              5
+            ]
+          },
+          "index": "https://www.so.com/s#",
+          "matches": 0,
+          "attempts": 0,
+          "failures": 1,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "环评 · 北京长鑫集电",
+            "issuer": "北京长鑫集电",
+            "form": "环评",
+            "terms": [
+              "长鑫集电",
+              "北京",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              6
+            ]
+          },
+          "index": "https://www.so.com/s#",
+          "matches": 0,
+          "attempts": 0,
+          "failures": 1,
+          "documents": [],
+          "pages": 0
+        }
+      ],
+      "facts": [
+        {
+          "row": 4,
+          "city": "北京",
+          "site": "北京FAB3",
+          "field": "产线",
+          "scope": "现场",
+          "source": {
+            "code": "300456",
+            "issuer": "赛微电子",
+            "title": "2021年年度报告",
+            "date": "2022-03-31",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-03-31/1212750252.PDF",
+            "digest": "f1dc1c1b427dff425299cccd0d72b9daead8ba1801fbc9d69695dea4b1348d19",
+            "page": 22,
+            "text": "2021年6月10日，公司与国家集成电路基金共同投资的赛莱克斯微系统科技（北京）有限公司在北京经济技术开发区建成的“8英寸MEMS国际代工线”（北京FAB3）一期规模产能（1万片/月）正式启动量产"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": 4,
+          "city": "北京",
+          "site": "北京FAB3",
+          "field": "进度",
+          "scope": "其他",
+          "source": {
+            "code": "300456",
+            "issuer": "赛微电子",
+            "title": "2021年年度报告",
+            "date": "2022-03-31",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-03-31/1212750252.PDF",
+            "digest": "f1dc1c1b427dff425299cccd0d72b9daead8ba1801fbc9d69695dea4b1348d19",
+            "page": 22,
+            "text": "截至报告期末，该条产线正在持续推进MEMS硅麦、惯性器件、电子烟开关、BAW（含FBAR）滤波器等不同类别、不同型号产品的工艺开发及产品验证。"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": -1,
+          "city": "",
+          "site": "8英寸功率半导体器件芯片产业化建设项目",
+          "field": "产线",
+          "scope": "在建",
+          "source": {
+            "code": "300656",
+            "issuer": "民德电子",
+            "title": "民德电子：立信会计师事务所（特殊普通合伙）对关于深圳市民德电子科技股份有限公司申请向特定对象发行股票的审核问询函的回复",
+            "date": "2026-08-03",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-03/1225454414.PDF",
+            "digest": "400911e2307548775d184a989910e853e5b6a8f1be4cdb5f6b036162a20d7de3",
+            "page": 9,
+            "text": "持续投入8英寸功率半导体器件芯片产业化建设项目"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": 64,
+          "city": "广州",
+          "site": "粤芯四期（第三工厂）",
+          "field": "产能",
+          "scope": "规划",
+          "source": {
+            "code": "300656",
+            "issuer": "民德电子",
+            "title": "民德电子：立信会计师事务所（特殊普通合伙）对关于深圳市民德电子科技股份有限公司申请向特定对象发行股票的审核问询函的回复",
+            "date": "2026-08-03",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-03/1225454414.PDF",
+            "digest": "400911e2307548775d184a989910e853e5b6a8f1be4cdb5f6b036162a20d7de3",
+            "page": 9,
+            "text": "规划建设月产4万片的12英寸数模混合特色工艺"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": 64,
+          "city": "广州",
+          "site": "粤芯四期（第三工厂）",
+          "field": "工艺",
+          "scope": "规划",
+          "source": {
+            "code": "300656",
+            "issuer": "民德电子",
+            "title": "民德电子：立信会计师事务所（特殊普通合伙）对关于深圳市民德电子科技股份有限公司申请向特定对象发行股票的审核问询函的回复",
+            "date": "2026-08-03",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-03/1225454414.PDF",
+            "digest": "400911e2307548775d184a989910e853e5b6a8f1be4cdb5f6b036162a20d7de3",
+            "page": 9,
+            "text": "工艺节点覆盖65nm至22nm，预计2029年底建成"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": 60,
+          "city": "广州",
+          "site": "12英寸集成电路模拟特色工艺生产线项目（三期项目）",
+          "field": "产线",
+          "scope": "其他",
+          "source": {
+            "code": "301660",
+            "issuer": "粤芯半导体",
+            "title": "粤芯半导体：关于调整部分募集资金投资项目拟投入募集资金金额的公告",
+            "date": "2026-12-15",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225725069.PDF",
+            "digest": "eb0d0dc904ca06403cf7f012bd37a16c1ae28f53e95f11ad200c3c346f850929",
+            "page": 3,
+            "text": "12英寸集成电路模拟特色工艺生产线项目（三期项目）"
+          },
+          "via": "原图待补证 · 交叉查证 / 批量查证"
+        },
+        {
+          "row": 64,
+          "city": "广州",
+          "site": "粤芯四期",
+          "field": "工艺",
+          "scope": "规划",
+          "source": {
+            "code": "301660",
+            "issuer": "粤芯半导体",
+            "title": "首次公开发行股票并在创业板上市招股说明书",
+            "date": "2026-10-08",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-10-08/1225590835.PDF",
+            "digest": "17e0515608a75396f244e2bfe6b86381ea70646c070e5eff4ef6f2b206736644",
+            "page": 114,
+            "text": "第三工厂（粤芯四期），产线建成后将为硅光及光电融合、嵌入式存储、图像传感器、数模混合及射频（存算一体芯片）、OLED显示驱动等工艺技术平台提供产能保障，工艺制程节点涵盖65nm-22nm"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": 32,
+          "city": "厦门",
+          "site": "厦门士兰集宏",
+          "field": "产线",
+          "scope": "其他",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司2026年半年度报告",
+            "date": "2026-08-25",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497134.PDF",
+            "digest": "096146e62cd30f978b436cfc5ec9b216f09443bc73740f69cb6a51733b812575",
+            "page": 19,
+            "text": "厦门士兰集宏8英寸SiC功率器件芯片生产线"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": -1,
+          "city": "",
+          "site": "士兰集成",
+          "field": "产能",
+          "scope": "产量",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司2025年年度报告",
+            "date": "2026-04-25",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225189603.PDF",
+            "digest": "8c29d25c138de07da63886c790f3f03ab11402359bcb1d291defd36fe3f6c2d0",
+            "page": 14,
+            "text": "2025年，公司子公司士兰集成芯片生产线的产能处于满载水平，总计产出5、6吋芯片277.10万片"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": -1,
+          "city": "",
+          "site": "士兰集华",
+          "field": "产线",
+          "scope": "在建",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司2026年半年度报告",
+            "date": "2026-08-25",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497134.PDF",
+            "digest": "096146e62cd30f978b436cfc5ec9b216f09443bc73740f69cb6a51733b812575",
+            "page": 34,
+            "text": "士兰集华“12英寸高端模拟集成电路芯片生产线项目（一期）”"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": -1,
+          "city": "杭州",
+          "site": "杭州士兰集昕",
+          "field": "工艺",
+          "scope": "现场",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司2024年年度报告",
+            "date": "2025-04-19",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-04-19/1223158152.PDF",
+            "digest": "0ef70bbe6013650c936ee9d7745358b8cde9412aa5bcd1ccec2075b23d5fe1f6",
+            "page": 34,
+            "text": "加快拓展杭州士兰集昕8吋集成电路芯片生产线上MEMS工艺的产能"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": -1,
+          "city": "厦门",
+          "site": "厦门士兰明镓",
+          "field": "产线",
+          "scope": "现场",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司2024年年度报告",
+            "date": "2025-04-19",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-04-19/1223158152.PDF",
+            "digest": "0ef70bbe6013650c936ee9d7745358b8cde9412aa5bcd1ccec2075b23d5fe1f6",
+            "page": 34,
+            "text": "加快推进厦门士兰明镓6英寸SiC功率器件芯片生产线的产能释放"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": -1,
+          "city": "北京",
+          "site": "燕东科技12英寸集成电路生产线项目",
+          "field": "进度",
+          "scope": "量产",
+          "source": {
+            "code": "688172",
+            "issuer": "燕东微",
+            "title": "2025年年度报告",
+            "date": "2026-04-29",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225238474.PDF",
+            "digest": "b68430fd7168fd7baf2094d58a78ac828b3449dc3dbced19cb1bf373fe980ef5",
+            "page": 19,
+            "text": "规划月产能为40k的燕东科技12英寸集成电路生产线项目，截至2025年年底，一阶段已经实现量产，月产能突破2万片"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": 7,
+          "city": "北京",
+          "site": "北电集成12英寸集成电路生产线项目",
+          "field": "进度",
+          "scope": "其他",
+          "source": {
+            "code": "688172",
+            "issuer": "燕东微",
+            "title": "2025年年度报告",
+            "date": "2026-04-29",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225238474.PDF",
+            "digest": "b68430fd7168fd7baf2094d58a78ac828b3449dc3dbced19cb1bf373fe980ef5",
+            "page": 17,
+            "text": "北电集成12英寸集成电路生产线项目按照规划节点推进工艺平台建设"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": 7,
+          "city": "北京",
+          "site": "北电集成12英寸集成电路生产线项目",
+          "field": "进度",
+          "scope": "其他",
+          "source": {
+            "code": "688172",
+            "issuer": "燕东微",
+            "title": "燕东微：2026年半年度报告",
+            "date": "2026-08-25",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225498014.PDF",
+            "digest": "98b281f51617fb611222df8f830723627dde17e800d01b5a296ae171111c888e",
+            "page": 13,
+            "text": "工艺技术开发方面，围绕核心工艺节点加速平台搭建，3个技术平台均提前达成既定研发目标，重点产品提前进入量产准备阶段"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": 65,
+          "city": "广州",
+          "site": "锐立平芯",
+          "field": "工艺",
+          "scope": "规划",
+          "source": {
+            "code": "688721",
+            "issuer": "龙图光罩",
+            "title": "龙图光罩：关于深圳市龙图光罩股份有限公司向特定对象发行股票申请文件的审核问询函的回复报告",
+            "date": "2026-05-28",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-05-28/1225334440.PDF",
+            "digest": "a93bb90baf19b0b39b1b375e962e140afca1856b14e43dca89e5cbec77a6722b",
+            "page": 19,
+            "text": "锐立平芯广州位于广州市黄埔区，计划建设FD-SOI特色工艺量产平台，以28nm级逻辑/特色工艺为主"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": 7,
+          "city": "北京",
+          "site": "北电集成",
+          "field": "差异",
+          "scope": "待复查",
+          "source": {
+            "code": "688172",
+            "issuer": "燕东微",
+            "title": "2025年年度报告",
+            "date": "2026-04-29",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225238474.PDF",
+            "digest": "b68430fd7168fd7baf2094d58a78ac828b3449dc3dbced19cb1bf373fe980ef5",
+            "page": 19,
+            "text": "（1）规划月产能为50k的北电集成12英寸集成电路生产线项目，工程建设与工艺研发同步高效推进，主厂房较原计划提前封顶并完成建设，于2025年年底前成功实现首台设备搬入，标志着项目正式由建设期转入运营准备期。"
+          },
+          "via": "原图与披露对照"
+        },
+        {
+          "row": 4,
+          "city": "北京",
+          "site": "赛微电子",
+          "field": "差异",
+          "scope": "待复查",
+          "source": {
+            "code": "300456",
+            "issuer": "赛微电子",
+            "title": "2021年年度报告",
+            "date": "2022-03-31",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-03-31/1212750252.PDF",
+            "digest": "f1dc1c1b427dff425299cccd0d72b9daead8ba1801fbc9d69695dea4b1348d19",
+            "page": 21,
+            "text": "在北京拥有一座处于建成运营初期、具备规模产能的MEMS晶圆工厂，内含一条8英寸产线；"
+          },
+          "via": "原图与披露对照"
+        }
+      ],
+      "leads": [
+        {
+          "term": "无锡海辰",
+          "gap": "反查环评和验收材料，确认晶圆生产地址、产线尺寸及投产状态，并与无锡SK海力士12寸厂区分。",
+          "source": {
+            "code": "601133",
+            "issuer": "柏诚股份",
+            "title": "2025年年度报告",
+            "date": "2026-04-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-22/1225139173.PDF",
+            "digest": "ac7a40ce040bfe04a4462380bbaf05b7d684e521939f69be133b6045974bc061",
+            "page": 5,
+            "text": "有限公司海辰半导体（无锡）有限公司，系SKHynixsystemic与无无锡海辰指锡产业发展集团共同出资设立的合资公司绍兴长电指长电集成电路（绍兴）有限"
+          }
+        },
+        {
+          "term": "三安集成",
+          "gap": "反查厦门项目环评及设备验收披露，确认晶圆制造厂址、产线尺寸和工艺平台，区分材料及封测项目。",
+          "source": {
+            "code": "688037",
+            "issuer": "芯源微",
+            "title": "芯源微：芯源微2024年年度报告",
+            "date": "2025-04-26",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223330378.PDF",
+            "digest": "cb7983bf3d49a50b3070ce6cf9651c9f2535cd834d3367328449633c9a787cca",
+            "page": 6,
+            "text": "公司北京赛微指北京赛微电子股份有限公司广州粤芯指广州粤芯集成电路有限公司三安集成指厦门市三安集成电路有限公司盛合晶微指盛合晶微半导体（江阴）有限公司中国"
+          }
+        },
+        {
+          "term": "芯联越州",
+          "gap": "反查生产项目环评和验收材料，确认厂址、晶圆尺寸和分期，核对是否为地图未列的独立产线。",
+          "source": {
+            "code": "688469",
+            "issuer": "芯联集成",
+            "title": "芯联集成电路制造股份有限公司2024年年度报告",
+            "date": "2025-04-29",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223388408.PDF",
+            "digest": "fbe73b3a85f948a82534203cff1fbef3be73fd99933e446216838f0e13d9c8fa",
+            "page": 5,
+            "text": "下含义：常用词语释义芯联集成、公司、本公司指芯联集成电路制造股份有限公司芯联越州集成电路制造（绍兴）有限公司，公司控股子公芯联越州指司芯联先锋集成电路制"
+          }
+        },
+        {
+          "term": "中芯宁波",
+          "gap": "反查环评及验收公示，核实晶圆厂生产地址、各期产线尺寸及实际投产进度。",
+          "source": {
+            "code": "688037",
+            "issuer": "芯源微",
+            "title": "芯源微：芯源微2023年年度报告",
+            "date": "2024-04-27",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-04-27/1219882772.PDF",
+            "digest": "10d883ddf1999b20994ddf916b6c52d975f38c3189070bc5e401611e61b2545e",
+            "page": 5,
+            "text": "司青岛芯恩指芯恩（青岛）集成电路有限公司上海积塔指上海积塔半导体有限公司中芯宁波指中芯集成电路（宁波）有限公司芯联集成指芯联集成电路制造股份有限公司厦门"
+          }
+        },
+        {
+          "term": "无锡华润上华",
+          "gap": "反查环评及验收资料，按实际厂址区分各条晶圆产线，核实尺寸、产能及运行状态。",
+          "source": {
+            "code": "601133",
+            "issuer": "柏诚股份",
+            "title": "2024年年度报告",
+            "date": "2025-04-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-04-22/1223192324.PDF",
+            "digest": "cbac2213691f766ed9af2ca29d4c096719f42afbab9765fdd9ccd1668c27a840",
+            "page": 5,
+            "text": "新芯指武汉新芯集成电路制造有限公司华润微电子有限公司下属企业，主要包括：无锡华润上华科技有华润微电子指限公司卓胜微指江苏卓胜微电子股份有限公司海辰半导体（无"
+          }
+        },
+        {
+          "term": "士兰集华",
+          "gap": "缺12英寸产线的所在城市、建设地块及实际开工或通线证据。",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司2026年半年度报告",
+            "date": "2026-08-25",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497134.PDF",
+            "digest": "096146e62cd30f978b436cfc5ec9b216f09443bc73740f69cb6a51733b812575",
+            "page": 19,
+            "text": "步提升车规级模拟集成电路和IGBT、MOSFET等功率芯片产能；加快推进士兰集华12英寸高端模拟集成电路芯片生产线建设；加快拓展杭州士兰集昕8吋集成电路"
+          }
+        },
+        {
+          "term": "燕东科技",
+          "gap": "需用原始环评建设地点栏核对被错排的完整门牌，并查前次募投12英寸线的验收及投产披露。",
+          "source": {
+            "code": "688172",
+            "issuer": "燕东微",
+            "title": "燕东微：关于北京燕东微电子股份有限公司向特定对象发行股票申请文件的审核问询函的回复",
+            "date": "2025-05-14",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-05-14/1223537280.PDF",
+            "digest": "7de876ee730100ed76e3056f75632221d446d200ebc7f8b24f8ecd65e74b6aff",
+            "page": 25,
+            "text": "项目本次募投项目产线类型12英寸产线12英寸产线实施主体燕东微全资子公司燕东科技燕东微控股子公司北电集成北京经济技术开发区经海四路51亦庄新城YZ00-"
+          }
+        },
+        {
+          "term": "锐立平芯",
+          "gap": "黄埔区仅见于企业介绍，缺能将FD-SOI晶圆线落实到具体建设地点的环评或用地文件。",
+          "source": {
+            "code": "688721",
+            "issuer": "龙图光罩",
+            "title": "龙图光罩：关于深圳市龙图光罩股份有限公司向特定对象发行股票申请文件的审核问询函的回复报告",
+            "date": "2026-05-28",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-05-28/1225334440.PDF",
+            "digest": "a93bb90baf19b0b39b1b375e962e140afca1856b14e43dca89e5cbec77a6722b",
+            "page": 19,
+            "text": "特色工艺制程锐立平芯微电子（广州）有限责任公司，成立于2022年，锐立平芯广州位于广州市黄埔"
+          }
+        },
+        {
+          "term": "捷捷微电",
+          "gap": "查8英寸功率半导体器件芯片产业化建设项目的环评公示，核对建设地点、分期和设计产能。",
+          "source": {
+            "code": "300656",
+            "issuer": "民德电子",
+            "title": "民德电子：立信会计师事务所（特殊普通合伙）对关于深圳市民德电子科技股份有限公司申请向特定对象发行股票的审核问询函的回复",
+            "date": "2026-08-03",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-03/1225454414.PDF",
+            "digest": "400911e2307548775d184a989910e853e5b6a8f1be4cdb5f6b036162a20d7de3",
+            "page": 9,
+            "text": "导体器件芯片持续投入8英寸功率半导体器件芯片产业化建设项目，截至2025捷捷微电60万片产业化建年末累计投入5.04亿元，项目进度32.34%。设项目2"
+          }
+        },
+        {
+          "term": "芯联集成三期",
+          "gap": "查12英寸集成电路数模混合芯片制造项目的实施主体和建设地块，确认是否对应图中的芯联先锋。",
+          "source": {
+            "code": "300656",
+            "issuer": "民德电子",
+            "title": "民德电子：立信会计师事务所（特殊普通合伙）对关于深圳市民德电子科技股份有限公司申请向特定对象发行股票的审核问询函的回复",
+            "date": "2026-08-03",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-03/1225454414.PDF",
+            "digest": "400911e2307548775d184a989910e853e5b6a8f1be4cdb5f6b036162a20d7de3",
+            "page": 21,
+            "text": "司项目名称测算毛利率燕东微北电集成12英寸集成电路生产线项目26.78%芯联集成三期12英寸集成电路数模混合芯片制造项目32.54%捷捷微电电力电子器件生产"
+          }
+        },
+        {
+          "term": "12英寸晶圆制造基地二期",
+          "gap": "通过二次配工程的招标或环评材料确认建设单位、项目地块及对应产线分期。",
+          "source": {
+            "code": "601133",
+            "issuer": "柏诚股份",
+            "title": "2025年年度报告",
+            "date": "2026-04-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-22/1225139173.PDF",
+            "digest": "ac7a40ce040bfe04a4462380bbaf05b7d684e521939f69be133b6045974bc061",
+            "page": 187,
+            "text": "工程采购及安装项目47,588,046.17本期施工增加B038302-12英寸晶圆制造基地二期二次配项目-138,904,770.11本期结算增加B044301-光电"
+          }
+        },
+        {
+          "term": "Fab8-P3厂房建设项目",
+          "gap": "缺少该分期的生产地块、对应晶圆产线和明确的建设或投产节点。",
+          "source": {
+            "code": "601133",
+            "issuer": "柏诚股份",
+            "title": "2025年年度报告",
+            "date": "2026-04-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-22/1225139173.PDF",
+            "digest": "ac7a40ce040bfe04a4462380bbaf05b7d684e521939f69be133b6045974bc061",
+            "page": 53,
+            "text": "方集成电路制造有69,113.3059,522.131,249.990是Fab8-P3厂房建设项目厂务电力系统工程限公司成都京东方第8.6代AMOLED生产线项中建三局集"
+          }
+        },
+        {
+          "term": "扬杰科技",
+          "gap": "原文仅释义企业简称；需核实是否有图外自有晶圆制造厂，并确认厂址、晶圆尺寸和投产状态。",
+          "source": {
+            "code": "688535",
+            "issuer": "华海诚科",
+            "title": "江苏华海诚科新材料股份有限公司2025年年度报告",
+            "date": "2026-03-18",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-03-18/1225014871.PDF",
+            "digest": "8b159d835ae5e595766a2f4048d6710491abfcd4e711bf12e4bf6d095ba8ac34",
+            "page": 5,
+            "text": "6.SZ）银河微电指常州银河世纪微电子股份有限公司（688689.SH）扬杰科技指扬州扬杰电子科技股份有限公司（300373.SZ）富满微指富满微电子集"
+          }
+        },
+        {
+          "term": "南京华瑞微",
+          "gap": "原文仅列为MOS供应商；需核实晶圆是自制还是委外，并查明实际制造厂、生产地址及产线尺寸。",
+          "source": {
+            "code": "688045",
+            "issuer": "必易微",
+            "title": "必易微关于2025年年度报告的信息披露监管问询函的回复公告",
+            "date": "2026-05-12",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-05-12/1225292849.PDF",
+            "digest": "f0df00a1868837cc9a8814b7fbe16b1e0ac77a75ec3d98e38d25f2023586a30e",
+            "page": 19,
+            "text": "2%2供应商B晶圆代工6,689.090.0032.30-100.00%南京华瑞微3集成电路有MOS3,676.23966.43259.18272.88%"
+          }
+        },
+        {
+          "term": "利普芯微电子",
+          "gap": "需确认是否自有前道晶圆制造线；如有，查实际厂址、晶圆尺寸、工艺平台及投产状态。",
+          "source": {
+            "code": "600520",
+            "issuer": "三佳科技",
+            "title": "三佳科技：三佳科技关于上交所对公司2025年年度报告信息披露监管问询函回复的公告",
+            "date": "2026-06-02",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-06-02/1225344151.PDF",
+            "digest": "4e8de321817e18891957bcd760eac4dd42b40210a7bac4e48c4b1f4f0750d16c",
+            "page": 4,
+            "text": "公司3南通华达微电子集团股份有限公司北京贤升科技有限责任公司4四川遂宁市利普芯微电子有限公司无锡麟力科技有限公司5中国华润有限公司四川遂宁市利普芯微电子有限"
+          }
+        },
+        {
+          "term": "晶圆制造量产线技术升级改造项目",
+          "gap": "需查实施子公司、改造涉及的厂区和分期，以及改造后的具体工艺平台和进度。",
+          "source": {
+            "code": "688825",
+            "issuer": "长鑫科技",
+            "title": "长鑫科技：长鑫科技首次公开发行股票并在科创板上市招股说明书",
+            "date": "2026-07-22",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-07-22/1225435990.PDF",
+            "digest": "b53dbe2ea6b093daa667a32fa871d69752e7d4e73964bcebf8a3496eae18e6f8",
+            "page": 408,
+            "text": "长鑫科技集团股份有限公司招股说明书十一、募集资金运用具体情况（一）存储器晶圆制造量产线技术升级改造项目1、项目概况本项目拟在发行人子公司上进行技术改造，逐步实现向中高端产品生"
+          }
+        }
+      ],
+      "rejected": 9
     }
   ]
 }

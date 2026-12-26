@@ -93,6 +93,21 @@ function studyNav(active,study){
   Object.entries(studyTabs).map(([key,name])=>tab(key,name)).join('')+'</div>'+
  (study?'<small>'+study.day+'　'+study.rounds+' 轮 · '+study.files+' 份材料 · '+progress+' / '+baseline.length+' 条有字段证据</small>':'')+'</div>'
 }
+function rowChecks(study,row){
+ return study.checks.filter(c=>c.rows.includes(row)).map(c=>c.learning?
+   {...c,pages:c.learning.hits[c.rows.indexOf(row)],failures:0}:c)
+}
+function readerTrace(c){
+ const a=c.learning
+ const result=a.revision?'MoonBit '+E(a.revision)+' · '+a.passed+' 个样例通过':'未采用采集器'
+ const target=a.expected?' / '+a.expected:''
+ const evidence=a.answered.map(i=>'<a href="#fabs/review?row='+i+'">'+E(owner[i].name+' · '+baseline[i].name)+'</a>').join('　')
+ const history=a.history.map((h,i)=>'<div class="fab-trace"><span>'+(i+1)+' · '+E(h.action)+'　'+E(h.status)+(h.passed?' · '+h.passed+' 个样例通过':'')+'</span><span>'+
+  (h.gain==null?'':'盲测净命中 '+h.gain+target)+'</span><span>'+(h.recovered==null?'':'模拟漏读净命中 '+h.recovered+target)+'</span></div>').join('')
+ return '<details class="panel fab-brief"><summary>第 '+a.round+' 轮　'+c.rows.length+' 条待核 · '+c.pages+' 页送审 · '+a.answered.length+' 条新增证据　<small>'+result+'</small></summary>'+
+  '<div class="inset">'+(evidence?'<p>'+evidence+'</p>':'')+(a.gap?'<p>'+E(a.gap)+'</p>':'')+'<p>已存 '+a.originals+' 份原件，'+a.hits.filter(Boolean).length+' 条有候选正文。'+
+  (c.failures?c.failures+' 次读取失败。':'')+'</p>'+(a.search.length?'<p class="sub">'+a.search.map(E).join('　')+'</p>':'')+'</div>'+history+'</details>'
+}
 function studyPage(scope,q,study){
  const title=studyTabs[scope]
  const header='<div class="title"><h1>晶圆厂地图 · '+title+'</h1></div>'+studyNav(scope,study)
@@ -101,7 +116,7 @@ function studyPage(scope,q,study){
  const focus=scope==='review'&&baseline[row]
  const trace=scope==='traces'
  const columns=['厂址','产线','产能','工艺','进度']
- const options=trace?['有正文','无命中','读取不全']:[...columns,'差异',...(scope==='review'?['待补证']:[])]
+ const options=trace?['有正文','无命中','读取不全',...(study.checks.some(c=>c.learning)?['采集器']:[])]:[...columns,'差异',...(scope==='review'?['待补证']:[])]
  const field=options.includes(q.get('field'))?q.get('field'):''
  const picked=q.get('city')||''
  const city=scope==='leads'&&cities.some(c=>c.name===picked)?picked:''
@@ -112,19 +127,20 @@ function studyPage(scope,q,study){
    '<a href="#fabs/'+scope+'?field='+encodeURIComponent(t)+(city?'&amp;city='+encodeURIComponent(city):'')+'"'+(field===t?' class="active"':'')+'>'+(t||'全部')+(scope==='review'?'　'+count(t):'')+'</a>').join('')+
    (city?'<a href="#fabs/leads">查看全部城市</a>':'')+'</div>'
  if(trace){
-   const items=study.checks.filter(c=>!field||(field==='有正文'?c.pages:field==='读取不全'?c.failures:!c.pages&&!c.failures))
-   const rows=items.map(c=>'<div class="fab-trace"><span>'+E(c.via)+'</span><span>'+E(c.term)+'</span><small>'+(c.pages?c.pages+' 页命中':c.failures?'未读到正文':'无命中')+(c.failures?' · '+c.failures+' 次读取失败':'')+'</small></div>').join('')
-   return header+filter+'<div class="panel">'+(rows||'<p class="inset">暂无此类检索记录。</p>')+'</div>'
+   const items=study.checks.filter(c=>!field||(field==='采集器'?c.learning:field==='有正文'?c.pages:field==='读取不全'?c.failures:!c.pages&&!c.failures))
+   const readers=items.filter(c=>c.learning).reverse().map(readerTrace).join('')
+   const rows=items.filter(c=>!c.learning).map(c=>'<div class="fab-trace"><span>'+E(c.via)+'</span><span>'+E(c.term)+'</span><small>'+(c.pages?c.pages+' 页命中':c.failures?'未读到正文':'无命中')+(c.failures?' · '+c.failures+' 次读取失败':'')+'</small></div>').join('')
+   return header+filter+readers+(rows?'<div class="panel">'+rows+'</div>':readers?'':'<p class="panel inset">暂无此类检索记录。</p>')
  }
  if(field==='待补证'&&!focus){
    return header+filter+'<div class="panel">'+pending.map(i=>{
-     const e=baseline[i],checks=study.checks.filter(c=>c.rows.includes(i))
+     const e=baseline[i],checks=rowChecks(study,i)
      const reason=checks.some(c=>c.pages)?'正文归属待核':checks.some(c=>c.failures)?'读取不全':'暂无命中'
      return '<a class="fab-trace" href="#fabs/review?row='+i+'"><strong>'+E(owner[i].name+' · '+e.name)+'</strong><span>'+E(e.product)+'　'+diameter(e)+'</span><small>'+reason+' ›</small></a>'
    }).join('')+'</div>'
  }
  if(focus&&!relevant.some(f=>f.row===row)){
-   const p=owner[row],tries=study.checks.filter(c=>c.rows.includes(row))
+   const p=owner[row],tries=rowChecks(study,row)
    return header+'<div class="panel inset"><h2>'+E(p.name+' · '+focus.name)+'　'+diameter(focus)+'</h2><p>尚无可归到这条记录的厂址、产线、产能、工艺或进度原文。</p>'+
    tries.map(c=>'<p class="sub">'+E(c.via)+' · '+E(c.term)+'　'+(c.pages?c.pages+' 页命中，归属待核':c.failures?'读取不全':'未命中')+'</p>').join('')+
    '<p><a href="'+E(route({area:p.view,city:p.code}))+'">返回'+p.name+'地图</a></p></div>'

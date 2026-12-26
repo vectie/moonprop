@@ -52,6 +52,20 @@ assert.match(render('review'),/有字段证据/)
 assert.match(render('leads'),/增补线索/)
 assert.match(render('traces'),/上游 · /)
 assert.match(render('traces'),/下游 · /)
+const sessions=study.checks.filter(c=>c.learning)
+if(sessions.length){
+  const diagnostics=render('traces?field=采集器')
+  assert.doesNotMatch(diagnostics,/上游 · |fn collect\(/)
+  for(const s of sessions){
+    if(s.learning.revision)assert(diagnostics.includes(s.learning.revision))
+    assert(diagnostics.includes('第 '+s.learning.round+' 轮'))
+    for(const r of s.learning.answered)assert(diagnostics.includes('#fabs/review?row='+r+'"'))
+    assert.equal(s.rows.length,s.learning.hits.length)
+    assert(s.learning.hits.every(n=>n<=s.pages))
+    const i=s.rows.findIndex((r,index)=>!s.learning.hits[index]&&!study.facts.some(f=>f.row===r))
+    if(i>=0&&s.pages)assert(render('review?row='+s.rows[i]).includes(s.via+' · '+s.term+'　未命中'))
+  }
+}
 assert.doesNotMatch(render('traces?field=无命中'),/页命中/)
 for(const field of ['厂址','产线','产能','工艺','进度','差异']){
   const fact=study.facts.find(f=>f.row>=0&&f.field===field)

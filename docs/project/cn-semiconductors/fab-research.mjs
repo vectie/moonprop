@@ -6,6 +6,37 @@ import {createHash} from 'node:crypto'
 const hash=s=>createHash('sha256').update(s).digest('hex')
 const read=path=>JSON.parse(fs.readFileSync(path,'utf8'))
 
+// Keep source code and diagnostics in the journal. Only the review summary
+// travels to the map. A selector hit does not establish a plant fact.
+function checkView({query:q,pages,failures,learning},round,facts){
+  const check={via:q.via,term:q.form,rows:q.rows,pages,failures}
+  if(!learning)return check
+  const {inspection:a,task,collector,history,trials}=learning
+  assert.equal(a.coverage.length,q.rows.length)
+  // The same filing can be served under multiple disclosure IDs. MoonTown
+  // reviews each (digest, physical page) once, regardless of URL.
+  const sent=new Set(a.pages)
+  assert.equal(sent.size,pages)
+  if(collector){
+    assert(collector.verified&&collector.language==='MoonBit')
+    assert.equal(collector.passed,collector.program.tests.length)
+    assert.equal(collector.revision,hash(JSON.stringify(collector.program)))
+  }else assert.equal(pages,0)
+  const used=facts.filter(f=>sent.has(f.source.digest+':'+f.source.page))
+  check.learning={
+    round,expected:task?.expected,
+    answered:q.rows.filter(row=>used.some(f=>f.row===row&&f.field!=='差异')),
+    hits:a.coverage.map(([,n])=>n),gap:task?.gap||a.diagnosis,originals:a.originals,
+    revision:collector?.revision.slice(0,10),passed:collector?.passed,
+    search:(trials||[]).map(t=>(t.kind||'公告')+' · '+t.query),
+    history:(history||[]).map(({action,accepted,error,gain,recovered,passed,revision})=>({
+      action,passed,gain,recovered,status:error?'测试未通过':accepted===false?'未采用':
+        revision===collector?.revision?'采用':'已更新'
+    }))
+  }
+  return check
+}
+
 // Match the same ordered city / product rows MoonTown read. A split phase or
 // regrouped city must be reconciled before its old citations can be reused.
 function projectDocuments(source){
@@ -41,6 +72,7 @@ export function fabStudy(data, path, publish, audit=false) {
   if(publish&&prior)assert.deepEqual(journal.waves.slice(0,start),prior.waves,'Different research histories')
   const pages=new Map()
   const fields=['厂址','产线','产能','工艺','进度','差异']
+  const unanswered=new Set(seeds.map(s=>s.row))
   for(const [i,wave] of journal.waves.entries()){
     assert.match(wave.day,/^\d{4}-\d{2}-\d{2}$/)
     assert(wave.checks.length)
@@ -49,7 +81,13 @@ export function fabStudy(data, path, publish, audit=false) {
     for(const c of wave.checks){
       for(const id of c.query.rows)assert(seeds[id])
       assert(c.failures>=0&&c.pages>=0)
+      if(c.query.form==='批量查证'){
+        assert(c.learning)
+        assert.deepEqual(c.query.rows,[...unanswered])
+        assert.deepEqual(c.query.terms,c.query.rows.map(id=>seeds[id].name))
+      }
     }
+    for(const f of wave.facts)if(f.field!=='差异')unanswered.delete(f.row)
     for(const f of [...wave.facts,...wave.leads]){
       const s=f.source
       assert(files.has(s.digest)&&s.text.length&&s.page>0)
@@ -84,17 +122,18 @@ export function fabStudy(data, path, publish, audit=false) {
       assert(file.digest===s.digest&&file.blocks[s.page-1]?.replaceAll('\n','').includes(s.text),s.url+' p'+s.page)
     }
   }
+  const checks=journal.waves.flatMap(w=>w.checks)
+  const summary=journal.waves.flatMap((w,i)=>w.checks.map(c=>checkView(c,i+1,w.facts)))
   if(publish&&!audit){
     fs.writeFileSync(path+'.part',JSON.stringify(journal,null,2)+'\n')
     fs.renameSync(path+'.part',path)
   }
-  const checks=journal.waves.flatMap(w=>w.checks)
   const facts=journal.waves.flatMap(w=>w.facts)
   console.log(journal.waves.length+' rounds, '+facts.length+' excerpts, '+pages.size+' source texts reopened')
   return {
     day:journal.waves.at(-1).day,rounds:journal.waves.length,
     files:new Set(checks.flatMap(c=>c.documents)).size,
-    checks:checks.map(({query:q,pages,failures})=>({via:q.via,term:q.form,rows:q.rows,pages,failures})),
+    checks:summary,
     facts:facts.map(({source:s,...rest})=>({...rest,source:{issuer:s.issuer,date:s.date,title:s.title,url:s.url,page:s.page,text:s.text,kind:s.kind}}))
   }
 }

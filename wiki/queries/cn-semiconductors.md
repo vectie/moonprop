@@ -37,6 +37,24 @@ updated_at: 1798254429000
 - **长沙三安**。[芯片生产工艺技术改造项目受理公示](https://www.yuelu.gov.cn/yl_xxgk/xxgkml/xzxk/xzxkgs/202509/t20250912_11996168.html)给出长沙高新开发区长兴路 399 号。技改项目的建设地点能定位厂区，具体产线的投产日期仍需核对。
 - **图外项目**。对照生产进度时，从[龙图光罩问询回复第 19 页](https://static.cninfo.com.cn/finalpage/2026-05-28/1225334440.PDF#page=19)读到宁波荣芯 12 英寸线于 2025 年开工、杭州积海规划分阶段建设月产 6 万片的 12 英寸线。[金宏气体较早披露第 190 页](https://static.cninfo.com.cn/finalpage/2023-04-26/1216592872.PDF#page=190)已提到荣芯在宁波和淮安的生产线。宁波两处表述是否对应不同项目或期次仍待查，不重复计厂。淮安按原图单独保留。
 
+### 未覆盖记录与采集器复查
+
+第 9 轮把 48 条缺证据的原图记录交给 MoonFind。[采集器记录](../../public/semiconductors/index.html#fabs/traces?field=采集器)可展开查看选材、测试、失败和修订。[逐轮记录](../../docs/project/cn-semiconductors/fab-research.json)保留程序、样例和版本号。新程序在 236 份旧原件和新增索引中筛选，送审 64 页，提及 26 条记录。另有 14 次接口或下载失败。经逐页归属和独立复核，以下 4 条首次获得字段证据。
+
+- [上海中芯东方](../../public/semiconductors/index.html#fabs/review?row=49)。[中芯国际年报第 32 页](https://static.cninfo.com.cn/finalpage/2022-03-31/1212750692.PDF#page=32)支持 12 英寸代工线、月产 10 万片的规划以及 28 纳米及以上技术方向。实际装机和当期产量另查。
+- [北京中芯京城](../../public/semiconductors/index.html#fabs/review?row=2)。[金宏气体问询回复第 17 页](https://static.cninfo.com.cn/finalpage/2023-04-26/1216592872.PDF#page=17)写的是一期建成后的 12 英寸晶圆月产能目标。即使尺寸、规划数量相同，也不能与上海项目合并。
+- [西安三星](../../public/semiconductors/index.html#fabs/review?row=16)与[大连 SK 海力士](../../public/semiconductors/index.html#fabs/review?row=12)。[同一材料第 18 页](https://static.cninfo.com.cn/finalpage/2023-04-26/1216592872.PDF#page=18)分别描述 2022 年扩建完成和项目开工。两者都是供应商转述的历史节点，不能说明当前量产情况。另列的第二座 NAND 工厂仅作规划线索。
+
+[成都比亚迪](../../public/semiconductors/index.html#fabs/leads?city=成都)出现在[深桑达问询回复第 28 页](https://static.cninfo.com.cn/finalpage/2024-08-21/1220926006.PDF#page=28)，只有 12 寸晶圆厂房工程名称。沿士兰微回查，[年报第 17 页](https://static.cninfo.com.cn/finalpage/2024-04-09/1219536759.PDF#page=17)把 8 吋与 5、6 吋数据分别归给士兰集昕和士兰集成。[三安光电年报第 37 页](https://static.cninfo.com.cn/finalpage/2026-04-25/1225193540.PDF#page=37)列的是湖南三安两种尺寸的碳化硅配套能力，不能直接换算成器件出货量。图外线索须按厂区、尺寸、分期去重。
+
+第 10 轮继续查剩余 44 条。旧版与三次修订在新的留出样本上都没有净命中，本批未采用采集器。另一路找到[临港新片区一期方案调整公示](https://www.lingang.gov.cn/html/website/lg/index/government/gonggaogongshi/guihuagongshi/1883346289701220354.html)，定位到 XXCY-05 单元 02 街坊。项目规划与企业披露可以对照，现场进展仍缺依据。
+
+第 11 轮复用上次通过的程序，独立复核员按材料作用归纳漏选和误选。修订使本轮净命中由 1 提高到 3，满分 6。64 条候选页记录中有两条指向同一份正文的同一页，实际送审 63 页。对照前 10 轮所有读取记录，47 页首次送审。批量查证仅补到一条原有项目的引文，未新增覆盖行。选材指标变好并不保证事实覆盖增加。
+
+本轮沿企业披露区分了两个北京项目。[燕东微年报第 19 页](https://static.cninfo.com.cn/finalpage/2026-04-29/1225238474.PDF#page=19)分别说明截至 2025 年底，[北电集成](../../public/semiconductors/index.html#fabs/review?row=7)搬入首台设备，燕东科技的 12 英寸线一期已量产。不能把后者的产能归到前者。另见[士兰微半年报第 34 页](https://static.cninfo.com.cn/finalpage/2026-08-25/1225497134.PDF#page=34)中的士兰集华 12 英寸高端模拟项目一期。
+
+累计 254 次检索及复读，186 份不同材料，292 条摘录。原图 32 条有至少一个字段的依据，44 条待补证。第 9 至 11 轮新增的 54 条摘录中有 15 条涉及图外项目、尺寸或分期，不能相加当成 15 家新厂。
+
 ## 结论
 
 沿**工作环节**可以列出相当广的分工。沿**企业披露**能还原局部供需网络。沿**具体产品**还不能把每个厂区、每项零部件和每个终端订单串在一起。找到一笔供应关系后，最有用的追加问题是客户还得和谁共同完成这件工作、是否能同时拿到那些配套。

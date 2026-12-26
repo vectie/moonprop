@@ -1,5 +1,11 @@
 # MoonProp Engineering Handoff
 
+## 2026-12-26 · Batch reader results
+
+The batch page total can be positive while individual names have no candidate pages. Project per-question counts in atlas order. A name match can cover several cities. Count field evidence only after attribution, excluding discrepancies. Verify the reader revision against its saved program before publishing. Keep source code and test diagnostics in the journal and lazy-load only the summary in the map.
+
+Different disclosure URLs may serve the same document. Compare unique digest and page pairs to MoonTown's review count. Keep the original download receipts intact for replay.
+
 ## 2026-12-26 · Compare project and operating evidence
 
 A government query describes the path to a source. It does not certify the outcome. For a construction award keep the cited project description and planned address separate from the operator’s production status. A regulator’s annual design capacity and the issuer's later ramp plan can differ. Preserve both with their units, origin and phase. The original city row can group several lines.
