@@ -24,7 +24,7 @@ function checkView({query:q,pages,failures,learning},round,facts,known){
   }else if(!a.route||a.route==='改进采集器')assert.equal(pages,0)
   const used=facts.filter(f=>sent.has(f.source.digest+':'+f.source.page))
   if(a.route){
-    assert(['改进采集器','开发接口','寻找新来源'].includes(a.route))
+    assert(['改进采集器','开发接口','寻找新来源','发现发布机构'].includes(a.route))
     assert.equal(outcome.route,a.route)
     assert.equal(new Set(outcome.newFields.map(([r,f])=>r+':'+f)).size,outcome.newFields.length)
     for(const [row,field] of outcome.newFields){
@@ -40,6 +40,35 @@ function checkView({query:q,pages,failures,learning},round,facts,known){
     }else if(a.route==='开发接口')assert.equal(pages,0)
   }
   const program=collector||a.adapter
+  let publishers
+  if(a.route==='发现发布机构'){
+    assert.equal(a.publishers.length,outcome.sources.length)
+    const credit=[]
+    publishers=a.publishers.map(({host,via,page},i)=>{
+      assert.equal(new URL(via).protocol,'https:')
+      assert.equal(new URL('https://'+host+'/').host,host)
+      const score=outcome.sources[i]
+      assert.equal(score.host,host)
+      const reads=trials.filter(t=>new URL(t.url).hostname===host)
+      const forms=reads.filter(t=>t.format&&t.label?.includes('GET'))
+      for(const t of forms){
+        assert.equal(new URL(t.url).protocol,'https:')
+        assert(reads.some(parent=>parent.url===t.parent&&parent.interfaces?.includes(t.url)))
+      }
+      assert.equal(score.reads,reads.length)
+      assert.equal(score.failed,reads.filter(t=>t.failure).length)
+      for(const [row,field] of score.newFields){
+        assert(used.some(f=>f.row===row&&f.field===field&&new URL(f.source.url).hostname===host))
+        credit.push(row+':'+field)
+      }
+      return {host,via,page,reads:score.reads,failed:score.failed,pages:score.pages,fields:score.newFields.length,
+        title:reads.find(t=>t.title)?.title,formats:[...new Set(reads.map(t=>t.format).filter(Boolean))],
+        requests:[...new Set(forms.map(t=>t.url))]}
+    })
+    assert.deepEqual(credit.sort(),outcome.newFields.map(([r,f])=>r+':'+f).sort())
+    assert.equal(publishers.reduce((n,p)=>n+p.pages,0),pages)
+    if(pages)assert(collector)
+  }
   const resolved=q.rows.filter(r=>facts.some(f=>f.row===r&&f.field!=='差异'))
   const compared=outcome&&resolved.filter(r=>!outcome.newRows.includes(r)).map(r=>{
     const rowFacts=facts.filter(f=>f.row===r&&f.field!=='差异')
@@ -48,7 +77,7 @@ function checkView({query:q,pages,failures,learning},round,facts,known){
   })
   const labels={full:'公告全文',history:'历史公告',issuer:'按发行人查询'}
   check.learning={
-    round,expected:task?.expected,
+    round,expected:task?.expected,publishers,
     answered:outcome?.newRows??q.rows.filter(row=>used.some(f=>f.row===row&&f.field!=='差异')),
     hits:a.coverage.map(([,n])=>n),gap:a.route?a.diagnosis:task?.gap||a.diagnosis,originals:a.originals,
     route:a.route,outcome,compared,archive:a.archivePages?.length,failed:!!a.adapter?.error||undefined,
@@ -60,6 +89,36 @@ function checkView({query:q,pages,failures,learning},round,facts,known){
     }))
   }
   return check
+}
+
+function verifyPublication(wave,s,publish,reopen){
+  const learning=wave.checks.find(c=>c.learning?.inspection?.publishers)?.learning
+  const a=learning?.inspection
+  assert.equal(a.epoch,wave.day)
+  const url=new URL(s.url)
+  assert(!url.username&&!url.password&&!url.port)
+  const site=a.publishers.find(p=>p.host===url.hostname)
+  assert(site&&s.issuer===site.host&&a.pages.includes(s.digest+':'+s.page))
+  const trial=learning.trials.find(t=>t.url===s.url&&t.digest===s.digest&&t.returned)
+  assert(trial)
+  if(!reopen)return
+  const root=join(dirname(publish),'find/origins')
+  assert.match(a.session,/^[a-f0-9]{64}$/)
+  const dir=join(root,'collections',a.session)
+  const bytes=fs.readFileSync(join(dir,'packet.json'))
+  assert.equal(hash(bytes),fs.readFileSync(join(dir,'packet.json.sha256'),'utf8'))
+  const packet=JSON.parse(bytes)
+  assert.deepEqual(packet.inspection,a)
+  assert.deepEqual(packet.collector,learning.collector)
+  assert.deepEqual(packet.trials,learning.trials)
+  assert(packet.documents.some(d=>d.url===s.url&&d.digest===s.digest&&
+    d.passages.some(x=>x.page===s.page&&x.text.includes(s.text))))
+  const key=url.origin+'/'+wave.day+'/'+hash(s.url+' published')
+  assert.equal(hash(fs.readFileSync(join(root,'pages',hash(key)))),s.digest)
+  const rows=fs.readFileSync(join(dir,'readings',s.digest))
+  assert.equal(hash(rows),trial.textDigest)
+  const lines=JSON.parse(rows)
+  assert(lines.join(' ').includes(s.text),s.url+' published row')
 }
 
 // Match the same ordered city / product rows MoonTown read. A split phase or
@@ -124,6 +183,10 @@ export function fabStudy(data, path, publish, audit=false) {
         assert(fields.includes(f.field)&&f.site&&f.scope)
         assert(f.row===-1||seeds[f.row]?.city===f.city)
         if(f.scope==='量产')assert(!/风险量产|计划投产|预计投产/.test(s.text))
+      }
+      if(s.kind==='发布机构原文'){
+        verifyPublication(wave,s,publish,publish&&(audit||i>=start))
+        continue
       }
       if(s.kind){
         assert(['环评','环保验收','排污许可','政府公开'].includes(s.kind)&&url.hostname.endsWith('.gov.cn'))

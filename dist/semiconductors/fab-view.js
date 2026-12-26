@@ -101,6 +101,14 @@ function readerTrace(c){
  const a=c.learning
  const result=a.revision?'MoonBit '+E(a.revision)+' · '+a.passed+' 个样例通过':a.failed?'接口未通过实测':a.route==='寻找新来源'?'':'未采用采集器'
  const gain=a.outcome
+ const sites=(a.publishers||[]).map(p=>{
+   const state=p.pages?p.pages+' 页送审 · 新增 '+p.fields+' 个字段':
+     !p.reads?'未完成试读':p.failed===p.reads?'未能读取有效内容':'未选出新原文'
+   const proof=p.via+(/\.pdf$/i.test(p.via)?'#page='+p.page:'')
+   return '<p><a href="'+E(proof)+'" target="_blank" rel="noopener noreferrer" title="查看入口依据">'+E(p.host)+'</a>　'+
+      (p.title&&p.title!==p.host?E(p.title)+'　':'')+E(p.formats.join(' / '))+'　'+state+
+      (p.requests?.length?'　<a href="'+E(p.requests[0])+'" target="_blank" rel="noopener noreferrer">公开查询示例 ↗</a>':'')+'</p>'
+ }).join('')
  const title=gain?E(a.route)+' · 首次补证 '+gain.newRows.length+' 条 · 新增 '+gain.newFields.length+' 个字段':
   c.rows.length+' 条待核 · '+c.pages+' 页送审 · '+a.answered.length+' 条新增证据'
  const target=a.expected?' / '+a.expected:''
@@ -115,7 +123,8 @@ function readerTrace(c){
   (h.gain==null?'':'盲测净命中 '+h.gain+target)+'</span><span>'+(h.recovered==null?'':'模拟漏读净命中 '+h.recovered+target)+'</span></div>').join('')
  return '<details class="panel fab-brief"><summary>第 '+a.round+' 轮　'+title+(result?'　<small>'+result+'</small>':'')+'</summary>'+
   '<div class="inset">'+note+(evidence?'<p>'+evidence+'</p>':'')+(a.gap?'<p>'+E(a.gap)+'</p>':'')+'<p>已存 '+a.originals+' 份原件，'+a.hits.filter(Boolean).length+' 条有候选正文。'+
-  (c.failures?c.failures+' 次读取失败。':'')+'</p>'+(a.search.length?'<p class="sub">'+a.search.map(E).join('　')+'</p>':'')+'</div>'+history+'</details>'
+  (c.failures?c.failures+' 次读取失败。':'')+'</p>'+(a.search.length?'<p class="sub">'+a.search.map(E).join('　')+'</p>':'')+
+  (sites?'<details><summary>发布机构与入口依据</summary>'+sites+'</details>':'')+'</div>'+history+'</details>'
 }
 function studyPage(scope,q,study){
  const title=studyTabs[scope]
@@ -176,7 +185,7 @@ function studyPage(scope,q,study){
      if(f.scope!=='其他')item.scopes.add(f.scope)
    }
    const detail=[...rows.values()].map(({s,fields,scopes,via})=>{
-     const pdf=!s.kind||/\.pdf($|\?)/i.test(s.url)
+     const pdf=!s.kind||(s.kind!=='发布机构原文'&&/\.pdf($|\?)/i.test(s.url))
      const href=s.url+(pdf?'#page='+s.page:'')
      return '<div class="fab-quote"><div><strong>'+E([...fields].join(' · '))+'</strong>　<small>'+E([...scopes].join(' · '))+'</small></div><div><p>'+E(s.text)+'</p>'+
      '<small>'+E(s.date)+'　'+E(s.issuer)+'　<a target="_blank" rel="noreferrer" href="'+E(href)+'">'+E(s.title)+(pdf?' · 第 '+s.page+' 页':'')+' ↗</a></small>'+(via&&/^(追读|上游|下游|供需反查|已读文档)/.test(via)?'<small class="fab-via">'+E(via)+'</small>':'')+'</div></div>'

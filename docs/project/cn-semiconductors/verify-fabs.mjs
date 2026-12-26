@@ -61,6 +61,15 @@ if(sessions.length){
     if(s.learning.revision)assert(diagnostics.includes(s.learning.revision))
     if(s.learning.route){
       const {route,outcome}=s.learning
+      if(s.learning.publishers){
+        assert(diagnostics.includes('发布机构与入口依据'))
+        for(const p of s.learning.publishers){
+          assert(diagnostics.includes('>'+p.host+'</a>'))
+          assert(diagnostics.includes(p.via.replaceAll('&','&amp;')))
+          if(p.requests.length)assert(diagnostics.includes(p.requests[0].replaceAll('&','&amp;')))
+        }
+        assert.equal(s.learning.publishers.reduce((sum,p)=>sum+p.fields,0),outcome.newFields.length)
+      }
       assert(diagnostics.includes(route+' · 首次补证 '+outcome.newRows.length+' 条 · 新增 '+outcome.newFields.length+' 个字段'))
       for(const [r] of outcome.newFields)assert(diagnostics.includes('#fabs/review?row='+r+'"'))
       for(const [r] of s.learning.compared){

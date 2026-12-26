@@ -301,3 +301,8 @@ book_changed: yes
 
 - [Rounds 12–16](queries/cn-semiconductors.md#研究改进与独立补证) added 75 checks and 37 excerpts. Following issuer and project names filled five fields across two original Hefei rows. Of the 76 entries, 42 still need a first field.
 - [Research decisions](../public/semiconductors/index.html#fabs/traces?field=研究改进) compare MoonFind's exclusive gains with results from simultaneous research. Two generated interfaces ran against actual disclosures. Across five trials the batch earned no new fields. Verified all 329 excerpts against source documents or government packets and queued outstanding project and phase questions.
+
+## 2026-12-26 22:57 CST · Publisher discovery and rereading wafer fab pages
+
+- [Rounds 17–23](queries/cn-semiconductors.md#发布机构与原文复读) added 59 checks and 58 excerpts. Five original rows gained their first field and 37 remain without evidence. Four rows still have evidence for all five fields.
+- [Research decisions](../public/semiconductors/index.html#fabs/traces?field=研究改进) link publishers to their original citations and show gains per site. Rereading one SMIC page with its line labels added four addresses. Other routes added eight fields. The audit covered 387 excerpts. Pending review separates planned projects, pilot lines and operating sites.

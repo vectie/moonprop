@@ -1,5 +1,9 @@
 # MoonProp Engineering Handoff
 
+## 2026-12-26 · [Unregistered publishing sites](../../wiki/queries/cn-semiconductors.md#发布机构与原文复读)
+
+The citation that led to a publisher and the document that supports a field can differ. For a new publication reopen both the checksummed packet and cached source, then compare the excerpt against the normalized rows. Repeated reads of one site can expose new lines without increasing the unique document count. Keep project leads separate from original map coverage.
+
 ## 2026-12-26 · [Research decisions](cn-semiconductors/README.md)
 
 MoonFind can submit pages without a collector when it chooses source discovery or a generated query interface. Keep the old filter link working. Verify the program digest and compare claimed gains to accepted fields in earlier and parallel reads. An upstream lead can fill a row while the batch has zero exclusive gains.
