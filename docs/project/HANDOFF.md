@@ -1,5 +1,9 @@
 # MoonProp Engineering Handoff
 
+## 2026-12-26 · Compare project and operating evidence
+
+A government query describes the path to a source. It does not certify the outcome. For a construction award keep the cited project description and planned address separate from the operator’s production status. A regulator’s annual design capacity and the issuer's later ramp plan can differ. Preserve both with their units, origin and phase. The original city row can group several lines.
+
 ## 2026-12-20 · Wafer study citations
 
 The map row sequence binds the research journal. Verify new filing extracts against the correct physical page at publication. For later offline builds use the published journal. Never reassign a row by short name or count a new project name as a new operating fab. Multiple rounds can preserve different statements about the same site.

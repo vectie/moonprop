@@ -286,3 +286,8 @@ book_changed: yes
 
 - Published four rounds of [site reviews](../public/semiconductors/index.html#fabs/review). Reopened 66 cached source texts to check 194 excerpts. The 54 excerpts about potential additions still need site and phase matching.
 - Kept 50 uncovered rows searchable alongside [queries and read failures](../public/semiconductors/index.html#fabs/traces). Recorded discrepancies and separate production milestones in the [research note](queries/cn-semiconductors.md#晶圆厂地图).
+
+## 2026-12-26 11:09 CST · Wafer projects and operating milestones
+
+- Published [rounds 5 through 8](../public/semiconductors/index.html#fabs/review) with 67 additional checks and 44 excerpts. Six original rows now have a site or project location. Two additional rows gained their first field evidence.
+- Checked the journal against cached filings and government packets. Kept environmental planning figures, commissioning and risk production separate in the [comparison](queries/cn-semiconductors.md#项目选址与投产复查). Queued five possible map discrepancies and 48 uncovered rows.

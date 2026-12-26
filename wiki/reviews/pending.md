@@ -2,7 +2,7 @@
 
 ## INDUSTRY-R002 · 国内半导体产业链
 
-[逐厂核实](../../public/semiconductors/index.html#fabs/review)第 4 轮还有 50 条待补证。优先核对标为「差异」的 3 条原图记录，按地址、工艺与尺寸拆开厂区，再核算分期产能。
+[逐厂核实](../../public/semiconductors/index.html#fabs/review)第 8 轮还有 48 条待补证，5 条带差异提示。优先查安意法 52 万片与 48 万片两种年规划口径、武汉新芯建设项目与既有线的分期，以及宁波荣芯和杭州积海的业主或地方原件。[核实记录](../queries/cn-semiconductors.md#项目选址与投产复查)
 
 [晶圆厂地图](../queries/cn-semiconductors.md#晶圆厂地图)保留图中业务方向和状态。按项目分期、厂区地址及实际投产日期复核，未标状态和关联企业不计作投产。
 

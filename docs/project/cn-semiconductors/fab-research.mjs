@@ -63,7 +63,7 @@ export function fabStudy(data, path, publish, audit=false) {
         if(f.scope==='量产')assert(!/风险量产|计划投产|预计投产/.test(s.text))
       }
       if(s.kind){
-        assert(s.kind==='环评'&&url.hostname.endsWith('.gov.cn'))
+        assert(['环评','环保验收','排污许可'].includes(s.kind)&&url.hostname.endsWith('.gov.cn'))
         if(publish&&(audit||i>=start)){
           projects??=projectDocuments(publish)
           const excerpts=projects.get([s.url,s.digest,s.page].join('|'))

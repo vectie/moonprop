@@ -8335,6 +8335,2936 @@
         }
       ],
       "rejected": 1
+    },
+    {
+      "day": "2026-12-26",
+      "checks": [
+        {
+          "query": {
+            "via": "上游 · 江丰电子 → 中芯国际",
+            "issuer": "300666",
+            "form": "年度报告",
+            "terms": [
+              "中芯国际",
+              "晶圆厂",
+              "晶圆制造",
+              "代工",
+              "产线",
+              "万片",
+              "投产"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+          "matches": 5,
+          "attempts": 3,
+          "failures": 2,
+          "documents": [
+            "796679bf657f3b634453408e228186d653a7587ff3fa385c2af730b9514e1fef"
+          ],
+          "pages": 9
+        },
+        {
+          "query": {
+            "via": "上游 · 概伦电子 → 中芯国际",
+            "issuer": "688206",
+            "form": "年度报告",
+            "terms": [
+              "中芯国际",
+              "晶圆厂",
+              "晶圆制造",
+              "代工",
+              "产线",
+              "万片",
+              "投产"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+          "matches": 5,
+          "attempts": 3,
+          "failures": 3,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "下游 · 中芯国际 → 灿芯股份",
+            "issuer": "688691",
+            "form": "年度报告",
+            "terms": [
+              "中芯国际",
+              "晶圆厂",
+              "晶圆制造",
+              "代工",
+              "产线",
+              "万片",
+              "投产"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+          "matches": 2,
+          "attempts": 2,
+          "failures": 1,
+          "documents": [
+            "55f2bdac72e843dd621d57d8a0c4395b69abcd97fddea20148333d0e3def545e"
+          ],
+          "pages": 9
+        },
+        {
+          "query": {
+            "via": "下游 · 中芯国际 → 瑞芯微",
+            "issuer": "603893",
+            "form": "年度报告",
+            "terms": [
+              "中芯国际",
+              "晶圆厂",
+              "晶圆制造",
+              "代工",
+              "产线",
+              "万片",
+              "投产"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+          "matches": 4,
+          "attempts": 3,
+          "failures": 2,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "追读 · 东微半导 → 粤芯半导体",
+            "issuer": "",
+            "form": "粤芯半导体",
+            "terms": [
+              "粤芯半导体",
+              "晶圆",
+              "生产线",
+              "万片",
+              "产能",
+              "投产",
+              "工艺",
+              "厂区"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 40,
+          "attempts": 2,
+          "failures": 1,
+          "documents": [
+            "eb0d0dc904ca06403cf7f012bd37a16c1ae28f53e95f11ad200c3c346f850929"
+          ],
+          "pages": 1
+        },
+        {
+          "query": {
+            "via": "追读 · 中巨芯 → 杭州立昂微电子",
+            "issuer": "",
+            "form": "杭州立昂微电子",
+            "terms": [
+              "杭州立昂微电子",
+              "晶圆",
+              "生产线",
+              "万片",
+              "产能",
+              "投产",
+              "工艺",
+              "厂区"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 37,
+          "attempts": 1,
+          "failures": 0,
+          "documents": [
+            "7c4465fc237dec0dd089dee31c643bb6e62a36e747540ec81b5054504d2983ff"
+          ],
+          "pages": 9
+        },
+        {
+          "query": {
+            "via": "追读 · 正帆科技 → 晶合集成",
+            "issuer": "",
+            "form": "晶合集成",
+            "terms": [
+              "晶合集成",
+              "晶圆",
+              "生产线",
+              "万片",
+              "产能",
+              "投产",
+              "工艺",
+              "厂区"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 0,
+          "attempts": 0,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "追读 · 新洁能 → 华润上华",
+            "issuer": "",
+            "form": "华润上华",
+            "terms": [
+              "华润上华",
+              "晶圆",
+              "生产线",
+              "万片",
+              "产能",
+              "投产",
+              "工艺",
+              "厂区"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 27,
+          "attempts": 3,
+          "failures": 3,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "追读 · 柏诚股份 → 武汉某第三代半导体功率器件项目",
+            "issuer": "",
+            "form": "武汉某第三代半导体功率器件项目",
+            "terms": [
+              "武汉某第三代半导体功率器件项目",
+              "晶圆",
+              "生产线",
+              "万片",
+              "产能",
+              "投产",
+              "工艺",
+              "厂区"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 0,
+          "attempts": 0,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "追读 · 盛美上海 → 至纯科技",
+            "issuer": "",
+            "form": "至纯科技",
+            "terms": [
+              "至纯科技",
+              "晶圆",
+              "生产线",
+              "万片",
+              "产能",
+              "投产",
+              "工艺",
+              "厂区"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 39,
+          "attempts": 1,
+          "failures": 0,
+          "documents": [
+            "dc65a0962f017f9219de8c992a24ff7cd42155e7c4c2838c1e31072afccfe679"
+          ],
+          "pages": 6
+        },
+        {
+          "query": {
+            "via": "环评 · 重庆润西",
+            "issuer": "重庆润西",
+            "form": "环评",
+            "terms": [
+              "润西",
+              "重庆",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              20
+            ]
+          },
+          "index": "https://www.so.com/s#15e6bd1d4780a83b14008a7f642762fb8634a98e716ae5557716ae0c053c1e96",
+          "matches": 5,
+          "attempts": 3,
+          "failures": 0,
+          "documents": [
+            "3ea0047f45c117ad69464cea15e90e70eed2a7d234d143e5df08a0b02812ef15",
+            "061c8c2774ff372ca61854d01366ed6506aa3517c29fa89a952ed7a8e93165e5",
+            "3771dbf3d02b7a30c8ad48183b70a23cefab043a2739895c7190348611e4d5f7"
+          ],
+          "pages": 3
+        },
+        {
+          "query": {
+            "via": "环评 · 武汉长江存储",
+            "issuer": "武汉长江存储",
+            "form": "环评",
+            "terms": [
+              "长江存储",
+              "武汉",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              23
+            ]
+          },
+          "index": "https://www.so.com/s#03ca8407f67a3c0e21222cc0d7ac676e7851c6766644e8b7573d6555f9fb35f7",
+          "matches": 7,
+          "attempts": 5,
+          "failures": 1,
+          "documents": [
+            "fe645e0007ac338931d905f8ea5f3b4df75836affe811fdcdad930d921787b0e",
+            "c8b34dfc6768091bc8f3547ebb0f381c96de726d8c50e45e2babe0c1e9f22902"
+          ],
+          "pages": 2
+        },
+        {
+          "query": {
+            "via": "环评 · 武汉武汉新芯",
+            "issuer": "武汉武汉新芯",
+            "form": "环评",
+            "terms": [
+              "武汉新芯",
+              "武汉",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              24
+            ]
+          },
+          "index": "https://www.so.com/s#21f312be1a8d37548834c5a42c83f4089ef8f51685d1fd872c88eef0494e968b",
+          "matches": 7,
+          "attempts": 5,
+          "failures": 2,
+          "documents": [
+            "51447bb8d7c5e9c1ed3a839d7b83bf5d77ba2450a4c10081cb0e8ad859180775"
+          ],
+          "pages": 1
+        }
+      ],
+      "facts": [
+        {
+          "row": -1,
+          "city": "",
+          "site": "年产36万片6英寸微波射频芯片",
+          "field": "产线",
+          "scope": "规划",
+          "source": {
+            "code": "605358",
+            "issuer": "立昂微",
+            "title": "立昂微：立昂微2025年年度报告",
+            "date": "2026-04-28",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225214695.PDF",
+            "digest": "7c4465fc237dec0dd089dee31c643bb6e62a36e747540ec81b5054504d2983ff",
+            "page": 173,
+            "text": "年产36万片6英寸微波射频芯片"
+          },
+          "via": "追读 · 中巨芯 → 杭州立昂微电子 / 杭州立昂微电子"
+        },
+        {
+          "row": -1,
+          "city": "",
+          "site": "年产36万片6英寸微波射频芯片",
+          "field": "产能",
+          "scope": "规划",
+          "source": {
+            "code": "605358",
+            "issuer": "立昂微",
+            "title": "立昂微：立昂微2025年年度报告",
+            "date": "2026-04-28",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225214695.PDF",
+            "digest": "7c4465fc237dec0dd089dee31c643bb6e62a36e747540ec81b5054504d2983ff",
+            "page": 173,
+            "text": "年产36万片6英寸微波射频芯片"
+          },
+          "via": "追读 · 中巨芯 → 杭州立昂微电子 / 杭州立昂微电子"
+        },
+        {
+          "row": 20,
+          "city": "重庆",
+          "site": "华润微电子12吋功率半导体晶圆生产线项目",
+          "field": "厂址",
+          "scope": "规划",
+          "source": {
+            "code": "web-gxq.cq.gov.cn",
+            "issuer": "gxq.cq.gov.cn",
+            "title": "重庆高新区生态环境局关于拟批准建设项目环评信息的公告表（2021年第0039号）_重庆高新技术产业开发区管理委员会",
+            "date": "",
+            "url": "https://gxq.cq.gov.cn/hbslgg/202112/t20211208_10103558.html",
+            "digest": "3771dbf3d02b7a30c8ad48183b70a23cefab043a2739895c7190348611e4d5f7",
+            "page": 1,
+            "text": "拟建项目租用重庆高新区西永大道25号华润微电子（重庆）有限公司现有A栋厂房内生产洁净室东侧空置区",
+            "kind": "环评"
+          },
+          "via": "环评 · 重庆润西 / 环评"
+        },
+        {
+          "row": 20,
+          "city": "重庆",
+          "site": "华润微电子12吋功率半导体晶圆生产线项目",
+          "field": "产线",
+          "scope": "规划",
+          "source": {
+            "code": "web-gxq.cq.gov.cn",
+            "issuer": "gxq.cq.gov.cn",
+            "title": "重庆高新区生态环境局关于拟批准建设项目环评信息的公告表（2021年第0039号）_重庆高新技术产业开发区管理委员会",
+            "date": "",
+            "url": "https://gxq.cq.gov.cn/hbslgg/202112/t20211208_10103558.html",
+            "digest": "3771dbf3d02b7a30c8ad48183b70a23cefab043a2739895c7190348611e4d5f7",
+            "page": 1,
+            "text": "拟建项目租用重庆高新区西永大道25号华润微电子（重庆）有限公司现有A栋厂房内生产洁净室东侧空置区，建设12英寸集成电路生产线1条及相关配套设施，产品为12英寸晶圆",
+            "kind": "环评"
+          },
+          "via": "环评 · 重庆润西 / 环评"
+        },
+        {
+          "row": 20,
+          "city": "重庆",
+          "site": "华润微电子12吋功率半导体晶圆生产线项目",
+          "field": "产能",
+          "scope": "规划",
+          "source": {
+            "code": "web-gxq.cq.gov.cn",
+            "issuer": "gxq.cq.gov.cn",
+            "title": "重庆高新区生态环境局关于拟批准建设项目环评信息的公告表（2021年第0039号）_重庆高新技术产业开发区管理委员会",
+            "date": "",
+            "url": "https://gxq.cq.gov.cn/hbslgg/202112/t20211208_10103558.html",
+            "digest": "3771dbf3d02b7a30c8ad48183b70a23cefab043a2739895c7190348611e4d5f7",
+            "page": 1,
+            "text": "拟建项目租用重庆高新区西永大道25号华润微电子（重庆）有限公司现有A栋厂房内生产洁净室东侧空置区，建设12英寸集成电路生产线1条及相关配套设施，产品为12英寸晶圆，以高端功率半导体为主，采用90nm技术生产MOSFET、SGT产品，年产能36万片。",
+            "kind": "环评"
+          },
+          "via": "环评 · 重庆润西 / 环评"
+        },
+        {
+          "row": 20,
+          "city": "重庆",
+          "site": "华润微电子12吋功率半导体晶圆生产线项目",
+          "field": "工艺",
+          "scope": "规划",
+          "source": {
+            "code": "web-gxq.cq.gov.cn",
+            "issuer": "gxq.cq.gov.cn",
+            "title": "重庆高新区生态环境局关于拟批准建设项目环评信息的公告表（2021年第0039号）_重庆高新技术产业开发区管理委员会",
+            "date": "",
+            "url": "https://gxq.cq.gov.cn/hbslgg/202112/t20211208_10103558.html",
+            "digest": "3771dbf3d02b7a30c8ad48183b70a23cefab043a2739895c7190348611e4d5f7",
+            "page": 1,
+            "text": "拟建项目租用重庆高新区西永大道25号华润微电子（重庆）有限公司现有A栋厂房内生产洁净室东侧空置区，建设12英寸集成电路生产线1条及相关配套设施，产品为12英寸晶圆，以高端功率半导体为主，采用90nm技术生产MOSFET、SGT产品，年产能36万片。",
+            "kind": "环评"
+          },
+          "via": "环评 · 重庆润西 / 环评"
+        },
+        {
+          "row": 20,
+          "city": "重庆",
+          "site": "华润微电子12吋功率半导体晶圆生产线项目",
+          "field": "进度",
+          "scope": "其他",
+          "source": {
+            "code": "web-gxq.cq.gov.cn",
+            "issuer": "gxq.cq.gov.cn",
+            "title": "重庆高新区生态环境局关于批准建设项目环评信息的公告表（2021年第0039号）_重庆高新技术产业开发区管理委员会",
+            "date": "",
+            "url": "https://gxq.cq.gov.cn/hbslgg/202112/t20211223_10222224.html",
+            "digest": "061c8c2774ff372ca61854d01366ed6506aa3517c29fa89a952ed7a8e93165e5",
+            "page": 1,
+            "text": "润西微电子（重庆）有限公司华润微电子12吋功率半导体晶圆生产线项目环境影响评价文件批准书",
+            "kind": "环评"
+          },
+          "via": "环评 · 重庆润西 / 环评"
+        },
+        {
+          "row": 24,
+          "city": "武汉",
+          "site": "武汉新芯集成电路制造有限公司12英寸集成电路生产线项目",
+          "field": "产线",
+          "scope": "规划",
+          "source": {
+            "code": "web-www.mee.gov.cn",
+            "issuer": "www.mee.gov.cn",
+            "title": "关于武汉新芯集成电路制造有限公司12英寸集成电路生产线项目环境影响报告书的批复",
+            "date": "",
+            "url": "https://www.mee.gov.cn/gkml/sthjbgw/qt/200910/t20091023_178477_wh.htm",
+            "digest": "51447bb8d7c5e9c1ed3a839d7b83bf5d77ba2450a4c10081cb0e8ad859180775",
+            "page": 1,
+            "text": "关于武汉新芯集成电路制造有限公司12英寸集成电路生产线项目环境影响报告书的批复",
+            "kind": "环评"
+          },
+          "via": "环评 · 武汉武汉新芯 / 环评"
+        },
+        {
+          "row": 24,
+          "city": "武汉",
+          "site": "武汉新芯集成电路制造有限公司12英寸集成电路生产线项目",
+          "field": "进度",
+          "scope": "其他",
+          "source": {
+            "code": "web-www.mee.gov.cn",
+            "issuer": "www.mee.gov.cn",
+            "title": "关于武汉新芯集成电路制造有限公司12英寸集成电路生产线项目环境影响报告书的批复",
+            "date": "",
+            "url": "https://www.mee.gov.cn/gkml/sthjbgw/qt/200910/t20091023_178477_wh.htm",
+            "digest": "51447bb8d7c5e9c1ed3a839d7b83bf5d77ba2450a4c10081cb0e8ad859180775",
+            "page": 1,
+            "text": "关于武汉新芯集成电路制造有限公司12英寸集成电路生产线项目环境影响报告书的批复",
+            "kind": "环评"
+          },
+          "via": "环评 · 武汉武汉新芯 / 环评"
+        }
+      ],
+      "leads": [
+        {
+          "term": "6英寸微波射频芯片",
+          "gap": "查项目完整名称、实际生产地址及通线或投产进度。",
+          "source": {
+            "code": "605358",
+            "issuer": "立昂微",
+            "title": "立昂微：立昂微2025年年度报告",
+            "date": "2026-04-28",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225214695.PDF",
+            "digest": "7c4465fc237dec0dd089dee31c643bb6e62a36e747540ec81b5054504d2983ff",
+            "page": 173,
+            "text": "086.93706,794,086.93成电路用硅抛光片项目年产36万片6英寸微波射频芯片16,602,351.9016,602,351.90590,386,35"
+          }
+        },
+        {
+          "term": "立昂微电子",
+          "gap": "核实杭州基地的生产地址、晶圆尺寸及单厂产能，并确认是否对应6英寸微波射频芯片项目。",
+          "source": {
+            "code": "605358",
+            "issuer": "立昂微",
+            "title": "立昂微：立昂微2025年年度报告",
+            "date": "2026-04-28",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225214695.PDF",
+            "digest": "7c4465fc237dec0dd089dee31c643bb6e62a36e747540ec81b5054504d2983ff",
+            "page": 25,
+            "text": "杭州立昂微电子股份有限公司2025年年度报告等高端产品规模化量产。杭州基地产线效能大幅"
+          }
+        },
+        {
+          "term": "粤芯半导体",
+          "gap": "查12英寸集成电路模拟特色工艺募投项目的完整名称、所属分期及实际建设进度。",
+          "source": {
+            "code": "301660",
+            "issuer": "粤芯半导体",
+            "title": "粤芯半导体：关于调整部分募集资金投资项目拟投入募集资金金额的公告",
+            "date": "2026-12-15",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225725069.PDF",
+            "digest": "eb0d0dc904ca06403cf7f012bd37a16c1ae28f53e95f11ad200c3c346f850929",
+            "page": 2,
+            "text": "在深圳证券交易所创业板上市实际募集资金净额为人民币68.63亿元，低于《粤芯半导体技术股份有限公司首次公开发行股票并在创业板上市招股说明书》中披露的募投项"
+          }
+        },
+        {
+          "term": "立昂微",
+          "gap": "需反查完整项目表或环评，核实6英寸芯片项目的建设主体、实际厂址及是否为独立新线。",
+          "source": {
+            "code": "605358",
+            "issuer": "立昂微",
+            "title": "立昂微：立昂微2025年年度报告",
+            "date": "2026-04-28",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225214695.PDF",
+            "digest": "7c4465fc237dec0dd089dee31c643bb6e62a36e747540ec81b5054504d2983ff",
+            "page": 174,
+            "text": "杭州立昂微电子股份有限公司2025年年度报告年产600万片自筹、6英寸集成电13."
+          }
+        },
+        {
+          "term": "长江存储大宗气站第三次扩容",
+          "gap": "需查气站环评正文中的供气对象和服务范围，确认对应厂区、产线及分期；气站扩容不能直接作为晶圆扩产证据。",
+          "source": {
+            "code": "web-hbj.wuhan.gov.cn",
+            "issuer": "hbj.wuhan.gov.cn",
+            "title": "武环函〔2023〕21号   市生态环境局关于2023年第1轮环评文件质量技术复核情况的通报-武汉市生态环境局",
+            "date": "",
+            "url": "https://hbj.wuhan.gov.cn/fbjd_19/zc/sthjjwj/xgwj/202304/t20230418_2187560.html",
+            "digest": "c8b34dfc6768091bc8f3547ebb0f381c96de726d8c50e45e2babe0c1e9f22902",
+            "page": 1,
+            "text": "局洪山区分局以告知承诺制方式审批。（二）湖北凌然环保科技有限公司编制的《长江存储大宗气站第三次扩容项目环境影响报告书》，编制主持人欧阳明（信用编号：BH012035），主",
+            "kind": "环评"
+          }
+        },
+        {
+          "term": "国家存储器基地项目",
+          "gap": "需查一期变更环评批复正文，核实实际厂址、晶圆尺寸及变更前后的规划产能。",
+          "source": {
+            "code": "web-www.wehdz.gov.cn",
+            "issuer": "www.wehdz.gov.cn",
+            "title": "武汉东湖新技术开发区环境保护局关于长江  存储科技有限责任公司国家存储器基地项目  （一期）（变更）环境影响报告表的批复-审批、核准、备案-武汉东湖新技术开发区政务网-东湖高新区政务网",
+            "date": "",
+            "url": "https://www.wehdz.gov.cn/2022/zfxxgk/fdzdgk/zdxm_68672/shpzba/202211/t20221103_2081172.shtml",
+            "digest": "fe645e0007ac338931d905f8ea5f3b4df75836affe811fdcdad930d921787b0e",
+            "page": 1,
+            "text": "武汉东湖新技术开发区环境保护局关于长江存储科技有限责任公司国家存储器基地项目（一期）（变更）环境影响报告表的批复-审批、核准、备案-武汉东湖新技术开",
+            "kind": "环评"
+          }
+        }
+      ],
+      "rejected": 0
+    },
+    {
+      "day": "2026-12-26",
+      "checks": [
+        {
+          "query": {
+            "via": "投产追查 · 重庆润西",
+            "issuer": "重庆润西",
+            "form": "环保验收",
+            "terms": [
+              "润西",
+              "重庆",
+              "生产地址",
+              "生产线",
+              "验收",
+              "排污许可",
+              "投产"
+            ],
+            "rows": [
+              20
+            ]
+          },
+          "index": "https://www.so.com/s#3663280fbfaaee818bde901c3aaa5fce081d3bf474b95927ddabc35d574d04bb",
+          "matches": 7,
+          "attempts": 5,
+          "failures": 4,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "投产追查 · 武汉武汉新芯",
+            "issuer": "武汉武汉新芯",
+            "form": "环保验收",
+            "terms": [
+              "武汉新芯",
+              "武汉",
+              "生产地址",
+              "生产线",
+              "验收",
+              "排污许可",
+              "投产"
+            ],
+            "rows": [
+              24
+            ]
+          },
+          "index": "https://www.so.com/s#5a116dc7ab1a4c6a8a4d7923f64e48c65f50464761a2a98b595a763dfb618846",
+          "matches": 7,
+          "attempts": 3,
+          "failures": 0,
+          "documents": [
+            "765c41ad9ebcfeed633d9f79b2a8c11e5069b87e67ae8daeaf54ce375a059fcd",
+            "e6d8279324760f2f72c29c71bf41ad7d8f0d6085d5ec83fefe1285649f0fe847",
+            "4a058714055aef6c5ddbe9a641706da359b3371fbb871837ceb5117bdf6c3cf2"
+          ],
+          "pages": 3
+        },
+        {
+          "query": {
+            "via": "投产追查 · 西安芯业时代",
+            "issuer": "西安芯业时代",
+            "form": "环保验收",
+            "terms": [
+              "芯业时代",
+              "西安",
+              "生产地址",
+              "生产线",
+              "验收",
+              "排污许可",
+              "投产"
+            ],
+            "rows": [
+              17
+            ]
+          },
+          "index": "https://www.so.com/s#49d9c9ac5fe1a3b8d488994ad35be34668d73bc47f9805248f59dc2c9b9e4e22",
+          "matches": 7,
+          "attempts": 5,
+          "failures": 3,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "索引复查 · 北京",
+            "issuer": "",
+            "form": "中芯北京",
+            "terms": [
+              "中芯北京",
+              "北京",
+              "晶圆",
+              "投产",
+              "生产线",
+              "片/月",
+              "量产",
+              "英寸"
+            ],
+            "rows": [
+              0
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 35,
+          "attempts": 1,
+          "failures": 0,
+          "documents": [
+            "a256d88d7a17180775fab12cac7a32a824a9fa427a02c94b8556a2d2ff061bee"
+          ],
+          "pages": 3
+        },
+        {
+          "query": {
+            "via": "索引复查 · 北京",
+            "issuer": "",
+            "form": "永芯科技",
+            "terms": [
+              "永芯科技",
+              "北京",
+              "晶圆",
+              "投产",
+              "生产线",
+              "片/月",
+              "量产",
+              "英寸"
+            ],
+            "rows": [
+              8
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 40,
+          "attempts": 0,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "索引复查 · 青岛",
+            "issuer": "",
+            "form": "芯恩",
+            "terms": [
+              "芯恩",
+              "青岛",
+              "晶圆",
+              "投产",
+              "生产线",
+              "片/月",
+              "量产",
+              "英寸"
+            ],
+            "rows": [
+              13,
+              14
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 35,
+          "attempts": 1,
+          "failures": 0,
+          "documents": [
+            "234ef6617e9715ed0f798cbbf0a7d5652fd752b372ceaa89f562858063b9c334"
+          ],
+          "pages": 4
+        },
+        {
+          "query": {
+            "via": "索引复查 · 成都",
+            "issuer": "",
+            "form": "华虹成都",
+            "terms": [
+              "华虹成都",
+              "成都",
+              "晶圆",
+              "投产",
+              "生产线",
+              "片/月",
+              "量产",
+              "英寸"
+            ],
+            "rows": [
+              19
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 36,
+          "attempts": 0,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "选址复读 · 武汉长江存储",
+            "issuer": "武汉长江存储",
+            "form": "环评",
+            "terms": [
+              "长江存储",
+              "武汉",
+              "建设地点",
+              "厂址",
+              "位于",
+              "厂区",
+              "建设规模",
+              "生产线"
+            ],
+            "rows": [
+              23
+            ]
+          },
+          "index": "https://www.so.com/s#03ca8407f67a3c0e21222cc0d7ac676e7851c6766644e8b7573d6555f9fb35f7",
+          "matches": 7,
+          "attempts": 5,
+          "failures": 1,
+          "documents": [
+            "c8b34dfc6768091bc8f3547ebb0f381c96de726d8c50e45e2babe0c1e9f22902",
+            "fe645e0007ac338931d905f8ea5f3b4df75836affe811fdcdad930d921787b0e"
+          ],
+          "pages": 2
+        },
+        {
+          "query": {
+            "via": "选址复读 · 武汉武汉新芯",
+            "issuer": "武汉武汉新芯",
+            "form": "环评",
+            "terms": [
+              "武汉新芯",
+              "武汉",
+              "建设地点",
+              "厂址",
+              "位于",
+              "厂区",
+              "建设规模",
+              "生产线"
+            ],
+            "rows": [
+              24
+            ]
+          },
+          "index": "https://www.so.com/s#21f312be1a8d37548834c5a42c83f4089ef8f51685d1fd872c88eef0494e968b",
+          "matches": 7,
+          "attempts": 5,
+          "failures": 2,
+          "documents": [
+            "51447bb8d7c5e9c1ed3a839d7b83bf5d77ba2450a4c10081cb0e8ad859180775"
+          ],
+          "pages": 1
+        },
+        {
+          "query": {
+            "via": "环评 · 深圳中芯深圳",
+            "issuer": "深圳中芯深圳",
+            "form": "环评",
+            "terms": [
+              "中芯深圳",
+              "深圳",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              66
+            ]
+          },
+          "index": "https://www.so.com/s#97cb6f0055949eb7b35901b748a273e95e5e628d2a53d0eb45f3de662028b91e",
+          "matches": 7,
+          "attempts": 5,
+          "failures": 1,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "环评 · 北京燕东微",
+            "issuer": "北京燕东微",
+            "form": "环评",
+            "terms": [
+              "燕东微",
+              "北京",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              3
+            ]
+          },
+          "index": "https://www.so.com/s#",
+          "matches": 0,
+          "attempts": 0,
+          "failures": 1,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "环评 · 上海中芯南方",
+            "issuer": "上海中芯南方",
+            "form": "环评",
+            "terms": [
+              "中芯南方",
+              "上海",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              43
+            ]
+          },
+          "index": "https://www.so.com/s#5a8a86f8d038acddbe8b1761db86265a5da1b3c8643fcc13b572f5bd4f89a057",
+          "matches": 2,
+          "attempts": 2,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "环评 · 绍兴芯联先锋",
+            "issuer": "绍兴芯联先锋",
+            "form": "环评",
+            "terms": [
+              "芯联先锋",
+              "绍兴",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              56
+            ]
+          },
+          "index": "https://www.so.com/s#2260782ec0b1fa2f2148a8fbb4902e0492feb84cb261497846008eabe8930597",
+          "matches": 4,
+          "attempts": 4,
+          "failures": 1,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "环评 · 深圳华润微润鹏",
+            "issuer": "深圳华润微润鹏",
+            "form": "环评",
+            "terms": [
+              "华润微润鹏",
+              "深圳",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              69
+            ]
+          },
+          "index": "https://www.so.com/s#486e3fbc39191cb3959102a422124ff48aae79af0307bd21a73af0db81617e52",
+          "matches": 7,
+          "attempts": 5,
+          "failures": 2,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "环评 · 重庆安意法",
+            "issuer": "重庆安意法",
+            "form": "环评",
+            "terms": [
+              "安意法",
+              "重庆",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              22
+            ]
+          },
+          "index": "https://www.so.com/s#73325a380869118ca1cf55412844214df8624e0b2dd5d64cca1bcd6eb1276514",
+          "matches": 6,
+          "attempts": 3,
+          "failures": 0,
+          "documents": [
+            "4239dd86688a9ba228618dd2990c290e6f65496d747067ff43e8e66e7924452a",
+            "4e9d9e7dbe9e8a5a9983601c100293dc7a63897ddb74642af262cdc902a2a623",
+            "b298fccef5e49343dd155013abbd49b81b5af4840c24ef7e2ae3926bf946a1c7"
+          ],
+          "pages": 3
+        }
+      ],
+      "facts": [
+        {
+          "row": 22,
+          "city": "重庆",
+          "site": "安意法半导体8英寸碳化硅外延、芯片项目",
+          "field": "厂址",
+          "scope": "规划",
+          "source": {
+            "code": "web-gxq.cq.gov.cn",
+            "issuer": "gxq.cq.gov.cn",
+            "title": "重庆高新区生态环境局关于批准建设项目环评信息的公告表（2024年第3号）_重庆高新技术产业开发区管理委员会",
+            "date": "",
+            "url": "https://gxq.cq.gov.cn/hbslgg/202402/t20240205_12907988.html",
+            "digest": "b298fccef5e49343dd155013abbd49b81b5af4840c24ef7e2ae3926bf946a1c7",
+            "page": 1,
+            "text": "重庆高新区西永街道西永组团N分区N7-1/04（部分2）、N1-7-1/05（部分2）地块，占地约307890.9m2，建筑面积约255108m2，包含芯片厂房以及控制中心、动力站、危化品仓库、污水处理站等配套设施，布设外延、芯片生产线。",
+            "kind": "环评"
+          },
+          "via": "环评 · 重庆安意法 / 环评"
+        },
+        {
+          "row": 22,
+          "city": "重庆",
+          "site": "安意法半导体8英寸碳化硅外延、芯片项目",
+          "field": "产线",
+          "scope": "规划",
+          "source": {
+            "code": "web-gxq.cq.gov.cn",
+            "issuer": "gxq.cq.gov.cn",
+            "title": "重庆高新区生态环境局关于批准建设项目环评信息的公告表（2024年第3号）_重庆高新技术产业开发区管理委员会",
+            "date": "",
+            "url": "https://gxq.cq.gov.cn/hbslgg/202402/t20240205_12907988.html",
+            "digest": "b298fccef5e49343dd155013abbd49b81b5af4840c24ef7e2ae3926bf946a1c7",
+            "page": 1,
+            "text": "重庆高新区西永街道西永组团N分区N7-1/04（部分2）、N1-7-1/05（部分2）地块，占地约307890.9m2，建筑面积约255108m2，包含芯片厂房以及控制中心、动力站、危化品仓库、污水处理站等配套设施，布设外延、芯片生产线。",
+            "kind": "环评"
+          },
+          "via": "环评 · 重庆安意法 / 环评"
+        },
+        {
+          "row": 22,
+          "city": "重庆",
+          "site": "安意法半导体8英寸碳化硅外延、芯片项目",
+          "field": "产能",
+          "scope": "规划",
+          "source": {
+            "code": "web-gxq.cq.gov.cn",
+            "issuer": "gxq.cq.gov.cn",
+            "title": "重庆高新区生态环境局关于批准建设项目环评信息的公告表（2024年第3号）_重庆高新技术产业开发区管理委员会",
+            "date": "",
+            "url": "https://gxq.cq.gov.cn/hbslgg/202402/t20240205_12907988.html",
+            "digest": "b298fccef5e49343dd155013abbd49b81b5af4840c24ef7e2ae3926bf946a1c7",
+            "page": 1,
+            "text": "项目生产线分两期建设，冷冻站系统、冷却水系统、纯水系统、废水废气处理系统等部分配套设施分期建设，各期年产能均为26万片的车规级MOSFET芯片，全厂建成后年产车规级MOSFET芯片52万片。",
+            "kind": "环评"
+          },
+          "via": "环评 · 重庆安意法 / 环评"
+        },
+        {
+          "row": -1,
+          "city": "武汉",
+          "site": "武汉新芯厂房及生产线建设工程",
+          "field": "厂址",
+          "scope": "规划",
+          "source": {
+            "code": "web-ggzyfw.wuhan.gov.cn",
+            "issuer": "ggzyfw.wuhan.gov.cn",
+            "title": "武汉市公共资源交易电子服务系统",
+            "date": "",
+            "url": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/995115.jhtml",
+            "digest": "765c41ad9ebcfeed633d9f79b2a8c11e5069b87e67ae8daeaf54ce375a059fcd",
+            "page": 1,
+            "text": "建设地址|武汉市东湖新技术开发区高新四路17号|#建设规模|项目基于武汉新芯现有地块完成厂房及配套设施建设，包括厂房主体建筑、办公楼、洁净室装修及附属配套设施，并形成一条5万片/月生产线。",
+            "kind": "环保验收"
+          },
+          "via": "投产追查 · 武汉武汉新芯 / 环保验收"
+        },
+        {
+          "row": -1,
+          "city": "武汉",
+          "site": "武汉新芯厂房及生产线建设工程",
+          "field": "产能",
+          "scope": "规划",
+          "source": {
+            "code": "web-ggzyfw.wuhan.gov.cn",
+            "issuer": "ggzyfw.wuhan.gov.cn",
+            "title": "武汉市公共资源交易电子服务系统",
+            "date": "",
+            "url": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/995115.jhtml",
+            "digest": "765c41ad9ebcfeed633d9f79b2a8c11e5069b87e67ae8daeaf54ce375a059fcd",
+            "page": 1,
+            "text": "项目基于武汉新芯现有地块完成厂房及配套设施建设，包括厂房主体建筑、办公楼、洁净室装修及附属配套设施，并形成一条5万片/月生产线。",
+            "kind": "环保验收"
+          },
+          "via": "投产追查 · 武汉武汉新芯 / 环保验收"
+        },
+        {
+          "row": -1,
+          "city": "武汉",
+          "site": "武汉新芯三期",
+          "field": "厂址",
+          "scope": "规划",
+          "source": {
+            "code": "web-ggzyfw.wuhan.gov.cn",
+            "issuer": "ggzyfw.wuhan.gov.cn",
+            "title": "武汉市公共资源交易电子服务系统",
+            "date": "",
+            "url": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/984973.jhtml",
+            "digest": "4a058714055aef6c5ddbe9a641706da359b3371fbb871837ceb5117bdf6c3cf2",
+            "page": 1,
+            "text": "项目位于东湖新技术开发区，高新四路以北，流芳园南路以南，流芳园东路以西。",
+            "kind": "环保验收"
+          },
+          "via": "投产追查 · 武汉武汉新芯 / 环保验收"
+        }
+      ],
+      "leads": [
+        {
+          "term": "中芯宁波",
+          "gap": "反查接收前道涂胶显影设备的具体厂区、生产地址和晶圆尺寸；订单未披露安装地点或投产状态。",
+          "source": {
+            "code": "688037",
+            "issuer": "芯源微",
+            "title": "芯源微：芯源微2021年半年度报告",
+            "date": "2021-08-28",
+            "url": "https://static.cninfo.com.cn/finalpage/2021-08-28/1210901843.PDF",
+            "digest": "234ef6617e9715ed0f798cbbf0a7d5652fd752b372ceaa89f562858063b9c334",
+            "page": 12,
+            "text": "江存储、武汉新芯、中芯绍兴、厦门士兰集科、上海积塔、株洲中车、青岛芯恩、中芯宁波、昆明京东方等多个前道大客户订单。目前，集成电路制造前道晶圆加工领域用清"
+          }
+        },
+        {
+          "term": "武汉新芯三期",
+          "gap": "反查三期主体环评，核对场平地块是否对应高新四路17号的5万片/月生产线，并确认晶圆尺寸、工艺和投产进度。",
+          "source": {
+            "code": "web-ggzyfw.wuhan.gov.cn",
+            "issuer": "ggzyfw.wuhan.gov.cn",
+            "title": "武汉市公共资源交易电子服务系统",
+            "date": "",
+            "url": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/984973.jhtml",
+            "digest": "4a058714055aef6c5ddbe9a641706da359b3371fbb871837ceb5117bdf6c3cf2",
+            "page": 1,
+            "text": "ormation首页&gt;信息公开&gt;工程建设&gt;中标结果公示武汉新芯三期土地场平项目工程总承包（EPC）发布时间：2024-12-2510：52",
+            "kind": "环保验收"
+          }
+        },
+        {
+          "term": "中芯绍兴",
+          "gap": "反查设备安装或验收文件，确认订单对应的生产地址、晶圆尺寸和项目分期，核对是否为地图已列产线。",
+          "source": {
+            "code": "688037",
+            "issuer": "芯源微",
+            "title": "芯源微：芯源微2021年半年度报告",
+            "date": "2021-08-28",
+            "url": "https://static.cninfo.com.cn/finalpage/2021-08-28/1210901843.PDF",
+            "digest": "234ef6617e9715ed0f798cbbf0a7d5652fd752b372ceaa89f562858063b9c334",
+            "page": 12,
+            "text": "果已应用到新产品中。公司该类设备陆续获得了上海华力、长江存储、武汉新芯、中芯绍兴、厦门士兰集科、上海积塔、株洲中车、青岛芯恩、中芯宁波、昆明京东方等多个"
+          }
+        }
+      ],
+      "rejected": 0
+    },
+    {
+      "day": "2026-12-26",
+      "checks": [
+        {
+          "query": {
+            "via": "附件复查 · 重庆安意法",
+            "issuer": "重庆安意法",
+            "form": "环评",
+            "terms": [
+              "安意法",
+              "重庆",
+              "建设内容",
+              "实际建设",
+              "生产规模",
+              "生产工艺",
+              "产能",
+              "投产"
+            ],
+            "rows": [
+              22
+            ]
+          },
+          "index": "https://www.so.com/s#73325a380869118ca1cf55412844214df8624e0b2dd5d64cca1bcd6eb1276514",
+          "matches": 9,
+          "attempts": 3,
+          "failures": 0,
+          "documents": [
+            "4e9d9e7dbe9e8a5a9983601c100293dc7a63897ddb74642af262cdc902a2a623",
+            "8cab495ab1e8105b2e62580e3bac3fbf6b38e9629a19f112eb408b5bf3a10cd3",
+            "4239dd86688a9ba228618dd2990c290e6f65496d747067ff43e8e66e7924452a"
+          ],
+          "pages": 6
+        },
+        {
+          "query": {
+            "via": "附件复查 · 重庆润西",
+            "issuer": "重庆润西",
+            "form": "环评",
+            "terms": [
+              "润西",
+              "重庆",
+              "建设内容",
+              "实际建设",
+              "生产规模",
+              "生产工艺",
+              "产能",
+              "投产"
+            ],
+            "rows": [
+              20
+            ]
+          },
+          "index": "https://www.so.com/s#15e6bd1d4780a83b14008a7f642762fb8634a98e716ae5557716ae0c053c1e96",
+          "matches": 6,
+          "attempts": 3,
+          "failures": 0,
+          "documents": [
+            "3ea0047f45c117ad69464cea15e90e70eed2a7d234d143e5df08a0b02812ef15",
+            "061c8c2774ff372ca61854d01366ed6506aa3517c29fa89a952ed7a8e93165e5",
+            "c5af729e5304f7e881618f554d03f572592cb927d16b63d73c6164006bafb488"
+          ],
+          "pages": 6
+        },
+        {
+          "query": {
+            "via": "投产追查 · 重庆安意法",
+            "issuer": "重庆安意法",
+            "form": "环保验收",
+            "terms": [
+              "安意法",
+              "重庆",
+              "生产地址",
+              "生产线",
+              "验收",
+              "排污许可",
+              "投产"
+            ],
+            "rows": [
+              22
+            ]
+          },
+          "index": "https://www.so.com/s#660ea56b7544cb0e383c38ab33d478aabb8a5a4c2c0707da3121288f8e94f371",
+          "matches": 7,
+          "attempts": 5,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "投产追查 · 重庆润西",
+            "issuer": "重庆润西",
+            "form": "排污许可",
+            "terms": [
+              "润西",
+              "重庆",
+              "生产地址",
+              "生产线",
+              "验收",
+              "排污许可",
+              "投产"
+            ],
+            "rows": [
+              20
+            ]
+          },
+          "index": "https://www.so.com/s#3f23792fae1c787b77621b1cf0901d3865c130036b401a5078d6d1ec9bf3db12",
+          "matches": 3,
+          "attempts": 3,
+          "failures": 1,
+          "documents": [
+            "ce89dd9f01abb5de8c301d5d715edd2b7e8804550243cb92a62bf8b419c5ef34",
+            "f0e6870db891ab20692a9de25bf55a6fd7c3ed68d2b2662b2172f3b97c30c7f6"
+          ],
+          "pages": 2
+        },
+        {
+          "query": {
+            "via": "投产追查 · 武汉武汉新芯",
+            "issuer": "武汉武汉新芯",
+            "form": "排污许可",
+            "terms": [
+              "武汉新芯",
+              "武汉",
+              "生产地址",
+              "生产线",
+              "验收",
+              "排污许可",
+              "投产"
+            ],
+            "rows": [
+              24
+            ]
+          },
+          "index": "https://www.so.com/s#751d59078e69c1466175901b8575de5503f79262d8b9bc9acb53fcffc36542a4",
+          "matches": 7,
+          "attempts": 3,
+          "failures": 0,
+          "documents": [
+            "3ae52fb9cacbd899b6b8897e91b2c88e91a0a33fd1792975d567d35f6c577301",
+            "01887aff6fa4f34f778db020d705fa39f5afdfca8487d2efddcdf38a04ad077b",
+            "d35ee11ea21ebe8eafc71ae4b3754a099a0feb2911619870482ad790965e3b57"
+          ],
+          "pages": 3
+        },
+        {
+          "query": {
+            "via": "索引复查 · 武汉",
+            "issuer": "",
+            "form": "长江存储",
+            "terms": [
+              "长江存储",
+              "武汉",
+              "晶圆",
+              "投产",
+              "生产线",
+              "片/月",
+              "量产",
+              "英寸"
+            ],
+            "rows": [
+              23
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 34,
+          "attempts": 0,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "索引复查 · 武汉",
+            "issuer": "",
+            "form": "楚兴技术",
+            "terms": [
+              "楚兴技术",
+              "武汉",
+              "晶圆",
+              "投产",
+              "生产线",
+              "片/月",
+              "量产",
+              "英寸"
+            ],
+            "rows": [
+              25
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 39,
+          "attempts": 0,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "索引复查 · 厦门",
+            "issuer": "",
+            "form": "联芯",
+            "terms": [
+              "联芯",
+              "厦门",
+              "晶圆",
+              "投产",
+              "生产线",
+              "片/月",
+              "量产",
+              "英寸"
+            ],
+            "rows": [
+              30
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 40,
+          "attempts": 0,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "索引复查 · 南京",
+            "issuer": "",
+            "form": "台积电",
+            "terms": [
+              "台积电",
+              "南京",
+              "晶圆",
+              "投产",
+              "生产线",
+              "片/月",
+              "量产",
+              "英寸"
+            ],
+            "rows": [
+              34,
+              46
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 29,
+          "attempts": 0,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "已读文档 · 生产地点",
+            "issuer": "",
+            "form": "厂址复查",
+            "terms": [
+              "晶圆厂",
+              "英寸",
+              "晶圆制造",
+              "芯片制造",
+              "功率半导体",
+              "晶圆代工",
+              "8吋",
+              "12吋"
+            ],
+            "rows": []
+          },
+          "index": "archive#f2a418ba8c736e081db00762c7523f37e4e24e319ae4b9f5d9b4c30bd3b8cf9e",
+          "matches": 111,
+          "attempts": 226,
+          "failures": 0,
+          "documents": [
+            "096146e62cd30f978b436cfc5ec9b216f09443bc73740f69cb6a51733b812575",
+            "0ef70bbe6013650c936ee9d7745358b8cde9412aa5bcd1ccec2075b23d5fe1f6",
+            "7de876ee730100ed76e3056f75632221d446d200ebc7f8b24f8ecd65e74b6aff",
+            "17e0515608a75396f244e2bfe6b86381ea70646c070e5eff4ef6f2b206736644",
+            "6015337a810e3100ba28c05fc85ca4af876422fefcefecdb88cf0a8217a73aeb",
+            "55f2bdac72e843dd621d57d8a0c4395b69abcd97fddea20148333d0e3def545e",
+            "a93bb90baf19b0b39b1b375e962e140afca1856b14e43dca89e5cbec77a6722b",
+            "8c29d25c138de07da63886c790f3f03ab11402359bcb1d291defd36fe3f6c2d0",
+            "f4e8b2933a83338c3a4f80981af5be0247b7c5c7d3d06a90c37ec5a58d5d4cc6",
+            "89234bc88ed5406c6aecf253f380c8e11e7191801540676efba8b08d1c7782d6",
+            "b68430fd7168fd7baf2094d58a78ac828b3449dc3dbced19cb1bf373fe980ef5",
+            "400911e2307548775d184a989910e853e5b6a8f1be4cdb5f6b036162a20d7de3",
+            "d25faf6b9d69ab7855ee9db6735446b5073172413a21fd7c5c939f6056da1bd6",
+            "18970d325f46d2d0770f1f6d6545ecb5160c54e5e1bb5fa7feb553a8e86dadf3",
+            "98b281f51617fb611222df8f830723627dde17e800d01b5a296ae171111c888e",
+            "ac7a40ce040bfe04a4462380bbaf05b7d684e521939f69be133b6045974bc061",
+            "f1dc1c1b427dff425299cccd0d72b9daead8ba1801fbc9d69695dea4b1348d19",
+            "e957fb6891444de6b54eb8393a75555684403f37c6bb9155898d22fe34e0462a"
+          ],
+          "pages": 51
+        },
+        {
+          "query": {
+            "via": "上游 · 华海清科 → 中芯国际",
+            "issuer": "688120",
+            "form": "年度报告",
+            "terms": [
+              "中芯国际",
+              "晶圆厂",
+              "晶圆制造",
+              "代工",
+              "产线",
+              "万片",
+              "投产"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+          "matches": 3,
+          "attempts": 2,
+          "failures": 0,
+          "documents": [
+            "b65216bed62f542b1ad573db655174b120498d21641ccbd05af3c06793ef2f8a",
+            "1edbf412a811ba8bf3cc484dd5e10b596cd4eb9d0e2494b72fb97df80f5d5600"
+          ],
+          "pages": 18
+        },
+        {
+          "query": {
+            "via": "上游 · 华大九天 → 中芯国际",
+            "issuer": "301269",
+            "form": "年度报告",
+            "terms": [
+              "中芯国际",
+              "晶圆厂",
+              "晶圆制造",
+              "代工",
+              "产线",
+              "万片",
+              "投产"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+          "matches": 3,
+          "attempts": 3,
+          "failures": 3,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "下游 · 中芯国际 → 恒玄科技",
+            "issuer": "688608",
+            "form": "年度报告",
+            "terms": [
+              "中芯国际",
+              "晶圆厂",
+              "晶圆制造",
+              "代工",
+              "产线",
+              "万片",
+              "投产"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+          "matches": 7,
+          "attempts": 3,
+          "failures": 1,
+          "documents": [
+            "08bf432de2176c0948e3311c65ae5107ac36480eb253969ebe2ed2068f251bc5",
+            "36d1dd10d232068e2e385bfcb69b400d186449490950c08a63b2113ed628b925"
+          ],
+          "pages": 12
+        },
+        {
+          "query": {
+            "via": "下游 · 中芯国际 → 晶晨股份",
+            "issuer": "688099",
+            "form": "年度报告",
+            "terms": [
+              "中芯国际",
+              "晶圆厂",
+              "晶圆制造",
+              "代工",
+              "产线",
+              "万片",
+              "投产"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+          "matches": 5,
+          "attempts": 3,
+          "failures": 2,
+          "documents": [
+            "0b2a4ec40a157bebb626f3dea655a6bc134c3837f118fb024cab230dbba95c27"
+          ],
+          "pages": 6
+        },
+        {
+          "query": {
+            "via": "追读 · 柏诚股份 → 合肥某晶圆制造基地二期项目",
+            "issuer": "",
+            "form": "合肥某晶圆制造基地二期项目",
+            "terms": [
+              "合肥某晶圆制造基地二期项目",
+              "晶圆",
+              "生产线",
+              "万片",
+              "产能",
+              "投产",
+              "工艺",
+              "厂区"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 39,
+          "attempts": 3,
+          "failures": 3,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "追读 · 正帆科技 → 华虹二厂",
+            "issuer": "",
+            "form": "华虹二厂",
+            "terms": [
+              "华虹二厂",
+              "晶圆",
+              "生产线",
+              "万片",
+              "产能",
+              "投产",
+              "工艺",
+              "厂区"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 29,
+          "attempts": 3,
+          "failures": 1,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "追读 · 正帆科技 → 华虹五厂",
+            "issuer": "",
+            "form": "华虹五厂",
+            "terms": [
+              "华虹五厂",
+              "晶圆",
+              "生产线",
+              "万片",
+              "产能",
+              "投产",
+              "工艺",
+              "厂区"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 33,
+          "attempts": 3,
+          "failures": 1,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "追读 · 盛美上海 → 华虹集团",
+            "issuer": "",
+            "form": "华虹集团",
+            "terms": [
+              "华虹集团",
+              "晶圆",
+              "生产线",
+              "万片",
+              "产能",
+              "投产",
+              "工艺",
+              "厂区"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 31,
+          "attempts": 3,
+          "failures": 0,
+          "documents": [
+            "35d7877d903011ca719e16aadbde00e8633d06c394f7d24d13f70fe95bb38b24",
+            "b7d098a6f9cee6398a8320798758c57b0b03895b71ef92d5b9c2f21b0a08f30a"
+          ],
+          "pages": 2
+        },
+        {
+          "query": {
+            "via": "追读 · 立昂微 → 立昂东芯",
+            "issuer": "",
+            "form": "立昂东芯",
+            "terms": [
+              "立昂东芯",
+              "晶圆",
+              "生产线",
+              "万片",
+              "产能",
+              "投产",
+              "工艺",
+              "厂区"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 38,
+          "attempts": 3,
+          "failures": 2,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "追读 · 立昂微 → 浙江创芯",
+            "issuer": "",
+            "form": "浙江创芯",
+            "terms": [
+              "浙江创芯",
+              "晶圆",
+              "生产线",
+              "万片",
+              "产能",
+              "投产",
+              "工艺",
+              "厂区"
+            ],
+            "rows": []
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 40,
+          "attempts": 3,
+          "failures": 0,
+          "documents": [
+            "716ddce174563492aa7941cd887342f90bce5354a0eba425ce1e41ccfe663b4d"
+          ],
+          "pages": 1
+        },
+        {
+          "query": {
+            "via": "环评 · 武汉楚兴技术",
+            "issuer": "武汉楚兴技术",
+            "form": "环评",
+            "terms": [
+              "楚兴技术",
+              "武汉",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              25
+            ]
+          },
+          "index": "https://www.so.com/s#a4d254b9dfd8bf30574f5bb27ce485853717befa3bda6bfff15111dbf0c85da5",
+          "matches": 3,
+          "attempts": 3,
+          "failures": 1,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "环评 · 长沙三安",
+            "issuer": "长沙三安",
+            "form": "环评",
+            "terms": [
+              "三安",
+              "长沙",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              26
+            ]
+          },
+          "index": "https://www.so.com/s#dcb6cc640baf940d11859667ae824c55b5a8a3360f04f689796150d673ac38d8",
+          "matches": 9,
+          "attempts": 5,
+          "failures": 4,
+          "documents": [
+            "471cfc5a2061c035adc94dab17822ee640231c75ff130ee58e9d95da432530f9"
+          ],
+          "pages": 1
+        },
+        {
+          "query": {
+            "via": "环评 · 长沙比亚迪",
+            "issuer": "长沙比亚迪",
+            "form": "环评",
+            "terms": [
+              "比亚迪",
+              "长沙",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              27
+            ]
+          },
+          "index": "https://www.so.com/s#5ea8eaea9a336a7aed356b7e53d4bdca56bbe89e65c1de87622db548f0388bac",
+          "matches": 7,
+          "attempts": 5,
+          "failures": 4,
+          "documents": [
+            "e72b02cf2107afde7f1eab33fdafbfcf2a21131083c93747f6b6069fa6523442"
+          ],
+          "pages": 1
+        }
+      ],
+      "facts": [
+        {
+          "row": -1,
+          "city": "杭州",
+          "site": "士兰集昕",
+          "field": "产线",
+          "scope": "现场",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司2023年年度报告",
+            "date": "2024-04-09",
+            "url": "https://static.cninfo.com.cn/finalpage/2024-04-09/1219536759.PDF",
+            "digest": "f4e8b2933a83338c3a4f80981af5be0247b7c5c7d3d06a90c37ec5a58d5d4cc6",
+            "page": 35,
+            "text": "加快在杭州士兰集昕8吋集成电路芯片生产线上多个先进的电路工艺平台、MEMS产品工艺技术平台与GaN功率器件产品工艺技术平台的研发，持续拓展8吋线产能。"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": -1,
+          "city": "杭州",
+          "site": "杭州士兰集昕",
+          "field": "工艺",
+          "scope": "现场",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司2026年半年度报告",
+            "date": "2026-08-25",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497134.PDF",
+            "digest": "096146e62cd30f978b436cfc5ec9b216f09443bc73740f69cb6a51733b812575",
+            "page": 19,
+            "text": "加快拓展杭州士兰集昕8吋集成电路芯片生产线上MEMS工艺的产能"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": -1,
+          "city": "厦门",
+          "site": "厦门士兰明镓",
+          "field": "产线",
+          "scope": "其他",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司2026年半年度报告",
+            "date": "2026-08-25",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497134.PDF",
+            "digest": "096146e62cd30f978b436cfc5ec9b216f09443bc73740f69cb6a51733b812575",
+            "page": 19,
+            "text": "加快推进厦门士兰明镓6英寸SiC功率器件芯片生产线的产能释放"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": -1,
+          "city": "",
+          "site": "士兰集华",
+          "field": "产线",
+          "scope": "在建",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司2026年半年度报告",
+            "date": "2026-08-25",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497134.PDF",
+            "digest": "096146e62cd30f978b436cfc5ec9b216f09443bc73740f69cb6a51733b812575",
+            "page": 34,
+            "text": "2026年上半年，公司继续推进士兰明镓“6英寸SiC功率器件芯片生产线项目”、成都士兰“汽车半导体封装项目（一期）”、士兰集科“12英寸功率半导体芯片制造生产线三期项目”、士兰集宏“8英寸SiC功率器件芯片制造生产线项目（一期）”和士兰集华“12英寸高端模拟集成电路芯片生产线项目（一期）”等重要项目建设"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": 31,
+          "city": "厦门",
+          "site": "士兰集科",
+          "field": "进度",
+          "scope": "在建",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司2024年年度报告",
+            "date": "2025-04-19",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-04-19/1223158152.PDF",
+            "digest": "0ef70bbe6013650c936ee9d7745358b8cde9412aa5bcd1ccec2075b23d5fe1f6",
+            "page": 12,
+            "text": "目前，士兰集科正在加快推进三期项目建设，提升车规级BCD电路芯片和IGBT等功率芯片生产能力。"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": 7,
+          "city": "北京",
+          "site": "北电集成",
+          "field": "厂址",
+          "scope": "规划",
+          "source": {
+            "code": "688172",
+            "issuer": "燕东微",
+            "title": "燕东微：关于北京燕东微电子股份有限公司向特定对象发行股票申请文件的审核问询函的回复",
+            "date": "2025-05-14",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-05-14/1223537280.PDF",
+            "digest": "7de876ee730100ed76e3056f75632221d446d200ebc7f8b24f8ecd65e74b6aff",
+            "page": 25,
+            "text": "项目前次募投项目本次募投项目产线类型12英寸产线12英寸产线实施主体燕东微全资子公司燕东科技燕东微控股子公司北电集成北京经济技术开发区经海四路51亦庄新城YZ00-0606街区0549地实施地点号块"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": -1,
+          "city": "北京",
+          "site": "燕东科技",
+          "field": "厂址",
+          "scope": "现场",
+          "source": {
+            "code": "688172",
+            "issuer": "燕东微",
+            "title": "燕东微：关于北京燕东微电子股份有限公司向特定对象发行股票申请文件的审核问询函的回复",
+            "date": "2025-05-14",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-05-14/1223537280.PDF",
+            "digest": "7de876ee730100ed76e3056f75632221d446d200ebc7f8b24f8ecd65e74b6aff",
+            "page": 25,
+            "text": "项目前次募投项目本次募投项目产线类型12英寸产线12英寸产线实施主体燕东微全资子公司燕东科技燕东微控股子公司北电集成北京经济技术开发区经海四路51亦庄新城YZ00-0606街区0549地实施地点号块"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": 65,
+          "city": "广州",
+          "site": "锐立平芯",
+          "field": "工艺",
+          "scope": "规划",
+          "source": {
+            "code": "688721",
+            "issuer": "龙图光罩",
+            "title": "龙图光罩：关于深圳市龙图光罩股份有限公司向特定对象发行股票申请文件的审核问询函的回复报告",
+            "date": "2026-05-28",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-05-28/1225334440.PDF",
+            "digest": "a93bb90baf19b0b39b1b375e962e140afca1856b14e43dca89e5cbec77a6722b",
+            "page": 19,
+            "text": "计划建设FD-SOI特色工艺量产平台，以28nm级逻辑/特色工艺为主"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": 71,
+          "city": "深圳",
+          "site": "昇维旭",
+          "field": "进度",
+          "scope": "在建",
+          "source": {
+            "code": "688721",
+            "issuer": "龙图光罩",
+            "title": "龙图光罩：关于深圳市龙图光罩股份有限公司向特定对象发行股票申请文件的审核问询函的回复报告",
+            "date": "2026-05-28",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-05-28/1225334440.PDF",
+            "digest": "a93bb90baf19b0b39b1b375e962e140afca1856b14e43dca89e5cbec77a6722b",
+            "page": 19,
+            "text": "目前正在建设一条12英寸晶圆昇维旭深圳Fab线，制程能力为28nm，产品主要聚焦DRAM存储，规划产能达14万片/月。"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": 72,
+          "city": "深圳",
+          "site": "鹏新旭",
+          "field": "进度",
+          "scope": "其他",
+          "source": {
+            "code": "688721",
+            "issuer": "龙图光罩",
+            "title": "龙图光罩：关于深圳市龙图光罩股份有限公司向特定对象发行股票申请文件的审核问询函的回复报告",
+            "date": "2026-05-28",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-05-28/1225334440.PDF",
+            "digest": "a93bb90baf19b0b39b1b375e962e140afca1856b14e43dca89e5cbec77a6722b",
+            "page": 19,
+            "text": "目前产线已经投产，产能达4万片/月"
+          },
+          "via": "已读文档 · 生产地点 / 厂址复查"
+        },
+        {
+          "row": 22,
+          "city": "重庆",
+          "site": "安意法半导体8英寸碳化硅外延、芯片项目",
+          "field": "工艺",
+          "scope": "规划",
+          "source": {
+            "code": "web-gxq.cq.gov.cn",
+            "issuer": "gxq.cq.gov.cn",
+            "title": "W020260810414214622956.pdf",
+            "date": "",
+            "url": "https://gxq.cq.gov.cn/hbslgg/202401/W020260810414214622956.pdf",
+            "digest": "8cab495ab1e8105b2e62580e3bac3fbf6b38e9629a19f112eb408b5bf3a10cd3",
+            "page": 65,
+            "text": "拟建项目安意法半导体8英寸碳化硅外延、芯片项目产能为车规级MOSFET芯片***万片/年（一期：***万片/a，二期***万片/a）",
+            "kind": "环评"
+          },
+          "via": "附件复查 · 重庆安意法 / 环评"
+        },
+        {
+          "row": 20,
+          "city": "重庆",
+          "site": "华润微电子12吋功率半导体晶圆生产线项目",
+          "field": "产线",
+          "scope": "规划",
+          "source": {
+            "code": "web-gxq.cq.gov.cn",
+            "issuer": "gxq.cq.gov.cn",
+            "title": "W020211223655569593359.pdf",
+            "date": "",
+            "url": "https://gxq.cq.gov.cn/hbslgg/202112/W020211223655569593359.pdf",
+            "digest": "c5af729e5304f7e881618f554d03f572592cb927d16b63d73c6164006bafb488",
+            "page": 1,
+            "text": "一、该项目建设内容和规模为：项目租用华润微电子（重庆）有限公司现有A栋生产厂房洁净室东侧空置区建设12英寸晶圆生产线1条及相关配套设施，年产能36万片。",
+            "kind": "环评"
+          },
+          "via": "附件复查 · 重庆润西 / 环评"
+        },
+        {
+          "row": 20,
+          "city": "重庆",
+          "site": "华润微电子12吋功率半导体晶圆生产线项目",
+          "field": "厂址",
+          "scope": "规划",
+          "source": {
+            "code": "web-gxq.cq.gov.cn",
+            "issuer": "gxq.cq.gov.cn",
+            "title": "重庆高新区生态环境局关于受理建设项目环评信息的公告表（2021年第0039号）_重庆高新技术产业开发区管理委员会",
+            "date": "",
+            "url": "https://gxq.cq.gov.cn/hbslgg/202111/t20211130_10056273.html",
+            "digest": "3ea0047f45c117ad69464cea15e90e70eed2a7d234d143e5df08a0b02812ef15",
+            "page": 1,
+            "text": "拟建项目租用重庆高新区西永大道25号华润微电子（重庆）有限公司现有A栋厂房内生产洁净室东侧空置区，建设12英寸集成电路生产线1条及相关配套设施，产品为12英寸晶圆。",
+            "kind": "环评"
+          },
+          "via": "附件复查 · 重庆润西 / 环评"
+        },
+        {
+          "row": 20,
+          "city": "重庆",
+          "site": "华润微电子12吋功率半导体晶圆生产线项目",
+          "field": "工艺",
+          "scope": "规划",
+          "source": {
+            "code": "web-gxq.cq.gov.cn",
+            "issuer": "gxq.cq.gov.cn",
+            "title": "重庆高新区生态环境局关于受理建设项目环评信息的公告表（2021年第0039号）_重庆高新技术产业开发区管理委员会",
+            "date": "",
+            "url": "https://gxq.cq.gov.cn/hbslgg/202111/t20211130_10056273.html",
+            "digest": "3ea0047f45c117ad69464cea15e90e70eed2a7d234d143e5df08a0b02812ef15",
+            "page": 1,
+            "text": "产品以高端功率半导体为主，采用90nm技术生产MOSFET，SGT产品，年产能36万片。",
+            "kind": "环评"
+          },
+          "via": "附件复查 · 重庆润西 / 环评"
+        },
+        {
+          "row": -1,
+          "city": "重庆",
+          "site": "华润微电子（重庆）有限公司8吋晶圆生产线",
+          "field": "产线",
+          "scope": "现场",
+          "source": {
+            "code": "web-gxq.cq.gov.cn",
+            "issuer": "gxq.cq.gov.cn",
+            "title": "W020211223655569593359.pdf",
+            "date": "",
+            "url": "https://gxq.cq.gov.cn/hbslgg/202112/W020211223655569593359.pdf",
+            "digest": "c5af729e5304f7e881618f554d03f572592cb927d16b63d73c6164006bafb488",
+            "page": 2,
+            "text": "均依托华润微电子（重庆）有限公司8吋晶圆生产线现有废气治理设施",
+            "kind": "环评"
+          },
+          "via": "附件复查 · 重庆润西 / 环评"
+        },
+        {
+          "row": 22,
+          "city": "重庆",
+          "site": "安意法半导体8英寸碳化硅外延、芯片项目",
+          "field": "厂址",
+          "scope": "规划",
+          "source": {
+            "code": "web-gxq.cq.gov.cn",
+            "issuer": "gxq.cq.gov.cn",
+            "title": "W020260810414214622956.pdf",
+            "date": "",
+            "url": "https://gxq.cq.gov.cn/hbslgg/202401/W020260810414214622956.pdf",
+            "digest": "8cab495ab1e8105b2e62580e3bac3fbf6b38e9629a19f112eb408b5bf3a10cd3",
+            "page": 30,
+            "text": "安意法拟投资**万元在重庆市高新区西永街道西永组团N分区N7-1/04地块（部分）、N1-7-1/05地块（部分）实施“安意法半导体8英寸碳化硅外延、芯片项目”",
+            "kind": "环评"
+          },
+          "via": "附件复查 · 重庆安意法 / 环评"
+        },
+        {
+          "row": 20,
+          "city": "重庆",
+          "site": "华润微电子12吋功率半导体晶圆生产线项目",
+          "field": "产能",
+          "scope": "规划",
+          "source": {
+            "code": "web-gxq.cq.gov.cn",
+            "issuer": "gxq.cq.gov.cn",
+            "title": "W020211223655569593359.pdf",
+            "date": "",
+            "url": "https://gxq.cq.gov.cn/hbslgg/202112/W020211223655569593359.pdf",
+            "digest": "c5af729e5304f7e881618f554d03f572592cb927d16b63d73c6164006bafb488",
+            "page": 1,
+            "text": "一、该项目建设内容和规模为：项目租用华润微电子（重庆）有限公司现有A栋生产厂房洁净室东侧空置区建设12英寸晶圆生产线1条及相关配套设施，年产能36万片。",
+            "kind": "环评"
+          },
+          "via": "附件复查 · 重庆润西 / 环评"
+        },
+        {
+          "row": 22,
+          "city": "重庆",
+          "site": "安意法半导体8英寸碳化硅外延、芯片项目",
+          "field": "产能",
+          "scope": "规划",
+          "source": {
+            "code": "web-gxq.cq.gov.cn",
+            "issuer": "gxq.cq.gov.cn",
+            "title": "重庆高新区生态环境局关于受理建设项目环评信息的公告表（2024年第3号）_重庆高新技术产业开发区管理委员会",
+            "date": "",
+            "url": "https://gxq.cq.gov.cn/hbslgg/202401/t20240118_12837107.html",
+            "digest": "4e9d9e7dbe9e8a5a9983601c100293dc7a63897ddb74642af262cdc902a2a623",
+            "page": 1,
+            "text": "项目建构筑物一次建成，产线及其配套分两期实施，一期最终实现年产8英寸芯片26万片，二期最终实现年产芯片26万片，最终全厂达到产能8英寸芯片52万片/年。",
+            "kind": "环评"
+          },
+          "via": "附件复查 · 重庆安意法 / 环评"
+        },
+        {
+          "row": 72,
+          "city": "深圳",
+          "site": "鹏新旭",
+          "field": "差异",
+          "scope": "待复查",
+          "source": {
+            "code": "688721",
+            "issuer": "龙图光罩",
+            "title": "龙图光罩：关于深圳市龙图光罩股份有限公司向特定对象发行股票申请文件的审核问询函的回复报告",
+            "date": "2026-05-28",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-05-28/1225334440.PDF",
+            "digest": "a93bb90baf19b0b39b1b375e962e140afca1856b14e43dca89e5cbec77a6722b",
+            "page": 19,
+            "text": "公鹏新旭深圳司聚焦40nm/28nm成熟逻辑工艺产能建设和卓越制造，为全球客户提供晶圆制造代工服务，目前产线已经投产，产能达4万片/月"
+          },
+          "via": "原图与披露对照"
+        },
+        {
+          "row": 20,
+          "city": "重庆",
+          "site": "润西",
+          "field": "差异",
+          "scope": "待复查",
+          "source": {
+            "code": "web-gxq.cq.gov.cn",
+            "issuer": "gxq.cq.gov.cn",
+            "title": "重庆高新区生态环境局关于受理建设项目环评信息的公告表（2021年第0039号）_重庆高新技术产业开发区管理委员会",
+            "date": "",
+            "url": "https://gxq.cq.gov.cn/hbslgg/202111/t20211130_10056273.html",
+            "digest": "3ea0047f45c117ad69464cea15e90e70eed2a7d234d143e5df08a0b02812ef15",
+            "page": 1,
+            "text": "拟建项目租用重庆高新区西永大道25号华润微电子（重庆）有限公司现有A栋厂房内生产洁净室东侧空置区，建设12英寸集成电路生产线1条及相关配套设施，产品为12英寸晶圆。",
+            "kind": "环评"
+          },
+          "via": "原图与披露对照"
+        },
+        {
+          "row": 4,
+          "city": "北京",
+          "site": "赛微电子",
+          "field": "差异",
+          "scope": "待复查",
+          "source": {
+            "code": "300456",
+            "issuer": "赛微电子",
+            "title": "2021年年度报告",
+            "date": "2022-03-31",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-03-31/1212750252.PDF",
+            "digest": "f1dc1c1b427dff425299cccd0d72b9daead8ba1801fbc9d69695dea4b1348d19",
+            "page": 21,
+            "text": "在北京拥有一座处于建成运营初期、具备规模产能的MEMS晶圆工厂，内含一条8英寸产线；"
+          },
+          "via": "原图与披露对照"
+        }
+      ],
+      "leads": [
+        {
+          "term": "华润微电子（重庆）有限公司",
+          "gap": "从12吋线批复引用的既有废气治理设施反查8吋线自身的环评、验收或排污许可证，核实对应生产地址和投产时间。",
+          "source": {
+            "code": "web-gxq.cq.gov.cn",
+            "issuer": "gxq.cq.gov.cn",
+            "title": "W020211223655569593359.pdf",
+            "date": "",
+            "url": "https://gxq.cq.gov.cn/hbslgg/202112/W020211223655569593359.pdf",
+            "digest": "c5af729e5304f7e881618f554d03f572592cb927d16b63d73c6164006bafb488",
+            "page": 2,
+            "text": "（6用1备，均依托华润微电子（重庆）有限公司8吋晶圆生产线现有废气治理设施）处理达标后分别经7根30m高排气筒排放。",
+            "kind": "环评"
+          }
+        },
+        {
+          "term": "士兰集华",
+          "gap": "反查12英寸一期项目的环评和施工公告，核实所在城市、建设地块及规划产能。",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司2026年半年度报告",
+            "date": "2026-08-25",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497134.PDF",
+            "digest": "096146e62cd30f978b436cfc5ec9b216f09443bc73740f69cb6a51733b812575",
+            "page": 34,
+            "text": "三期项目”、士兰集宏“8英寸SiC功率器件芯片制造生产线项目（一期）”和士兰集华“12英寸高端模拟集成电路芯片生产线项目（一期）”等重要项目建设，持续加"
+          }
+        },
+        {
+          "term": "士兰集昕",
+          "gap": "反查8吋线的生产地址，并核实合并披露的12吋芯片是否出自同一厂区、对应哪条产线。",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司2024年年度报告",
+            "date": "2025-04-19",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-04-19/1223158152.PDF",
+            "digest": "0ef70bbe6013650c936ee9d7745358b8cde9412aa5bcd1ccec2075b23d5fe1f6",
+            "page": 12,
+            "text": "三期项目建设，提升车规级BCD电路芯片和IGBT等功率芯片生产能力。2、士兰集昕2024年，公司子公司士兰集昕公司产能利用率保持稳定，总计产出8吋、12"
+          }
+        },
+        {
+          "term": "士兰集成",
+          "gap": "缺5、6吋线各自的生产地址，以及两种尺寸是否同属一处工厂的证据。",
+          "source": {
+            "code": "600460",
+            "issuer": "士兰微",
+            "title": "士兰微：杭州士兰微电子股份有限公司2025年年度报告",
+            "date": "2026-04-25",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225189603.PDF",
+            "digest": "8c29d25c138de07da63886c790f3f03ab11402359bcb1d291defd36fe3f6c2d0",
+            "page": 14,
+            "text": "充8英寸MEMS传感器芯片的制造能力，并优化功率器件芯片产能结构。（3）士兰集成2025年，公司子公司士兰集成芯片生产线的产能处于满载水平，总计产出5、"
+          }
+        },
+        {
+          "term": "燕东科技12英寸",
+          "gap": "缺少12英寸晶圆生产线的实际生产地址，以及一、二阶段是否位于同一地块的披露。",
+          "source": {
+            "code": "688172",
+            "issuer": "燕东微",
+            "title": "2025年年度报告",
+            "date": "2026-04-29",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225238474.PDF",
+            "digest": "b68430fd7168fd7baf2094d58a78ac828b3449dc3dbced19cb1bf373fe980ef5",
+            "page": 19,
+            "text": "术平台的首次流片验证，并成功导入多家战略客户。（2）规划月产能为40k的燕东科技12英寸集成电路生产线项目，截至2025年年底，一阶段已经实现量产，月产能突破2"
+          }
+        },
+        {
+          "term": "捷捷微电",
+          "gap": "缺少8英寸功率半导体器件芯片产业化建设项目的所在城市、建设地块和厂区名称。",
+          "source": {
+            "code": "300656",
+            "issuer": "民德电子",
+            "title": "民德电子：立信会计师事务所（特殊普通合伙）对关于深圳市民德电子科技股份有限公司申请向特定对象发行股票的审核问询函的回复",
+            "date": "2026-08-03",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-03/1225454414.PDF",
+            "digest": "400911e2307548775d184a989910e853e5b6a8f1be4cdb5f6b036162a20d7de3",
+            "page": 9,
+            "text": "导体器件芯片持续投入8英寸功率半导体器件芯片产业化建设项目，截至2025捷捷微电60万片产业化建年末累计投入5.04亿元，项目进度32.34%。设项目2"
+          }
+        },
+        {
+          "term": "中芯宁波",
+          "gap": "原文仅列为设备客户，缺少可确认晶圆厂归属的项目名称、生产地址和晶圆尺寸。",
+          "source": {
+            "code": "688037",
+            "issuer": "芯源微",
+            "title": "芯源微：芯源微2020年年度报告",
+            "date": "2021-03-20",
+            "url": "https://static.cninfo.com.cn/finalpage/2021-03-20/1209419262.PDF",
+            "digest": "d25faf6b9d69ab7855ee9db6735446b5073172413a21fd7c5c939f6056da1bd6",
+            "page": 16,
+            "text": "、华天科技、通富微电、晶方科技、华灿光电、乾照光电、澳洋顺昌、中芯绍兴、中芯宁波等国内一线大厂。报告期内，公司通过借鉴前道产品的先进设计理念和技术，对后"
+          }
+        },
+        {
+          "term": "深圳12吋集成电路生产线项目",
+          "gap": "年报披露了通线时间，但未给出厂址；缺少能将该产线对应到具体区县、园区、地块或街路的建设地点披露。",
+          "source": {
+            "code": "688396",
+            "issuer": "华润微",
+            "title": "2024年年度报告",
+            "date": "2025-04-30",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223417959.PDF",
+            "digest": "e957fb6891444de6b54eb8393a75555684403f37c6bb9155898d22fe34e0462a",
+            "page": 42,
+            "text": "T和IGBT高端产品开发与产业化，持续推动产品上量和关键客户导入。（2）深圳12吋集成电路生产线项目公司将推动深圳12吋集成电路生产线项目有序推进，产线已于2024年底实现"
+          }
+        },
+        {
+          "term": "重庆12吋功率半导体晶圆生产线",
+          "gap": "年报仅明确城市和产线，缺少该项目的具体建设地块及对应厂房地址。",
+          "source": {
+            "code": "688396",
+            "issuer": "华润微",
+            "title": "2024年年度报告",
+            "date": "2025-04-30",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223417959.PDF",
+            "digest": "e957fb6891444de6b54eb8393a75555684403f37c6bb9155898d22fe34e0462a",
+            "page": 42,
+            "text": "牌形象，提升品牌的认知程度。2、推动区域战略布局，关注重点项目建设（1）重庆12吋功率半导体晶圆生产线项目公司将充分发挥12吋晶圆产线技术优势和产能规模，加快中低压MOSFE"
+          }
+        },
+        {
+          "term": "湖南三安半导体",
+          "gap": "查技改项目环评报告书，核实长兴路399号对应的实际生产线、晶圆尺寸和分期，确认能否匹配地图第26行。",
+          "source": {
+            "code": "web-www.yuelu.gov.cn",
+            "issuer": "www.yuelu.gov.cn",
+            "title": "关于建设项目环境影响评价文件受理情况的公示（2025年9月12日）-行政许可公示",
+            "date": "",
+            "url": "https://www.yuelu.gov.cn/yl_xxgk/xxgkml/xzxk/xzxkgs/202509/t20250912_11996168.html",
+            "digest": "471cfc5a2061c035adc94dab17822ee640231c75ff130ee58e9d95da432530f9",
+            "page": 1,
+            "text": "9序号|项目名称|建设地点|建设单位|环境影响评价机构|受理日期|#1|湖南三安半导体有限责任公司芯片生产工艺技术改造项目|湖南省长沙市长沙高新开发区长兴路3",
+            "kind": "环评"
+          }
+        },
+        {
+          "term": "华虹挚芯",
+          "gap": "核实相关订单是否涉及晶圆；如涉及，反查实际供货工厂、生产地址和产线。",
+          "source": {
+            "code": "688347",
+            "issuer": "华虹公司",
+            "title": "华虹公司：关于调整与华虹集团2023年度框架协议日常关联交易年度上限金额的公告",
+            "date": "2023-12-02",
+            "url": "https://static.cninfo.com.cn/finalpage/2023-12-02/1218497817.PDF",
+            "digest": "35d7877d903011ca719e16aadbde00e8633d06c394f7d24d13f70fe95bb38b24",
+            "page": 2,
+            "text": "集团公司销售交易年度上限已使用。公司预计将于2023年内收到更多来自上海华虹挚芯电子科技有限公司（属于华虹集团公司之一）等订单，从而增加向华虹集团公司销"
+          }
+        },
+        {
+          "term": "恒玄科技",
+          "gap": "查可穿戴平台芯片向6nmFinFET工艺迁移所对应的代工方及实际生产厂，核实是否位于中国大陆。",
+          "source": {
+            "code": "688608",
+            "issuer": "恒玄科技",
+            "title": "2024年年度报告",
+            "date": "2025-04-25",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-04-25/1223282750.PDF",
+            "digest": "08bf432de2176c0948e3311c65ae5107ac36480eb253969ebe2ed2068f251bc5",
+            "page": 20,
+            "text": "恒玄科技（上海）股份有限公司2024年年度报告4）低功耗数字化无线射频技术研发公"
+          }
+        }
+      ],
+      "rejected": 2
+    },
+    {
+      "day": "2026-12-26",
+      "checks": [
+        {
+          "query": {
+            "via": "附件复查 · 武汉新芯",
+            "issuer": "武汉武汉新芯",
+            "form": "环评",
+            "terms": [
+              "武汉新芯",
+              "武汉",
+              "建设内容",
+              "实际建设",
+              "生产规模",
+              "生产工艺",
+              "产能",
+              "投产"
+            ],
+            "rows": [
+              24
+            ]
+          },
+          "index": "https://www.so.com/s#21f312be1a8d37548834c5a42c83f4089ef8f51685d1fd872c88eef0494e968b",
+          "matches": 7,
+          "attempts": 5,
+          "failures": 2,
+          "documents": [
+            "51447bb8d7c5e9c1ed3a839d7b83bf5d77ba2450a4c10081cb0e8ad859180775"
+          ],
+          "pages": 1
+        },
+        {
+          "query": {
+            "via": "投产追查 · 重庆安意法",
+            "issuer": "重庆安意法",
+            "form": "排污许可",
+            "terms": [
+              "安意法",
+              "重庆",
+              "生产地址",
+              "生产线",
+              "验收",
+              "排污许可",
+              "投产"
+            ],
+            "rows": [
+              22
+            ]
+          },
+          "index": "https://www.so.com/s#3ce996a5ae0317684f27e86c565d4fbdb8055526143035dc35dd2bccc96d9916",
+          "matches": 7,
+          "attempts": 5,
+          "failures": 2,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "投产追查 · 西安芯业时代",
+            "issuer": "西安芯业时代",
+            "form": "排污许可",
+            "terms": [
+              "芯业时代",
+              "西安",
+              "生产地址",
+              "生产线",
+              "验收",
+              "排污许可",
+              "投产"
+            ],
+            "rows": [
+              17
+            ]
+          },
+          "index": "https://www.so.com/s#ce83b9d05910fb7832abe6969d559f6d24d677c854ce4d50b751c4f37924232e",
+          "matches": 7,
+          "attempts": 5,
+          "failures": 1,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "已读文档 · 对照项目进度",
+            "issuer": "",
+            "form": "投产复查",
+            "terms": [
+              "安意法",
+              "润西",
+              "武汉新芯",
+              "芯业时代"
+            ],
+            "rows": [
+              22,
+              20,
+              24,
+              17
+            ]
+          },
+          "index": "archive#b0de45db2e5ceb659838e3ca91443da3cb90d074c810bad315d87e91f6b8e8a9",
+          "matches": 5,
+          "attempts": 236,
+          "failures": 0,
+          "documents": [
+            "a93bb90baf19b0b39b1b375e962e140afca1856b14e43dca89e5cbec77a6722b",
+            "b942bd70230b47e023cde7a2069f42c417aa9e7c9db7fcdf836e2227dd1af22f",
+            "5f2431a7d876bbf334a95f860ded7c37a4939b9e33baf82e56b3a3823ee8295e",
+            "ab7021ec2f2b016334b4d13c9e13afc8e8647943d4e95270f4744dcb3e41cbc9",
+            "80a03cb4f1829f978c8092c762fd2c372efb564786cac6391282c0888405ee9d"
+          ],
+          "pages": 9
+        },
+        {
+          "query": {
+            "via": "索引复查 · 合肥",
+            "issuer": "",
+            "form": "长鑫一期",
+            "terms": [
+              "长鑫一期",
+              "合肥",
+              "晶圆",
+              "投产",
+              "生产线",
+              "片/月",
+              "量产",
+              "英寸"
+            ],
+            "rows": [
+              35
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 16,
+          "attempts": 0,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "索引复查 · 合肥",
+            "issuer": "",
+            "form": "长鑫二期",
+            "terms": [
+              "长鑫二期",
+              "合肥",
+              "晶圆",
+              "投产",
+              "生产线",
+              "片/月",
+              "量产",
+              "英寸"
+            ],
+            "rows": [
+              36
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 13,
+          "attempts": 0,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "索引复查 · 合肥",
+            "issuer": "",
+            "form": "晶合新线",
+            "terms": [
+              "晶合新线",
+              "合肥",
+              "晶圆",
+              "投产",
+              "生产线",
+              "片/月",
+              "量产",
+              "英寸"
+            ],
+            "rows": [
+              37
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 30,
+          "attempts": 0,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "索引复查 · 上海",
+            "issuer": "",
+            "form": "积塔临港",
+            "terms": [
+              "积塔临港",
+              "上海",
+              "晶圆",
+              "投产",
+              "生产线",
+              "片/月",
+              "量产",
+              "英寸"
+            ],
+            "rows": [
+              47,
+              51
+            ]
+          },
+          "index": "https://www.cninfo.com.cn/new/fulltextSearch/full",
+          "matches": 35,
+          "attempts": 0,
+          "failures": 0,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "选址复读 · 长沙三安",
+            "issuer": "长沙三安",
+            "form": "环评",
+            "terms": [
+              "三安",
+              "长沙",
+              "建设地点",
+              "厂址",
+              "位于",
+              "厂区",
+              "建设规模",
+              "生产线"
+            ],
+            "rows": [
+              26
+            ]
+          },
+          "index": "https://www.so.com/s#dcb6cc640baf940d11859667ae824c55b5a8a3360f04f689796150d673ac38d8",
+          "matches": 9,
+          "attempts": 5,
+          "failures": 3,
+          "documents": [
+            "471cfc5a2061c035adc94dab17822ee640231c75ff130ee58e9d95da432530f9",
+            "945bad434ace9ebc7c1c668369b9073ed5709d5fb90b21a9396c7165292095b8"
+          ],
+          "pages": 5
+        },
+        {
+          "query": {
+            "via": "选址复读 · 长沙比亚迪",
+            "issuer": "长沙比亚迪",
+            "form": "环评",
+            "terms": [
+              "比亚迪",
+              "长沙",
+              "建设地点",
+              "厂址",
+              "位于",
+              "厂区",
+              "建设规模",
+              "生产线"
+            ],
+            "rows": [
+              27
+            ]
+          },
+          "index": "https://www.so.com/s#5ea8eaea9a336a7aed356b7e53d4bdca56bbe89e65c1de87622db548f0388bac",
+          "matches": 7,
+          "attempts": 5,
+          "failures": 4,
+          "documents": [
+            "e72b02cf2107afde7f1eab33fdafbfcf2a21131083c93747f6b6069fa6523442"
+          ],
+          "pages": 1
+        },
+        {
+          "query": {
+            "via": "环评 · 深圳鹏新旭",
+            "issuer": "深圳鹏新旭",
+            "form": "环评",
+            "terms": [
+              "鹏新旭",
+              "深圳",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              72
+            ]
+          },
+          "index": "https://www.so.com/s#3c9f1ba37a5fc933791ae421c5fd1a36cf358f8678bb216e8b1b7e1ccff7f1b5",
+          "matches": 7,
+          "attempts": 5,
+          "failures": 2,
+          "documents": [
+            "25961c7146a20abf86247c86647c7bbaec3b71980060307aa41e26111615107c"
+          ],
+          "pages": 1
+        },
+        {
+          "query": {
+            "via": "环评 · 深圳昇维旭",
+            "issuer": "深圳昇维旭",
+            "form": "环评",
+            "terms": [
+              "昇维旭",
+              "深圳",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              71
+            ]
+          },
+          "index": "https://www.so.com/s#",
+          "matches": 0,
+          "attempts": 0,
+          "failures": 1,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "环评 · 深圳方正微电子",
+            "issuer": "深圳方正微电子",
+            "form": "环评",
+            "terms": [
+              "方正微电子",
+              "深圳",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              67
+            ]
+          },
+          "index": "https://www.so.com/s#10e2bcfc4eaf290ee2c7ca6b1fb44890ba167b02965ae263c4bde709e9f80959",
+          "matches": 9,
+          "attempts": 5,
+          "failures": 1,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "环评 · 天津中芯西青",
+            "issuer": "天津中芯西青",
+            "form": "环评",
+            "terms": [
+              "中芯西青",
+              "天津",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              11
+            ]
+          },
+          "index": "https://www.so.com/s#c77fe02a031011d60b218cd1dcb2df10a99b14e79c5076c39d10a2eecf801754",
+          "matches": 7,
+          "attempts": 5,
+          "failures": 5,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "环评 · 无锡华虹七厂",
+            "issuer": "无锡华虹七厂",
+            "form": "环评",
+            "terms": [
+              "华虹七厂",
+              "无锡",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              39
+            ]
+          },
+          "index": "https://www.so.com/s#f4b91b83bc2f6f63ef1eac7b904779e7faa2c6eb854aac48f79ad592e40e9709",
+          "matches": 7,
+          "attempts": 5,
+          "failures": 1,
+          "documents": [],
+          "pages": 0
+        },
+        {
+          "query": {
+            "via": "环评 · 广州锐立平芯",
+            "issuer": "广州锐立平芯",
+            "form": "环评",
+            "terms": [
+              "锐立平芯",
+              "广州",
+              "生产线",
+              "晶圆",
+              "建设地点"
+            ],
+            "rows": [
+              65
+            ]
+          },
+          "index": "https://www.so.com/s#da47b5d4d0ec9f902ebd1e5559a765bd85eb92594fec17b2441baa84099e7dc6",
+          "matches": 7,
+          "attempts": 5,
+          "failures": 2,
+          "documents": [],
+          "pages": 0
+        }
+      ],
+      "facts": [
+        {
+          "row": 22,
+          "city": "重庆",
+          "site": "安意法",
+          "field": "进度",
+          "scope": "风险量产",
+          "source": {
+            "code": "600703",
+            "issuer": "三安光电",
+            "title": "三安光电：中审众环会计师事务所（特殊普通合伙）《关于上海证券交易所对三安光电股份有限公司2025年年度报告的信息披露监管问询函的回复》",
+            "date": "2026-08-10",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-10/1225465370.PDF",
+            "digest": "b942bd70230b47e023cde7a2069f42c417aa9e7c9db7fcdf836e2227dd1af22f",
+            "page": 143,
+            "text": "截至2025年末，安意法已有产品完成验证，进入风险量产阶段"
+          },
+          "via": "已读文档 · 对照项目进度 / 投产复查"
+        },
+        {
+          "row": 22,
+          "city": "重庆",
+          "site": "安意法",
+          "field": "产能",
+          "scope": "规划",
+          "source": {
+            "code": "600703",
+            "issuer": "三安光电",
+            "title": "三安光电：中审众环会计师事务所（特殊普通合伙）《关于上海证券交易所对三安光电股份有限公司2025年年度报告的信息披露监管问询函的回复》",
+            "date": "2026-08-10",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-08-10/1225465370.PDF",
+            "digest": "b942bd70230b47e023cde7a2069f42c417aa9e7c9db7fcdf836e2227dd1af22f",
+            "page": 143,
+            "text": "项目在取得各项手续批复后开始建设，2025年完成阶段性建设并逐步投产，2028年达产，规划达产后生产8吋碳化硅晶圆10,000片/周。"
+          },
+          "via": "已读文档 · 对照项目进度 / 投产复查"
+        },
+        {
+          "row": 22,
+          "city": "重庆",
+          "site": "安意法",
+          "field": "产能",
+          "scope": "规划",
+          "source": {
+            "code": "600703",
+            "issuer": "三安光电",
+            "title": "三安光电：三安光电股份有限公司2025年年度报告",
+            "date": "2026-04-25",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225193540.PDF",
+            "digest": "5f2431a7d876bbf334a95f860ded7c37a4939b9e33baf82e56b3a3823ee8295e",
+            "page": 20,
+            "text": "湖南三安与意法半导体在重庆设立的合资公司安意法生产碳化硅外延、芯片独家销售给意法半导体，现有产能2,000片/周，规划达产后8吋外延、芯片产能为48万片/年"
+          },
+          "via": "已读文档 · 对照项目进度 / 投产复查"
+        },
+        {
+          "row": -1,
+          "city": "宁波",
+          "site": "荣芯半导体（宁波）有限公司",
+          "field": "产线",
+          "scope": "在建",
+          "source": {
+            "code": "688721",
+            "issuer": "龙图光罩",
+            "title": "龙图光罩：关于深圳市龙图光罩股份有限公司向特定对象发行股票申请文件的审核问询函的回复报告",
+            "date": "2026-05-28",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-05-28/1225334440.PDF",
+            "digest": "a93bb90baf19b0b39b1b375e962e140afca1856b14e43dca89e5cbec77a6722b",
+            "page": 19,
+            "text": "荣芯半导体（宁波）有限公司12英寸集成电路芯片生产线项目于2025年开工建设，项目位于宁波"
+          },
+          "via": "已读文档 · 对照项目进度 / 投产复查"
+        },
+        {
+          "row": -1,
+          "city": "宁波",
+          "site": "荣芯半导体（宁波）有限公司",
+          "field": "进度",
+          "scope": "在建",
+          "source": {
+            "code": "688721",
+            "issuer": "龙图光罩",
+            "title": "龙图光罩：关于深圳市龙图光罩股份有限公司向特定对象发行股票申请文件的审核问询函的回复报告",
+            "date": "2026-05-28",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-05-28/1225334440.PDF",
+            "digest": "a93bb90baf19b0b39b1b375e962e140afca1856b14e43dca89e5cbec77a6722b",
+            "page": 19,
+            "text": "荣芯半导体（宁波）有限公司12英寸集成电路芯片生产线项目于2025年开工建设"
+          },
+          "via": "已读文档 · 对照项目进度 / 投产复查"
+        },
+        {
+          "row": -1,
+          "city": "杭州",
+          "site": "杭州积海半导体有限公司",
+          "field": "产线",
+          "scope": "规划",
+          "source": {
+            "code": "688721",
+            "issuer": "龙图光罩",
+            "title": "龙图光罩：关于深圳市龙图光罩股份有限公司向特定对象发行股票申请文件的审核问询函的回复报告",
+            "date": "2026-05-28",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-05-28/1225334440.PDF",
+            "digest": "a93bb90baf19b0b39b1b375e962e140afca1856b14e43dca89e5cbec77a6722b",
+            "page": 19,
+            "text": "杭州积海半导体有限公司规划分阶段建设月产6万片的积海半导体杭州12英寸集成电路特色工艺生产线"
+          },
+          "via": "已读文档 · 对照项目进度 / 投产复查"
+        },
+        {
+          "row": -1,
+          "city": "杭州",
+          "site": "杭州积海半导体有限公司",
+          "field": "产能",
+          "scope": "规划",
+          "source": {
+            "code": "688721",
+            "issuer": "龙图光罩",
+            "title": "龙图光罩：关于深圳市龙图光罩股份有限公司向特定对象发行股票申请文件的审核问询函的回复报告",
+            "date": "2026-05-28",
+            "url": "https://static.cninfo.com.cn/finalpage/2026-05-28/1225334440.PDF",
+            "digest": "a93bb90baf19b0b39b1b375e962e140afca1856b14e43dca89e5cbec77a6722b",
+            "page": 19,
+            "text": "杭州积海半导体有限公司规划分阶段建设月产6万片的积海半导体杭州12英寸集成电路特色工艺生产线"
+          },
+          "via": "已读文档 · 对照项目进度 / 投产复查"
+        },
+        {
+          "row": 26,
+          "city": "长沙",
+          "site": "湖南三安半导体有限责任公司芯片生产工艺技术改造项目",
+          "field": "厂址",
+          "scope": "规划",
+          "source": {
+            "code": "web-www.yuelu.gov.cn",
+            "issuer": "www.yuelu.gov.cn",
+            "title": "关于建设项目环境影响评价文件受理情况的公示（2025年9月12日）-行政许可公示",
+            "date": "",
+            "url": "https://www.yuelu.gov.cn/yl_xxgk/xxgkml/xzxk/xzxkgs/202509/t20250912_11996168.html",
+            "digest": "471cfc5a2061c035adc94dab17822ee640231c75ff130ee58e9d95da432530f9",
+            "page": 1,
+            "text": "湖南三安半导体有限责任公司芯片生产工艺技术改造项目|湖南省长沙市长沙高新开发区长兴路399号|湖南三安半导体有限责任公司|中皓生态环境有限公司|2025.9.12",
+            "kind": "环评"
+          },
+          "via": "选址复读 · 长沙三安 / 环评"
+        }
+      ],
+      "leads": [
+        {
+          "term": "扬杰科技",
+          "gap": "缺少前道清洗设备订单对应的晶圆厂、生产地址和产线尺寸。",
+          "source": {
+            "code": "688037",
+            "issuer": "芯源微",
+            "title": "芯源微：芯源微2021年年度报告",
+            "date": "2022-03-10",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-03-10/1212534414.PDF",
+            "digest": "ab7021ec2f2b016334b4d13c9e13afc8e8647943d4e95270f4744dcb3e41cbc9",
+            "page": 15,
+            "text": "户处通过验证。2021年获得中芯国际、上海华力、武汉新芯、厦门士兰集科、扬杰科技、青岛芯恩、上海积塔等国内多家Fab厂商的批量重复订单。（3）后道先进封"
+          }
+        },
+        {
+          "term": "浙江创芯",
+          "gap": "缺少12英寸硅片供应所对应的生产项目、厂址和产线状态。",
+          "source": {
+            "code": "605358",
+            "issuer": "立昂微",
+            "title": "立昂微2024年年度报告",
+            "date": "2025-04-29",
+            "url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223380678.PDF",
+            "digest": "80a03cb4f1829f978c8092c762fd2c372efb564786cac6391282c0888405ee9d",
+            "page": 13,
+            "text": "、上海积塔、士兰微、青岛芯恩、重庆万国、北京燕东、格科半导体、杭州富芯、浙江创芯、上海集成电路研发中心、Onsemi、Tower、日本东芝等客户的供应链"
+          }
+        },
+        {
+          "term": "中芯宁波",
+          "gap": "该页仅披露后道设备应用，需另查前道晶圆厂的生产地址、产线尺寸和投产状态。",
+          "source": {
+            "code": "688037",
+            "issuer": "芯源微",
+            "title": "芯源微：芯源微2021年年度报告",
+            "date": "2022-03-10",
+            "url": "https://static.cninfo.com.cn/finalpage/2022-03-10/1212534414.PDF",
+            "digest": "ab7021ec2f2b016334b4d13c9e13afc8e8647943d4e95270f4744dcb3e41cbc9",
+            "page": 20,
+            "text": "型已批量应用于台积电、长电科技、华天科技、通富微电、晶方科技、中芯绍兴、中芯宁波等国内一线大厂，目前已经成为客户端的主力量产设备。公司在后道领域持续开拓"
+          }
+        }
+      ],
+      "rejected": 6
     }
   ]
 }

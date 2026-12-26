@@ -20,7 +20,7 @@ MoonProp 的 [v1 底图](../../../raw/domains/industry/cn-semiconductors/v1/mani
 
 [MoonTown](../../../../moontown/docs/project/semiconductor-research.md#晶圆厂地图核实) 从原图和供需图选择查询对象，通过 MoonFind 沿上下游追查。每个字段保留原文、页码或网页、日期和来源。逐厂核实按原图行号计数。图外项目与不同期次仍需去重。原图状态保持原样，项目选址、设计产能、首片下线都不能证明实际量产。
 
-第 4 轮结束时，76 条中 26 条有字段证据。厂址 3 条、产线 16 条、产能 20 条、工艺 14 条、进度 15 条。其余 50 条可在「待补证」按原因追查。地图仍按城市定位。
+截至 2026-12-26 第 8 轮，76 条中 28 条有字段证据。厂址或选址 6 条、产线 18 条、产能 20 条、工艺 17 条、进度 19 条。其余 48 条可在「待补证」按原因追查。地图仍按城市定位。[项目选址与投产复查](../../../wiki/queries/cn-semiconductors.md#项目选址与投产复查)保留分期与口径差异。检索路径只说明用什么问题找到材料。查环保验收时返回的工程中标文件仍按工程资料解读。
 
 MoonTown 调用 `node docs/project/cn-semiconductors/build-fabs.mjs --publish /absolute/path/to/fabs.json` 发布，逐页核对新增轮次的正文摘要和引文，生成进入核实视图才加载的 `fab-study.js`。保有完整 MoonFind 缓存时，用 `--audit` 替换 `--publish` 可复查全部轮次。发布后重建、校验静态站点。
 
