@@ -1,5 +1,9 @@
 # MoonProp Engineering Handoff
 
+## 2026-12-29 · Fab disclosure review
+
+The same sentence about Lingang appears on page 14 in two different GalaxyCore annual reports. Keep both document identifiers. A literal factory label may also appear next to a different entity's numbers. Use `industry/review.html` with MoonBird's `prop-audit` snapshot to compare candidate pages against the original citations.
+
 ## 2026-12-27 · [Paired host reviews](../../wiki/queries/cn-semiconductors.md#研究宿主对照试验)
 
 Host comparisons have two disclosure counters and a single deduplicated reading list. Check both arms against the page set and compare fields across pages before computing the decision. A failed build can leave a valid control run with new citations.

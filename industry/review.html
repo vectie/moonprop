@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>晶圆厂引文复核 · MoonProp</title>
+<style>
+:root{--ink:#132e39;--sub:#506674;--line:#d6e1e1;--teal:#00665b;--tint:#e4f3ef;--amber:#89451b;font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:var(--ink);background:#f5f7f6}
+*{box-sizing:border-box}
+body,h1,p{margin:0}
+header{background:white;border-bottom:1px solid var(--line)}
+.bar,main{max-width:1180px;width:94%;margin:auto}
+.bar,.tools,.row,nav,.meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.bar{min-height:62px;padding:10px 0}
+.bar b{font-size:19px;letter-spacing:-.5px}
+.bar span{border-left:1px solid var(--line);padding-left:12px}
+main{padding:28px 0 60px}
+h1{font-size:26px;letter-spacing:-.6px}
+small,.bar span,.meta,#count,.note{font-size:13px;color:var(--sub)}
+a,summary{color:var(--teal);text-decoration:none;cursor:pointer}
+a:hover{text-decoration:underline}
+button,input,textarea{font:inherit;color:inherit;accent-color:var(--teal)}
+button,input[type=search],textarea{background:white;border:1px solid #bacacb;border-radius:7px;padding:7px 12px}
+button{cursor:pointer;font-size:14px}
+button:hover{border-color:var(--teal);color:var(--teal)}
+button:disabled{opacity:.52;cursor:default}
+#export{margin-left:auto;background:var(--teal);color:white;border-color:var(--teal)}
+.tools{margin:20px 0 12px}
+input[type=search]{flex:1;min-width:190px}
+textarea{width:100%;min-height:95px;display:block;margin:7px 0}
+details{margin-top:8px;font-size:14px}
+details p{margin:7px 0;color:var(--sub);max-width:850px}
+nav{gap:4px;margin-bottom:16px}
+nav button{border-color:transparent;background:transparent;font-weight:500;padding:6px 10px}
+nav button[aria-pressed=true]{background:var(--tint);color:var(--teal);font-weight:650}
+.references{margin-top:8px}
+.references a{display:inline-block;margin:0 6px}
+.question{grid-template-columns:24% minmax(0,1fr)}
+.question p+p{margin-top:9px}
+#alert{overflow-wrap:anywhere}
+#results{background:white;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+article{display:grid;grid-template-columns:24px 22% 1fr;gap:14px;padding:18px 22px;border-top:1px solid var(--line);align-items:start}
+article:first-child{border-top:0}
+article:has(:checked){background:#f4fbf9}
+input[type=checkbox]{width:17px;height:17px;cursor:pointer}
+article strong,article small{display:block;overflow-wrap:anywhere}
+article p{overflow-wrap:anywhere}
+.meta{gap:4px 12px;margin-top:6px}
+.caution,#alert{color:var(--amber)}
+#alert:not(:empty){margin:10px 0}
+#more{display:block;margin:16px auto}
+[hidden]{display:none!important}
+.empty{padding:36px;text-align:center}
+@media(max-width:680px){
+  .bar{gap:8px}.bar b{font-size:16px}.bar span{font-size:12px}
+  .bar button{font-size:13px;padding:6px 8px}
+  h1{font-size:22px}main{padding-top:18px}
+  article{grid-template-columns:20px 1fr;gap:8px 12px;padding:14px}
+  article div:last-child{grid-column:2}
+  article.question{display:block}
+  article.question div+div{margin-top:10px}
+  nav{gap:0}nav button{padding:6px}
+  input[type=search]{flex-basis:100%}
+}
+</style>
+<header><div class="bar"><b>MoonProp</b><span>半导体研究</span><button id="export" disabled>导出所选 CSV</button></div></header>
+<main>
+<h1>晶圆厂引文复核</h1>
+<p class="note" id="scope"></p>
+<p id="load">选择 MoonBird 生成的 audit.json　<input type="file" id="file" accept=".json" aria-label="打开核对数据"></p>
+<div id="app" hidden>
+<details><summary>核对方法与范围</summary><p id="method"></p>
+<p>厂名在同页出现也可能指向另一条产线。未摘页来自同份公告中厂名与产能、投产等词相邻的段落，可能重复已有内容。规划、设计产能和实际产出须分别核对。页码从 PDF 首页起算。</p></details>
+<div class="tools">
+<input id="search" type="search" placeholder="搜厂名、公告方或原句，如士兰集科" aria-label="搜索证据">
+<button id="batch" aria-expanded="false" aria-controls="paste">批量核对</button>
+<button id="select">选中筛选结果</button>
+<button id="clear" disabled>清空选择</button>
+</div>
+<div id="paste" hidden>
+<label for="lines">每行一个厂名，或从表格粘贴「厂名、原文片段」两列，用制表符分隔。只匹配本地摘录和候选片段。</label>
+<textarea id="lines" placeholder="北电集成&#9;规划月产能&#10;士兰集科"></textarea>
+<button id="apply">核对列表</button> <button id="unique" hidden>选取单页匹配</button> <button id="reset">清除列表</button>
+</div>
+<p id="alert" role="status"></p>
+<nav aria-label="证据范围" id="tabs"></nav>
+<div id="results"></div><button id="more" hidden>再看 30 条</button>
+</div>
+<p role="alert" id="error"></p>
+</main>
+<script type="application/json" id="bundle">null</script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const norm=v=>v.normalize('NFKC').toLowerCase().replace(/\s/g,'')
+const escapeHTML=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const tabs={all:'全部引文',question:'按问题找页',verify:'厂名需复核',repeat:'多页命中',lead:'未摘页线索',chosen:'已选'}
+const states={excerpt:'引文含厂名',page:'厂名在同页其他位置',context:'本页未见厂名',unmatched:'本页未找到引文',lead:'候选页，待核对'}
+let rows=[],questions=[],shown=[],queries=[],singles=[],mode='all',limit=30
+const selected=new Set()
+function load(data){
+  const {summary,checks,leads}=data, s=summary.score
+  const groups=new Map()
+  for(const c of checks.concat(leads.map(item=>({item,state:'lead',quote_pages:[]})))){
+    const {site,field,scope,source:a}=c.item
+    if(!/^https:\/\/(static\.cninfo\.com\.cn\/finalpage|pdf\.dfcfw\.com\/pdf)\/[a-zA-Z0-9._/-]+$/.test(a.url)||!Number.isInteger(a.page)||a.page<1)throw Error('无效的原文链接')
+    const key=JSON.stringify([a.digest,a.page,site,a.text,c.state])
+    if(!groups.has(key))groups.set(key,{...c,site,a,labels:new Set(),href:a.url+'#page='+a.page})
+    groups.get(key).labels.add(field+' · '+scope)
+  }
+  rows=[...groups.values()].sort((a,b)=>b.a.date.localeCompare(a.a.date)||a.a.page-b.a.page)
+  const byPage=new Map(), byURL=new Map()
+  rows.forEach((r,i)=>{
+    r.id=i
+    r.search=norm([r.site,r.a.title,r.a.issuer,r.a.text,...r.labels].join('|'))
+    r.note=states[r.state]+(r.quote_pages.length>1?' · 同文见第 '+r.quote_pages.join('、')+' 页':'')
+    if(!byPage.has(r.href))byPage.set(r.href,[])
+    byPage.get(r.href).push(r)
+    byURL.set(r.a.url,r.a)
+  })
+  for(const r of rows){
+    if(byPage.get(r.href).some(o=>o!==r&&(o.a.text.includes(r.a.text)||r.a.text.includes(o.a.text)))){
+      r.overlap=true
+      r.note+=' · 同页有重叠摘录'
+    }
+  }
+  questions=(data.questions||[]).map(q=>{
+    const source=byURL.get(q.url)
+    if(!source)throw Error('找不到原文')
+    const a={...source,text:q.shortlist.map(h=>h.window).join('|')}
+    return {...q,a,search:norm([q.site,q.field,a.title,a.issuer,a.text].join('|'))}
+  }).sort((x,y)=>y.a.date.localeCompare(x.a.date))
+  $('scope').textContent=s.files+' 份公告 · '+s.targets+' 条去重引文 · 披露日期 '+rows.at(-1).a.date+' 至 '+rows[0].a.date
+  $('method').textContent='在同一份公告中隐藏页码后，按厂名搜索可唯一定位 '+s.name_search.unique_correct+' 条，按完整引文可唯一定位 '+s.quote_search.unique_correct+' 条。样本均已有引文。未纳入其他来源 '+summary.excluded_rows+' 条，读取失败 '+summary.failed_files+' 份。'
+  const pair=summary.no_quote_top3
+  if(pair)$('method').textContent+=' 只给公告、标签和问题的 '+pair.tasks+' 次测试中，按名称出现顺序查前三页有 '+pair.name+' 次找到已有摘录页，按邻近主题词排序有 '+pair.ranked+' 次。命中页码不代表结论成立。'
+  $('load').hidden=true
+  $('app').hidden=false
+  $('error').textContent=''
+  render()
+}
+function matches(r,q){return norm(r.site).includes(q[0])&&norm(r.a.text).includes(q[1]||'')}
+// Never decide between documents or between two distinct passages.
+// A page match still needs human review for timing and attribution.
+function singlePage(hits,q){
+  if(!q[1]||!hits.length||hits.some(r=>r.href!==hits[0].href||r.quote_pages.length!==1||r.state!=='excerpt'))return
+  const complete=hits.filter(r=>hits.every(other=>r.a.text.includes(other.a.text)))
+  return complete.find(r=>norm(r.site)===q[0])||complete[0]
+}
+function filter(kind,r){
+  if(kind==='all')return r.state!=='lead'
+  if(kind==='chosen')return selected.has(r.id)
+  if(kind==='verify')return ['context','unmatched','page'].includes(r.state)
+  if(kind==='repeat')return r.quote_pages.length>1
+  return r.state==='lead'
+}
+function card(r){
+  const s=r.a, e=escapeHTML
+  return '<article><input type="checkbox" data-id="'+r.id+'" aria-label="选取 '+e(r.site)+' 第 '+s.page+' 页" '+(selected.has(r.id)?'checked':'')+'>'+
+    '<div><strong>'+e(r.site)+'</strong><small>'+e([...r.labels].join(' / '))+'</small></div>'+
+    '<div><p>'+e(s.text)+'</p><div class="meta"><span>'+e(s.date)+'　'+e(s.issuer)+'</span>'+
+    '<a href="'+e(r.href)+'" target="_blank" rel="noreferrer" title="'+e(s.title)+'">原文第 '+s.page+' 页 ↗</a>'+
+    '<span class="'+(r.state==='excerpt'&&r.quote_pages.length===1&&!r.overlap?'':'caution')+'">'+e(r.note)+'</span></div></div></article>'
+}
+function questionCard(q){
+  const e=escapeHTML
+  const link=page=>'<a href="'+e(q.url+'#page='+page)+'" target="_blank" rel="noreferrer">第 '+e(page)+' 页 ↗</a>'
+  const candidates=q.shortlist.map(h=>'<p>'+link(h.page)+'　'+e(h.window)+'</p>').join('')
+  return '<article class="question"><div><strong>'+e(q.site)+' · '+e(q.field)+'</strong><small>'+e(q.a.issuer)+'　'+e(q.a.date)+'</small>'+
+    '<small>'+e(q.a.title)+'</small></div><div>'+ (candidates||'<p>原文未找到这个厂名标签，请核对全称或简称。</p>')+
+    '<div class="references note">'+(q.by_name.length?'按厂名出现顺序　'+q.by_name.slice(0,3).map(link).join(''):'')+
+    '　已摘录　'+q.expected.map(link).join('')+'</div></div></article>'
+}
+function render(){
+  const phrase=norm($('search').value)
+  const accept=r=>(!queries.length||queries.some(q=>matches(r,q)))&&r.search.includes(phrase)
+  const pool=rows.filter(accept)
+  const tasks=questions.filter(accept)
+  const looking=mode==='question'
+  const messages=[]
+  singles=[]
+  const canPick=mode==='all'&&!phrase&&queries.length>0
+  if(queries.length){
+    const missed=[],review=[]
+    queries.forEach((q,i)=>{
+      const hits=(looking?questions:mode==='lead'?rows.filter(r=>r.state==='lead'):rows.filter(r=>r.state!=='lead')).filter(r=>matches(r,q))
+      if(!hits.length){missed.push(i+1);return}
+      if(canPick){
+        const only=singlePage(hits,q)
+        if(only)singles.push(only.id)
+        else review.push(i+1)
+      }
+    })
+    messages.push('列表 '+queries.length+' 行，未匹配 '+missed.length+' 行'+(missed.length?'（第 '+missed.join('、')+' 行）':''))
+    if(review.length)messages.push('第 '+review.join('、')+' 行请手动核对')
+  }
+  $('unique').hidden=!canPick||!singles.length
+  $('unique').textContent='选取单页匹配（'+new Set(singles).size+' 条）'
+  if(looking)messages.push('按产能或进度相关词推荐前三页。候选片段需核对，导出请在引文页勾选。')
+  $('alert').textContent=messages.join(' ')
+  $('tabs').innerHTML=Object.entries(tabs).filter(([k])=>k!=='question'||questions.length).map(([k,label])=>'<button data-kind="'+k+'" aria-pressed="'+(mode===k)+'">'+label+' '+(k==='question'?tasks.length:pool.filter(r=>filter(k,r)).length)+'</button>').join('')
+  shown=looking?tasks:pool.filter(r=>filter(mode,r))
+  $('results').innerHTML=shown.slice(0,limit).map(looking?questionCard:card).join('')||'<p class="empty">'+(mode==='chosen'&&!selected.size?'先勾选要导出的引文。':'此范围内没有匹配记录，请切换范围或清除筛选。')+'</p>'
+  $('more').hidden=limit>=shown.length
+  $('select').hidden=looking
+  $('select').disabled=looking||!shown.some(r=>!selected.has(r.id))
+  $('clear').disabled=$('export').disabled=!selected.size
+  $('export').textContent=selected.size?'导出 '+selected.size+' 条 CSV':'导出所选 CSV'
+}
+$('tabs').onclick=e=>{if(e.target.dataset.kind){mode=e.target.dataset.kind;limit=30;render()}}
+$('results').onchange=e=>{
+  const id=Number(e.target.dataset.id)
+  if(e.target.checked)selected.add(id);else selected.delete(id)
+  render()
+  $('results').querySelector('[data-id="'+id+'"]')?.focus({preventScroll:true})
+}
+$('search').oninput=()=>{limit=30;render()}
+$('select').onclick=()=>{shown.forEach(r=>selected.add(r.id));render()}
+$('unique').onclick=()=>{singles.forEach(id=>selected.add(id));render()}
+$('lines').oninput=()=>{$('unique').hidden=true}
+$('clear').onclick=()=>{selected.clear();render()}
+$('more').onclick=()=>{limit+=30;render()}
+$('batch').onclick=()=>{
+  $('paste').hidden=!$('paste').hidden
+  $('batch').setAttribute('aria-expanded',String(!$('paste').hidden))
+  if(!$('paste').hidden)$('lines').focus()
+}
+$('apply').onclick=()=>{
+  const lines=$('lines').value.split(/\r?\n/).filter(x=>x.trim()).map(x=>x.split('\t').map(norm))
+  if(lines.some(q=>q.length>2||!q[0])){$('alert').textContent='每行请填厂名，可另附一列引文。';return}
+  queries=lines;mode='all';limit=30;$('search').value='';render()
+}
+$('reset').onclick=()=>{$('lines').value='';queries=[];render()}
+function csvCell(v){
+  const text=String(v)
+  return '"'+(/^\s*[=+\-@]/.test(text)?"'":'')+text.replaceAll('"','""')+'"'
+}
+$('export').onclick=()=>{
+  const table=[['厂名标签','字段与口径','复核提示','原文片段','披露日期','公告方','标题','PDF 页码','来源','文本摘要 SHA-256']]
+  for(const r of rows.filter(r=>selected.has(r.id))){
+    const a=r.a
+    table.push([r.site,[...r.labels].join(' / '),r.note,a.text,a.date,a.issuer,a.title,a.page,r.href,a.digest])
+  }
+  const text=table.map(line=>line.map(csvCell).join(',')).join('\r\n')
+  const link=document.createElement('a')
+  link.href=URL.createObjectURL(new Blob(['\uFEFF',text],{type:'text/csv;charset=utf-8'}))
+  link.download='MoonProp-晶圆厂引文.csv'
+  link.click()
+  setTimeout(()=>URL.revokeObjectURL(link.href),3000)
+}
+$('file').onchange=async e=>{
+  try{load(JSON.parse(await e.target.files[0].text()))}
+  catch{$('error').textContent='加载失败，请选择完整的 audit.json。'}
+}
+try{const data=JSON.parse($('bundle').textContent);if(data)load(data)}
+catch{$('error').textContent='快照读取失败，请重新选择 audit.json。'}
+</script>
+</html>

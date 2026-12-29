@@ -12,7 +12,11 @@ pub fn decode(String) -> MapData raise
 
 pub fn focus_matches(String, String) -> Bool
 
+pub fn locate_fab(String, String, Array[String]) -> Array[FabHit] raise
+
 pub fn read_atlas(String) -> Atlas raise
+
+pub fn review_filing(Array[FabExcerpt], Array[String]) -> FilingReview raise
 
 pub fn sector(String) -> String
 
@@ -23,6 +27,37 @@ pub fn sector(String) -> String
 pub(all) struct Atlas {
   map : MapData
   trials : Array[Trial]
+}
+
+#derive(@json.FromJson, @json.ToJson)
+pub(all) struct FabExcerpt {
+  site : String
+  field : String
+  scope : String
+  source : FilingSource
+}
+
+#derive(@json.FromJson, @json.ToJson)
+pub(all) struct FabHit {
+  page : Int32
+  window : String
+}
+
+#derive(@json.FromJson, @json.ToJson)
+pub(all) struct FilingReview {
+  checks : Array[PageCheck]
+  leads : Array[FabExcerpt]
+}
+
+#derive(@json.FromJson, @json.ToJson)
+pub(all) struct FilingSource {
+  issuer : String
+  title : String
+  date : String
+  url : String
+  digest : String
+  page : Int32
+  text : String
 }
 
 #derive(@json.FromJson, @json.ToJson)
@@ -52,6 +87,14 @@ pub(all) struct MapData {
   version : String
   as_of : String
   leads : Array[Lead]
+}
+
+#derive(@json.FromJson, @json.ToJson)
+pub(all) struct PageCheck {
+  item : FabExcerpt
+  state : String
+  site_pages : Array[Int32]
+  quote_pages : Array[Int32]
 }
 
 #derive(@json.FromJson, @json.ToJson)
