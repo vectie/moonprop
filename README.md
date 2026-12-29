@@ -4,10 +4,15 @@
 
 [中文文档](README_CN.md) | [Product Contract](docs/PRODUCT_CONTRACT.md)
 
-MoonProp is a MoonBook-owned geospatial knowledge workspace with a MoonBit and
-Rabbita map application. Its domains are Beijing's water network and a
-review-gated Beijing new-home candidate snapshot. Property records remain
-separate from the water dataset.
+MoonProp records industrial change, starting with China's semiconductor supply chain.
+Open the [chronicle](dist/index.html) to follow a project across disclosures, match
+plans to reported progress and inspect the cited pages. A MoonBit projection saves
+first readings from MoonTown's published research independently of reviewed events.
+See the [replay and append guide](docs/project/industry-history.md).
+
+The [fab atlas](dist/semiconductors/index.html#fabs) and [industry network](dist/semiconductors/index.html#paths)
+provide geographic and supply-chain context. The [Beijing explorer](dist/map.html)
+retains water, housing and Changping industry datasets and requires HTTP.
 
 ## Ownership
 
@@ -91,9 +96,8 @@ keeper worker pool. Broader questions keep the normal wiki-query route. See
 `tools/moonpet/README.md` for checkout overrides, loopback ports, and optional
 token settings.
 
-The application has one data owner: MoonBit fetches and validates the public
-projection, then passes the accepted JSON to the Leaflet adapter. Search and
-selection are shareable browser state:
+The Beijing explorer fetches and validates its public projections in MoonBit
+before passing them to Leaflet. Existing query links redirect to `map.html`.
 
 - `?q=湖` restores a live search.
 - `?water=qinghe` opens a water detail.

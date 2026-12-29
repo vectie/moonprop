@@ -1,6 +1,7 @@
 // Run with --write and a directory of cached DataV responses to rebuild the
 // three backdrops. A normal run verifies the published layer entirely offline.
 import fs from 'node:fs'
+import {execFileSync} from 'node:child_process'
 import {fabStudy} from './fab-research.mjs'
 import {createHash} from 'node:crypto'
 import {fileURLToPath} from 'node:url'
@@ -109,4 +110,5 @@ for(const key of Object.keys(frames)){
 const index=fs.readFileSync(join(app,'index.html'),'utf8')
 emit('index.html',index.replace(/"(app\.js|style\.css|fab-\w+\.js)(?:\?v=\w+)?"/g,(_,file)=>
   '"'+file+'?v='+digest(fs.readFileSync(join(app,file))).slice(0,9)+'"'))
+if(publish&&!audit)execFileSync('moon',['run','tools/datasets','--target','js','--','chronicle','sync-app'],{cwd:root,stdio:'inherit'})
 console.log(places.length+' cities, '+rows.length+' entries verified')

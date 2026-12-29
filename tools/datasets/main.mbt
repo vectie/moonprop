@@ -146,6 +146,9 @@ fn resale_action(command : String) -> Json raise {
 
 ///|
 fn dataset_action(args : Array[String]) -> Json raise {
+  if args is ["chronicle", .. rest] {
+    return chronology(rest.to_owned())
+  }
   if args is ["semiconductors", .. rest] {
     return chip_action(rest.to_owned())
   }

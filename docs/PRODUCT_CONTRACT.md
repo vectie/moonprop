@@ -4,11 +4,13 @@
 
 ## Component Class and Maturity
 
-- **Component class**: MoonBook executable book and geospatial explorer application (MoonBit + Rabbita frontend with a Leaflet map adapter, versioned JSON datasets, deterministic CLI tools, and optional MoonPet local companion stack).
+- **Component class** — MoonBook executable book for industrial history, backed by MoonBit projections, versioned datasets, a local chronicle, geographic explorers and the optional MoonPet companion.
 - **Module**: `local/app` (`moon.mod`, preferred target `js`, depends on `moonbit-community/rabbita@0.17.2`).
 - **Maturity**: Active domain workspace with review-gated canonical datasets, deterministic validation and projection scripts, whitebox unit tests (`main/*_wbtest.mbt`), and local browser runtime.
 
 ## Owned Responsibilities
+
+- **Industrial history** — [The ledger](project/industry-history.json) preserves observed materials and separately authored milestones. Publishing a research journal imports new readings. The chronicle retains prior versions and supports evidence-based corrections, withdrawals and plan follow-up. The [reader](../public/index.html) offers disclosure, recording and occurrence views. Watch state stays in the browser. See the [operating guide](project/industry-history.md).
 
 - **Canonical geospatial datasets**: Versioned immutable datasets under `raw/domains/` for Beijing water systems (`water/beijing-sixth-ring/v1/data.json`), Beijing new-home candidates (`real-estate/beijing-new-homes/v1/data.json`), and Beijing resale community build-year candidates (`real-estate/beijing-resale-communities/v1/data.json`).
 - **Machine-readable contracts**: JSON schemas in `schemas/` (`water-system.v1.schema.json`, `real-estate-project.v1.schema.json`, `real-estate-resale-community.v1.schema.json`) and dataset registry metadata in `state/datasets.json`.

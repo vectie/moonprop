@@ -1,5 +1,13 @@
 # MoonProp Engineering Handoff
 
+## 2026-12-29 · [Semiconductor history replay](semiconductor-history/README.md)
+
+Keep the retrospective fixture out of research prompts. A disclosure filter must cover the chart and plan state as well as the list. Successive plans explicitly replace earlier versions of the same milestone. Validate production and shipment headlines against the original quote, including the context around a clipped anchor. The as-of command exports dated quotations only. A quotation can still be misattributed or selected with hindsight.
+
+## 2026-12-29 · [Replaying industrial change](industry-history.md)
+
+The research journal epoch can advance when a different topic is updated. Rebuilding timestamps from that mutable field would move earlier readings into a later batch. Keep the first archived copy across refreshes, position changes and deletions. A repeated quote in another filing can confirm an existing statement. Count it separately from a new production milestone. Use the disclosure cutoff for public evidence and the recording cutoff to replay the ledger itself.
+
 ## 2026-12-29 · Fab disclosure review
 
 The same sentence about Lingang appears on page 14 in two different GalaxyCore annual reports. Keep both document identifiers. A literal factory label may also appear next to a different entity's numbers. Use `industry/review.html` with MoonBird's `prop-audit` snapshot to compare candidate pages against the original citations.

@@ -202,7 +202,7 @@ function studyPage(scope,q,study){
    const note=e?'原图　'+e.product+' · '+e.status:[...new Set(facts.map(f=>f.source.issuer))].join('、')+' · '+[...new Set(facts.map(f=>f.field))].join('、')
    const caption='<strong>'+E(name)+'</strong>　<small>'+E(note)+'</small>'+(e?'<small class="fab-fields">'+E([...new Set(facts.map(f=>f.field))].join(' · '))+'</small>':'')
    const gap=e&&missing.length?'<small class="fab-via">待补　'+missing.join('、')+'</small>':''
-   if(focus)return '<section class="panel"><div class="head"><h2>'+E(name)+'</h2>'+link+'</div><div class="inset">'+E(note)+gap+'</div>'+detail+'</section>'
+   if(focus)return '<section class="panel"><div class="head"><h2>'+E(name)+'</h2><a href="../index.html#row='+id+'">变迁记录</a>'+link+'</div><div class="inset">'+E(note)+gap+'</div>'+detail+'</section>'
    return '<details class="panel fab-brief"><summary>'+caption+'</summary>'+detail+(link?'<div class="inset">'+link+gap+'</div>':'')+'</details>'
  }).join('')
  const note=scope==='leads'?'按原文名称列出候选厂区、分期和新线。不同名称可能指向同一厂区，尚未并入原图。':'数字按原图条目统计，同一条可命中多个字段。项目选址和规划产能不代表已经投产。'

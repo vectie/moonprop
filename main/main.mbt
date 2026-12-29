@@ -1381,9 +1381,9 @@ fn view(emit : @rabbita.Emit[Msg], model : Model) -> @html.Html {
               ),
               @html.a(
                 class="mode-btn chain-link",
-                href="semiconductors/index.html",
+                href="index.html",
                 escape=true,
-                "全国半导体",
+                "产业变迁",
               ),
             ],
           ),

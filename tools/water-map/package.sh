@@ -2,6 +2,11 @@
 set -eu
 cd "$(dirname "$0")/../.."
 mode=${1:---write}
+if [ "$mode" = --check ]; then
+  moon run tools/datasets --target js -- chronicle validate
+else
+  moon run tools/datasets --target js -- chronicle sync-app
+fi
 moon build --target js --release main presentation
 artifact_root=_build/js/release/build
 publish() {

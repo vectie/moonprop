@@ -1,21 +1,61 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#f7f7f5">
-    <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.bdimg.com; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
-    <link rel="icon" type="image/svg+xml" href="./moonprop.svg" />
-    <title>MoonProp · 北京水域、新房、二手小区与产业地图</title>
-    <link rel="stylesheet" type="text/css" href="./vendor/leaflet.css">
-    <link rel="stylesheet" type="text/css" href="./styles.css">
-    <script src="./vendor/leaflet.js"></script>
-    <script src="./index.js" type="module"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'">
+  <title>产业变迁 · MoonProp</title>
+  <link rel="icon" href="moonprop.svg">
+  <link rel="stylesheet" href="semiconductors/style.css">
+  <link rel="stylesheet" href="history.css">
+  <script src="history-route.js"></script>
+  <script defer src="history-data.js"></script>
+  <script defer src="history.js"></script>
 </head>
 <body>
-    <a class="skip-link" href="#explorer-panel">跳到资料检索</a>
-    <div id="app"></div>
-    <noscript>此交互地图需要启用 JavaScript。</noscript>
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html"><img src="moonprop.svg" width="31" height="31" alt=""><b>MoonProp</b></a>
+    <nav aria-label="资料视图">
+      <a id="events" href="index.html">变迁记录</a>
+      <a id="items" href="#view=items">原始材料</a>
+      <a href="semiconductors/index.html#fabs">晶圆厂地图</a>
+      <a href="semiconductors/index.html#paths">产业链</a>
+      <a href="map.html">北京地图</a>
+    </nav>
+    <div class="search"><input type="search" id="q" placeholder="搜索企业、产品或原文" aria-label="搜索企业、产品或原文" autocomplete="off"></div>
+  </div>
+</header>
+<main>
+  <div class="title">
+    <h1 id="heading">半导体产业变迁</h1>
+    <div class="actions"><span id="stamp"></span><button id="download" disabled>导出 CSV</button></div>
+  </div>
+  <p role="status" id="message">正在读取本地记录…</p>
+  <div id="journal" hidden>
+    <div class="scale">
+      <div><select id="clock" aria-label="时间口径"><option value="date">按披露日</option><option value="logged">按记录日</option><option value="year">按发生年</option></select>
+        <div id="amount" aria-live="polite"></div>
+      </div>
+      <div id="years" role="group" aria-label="选择时间段"></div>
+    </div>
+    <div class="filters" role="group" aria-label="筛选">
+      <div class="dates" id="dates"><input id="from" type="date" aria-label="起始日期">至<input id="to" type="date" aria-label="截止日期"></div>
+      <span id="yearHint" hidden>只列出能确定发生年份的进展</span>
+      <select id="layer" aria-label="产业层次"></select>
+      <select id="kind" aria-label="记录类型"></select>
+      <button id="watch" aria-pressed="false">只看关注</button>
+      <button id="reset" class="plain">清除筛选</button>
+      <span id="focusRow"></span>
+    </div>
+    <div id="status" role="status"></div>
+    <div class="workspace">
+      <div id="feed" aria-label="按时间倒序排列"></div>
+      <article id="detail" tabindex="-1" aria-label="记录详情"></article>
+    </div>
+  </div>
+  <noscript>请启用 JavaScript 读取本地记录。</noscript>
+</main>
 </body>
 </html>

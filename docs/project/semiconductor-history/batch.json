@@ -1,0 +1,1415 @@
+{
+  "materials": [
+    {
+      "id": "m-point-contact",
+      "subject": "晶体管与单片集成",
+      "city": "",
+      "label": "技术演化",
+      "seen": "2026-12-29",
+      "text": "on Dec. 16, 1947, they made a breakthrough",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "Nokia Bell Labs",
+          "title": "晶体管发明 75 周年回顾",
+          "url": "https://www.nokia.com/blog/the-transistor-75-years-since-the-famed-nokia-bell-labs-invention-changed-the-world/",
+          "date": "2022-12-15",
+          "text": "on Dec. 16, 1947, they made a breakthrough"
+        },
+        {
+          "issuer": "Computer History Museum",
+          "title": "点接触晶体管的发明",
+          "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
+          "date": "",
+          "text": "On December 16, 1947, their research culminated in the first successful semiconductor amplifier."
+        }
+      ]
+    },
+    {
+      "id": "m-transistor-public",
+      "subject": "晶体管与单片集成",
+      "city": "",
+      "label": "产品",
+      "seen": "2026-12-29",
+      "text": "a press conference in New York on June 30, 1948.",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "Computer History Museum",
+          "title": "点接触晶体管的发明",
+          "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
+          "date": "",
+          "text": "a press conference in New York on June 30, 1948."
+        }
+      ]
+    },
+    {
+      "id": "m-kilby",
+      "subject": "晶体管与单片集成",
+      "city": "",
+      "label": "技术演化",
+      "seen": "2026-12-29",
+      "text": "on Sept. 12, 1958, Jack unveiled the first working integrated circuit in a TI lab.",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "德州仪器",
+          "title": "基尔比与集成电路的起源",
+          "url": "https://www.ti.com/en-us/about-ti/behind-chip/articles/from-idea-to-invention-the-origin-story-of-the-tiny-chip-that-changed-the-world",
+          "date": "2022-09-12",
+          "text": "on Sept. 12, 1958, Jack unveiled the first working integrated circuit in a TI lab."
+        }
+      ]
+    },
+    {
+      "id": "m-noyce",
+      "subject": "晶体管与单片集成",
+      "city": "",
+      "label": "技术演化",
+      "seen": "2026-12-29",
+      "text": "1959-07-30 Application filed by Fairchild Semiconductor Corp",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "美国专利 US2981877A",
+          "title": "Semiconductor device-and-lead structure",
+          "url": "https://patents.google.com/patent/US2981877A/en",
+          "date": "1961-04-25",
+          "text": "1959-07-30 Application filed by Fairchild Semiconductor Corp"
+        }
+      ]
+    },
+    {
+      "id": "m-planar",
+      "subject": "晶体管与单片集成",
+      "city": "",
+      "label": "技术演化",
+      "seen": "2026-12-29",
+      "text": "The first working monolithic devices produced on May 26 1960 used physical isolation",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "Computer History Museum",
+          "title": "首批平面集成电路的制造",
+          "url": "https://www.computerhistory.org/siliconengine/first-planar-integrated-circuit-is-fabricated/",
+          "date": "",
+          "text": "The first working monolithic devices produced on May 26 1960 used physical isolation"
+        }
+      ]
+    },
+    {
+      "id": "m-moore-1965",
+      "subject": "摩尔定律的口径",
+      "city": "",
+      "label": "技术演化",
+      "seen": "2026-12-29",
+      "text": "The complexity for minimum component costs has increased at a rate of roughly a factor of two per year.",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "Gordon E. Moore",
+          "title": "Electronics 第 38 卷第 8 期，集成电路的元件密度",
+          "url": "https://download.intel.com/newsroom/2023/manufacturing/moores-law-electronics.pdf",
+          "date": "1965-04-19",
+          "text": "The complexity for minimum component costs has increased at a rate of roughly a factor of two per year."
+        }
+      ]
+    },
+    {
+      "id": "m-moore-1975",
+      "subject": "摩尔定律的口径",
+      "city": "",
+      "label": "技术演化",
+      "seen": "2026-12-29",
+      "text": "in 1975 Moore revised his estimate to the doubling of transistors on an integrated circuit every two years",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "Intel",
+          "title": "戈登·摩尔生平回顾",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/gordon-moore-obituary.html",
+          "date": "2023-03-24",
+          "text": "in 1975 Moore revised his estimate to the doubling of transistors on an integrated circuit every two years"
+        }
+      ]
+    },
+    {
+      "id": "m-silicon-gate",
+      "subject": "硅栅工艺与计算芯片",
+      "city": "",
+      "label": "技术演化",
+      "seen": "2026-12-29",
+      "text": "in 1968 Fairchild introduced the first silicon-gate IC, the 3708.",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "Computer History Museum",
+          "title": "硅栅工艺",
+          "url": "https://www.computerhistory.org/siliconengine/silicon-gate-technology-developed-for-ics/",
+          "date": "",
+          "text": "in 1968 Fairchild introduced the first silicon-gate IC, the 3708."
+        }
+      ]
+    },
+    {
+      "id": "m-busicom",
+      "subject": "硅栅工艺与计算芯片",
+      "city": "",
+      "label": "协作",
+      "seen": "2026-12-29",
+      "text": "In 1969, Japanese manufacturer Nippon Calculating Machine Corp. approached Intel",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "Intel",
+          "title": "计算器与 4004 的起源",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/opinion/chip-that-changed-world.html",
+          "date": "2021-11-15",
+          "text": "In 1969, Japanese manufacturer Nippon Calculating Machine Corp. approached Intel"
+        }
+      ]
+    },
+    {
+      "id": "m-dram-1103",
+      "subject": "硅栅工艺与计算芯片",
+      "city": "",
+      "label": "产品",
+      "seen": "2026-12-29",
+      "text": "priced at 1 cent/bit, beginning in 1970 the 1103 quickly replaced magnetic core technology",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "Computer History Museum",
+          "title": "MOS 动态存储器与磁芯存储的价格竞争",
+          "url": "https://www.computerhistory.org/siliconengine/mos-dynamic-ram-competes-with-magnetic-core-memory-on-price/",
+          "date": "",
+          "text": "priced at 1 cent/bit, beginning in 1970 the 1103 quickly replaced magnetic core technology"
+        }
+      ]
+    },
+    {
+      "id": "m-intel-4004",
+      "subject": "硅栅工艺与计算芯片",
+      "city": "",
+      "label": "产品",
+      "seen": "2026-12-29",
+      "text": "4004 central processing unit (CPU), which was officially unveiled in November 1971.",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "Intel",
+          "title": "计算器与 4004 的起源",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/opinion/chip-that-changed-world.html",
+          "date": "2021-11-15",
+          "text": "4004 central processing unit (CPU), which was officially unveiled in November 1971."
+        }
+      ]
+    },
+    {
+      "id": "m-asm-origin",
+      "subject": "设备供应与晶圆代工分工",
+      "city": "",
+      "label": "协作",
+      "seen": "2026-12-29",
+      "text": "In 1984, electronics giant Philips and chip-machine manufacturer Advanced Semiconductor Materials International (ASMI) created a new company",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "ASML",
+          "title": "公司沿革",
+          "url": "https://www.asml.com/en/company/about-asml/history",
+          "date": "",
+          "text": "In 1984, electronics giant Philips and chip-machine manufacturer Advanced Semiconductor Materials International (ASMI) created a new company"
+        }
+      ]
+    },
+    {
+      "id": "m-foundry",
+      "subject": "设备供应与晶圆代工分工",
+      "city": "",
+      "label": "协作",
+      "seen": "2026-12-29",
+      "text": "In 1987, Dr. Morris Chang founded the world’s first dedicated semiconductor foundry company.",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "台积电",
+          "title": "专业晶圆代工模式",
+          "url": "https://www.tsmc.com/english/aboutTSMC/dc_infographics_foundry",
+          "date": "",
+          "text": "In 1987, Dr. Morris Chang founded the world’s first dedicated semiconductor foundry company."
+        }
+      ]
+    },
+    {
+      "id": "m-smic-build",
+      "subject": "中芯国际 · 北京一期",
+      "city": "北京",
+      "label": "工厂",
+      "seen": "2026-12-29",
+      "text": "2002年开始建设中芯国际（北京）一期项目",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "中芯国际（北京）",
+          "title": "2022 年度自行监测公开方案",
+          "url": "https://www.smics.com/uploads/61f5e798/bjjcfa.pdf",
+          "date": "",
+          "text": "2002年开始建设中芯国际（北京）一期项目",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "m-smic-production",
+      "subject": "中芯国际 · 北京一期",
+      "city": "北京",
+      "label": "工厂",
+      "seen": "2026-12-29",
+      "text": "2004年投产，生产产品为12英寸芯片，生产规模每月2万片。",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "中芯国际（北京）",
+          "title": "2022 年度自行监测公开方案",
+          "url": "https://www.smics.com/uploads/61f5e798/bjjcfa.pdf",
+          "date": "",
+          "text": "2004年投产，生产产品为12英寸芯片，生产规模每月2万片。",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "m-nand",
+      "subject": "NAND · 从平面到垂直堆叠",
+      "city": "",
+      "label": "技术演化",
+      "seen": "2026-12-29",
+      "text": "In 1987, the world’s first NAND flash memory was invented.",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "铠侠",
+          "title": "闪存技术沿革",
+          "url": "https://www.kioxia.com/en-jp/business/memory.html",
+          "date": "",
+          "text": "In 1987, the world’s first NAND flash memory was invented."
+        }
+      ]
+    },
+    {
+      "id": "m-nand-3d",
+      "subject": "NAND · 从平面到垂直堆叠",
+      "city": "",
+      "label": "技术演化",
+      "seen": "2026-12-29",
+      "text": "In 2007, KIOXIA announced the world‘s first 3D flash memory technology.",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "铠侠",
+          "title": "闪存技术沿革",
+          "url": "https://www.kioxia.com/en-jp/business/memory.html",
+          "date": "",
+          "text": "In 2007, KIOXIA announced the world‘s first 3D flash memory technology."
+        }
+      ]
+    },
+    {
+      "id": "m-v-nand",
+      "subject": "NAND · 从平面到垂直堆叠",
+      "city": "",
+      "label": "产品",
+      "seen": "2026-12-29",
+      "text": "it has begun mass producing the industry’s first three-dimensional (3D) Vertical NAND",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "三星电子",
+          "title": "三星宣布量产三维垂直 NAND",
+          "url": "https://news.samsung.com/global/samsung-starts-mass-producing-industrys-first-3d-vertical-nand-flash",
+          "date": "2013-08-06",
+          "text": "it has begun mass producing the industry’s first three-dimensional (3D) Vertical NAND"
+        }
+      ]
+    },
+    {
+      "id": "m-xtacking",
+      "subject": "长江存储 · Xtacking",
+      "city": "武汉",
+      "label": "技术演化",
+      "seen": "2026-12-29",
+      "text": "the periphery circuits which handle data I/O as well as memory cell operations are processed on a separate wafer",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "长江存储",
+          "title": "新型三维 NAND 架构",
+          "url": "https://www.ymtc.com/en/news/35.html",
+          "date": "2018-08-06",
+          "text": "the periphery circuits which handle data I/O as well as memory cell operations are processed on a separate wafer"
+        }
+      ]
+    },
+    {
+      "id": "m-ymtc-64",
+      "subject": "长江存储 · Xtacking",
+      "city": "武汉",
+      "label": "产品",
+      "seen": "2026-12-29",
+      "text": "with Xtacking® architecture into mass production",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "长江存储",
+          "title": "64 层 Xtacking 闪存量产公告",
+          "url": "https://www.ymtc.com/en/news/30.html",
+          "date": "2019-09-17",
+          "text": "with Xtacking® architecture into mass production"
+        }
+      ]
+    },
+    {
+      "id": "m-ymtc-128",
+      "subject": "长江存储 · Xtacking",
+      "city": "武汉",
+      "label": "协作",
+      "seen": "2026-12-29",
+      "text": "has passed sample verification on the SSD platform through co-working with multiple controller partners.",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "长江存储",
+          "title": "X2-6070 平台样品验证",
+          "url": "https://www.ymtc.com/en/news/29.html",
+          "date": "2020-04-13",
+          "text": "has passed sample verification on the SSD platform through co-working with multiple controller partners."
+        }
+      ]
+    },
+    {
+      "id": "m-euclides",
+      "subject": "EUV · 从联合研发到晶圆量产",
+      "city": "",
+      "label": "协作",
+      "seen": "2026-12-29",
+      "text": "1998, ASML formed a European industrial R&D consortium",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "ASML",
+          "title": "EUV 从实验室走向生产线",
+          "url": "https://www.asml.com/en/company/stories/2022/making-euv-lab-to-fab",
+          "date": "2022-03-30",
+          "text": "1998, ASML formed a European industrial R&D consortium"
+        }
+      ]
+    },
+    {
+      "id": "m-euv-demo",
+      "subject": "EUV · 从联合研发到晶圆量产",
+      "city": "",
+      "label": "协作",
+      "seen": "2026-12-29",
+      "text": "shipped to imec in Belgium",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "ASML",
+          "title": "EUV 从实验室走向生产线",
+          "url": "https://www.asml.com/en/company/stories/2022/making-euv-lab-to-fab",
+          "date": "2022-03-30",
+          "text": "shipped to imec in Belgium"
+        }
+      ]
+    },
+    {
+      "id": "m-nxe3100",
+      "subject": "EUV · 从联合研发到晶圆量产",
+      "city": "",
+      "label": "产品",
+      "seen": "2026-12-29",
+      "text": "NXE:3100, a pre-production EUV system",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "ASML",
+          "title": "EUV 从实验室走向生产线",
+          "url": "https://www.asml.com/en/company/stories/2022/making-euv-lab-to-fab",
+          "date": "2022-03-30",
+          "text": "NXE:3100, a pre-production EUV system"
+        }
+      ]
+    },
+    {
+      "id": "m-co-invest",
+      "subject": "EUV · 从联合研发到晶圆量产",
+      "city": "",
+      "label": "协作",
+      "seen": "2026-12-29",
+      "text": "contribute to our EUV R&D",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "ASML",
+          "title": "EUV 从实验室走向生产线",
+          "url": "https://www.asml.com/en/company/stories/2022/making-euv-lab-to-fab",
+          "date": "2022-03-30",
+          "text": "contribute to our EUV R&D"
+        }
+      ]
+    },
+    {
+      "id": "m-euv-n7",
+      "subject": "EUV · 从联合研发到晶圆量产",
+      "city": "",
+      "label": "工厂",
+      "seen": "2026-12-29",
+      "text": "N7+, which began volume production in the second quarter of 2019",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "台积电",
+          "title": "N7+ EUV 客户产品进入批量生产",
+          "url": "https://pr.tsmc.com/english/news/2010",
+          "date": "2019-10-07",
+          "text": "N7+, which began volume production in the second quarter of 2019"
+        }
+      ]
+    },
+    {
+      "id": "m-high-na",
+      "subject": "EUV · 从联合研发到晶圆量产",
+      "city": "",
+      "label": "协作",
+      "seen": "2026-12-29",
+      "text": "the opening of the High NA EUV Lithography Lab in Veldhoven",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "ASML 与 imec",
+          "title": "High NA EUV 联合实验室启用",
+          "url": "https://investor.asml.com/news-releases/news-release-details/asml-and-imec-open-joint-high-na-euv-lithography-lab-offering-early-development-platform-leading-edge-semiconductor-ecosystem",
+          "date": "2024-06-03",
+          "text": "the opening of the High NA EUV Lithography Lab in Veldhoven"
+        }
+      ]
+    },
+    {
+      "id": "m-cowos-test",
+      "subject": "CoWoS 与高带宽存储",
+      "city": "",
+      "label": "技术演化",
+      "seen": "2026-12-29",
+      "text": "test vehicle using JEDEC Solid State Technology Association’s Wide I/O mobile DRAM interface.",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "台积电",
+          "title": "CoWoS 与 JEDEC Wide I/O 测试芯片",
+          "url": "https://pr.tsmc.com/english/news/1746",
+          "date": "2012-10-12",
+          "text": "test vehicle using JEDEC Solid State Technology Association’s Wide I/O mobile DRAM interface."
+        }
+      ]
+    },
+    {
+      "id": "m-cowos-hbm",
+      "subject": "CoWoS 与高带宽存储",
+      "city": "",
+      "label": "协作",
+      "seen": "2026-12-29",
+      "text": "Broadcom defined the complex top-die, interposer and HBM configuration",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "台积电",
+          "title": "与博通扩展 CoWoS 平台",
+          "url": "https://pr.tsmc.com/english/news/2026",
+          "date": "2020-03-03",
+          "text": "Broadcom defined the complex top-die, interposer and HBM configuration"
+        }
+      ]
+    },
+    {
+      "id": "m-hbm3e",
+      "subject": "CoWoS 与高带宽存储",
+      "city": "",
+      "label": "产品",
+      "seen": "2026-12-29",
+      "text": "it has begun volume production of HBM3E",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "SK hynix",
+          "title": "HBM3E 量产公告",
+          "url": "https://news.skhynix.com/en/sk-hynix-begins-volume-production-of-industry-first-hbm3e/",
+          "date": "2024-03-19",
+          "text": "it has begun volume production of HBM3E"
+        }
+      ]
+    },
+    {
+      "id": "m-hbm4",
+      "subject": "CoWoS 与高带宽存储",
+      "city": "",
+      "label": "产品",
+      "seen": "2026-12-29",
+      "text": "it has completed development and finished preparation of HBM4",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "SK hynix",
+          "title": "HBM4 开发与量产准备公告",
+          "url": "https://news.skhynix.com/en/sk-hynix-completes-worlds-first-hbm4-development-and-readies-mass-production/",
+          "date": "2025-09-12",
+          "text": "it has completed development and finished preparation of HBM4"
+        }
+      ]
+    },
+    {
+      "id": "m-az-original",
+      "subject": "台积电 · 亚利桑那一厂",
+      "city": "凤凰城",
+      "label": "工厂",
+      "seen": "2026-12-29",
+      "text": "Construction is planned to start in 2021 with production targeted to begin in 2024.",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "台积电",
+          "title": "在美国新建先进晶圆厂的意向",
+          "url": "https://pr.tsmc.com/english/news/2033",
+          "date": "2020-05-15",
+          "text": "Construction is planned to start in 2021 with production targeted to begin in 2024."
+        }
+      ]
+    },
+    {
+      "id": "m-az-build",
+      "subject": "台积电 · 亚利桑那一厂",
+      "city": "凤凰城",
+      "label": "工厂",
+      "seen": "2026-12-29",
+      "text": "Our fab in Arizona started construction in April 2021",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "台积电",
+          "title": "2023 年第二季度法说会",
+          "url": "https://investor.tsmc.com/schinese/encrypt/files/encrypt_file/reports/2023-07/7ec677062ca442e429b632ccd6d4f31ad53b1ce7/TSMC%202Q23%20Transcript.pdf",
+          "date": "2023-07-20",
+          "text": "Our fab in Arizona started construction in April 2021",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "id": "m-az-n4",
+      "subject": "台积电 · 亚利桑那一厂",
+      "city": "凤凰城",
+      "label": "工厂",
+      "seen": "2026-12-29",
+      "text": "scheduled to begin production of N4 process technology in 2024",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "台积电",
+          "title": "台积电亚利桑那项目更新",
+          "url": "https://pr.tsmc.com/english/news/2977",
+          "date": "2022-12-06",
+          "text": "scheduled to begin production of N4 process technology in 2024"
+        }
+      ]
+    },
+    {
+      "id": "m-az-tools",
+      "subject": "台积电 · 亚利桑那一厂",
+      "city": "凤凰城",
+      "label": "工厂",
+      "seen": "2026-12-29",
+      "text": "the first batch of state-of-the-art semiconductor manufacturing equipment",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "台积电",
+          "title": "台积电亚利桑那项目更新",
+          "url": "https://pr.tsmc.com/english/news/2977",
+          "date": "2022-12-06",
+          "text": "the first batch of state-of-the-art semiconductor manufacturing equipment"
+        }
+      ]
+    },
+    {
+      "id": "m-az-delay",
+      "subject": "台积电 · 亚利桑那一厂",
+      "city": "凤凰城",
+      "label": "工厂",
+      "seen": "2026-12-29",
+      "text": "the production schedule of N4 process technology to be pushed out to 2025",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "台积电",
+          "title": "2023 年第二季度法说会",
+          "url": "https://investor.tsmc.com/schinese/encrypt/files/encrypt_file/reports/2023-07/7ec677062ca442e429b632ccd6d4f31ad53b1ce7/TSMC%202Q23%20Transcript.pdf",
+          "date": "2023-07-20",
+          "text": "the production schedule of N4 process technology to be pushed out to 2025",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "id": "m-az-volume",
+      "subject": "台积电 · 亚利桑那一厂",
+      "city": "凤凰城",
+      "label": "工厂",
+      "seen": "2026-12-29",
+      "text": "Our first fab has already entered the high-volume production in 4Q '24, utilizing N4 process technology",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "台积电",
+          "title": "2024 年第四季度法说会",
+          "url": "https://investor.tsmc.com/schinese/encrypt/files/encrypt_file/reports/2025-01/84aeb15bbe33894365d33f52e027c5268ba95dcf/TSMC%204Q24%20Transcript.pdf",
+          "date": "2025-01-16",
+          "text": "Our first fab has already entered the high-volume production in 4Q '24, utilizing N4 process technology",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "m-az-repeat",
+      "subject": "台积电 · 亚利桑那一厂",
+      "city": "凤凰城",
+      "label": "工厂",
+      "seen": "2026-12-29",
+      "text": "Our first fab in Arizona has already successfully entered high volume production in 4Q 2024",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "台积电",
+          "title": "2025 年第二季度法说会",
+          "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2025-07/1f4f86c935f1de837672a6973154e64b26bdae57/TSMC%2B2Q25%2BTranscript.pdf",
+          "date": "2025-07-17",
+          "text": "Our first fab in Arizona has already successfully entered high volume production in 4Q 2024",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "m-physrev",
+      "subject": "晶体管与单片集成",
+      "city": "",
+      "label": "技术演化",
+      "seen": "2026-12-29",
+      "text": "Phys. Rev. 74, 230 – Published 15 July, 1948",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "美国物理学会",
+          "title": "The Transistor, A Semi-Conductor Triode",
+          "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.74.230",
+          "date": "1948-07-15",
+          "text": "Phys. Rev. 74, 230 – Published 15 July, 1948"
+        }
+      ]
+    },
+    {
+      "id": "m-geforce",
+      "subject": "硅栅工艺与计算芯片",
+      "city": "",
+      "label": "产品",
+      "seen": "2026-12-29",
+      "text": "NVIDIA launches GeForce 256™",
+      "gap": "",
+      "sources": [
+        {
+          "issuer": "NVIDIA",
+          "title": "1999 年公司大事记",
+          "url": "https://www.nvidia.com/content/timeline/time_99.html",
+          "date": "",
+          "text": "NVIDIA launches GeForce 256™"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "point-contact",
+      "topic": "晶体管与单片集成",
+      "period": "1947 年 12 月 16 日",
+      "layer": "技术演化",
+      "kind": "进展",
+      "title": "贝尔实验室用锗点接触器件实现信号放大",
+      "note": "实验室突破与对外公布相隔数月。诺基亚这篇回顾发表于 2022 年。",
+      "refs": [
+        "m-point-contact"
+      ],
+      "anchor": "on Dec. 16, 1947, they made a breakthrough",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "1947"
+    },
+    {
+      "id": "transistor-public",
+      "topic": "晶体管与单片集成",
+      "period": "1948 年 6 月 30 日",
+      "layer": "产品",
+      "kind": "进展",
+      "title": "贝尔实验室公开介绍晶体管",
+      "note": "这是公开发布的日期。现有资料未给出这篇馆藏介绍的发布日期。",
+      "refs": [
+        "m-transistor-public"
+      ],
+      "anchor": "a press conference in New York on June 30, 1948.",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "1948"
+    },
+    {
+      "id": "kilby",
+      "topic": "晶体管与单片集成",
+      "period": "1958 年 9 月 12 日",
+      "layer": "技术演化",
+      "kind": "进展",
+      "title": "基尔比在德州仪器演示可工作的集成电路",
+      "note": "这次实验验证了把多个电路元件放到一起的可行性，尚未回答如何批量制造。",
+      "refs": [
+        "m-kilby"
+      ],
+      "anchor": "on Sept. 12, 1958, Jack unveiled the first working integrated circuit in a TI lab.",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "1958"
+    },
+    {
+      "id": "noyce",
+      "topic": "晶体管与单片集成",
+      "period": "1959 年 7 月 30 日",
+      "layer": "技术演化",
+      "kind": "进展",
+      "title": "仙童半导体提交诺伊斯的器件与引线结构专利申请",
+      "note": "申请日期和专利公开日期分开记录。图纸描述的结构仍需经过实际制造验证。",
+      "refs": [
+        "m-noyce"
+      ],
+      "anchor": "1959-07-30 Application filed by Fairchild Semiconductor Corp",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "1959"
+    },
+    {
+      "id": "planar",
+      "topic": "晶体管与单片集成",
+      "period": "1960 年 5 月 26 日",
+      "layer": "技术演化",
+      "kind": "进展",
+      "title": "仙童团队制成可工作的平面单片集成电路",
+      "note": "团队以霍尔尼平面工艺和诺伊斯的单片构想为起点，早期样品用物理隔离分开各元件。",
+      "refs": [
+        "m-planar"
+      ],
+      "anchor": "The first working monolithic devices produced on May 26 1960 used physical isolation",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "1960"
+    },
+    {
+      "id": "moore-1965",
+      "topic": "摩尔定律的口径",
+      "period": "1965 年 4 月 19 日",
+      "layer": "技术演化",
+      "kind": "进展",
+      "title": "摩尔发表关于单位元件成本与集成度的预测",
+      "note": "原文讨论最低单位成本对应的元件数，短期趋势约每年翻倍。1975 年的数字是当时的外推值。",
+      "refs": [
+        "m-moore-1965"
+      ],
+      "anchor": "The complexity for minimum component costs has increased at a rate of roughly a factor of two per year.",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "1965"
+    },
+    {
+      "id": "moore-1975",
+      "topic": "摩尔定律的口径",
+      "period": "1975 年",
+      "layer": "技术演化",
+      "kind": "进展",
+      "title": "摩尔将对未来十年的估计调整为约两年翻倍",
+      "note": "英特尔回顾用晶体管数量描述这次预测。预测周期和计数对象应与早期论文分别查阅。",
+      "refs": [
+        "m-moore-1975"
+      ],
+      "anchor": "in 1975 Moore revised his estimate to the doubling of transistors on an integrated circuit every two years",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "1975"
+    },
+    {
+      "id": "silicon-gate",
+      "topic": "硅栅工艺与计算芯片",
+      "period": "1968 年",
+      "layer": "技术演化",
+      "kind": "进展",
+      "title": "仙童推出硅栅集成电路 3708",
+      "note": "模拟多路复用器是这项工艺的早期产品。随后硅栅工艺在存储器和处理器中得到应用。",
+      "refs": [
+        "m-silicon-gate"
+      ],
+      "anchor": "in 1968 Fairchild introduced the first silicon-gate IC, the 3708.",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "1968"
+    },
+    {
+      "id": "busicom",
+      "topic": "硅栅工艺与计算芯片",
+      "period": "1969 年",
+      "layer": "协作",
+      "kind": "进展",
+      "title": "日本计算器厂商向英特尔提出定制芯片需求",
+      "note": "Busicom 计算器项目最初考虑 12 颗定制芯片，工程团队转向包含通用处理器的四芯片方案。",
+      "refs": [
+        "m-busicom"
+      ],
+      "anchor": "In 1969, Japanese manufacturer Nippon Calculating Machine Corp. approached Intel",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "1969"
+    },
+    {
+      "id": "dram-1103",
+      "topic": "硅栅工艺与计算芯片",
+      "period": "1970 年",
+      "layer": "产品",
+      "kind": "进展",
+      "title": "英特尔 1103 DRAM 以每位约一美分挑战磁芯存储",
+      "note": "存储技术替代出现了可以与既有方案比较的价格指标。单款产品的价格不能代表市场均价。",
+      "refs": [
+        "m-dram-1103"
+      ],
+      "anchor": "priced at 1 cent/bit, beginning in 1970 the 1103 quickly replaced magnetic core technology",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "1970"
+    },
+    {
+      "id": "intel-4004",
+      "topic": "硅栅工艺与计算芯片",
+      "period": "1971 年 11 月",
+      "layer": "产品",
+      "kind": "进展",
+      "title": "英特尔公开推出 4004 微处理器",
+      "note": "4004 把中央处理功能集中在单颗芯片上。它是四芯片方案中的一颗。",
+      "refs": [
+        "m-intel-4004"
+      ],
+      "anchor": "4004 central processing unit (CPU), which was officially unveiled in November 1971.",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "1971"
+    },
+    {
+      "id": "asm-origin",
+      "topic": "设备供应与晶圆代工分工",
+      "period": "1984 年",
+      "layer": "协作",
+      "kind": "进展",
+      "title": "飞利浦与 ASMI 合资创立 ASM Lithography",
+      "note": "两家企业将光刻设备开发集中到新的专业供应商，后者发展为 ASML。",
+      "refs": [
+        "m-asm-origin"
+      ],
+      "anchor": "In 1984, electronics giant Philips and chip-machine manufacturer Advanced Semiconductor Materials International (ASMI) created a new company",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "1984"
+    },
+    {
+      "id": "foundry",
+      "topic": "设备供应与晶圆代工分工",
+      "period": "1987 年",
+      "layer": "协作",
+      "kind": "进展",
+      "title": "张忠谋创办台积电，采用专业晶圆代工模式",
+      "note": "代工企业承接其他公司的芯片制造，设计公司可以借助外部工厂生产。",
+      "refs": [
+        "m-foundry"
+      ],
+      "anchor": "In 1987, Dr. Morris Chang founded the world’s first dedicated semiconductor foundry company.",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "1987"
+    },
+    {
+      "id": "smic-build",
+      "topic": "中芯国际 · 北京一期",
+      "period": "2002 年",
+      "layer": "工厂",
+      "kind": "进展",
+      "title": "北京一期工程开建",
+      "note": "项目位于北京经济技术开发区。来源是 2022 年度自行监测方案，未将报告年度当成开工时间或发布日。",
+      "refs": [
+        "m-smic-build"
+      ],
+      "anchor": "2002年开始建设中芯国际（北京）一期项目",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "2002"
+    },
+    {
+      "id": "smic-production",
+      "topic": "中芯国际 · 北京一期",
+      "period": "2004 年",
+      "layer": "工厂",
+      "kind": "进展",
+      "title": "北京一期 12 英寸芯片项目投产",
+      "note": "这份环境文件同时给出每月 2 万片的生产规模，不能推算出投产当月的实际产量。",
+      "refs": [
+        "m-smic-production"
+      ],
+      "anchor": "2004年投产，生产产品为12英寸芯片，生产规模每月2万片。",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "2004"
+    },
+    {
+      "id": "nand",
+      "topic": "NAND · 从平面到垂直堆叠",
+      "period": "1987 年",
+      "layer": "技术演化",
+      "kind": "进展",
+      "title": "铠侠前身发明 NAND 闪存",
+      "note": "这项发明开启了 NAND 存储路线，垂直堆叠是后来的另一项工艺变化。",
+      "refs": [
+        "m-nand"
+      ],
+      "anchor": "In 1987, the world’s first NAND flash memory was invented.",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "1987"
+    },
+    {
+      "id": "nand-3d",
+      "topic": "NAND · 从平面到垂直堆叠",
+      "period": "2007 年",
+      "layer": "技术演化",
+      "kind": "进展",
+      "title": "铠侠前身公布三维闪存技术",
+      "note": "三维布局提供增加容量的新路径。此处记录技术公布，量产仍需产品证据。",
+      "refs": [
+        "m-nand-3d"
+      ],
+      "anchor": "In 2007, KIOXIA announced the world‘s first 3D flash memory technology.",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "2007"
+    },
+    {
+      "id": "v-nand",
+      "topic": "NAND · 从平面到垂直堆叠",
+      "period": "2013 年 8 月",
+      "layer": "产品",
+      "kind": "进展",
+      "title": "三星宣布开始量产垂直 NAND",
+      "note": "三星公告称垂直互连工艺可堆叠 24 层存储单元。该公告不能单独证明与其他公司的技术授权关系。",
+      "refs": [
+        "m-v-nand"
+      ],
+      "anchor": "it has begun mass producing the industry’s first three-dimensional (3D) Vertical NAND",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "2013"
+    },
+    {
+      "id": "xtacking",
+      "topic": "长江存储 · Xtacking",
+      "period": "2018 年 8 月 6 日",
+      "layer": "技术演化",
+      "kind": "进展",
+      "title": "长江存储发布 Xtacking 架构",
+      "note": "把外围电路与存储阵列放在不同晶圆上加工，然后再互连。发布架构本身不能确认出货。",
+      "refs": [
+        "m-xtacking"
+      ],
+      "anchor": "the periphery circuits which handle data I/O as well as memory cell operations are processed on a separate wafer",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "2018"
+    },
+    {
+      "id": "ymtc-64",
+      "topic": "长江存储 · Xtacking",
+      "period": "2019 年 9 月 2 日宣布",
+      "layer": "产品",
+      "kind": "进展",
+      "title": "长江存储宣布采用 Xtacking 的 64 层 TLC 已量产",
+      "note": "厂商网页标注 9 月 17 日，正文回溯 9 月 2 日的消息。量产起始日仍不明确。",
+      "refs": [
+        "m-ymtc-64"
+      ],
+      "anchor": "with Xtacking® architecture into mass production",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "2019"
+    },
+    {
+      "id": "ymtc-128",
+      "topic": "长江存储 · Xtacking",
+      "period": "2020 年 4 月",
+      "layer": "协作",
+      "kind": "进展",
+      "title": "128 层 QLC 样品通过 SSD 平台验证",
+      "note": "X2-6070 经多家主控合作方参与验证。网页日期为 4 月 12 日，正文落款 4 月 13 日，回放采用较晚日期。样品验证未证明规模量产。",
+      "refs": [
+        "m-ymtc-128"
+      ],
+      "anchor": "has passed sample verification on the SSD platform through co-working with multiple controller partners.",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "2020"
+    },
+    {
+      "id": "euclides",
+      "topic": "EUV · 从联合研发到晶圆量产",
+      "period": "1998 年",
+      "layer": "协作",
+      "kind": "进展",
+      "title": "ASML 联合蔡司和牛津仪器组建 EUCLIDES",
+      "note": "光刻设备、光学与光源企业共同参与欧盟研发联盟。",
+      "refs": [
+        "m-euclides"
+      ],
+      "anchor": "1998, ASML formed a European industrial R&D consortium",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "1998"
+    },
+    {
+      "id": "euv-demo",
+      "topic": "EUV · 从联合研发到晶圆量产",
+      "period": "2006 年",
+      "layer": "协作",
+      "kind": "进展",
+      "title": "EUV 样机交给 imec 和纽约州立大学",
+      "note": "研究机构用样机探索制造流程。交付对象是研究机构。",
+      "refs": [
+        "m-euv-demo"
+      ],
+      "anchor": "shipped to imec in Belgium",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "2006"
+    },
+    {
+      "id": "nxe3100",
+      "topic": "EUV · 从联合研发到晶圆量产",
+      "period": "2010 年",
+      "layer": "产品",
+      "kind": "进展",
+      "title": "三星研究机构接收 NXE:3100 预生产系统",
+      "note": "设备进入客户研发环境，尚不能推断客户晶圆已实现批量生产。",
+      "refs": [
+        "m-nxe3100"
+      ],
+      "anchor": "NXE:3100, a pre-production EUV system",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "2010"
+    },
+    {
+      "id": "co-invest",
+      "topic": "EUV · 从联合研发到晶圆量产",
+      "period": "2012 年",
+      "layer": "协作",
+      "kind": "进展",
+      "title": "英特尔、三星和台积电参与 ASML 客户共同投资计划",
+      "note": "ASML 的回顾将三家客户列为 EUV 研发资金参与方。",
+      "refs": [
+        "m-co-invest"
+      ],
+      "anchor": "contribute to our EUV R&D",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "2012"
+    },
+    {
+      "id": "euv-n7",
+      "topic": "EUV · 从联合研发到晶圆量产",
+      "period": "2019 年第二季度",
+      "layer": "工厂",
+      "kind": "进展",
+      "title": "台积电 N7+ 工艺进入量产",
+      "note": "台积电在 10 月公告中披露量产季度。这里的证据来自晶圆制造商，能和研究样机交付区分开。",
+      "refs": [
+        "m-euv-n7"
+      ],
+      "anchor": "N7+, which began volume production in the second quarter of 2019",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "2019"
+    },
+    {
+      "id": "high-na",
+      "topic": "EUV · 从联合研发到晶圆量产",
+      "period": "2024 年 6 月 3 日",
+      "layer": "协作",
+      "kind": "进展",
+      "title": "ASML 与 imec 启用 High NA EUV 联合实验室",
+      "note": "联合实验室提供新一代设备的验证环境。早期 EUV 工艺量产不代表 High NA 同时量产。",
+      "refs": [
+        "m-high-na"
+      ],
+      "anchor": "the opening of the High NA EUV Lithography Lab in Veldhoven",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "2024"
+    },
+    {
+      "id": "cowos-test",
+      "topic": "CoWoS 与高带宽存储",
+      "period": "2012 年 10 月",
+      "layer": "技术演化",
+      "kind": "进展",
+      "title": "台积电公布 CoWoS 与 Wide I/O 接口测试芯片流片",
+      "note": "验证逻辑芯片与 DRAM 集成的路径。测试芯片流片只表明验证设计已经交付制造。",
+      "refs": [
+        "m-cowos-test"
+      ],
+      "anchor": "test vehicle using JEDEC Solid State Technology Association’s Wide I/O mobile DRAM interface.",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "2012"
+    },
+    {
+      "id": "cowos-hbm",
+      "topic": "CoWoS 与高带宽存储",
+      "period": "2020 年 3 月",
+      "layer": "协作",
+      "kind": "进展",
+      "title": "博通与台积电公布两倍光罩面积的中介层方案",
+      "note": "博通定义顶层芯片、中介层与 HBM 配置，台积电开发相应制造工艺。这份资料没有指定 HBM 供应商。",
+      "refs": [
+        "m-cowos-hbm"
+      ],
+      "anchor": "Broadcom defined the complex top-die, interposer and HBM configuration",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "2020"
+    },
+    {
+      "id": "hbm3e",
+      "topic": "CoWoS 与高带宽存储",
+      "period": "2024 年 3 月",
+      "layer": "产品",
+      "kind": "进展",
+      "title": "SK 海力士宣布 HBM3E 开始量产",
+      "note": "公告提到 3 月下旬供货安排。没有从该公告推定前述封装项目的供应商。",
+      "refs": [
+        "m-hbm3e"
+      ],
+      "anchor": "it has begun volume production of HBM3E",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "2024"
+    },
+    {
+      "id": "hbm4",
+      "topic": "CoWoS 与高带宽存储",
+      "period": "2025 年 9 月",
+      "layer": "产品",
+      "kind": "进展",
+      "title": "SK 海力士宣布 HBM4 完成开发和量产准备",
+      "note": "芯片代际变化时需要重新核实生产阶段。这份公告本身不足以证明 HBM4 已批量交货。",
+      "refs": [
+        "m-hbm4"
+      ],
+      "anchor": "it has completed development and finished preparation of HBM4",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "2025"
+    },
+    {
+      "id": "az-original",
+      "topic": "台积电 · 亚利桑那一厂",
+      "period": "2020 年提出，目标 2024 年",
+      "layer": "工厂",
+      "kind": "计划",
+      "title": "拟建 5 纳米工厂，计划 2024 年投产",
+      "note": "规划月产能 2 万片，计划 2021 年开工。意向公告没有提供实际产量。",
+      "refs": [
+        "m-az-original"
+      ],
+      "anchor": "Construction is planned to start in 2021 with production targeted to begin in 2024.",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": ""
+    },
+    {
+      "id": "az-build",
+      "topic": "台积电 · 亚利桑那一厂",
+      "period": "2021 年 4 月",
+      "layer": "工厂",
+      "kind": "进展",
+      "title": "一厂启动施工",
+      "note": "台积电在 2023 年法说会回顾开工月份。开工与投产分别记录。",
+      "refs": [
+        "m-az-build"
+      ],
+      "anchor": "Our fab in Arizona started construction in April 2021",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "2021"
+    },
+    {
+      "id": "az-n4",
+      "topic": "台积电 · 亚利桑那一厂",
+      "period": "2022 年更新，目标 2024 年",
+      "layer": "工厂",
+      "kind": "计划",
+      "title": "一厂目标工艺更新为 N4，仍预计 2024 年投产",
+      "note": "公告还提到二厂，两个项目的产能不能合并归入一厂。",
+      "refs": [
+        "m-az-n4"
+      ],
+      "anchor": "scheduled to begin production of N4 process technology in 2024",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "az-original"
+    },
+    {
+      "id": "az-tools",
+      "topic": "台积电 · 亚利桑那一厂",
+      "period": "2022 年 12 月",
+      "layer": "工厂",
+      "kind": "进展",
+      "title": "凤凰城举行首批设备到厂仪式",
+      "note": "台积电宣布首批设备到达。后续仍需安装和验证。",
+      "refs": [
+        "m-az-tools"
+      ],
+      "anchor": "the first batch of state-of-the-art semiconductor manufacturing equipment",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "2022"
+    },
+    {
+      "id": "az-delay",
+      "topic": "台积电 · 亚利桑那一厂",
+      "period": "2023 年 7 月更新，预计 2025 年",
+      "layer": "工厂",
+      "kind": "计划",
+      "title": "因设备安装人力紧张，N4 预计推迟至 2025 年",
+      "note": "这是法说会时的最新排程，实际投产时间仍需后续披露。",
+      "refs": [
+        "m-az-delay"
+      ],
+      "anchor": "the production schedule of N4 process technology to be pushed out to 2025",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "az-n4"
+    },
+    {
+      "id": "az-volume",
+      "topic": "台积电 · 亚利桑那一厂",
+      "period": "2024 年第四季度",
+      "layer": "工厂",
+      "kind": "进展",
+      "title": "亚利桑那一厂 N4 进入大规模生产",
+      "note": "2025 年 1 月法说会回溯实际量产季度。比 2023 年预计的时间早，但未披露当季具体出片数。",
+      "refs": [
+        "m-az-volume"
+      ],
+      "anchor": "Our first fab has already entered the high-volume production in 4Q '24, utilizing N4 process technology",
+      "logged": "2026-12-29",
+      "checks": "az-delay",
+      "replaces": "",
+      "year": "2024"
+    },
+    {
+      "id": "az-repeat",
+      "topic": "台积电 · 亚利桑那一厂",
+      "period": "2025 年 7 月复述 2024 年第四季度进展",
+      "layer": "工厂",
+      "kind": "补证",
+      "title": "后续法说会再次确认一厂的量产季度",
+      "note": "与一月披露的是同一次量产，只增加佐证。",
+      "refs": [
+        "m-az-repeat"
+      ],
+      "anchor": "Our first fab in Arizona has already successfully entered high volume production in 4Q 2024",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": ""
+    },
+    {
+      "id": "physrev",
+      "topic": "晶体管与单片集成",
+      "period": "1948 年 7 月 15 日",
+      "layer": "技术演化",
+      "kind": "进展",
+      "title": "巴丁与布拉顿的晶体管论文发表",
+      "note": "期刊页面标注了发表日。按这份来源回放，能区分实验室发现和论文公开。",
+      "refs": [
+        "m-physrev"
+      ],
+      "anchor": "Phys. Rev. 74, 230 – Published 15 July, 1948",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "1948"
+    },
+    {
+      "id": "geforce",
+      "topic": "硅栅工艺与计算芯片",
+      "period": "1999 年 8 月",
+      "layer": "产品",
+      "kind": "进展",
+      "title": "英伟达推出 GeForce 256 图形处理器",
+      "note": "在通用处理器之外，专用芯片承担图形计算。这里只记录产品发布，未推断与后续存储产品之间的供货关系。",
+      "refs": [
+        "m-geforce"
+      ],
+      "anchor": "NVIDIA launches GeForce 256™",
+      "logged": "2026-12-29",
+      "checks": "",
+      "replaces": "",
+      "year": "1999"
+    }
+  ]
+}

@@ -4,7 +4,9 @@
 
 [English](README.md) | [Product Contract](docs/PRODUCT_CONTRACT.md)
 
-MoonProp 是由 MoonBook 托管的地理空间知识工作区，内置一套基于 MoonBit 和 Rabbita 构建的地图应用。当前涵盖北京水系网络和经审核门控的北京新房候选快照，房产记录与水系数据集彼此独立。
+MoonProp 记录产业如何变化。打开[变迁记录](dist/index.html)，从一个项目追到历次披露、原文和厂区。当前从国内半导体开始，覆盖产品、工厂、协作和技术演化。MoonBook 保存资料与判断，MoonTown 经 MoonFind 开展研究。参见[回放与追加记录](docs/project/industry-history.md)。
+
+从[晶圆厂地图](dist/semiconductors/index.html#fabs)和[产业链](dist/semiconductors/index.html#paths)也能进入研究资料。[北京地图](dist/map.html)保留水系、新房、二手小区和昌平产业。北京地图需要通过本地 HTTP 服务打开。
 
 ## 权属与目录结构
 
@@ -55,7 +57,7 @@ tools/water-map/run.sh pet
 
 执行 `pet` 会在 `http://127.0.0.1:4178` 构建并启动浏览应用，同时启用只读 MoonClaw 助手小爪，按 MoonBook keeper 查询策略路由问题。该命令启动并守护完整的本地依赖链：PostgreSQL 投影、MoonGate 模型路由、MoonClaw Cowork 以及 MoonPet 桥接服务。结构化地图问题走定制的 `skills/moonbook-keeper-query/SKILL.md`、带版本的结果缓存和受限 keeper 工作池。更宽泛的问题沿用常规 wiki-query 路径。关于本地检出覆盖、回环端口和可选令牌配置，可查看 `tools/moonpet/README.md`。
 
-应用只有一个数据持有方：MoonBit 拉取并校验公共投影文件，再将通过校验的 JSON 交给 Leaflet 适配层。搜索条件和选中状态都会同步到可分享的浏览器 URL 中：
+北京地图由 MoonBit 拉取并校验公共投影文件，再将通过校验的 JSON 交给 Leaflet 适配层。首页会将旧地图链接中的参数转交给 `map.html`。
 
 - `?q=湖` 恢复实时搜索。
 - `?water=qinghe` 打开指定水体详情。

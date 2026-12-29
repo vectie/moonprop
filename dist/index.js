@@ -21219,11 +21219,11 @@ function _M0FP35local3app7geodesy22baidu__to__wgs_2einner(p, dataset) {
   const bd = _M0FP35local3app7geodesy20mercator__polynomial(p, _M0FP35local3app7geodesy9mc__bands, _M0FP35local3app7geodesy10mc__to__ll);
   return _M0FP35local3app7geodesy12inverse__gcj(_M0FP35local3app7geodesy11bd09__shift(new _M0TP35local3app7geodesy10Coordinate(bd.lat - 0.006, bd.lng - 0.0065), -1), dataset);
 }
-function _M0IP35local3app8industry5AtlasPC14json8FromJson10from__json(_x_203, _x_204) {
-  let _de_trials_206 = undefined;
-  let _de_map_205 = undefined;
-  if (_x_203.$tag === 6) {
-    const _Object = _x_203;
+function _M0IP35local3app8industry5AtlasPC14json8FromJson10from__json(_x_343, _x_344) {
+  let _de_trials_346 = undefined;
+  let _de_map_345 = undefined;
+  if (_x_343.$tag === 6) {
+    const _Object = _x_343;
     const __map = _Object._0;
     const _bind$30 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "map");
     if (_bind$30 === undefined) {
@@ -21231,7 +21231,7 @@ function _M0IP35local3app8industry5AtlasPC14json8FromJson10from__json(_x_203, _x
       const _Some = _bind$30;
       const __v = _Some;
       const _p$3 = "map";
-      const _bind$31 = _M0IP35local3app8industry7MapDataPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_204, _p$3));
+      const _bind$31 = _M0IP35local3app8industry7MapDataPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_344, _p$3));
       let _tmp$2;
       if (_bind$31.$tag === 1) {
         const _ok = _bind$31;
@@ -21239,7 +21239,7 @@ function _M0IP35local3app8industry5AtlasPC14json8FromJson10from__json(_x_203, _x
       } else {
         return _bind$31;
       }
-      _de_map_205 = _tmp$2;
+      _de_map_345 = _tmp$2;
     }
     const _bind$31 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "trials");
     if (_bind$31 === undefined) {
@@ -21247,7 +21247,7 @@ function _M0IP35local3app8industry5AtlasPC14json8FromJson10from__json(_x_203, _x
       const _Some = _bind$31;
       const __v = _Some;
       const _p$3 = "trials";
-      const _bind$32 = _M0IPC15array5ArrayPC14json8FromJson10from__jsonGRP35local3app8industry5TrialE(__v, new _M0DTPC14json13DecodeContext3Key(_x_204, _p$3));
+      const _bind$32 = _M0IPC15array5ArrayPC14json8FromJson10from__jsonGRP35local3app8industry5TrialE(__v, new _M0DTPC14json13DecodeContext3Key(_x_344, _p$3));
       let _tmp$2;
       if (_bind$32.$tag === 1) {
         const _ok = _bind$32;
@@ -21255,46 +21255,46 @@ function _M0IP35local3app8industry5AtlasPC14json8FromJson10from__json(_x_203, _x
       } else {
         return _bind$32;
       }
-      _de_trials_206 = _tmp$2;
+      _de_trials_346 = _tmp$2;
     }
   } else {
-    return new _M0DTPC16result6ResultGRP35local3app8industry5AtlasRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_204, "Expected object to deserialize Atlas"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry5AtlasRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_344, "Expected object to deserialize Atlas"));
   }
-  const _bind$30 = _de_trials_206;
-  let _de_trials_206$2;
+  const _bind$30 = _de_trials_346;
+  let _de_trials_346$2;
   if (_bind$30 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry5AtlasRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_204, "Missing field trials"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry5AtlasRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_344, "Missing field trials"));
   } else {
     const _Some = _bind$30;
-    _de_trials_206$2 = _Some;
+    _de_trials_346$2 = _Some;
   }
-  const _bind$31 = _de_map_205;
-  let _de_map_205$2;
+  const _bind$31 = _de_map_345;
+  let _de_map_345$2;
   if (_bind$31 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry5AtlasRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_204, "Missing field map"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry5AtlasRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_344, "Missing field map"));
   } else {
     const _Some = _bind$31;
-    _de_map_205$2 = _Some;
+    _de_map_345$2 = _Some;
   }
-  return new _M0DTPC16result6ResultGRP35local3app8industry5AtlasRPC14json15JsonDecodeErrorE2Ok(new _M0TP35local3app8industry5Atlas(_de_map_205$2, _de_trials_206$2));
+  return new _M0DTPC16result6ResultGRP35local3app8industry5AtlasRPC14json15JsonDecodeErrorE2Ok(new _M0TP35local3app8industry5Atlas(_de_map_345$2, _de_trials_346$2));
 }
-function _M0IP35local3app8industry5AtlasPC14json6ToJson8to__json(_x_200) {
+function _M0IP35local3app8industry5AtlasPC14json6ToJson8to__json(_x_340) {
   const _bind$30 = [];
   const $36$map = _M0MPB3Map3MapGsRPC14json4JsonE(new _M0TPB9ArrayViewGUsRPC14json4JsonEE(_bind$30, 0, 0), undefined);
-  _M0MPB3Map3setGsRPC14json4JsonE($36$map, "map", _M0IP35local3app8industry7MapDataPC14json6ToJson8to__json(_x_200.map));
-  _M0MPB3Map3setGsRPC14json4JsonE($36$map, "trials", _M0IPC15array5ArrayPC14json6ToJson8to__jsonGRP35local3app8industry5TrialE(_x_200.trials));
+  _M0MPB3Map3setGsRPC14json4JsonE($36$map, "map", _M0IP35local3app8industry7MapDataPC14json6ToJson8to__json(_x_340.map));
+  _M0MPB3Map3setGsRPC14json4JsonE($36$map, "trials", _M0IPC15array5ArrayPC14json6ToJson8to__jsonGRP35local3app8industry5TrialE(_x_340.trials));
   return new _M0DTPC14json4Json6Object($36$map);
 }
-function _M0IP35local3app8industry7MapDataPC14json8FromJson10from__json(_x_160, _x_161) {
-  let _de_version_168 = undefined;
-  let _de_team_size_167 = undefined;
-  let _de_leads_166 = undefined;
-  let _de_focus_165 = undefined;
-  let _de_district_164 = undefined;
-  let _de_contract_163 = undefined;
-  let _de_as_of_162 = undefined;
-  if (_x_160.$tag === 6) {
-    const _Object = _x_160;
+function _M0IP35local3app8industry7MapDataPC14json8FromJson10from__json(_x_282, _x_283) {
+  let _de_version_290 = undefined;
+  let _de_team_size_289 = undefined;
+  let _de_leads_288 = undefined;
+  let _de_focus_287 = undefined;
+  let _de_district_286 = undefined;
+  let _de_contract_285 = undefined;
+  let _de_as_of_284 = undefined;
+  if (_x_282.$tag === 6) {
+    const _Object = _x_282;
     const __map = _Object._0;
     const _bind$30 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "contract");
     if (_bind$30 === undefined) {
@@ -21302,7 +21302,7 @@ function _M0IP35local3app8industry7MapDataPC14json8FromJson10from__json(_x_160, 
       const _Some = _bind$30;
       const __v = _Some;
       const _p$3 = "contract";
-      const _bind$31 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_161, _p$3));
+      const _bind$31 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_283, _p$3));
       let _tmp$2;
       if (_bind$31.$tag === 1) {
         const _ok = _bind$31;
@@ -21310,7 +21310,7 @@ function _M0IP35local3app8industry7MapDataPC14json8FromJson10from__json(_x_160, 
       } else {
         return _bind$31;
       }
-      _de_contract_163 = _tmp$2;
+      _de_contract_285 = _tmp$2;
     }
     const _bind$31 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "district");
     if (_bind$31 === undefined) {
@@ -21318,7 +21318,7 @@ function _M0IP35local3app8industry7MapDataPC14json8FromJson10from__json(_x_160, 
       const _Some = _bind$31;
       const __v = _Some;
       const _p$3 = "district";
-      const _bind$32 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_161, _p$3));
+      const _bind$32 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_283, _p$3));
       let _tmp$2;
       if (_bind$32.$tag === 1) {
         const _ok = _bind$32;
@@ -21326,7 +21326,7 @@ function _M0IP35local3app8industry7MapDataPC14json8FromJson10from__json(_x_160, 
       } else {
         return _bind$32;
       }
-      _de_district_164 = _tmp$2;
+      _de_district_286 = _tmp$2;
     }
     const _bind$32 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "team_size");
     if (_bind$32 === undefined) {
@@ -21334,7 +21334,7 @@ function _M0IP35local3app8industry7MapDataPC14json8FromJson10from__json(_x_160, 
       const _Some = _bind$32;
       const __v = _Some;
       const _p$3 = "team_size";
-      const _bind$33 = _M0IPC13int3IntPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_161, _p$3));
+      const _bind$33 = _M0IPC13int3IntPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_283, _p$3));
       let _tmp$2;
       if (_bind$33.$tag === 1) {
         const _ok = _bind$33;
@@ -21342,7 +21342,7 @@ function _M0IP35local3app8industry7MapDataPC14json8FromJson10from__json(_x_160, 
       } else {
         return _bind$33;
       }
-      _de_team_size_167 = _tmp$2;
+      _de_team_size_289 = _tmp$2;
     }
     const _bind$33 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "focus");
     if (_bind$33 === undefined) {
@@ -21350,7 +21350,7 @@ function _M0IP35local3app8industry7MapDataPC14json8FromJson10from__json(_x_160, 
       const _Some = _bind$33;
       const __v = _Some;
       const _p$3 = "focus";
-      const _bind$34 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_161, _p$3));
+      const _bind$34 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_283, _p$3));
       let _tmp$2;
       if (_bind$34.$tag === 1) {
         const _ok = _bind$34;
@@ -21358,7 +21358,7 @@ function _M0IP35local3app8industry7MapDataPC14json8FromJson10from__json(_x_160, 
       } else {
         return _bind$34;
       }
-      _de_focus_165 = _tmp$2;
+      _de_focus_287 = _tmp$2;
     }
     const _bind$34 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "version");
     if (_bind$34 === undefined) {
@@ -21366,7 +21366,7 @@ function _M0IP35local3app8industry7MapDataPC14json8FromJson10from__json(_x_160, 
       const _Some = _bind$34;
       const __v = _Some;
       const _p$3 = "version";
-      const _bind$35 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_161, _p$3));
+      const _bind$35 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_283, _p$3));
       let _tmp$2;
       if (_bind$35.$tag === 1) {
         const _ok = _bind$35;
@@ -21374,7 +21374,7 @@ function _M0IP35local3app8industry7MapDataPC14json8FromJson10from__json(_x_160, 
       } else {
         return _bind$35;
       }
-      _de_version_168 = _tmp$2;
+      _de_version_290 = _tmp$2;
     }
     const _bind$35 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "as_of");
     if (_bind$35 === undefined) {
@@ -21382,7 +21382,7 @@ function _M0IP35local3app8industry7MapDataPC14json8FromJson10from__json(_x_160, 
       const _Some = _bind$35;
       const __v = _Some;
       const _p$3 = "as_of";
-      const _bind$36 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_161, _p$3));
+      const _bind$36 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_283, _p$3));
       let _tmp$2;
       if (_bind$36.$tag === 1) {
         const _ok = _bind$36;
@@ -21390,7 +21390,7 @@ function _M0IP35local3app8industry7MapDataPC14json8FromJson10from__json(_x_160, 
       } else {
         return _bind$36;
       }
-      _de_as_of_162 = _tmp$2;
+      _de_as_of_284 = _tmp$2;
     }
     const _bind$36 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "leads");
     if (_bind$36 === undefined) {
@@ -21398,7 +21398,7 @@ function _M0IP35local3app8industry7MapDataPC14json8FromJson10from__json(_x_160, 
       const _Some = _bind$36;
       const __v = _Some;
       const _p$3 = "leads";
-      const _bind$37 = _M0IPC15array5ArrayPC14json8FromJson10from__jsonGRP35local3app8industry4LeadE(__v, new _M0DTPC14json13DecodeContext3Key(_x_161, _p$3));
+      const _bind$37 = _M0IPC15array5ArrayPC14json8FromJson10from__jsonGRP35local3app8industry4LeadE(__v, new _M0DTPC14json13DecodeContext3Key(_x_283, _p$3));
       let _tmp$2;
       if (_bind$37.$tag === 1) {
         const _ok = _bind$37;
@@ -21406,103 +21406,103 @@ function _M0IP35local3app8industry7MapDataPC14json8FromJson10from__json(_x_160, 
       } else {
         return _bind$37;
       }
-      _de_leads_166 = _tmp$2;
+      _de_leads_288 = _tmp$2;
     }
   } else {
-    return new _M0DTPC16result6ResultGRP35local3app8industry7MapDataRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_161, "Expected object to deserialize MapData"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry7MapDataRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_283, "Expected object to deserialize MapData"));
   }
-  const _bind$30 = _de_version_168;
-  let _de_version_168$2;
+  const _bind$30 = _de_version_290;
+  let _de_version_290$2;
   if (_bind$30 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry7MapDataRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_161, "Missing field version"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry7MapDataRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_283, "Missing field version"));
   } else {
     const _Some = _bind$30;
-    _de_version_168$2 = _Some;
+    _de_version_290$2 = _Some;
   }
-  const _bind$31 = _de_team_size_167;
-  let _de_team_size_167$2;
+  const _bind$31 = _de_team_size_289;
+  let _de_team_size_289$2;
   if (_bind$31 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry7MapDataRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_161, "Missing field team_size"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry7MapDataRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_283, "Missing field team_size"));
   } else {
     const _Some = _bind$31;
-    _de_team_size_167$2 = _Some;
+    _de_team_size_289$2 = _Some;
   }
-  const _bind$32 = _de_leads_166;
-  let _de_leads_166$2;
+  const _bind$32 = _de_leads_288;
+  let _de_leads_288$2;
   if (_bind$32 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry7MapDataRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_161, "Missing field leads"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry7MapDataRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_283, "Missing field leads"));
   } else {
     const _Some = _bind$32;
-    _de_leads_166$2 = _Some;
+    _de_leads_288$2 = _Some;
   }
-  const _bind$33 = _de_focus_165;
-  let _de_focus_165$2;
+  const _bind$33 = _de_focus_287;
+  let _de_focus_287$2;
   if (_bind$33 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry7MapDataRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_161, "Missing field focus"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry7MapDataRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_283, "Missing field focus"));
   } else {
     const _Some = _bind$33;
-    _de_focus_165$2 = _Some;
+    _de_focus_287$2 = _Some;
   }
-  const _bind$34 = _de_district_164;
-  let _de_district_164$2;
+  const _bind$34 = _de_district_286;
+  let _de_district_286$2;
   if (_bind$34 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry7MapDataRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_161, "Missing field district"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry7MapDataRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_283, "Missing field district"));
   } else {
     const _Some = _bind$34;
-    _de_district_164$2 = _Some;
+    _de_district_286$2 = _Some;
   }
-  const _bind$35 = _de_contract_163;
-  let _de_contract_163$2;
+  const _bind$35 = _de_contract_285;
+  let _de_contract_285$2;
   if (_bind$35 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry7MapDataRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_161, "Missing field contract"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry7MapDataRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_283, "Missing field contract"));
   } else {
     const _Some = _bind$35;
-    _de_contract_163$2 = _Some;
+    _de_contract_285$2 = _Some;
   }
-  const _bind$36 = _de_as_of_162;
-  let _de_as_of_162$2;
+  const _bind$36 = _de_as_of_284;
+  let _de_as_of_284$2;
   if (_bind$36 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry7MapDataRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_161, "Missing field as_of"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry7MapDataRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_283, "Missing field as_of"));
   } else {
     const _Some = _bind$36;
-    _de_as_of_162$2 = _Some;
+    _de_as_of_284$2 = _Some;
   }
-  return new _M0DTPC16result6ResultGRP35local3app8industry7MapDataRPC14json15JsonDecodeErrorE2Ok(new _M0TP35local3app8industry7MapData(_de_contract_163$2, _de_district_164$2, _de_team_size_167$2, _de_focus_165$2, _de_version_168$2, _de_as_of_162$2, _de_leads_166$2));
+  return new _M0DTPC16result6ResultGRP35local3app8industry7MapDataRPC14json15JsonDecodeErrorE2Ok(new _M0TP35local3app8industry7MapData(_de_contract_285$2, _de_district_286$2, _de_team_size_289$2, _de_focus_287$2, _de_version_290$2, _de_as_of_284$2, _de_leads_288$2));
 }
-function _M0IP35local3app8industry7MapDataPC14json6ToJson8to__json(_x_157) {
+function _M0IP35local3app8industry7MapDataPC14json6ToJson8to__json(_x_279) {
   const _bind$30 = [];
   const $36$map = _M0MPB3Map3MapGsRPC14json4JsonE(new _M0TPB9ArrayViewGUsRPC14json4JsonEE(_bind$30, 0, 0), undefined);
-  const _p$3 = _x_157.contract;
+  const _p$3 = _x_279.contract;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "contract", new _M0DTPC14json4Json6String(_p$3));
-  const _p$4 = _x_157.district;
+  const _p$4 = _x_279.district;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "district", new _M0DTPC14json4Json6String(_p$4));
-  _M0MPB3Map3setGsRPC14json4JsonE($36$map, "team_size", _M0IPC13int3IntPC14json6ToJson8to__json(_x_157.team_size));
-  const _p$5 = _x_157.focus;
+  _M0MPB3Map3setGsRPC14json4JsonE($36$map, "team_size", _M0IPC13int3IntPC14json6ToJson8to__json(_x_279.team_size));
+  const _p$5 = _x_279.focus;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "focus", new _M0DTPC14json4Json6String(_p$5));
-  const _p$6 = _x_157.version;
+  const _p$6 = _x_279.version;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "version", new _M0DTPC14json4Json6String(_p$6));
-  const _p$7 = _x_157.as_of;
+  const _p$7 = _x_279.as_of;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "as_of", new _M0DTPC14json4Json6String(_p$7));
-  _M0MPB3Map3setGsRPC14json4JsonE($36$map, "leads", _M0IPC15array5ArrayPC14json6ToJson8to__jsonGRP35local3app8industry4LeadE(_x_157.leads));
+  _M0MPB3Map3setGsRPC14json4JsonE($36$map, "leads", _M0IPC15array5ArrayPC14json6ToJson8to__jsonGRP35local3app8industry4LeadE(_x_279.leads));
   return new _M0DTPC14json4Json6Object($36$map);
 }
-function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_83) {
-  let _de_url_97 = undefined;
-  let _de_title_96 = undefined;
-  let _de_supplier_95 = undefined;
-  let _de_sector_94 = undefined;
-  let _de_region_93 = undefined;
-  let _de_published_92 = undefined;
-  let _de_project_91 = undefined;
-  let _de_locality_90 = undefined;
-  let _de_kind_89 = undefined;
-  let _de_id_88 = undefined;
-  let _de_digest_87 = undefined;
-  let _de_buyer_86 = undefined;
-  let _de_area_85 = undefined;
-  let _de_amount_84 = undefined;
-  if (_x_82.$tag === 6) {
-    const _Object = _x_82;
+function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_176, _x_177) {
+  let _de_url_191 = undefined;
+  let _de_title_190 = undefined;
+  let _de_supplier_189 = undefined;
+  let _de_sector_188 = undefined;
+  let _de_region_187 = undefined;
+  let _de_published_186 = undefined;
+  let _de_project_185 = undefined;
+  let _de_locality_184 = undefined;
+  let _de_kind_183 = undefined;
+  let _de_id_182 = undefined;
+  let _de_digest_181 = undefined;
+  let _de_buyer_180 = undefined;
+  let _de_area_179 = undefined;
+  let _de_amount_178 = undefined;
+  if (_x_176.$tag === 6) {
+    const _Object = _x_176;
     const __map = _Object._0;
     const _bind$30 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "id");
     if (_bind$30 === undefined) {
@@ -21510,7 +21510,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       const _Some = _bind$30;
       const __v = _Some;
       const _p$3 = "id";
-      const _bind$31 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_83, _p$3));
+      const _bind$31 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_177, _p$3));
       let _tmp$2;
       if (_bind$31.$tag === 1) {
         const _ok = _bind$31;
@@ -21518,7 +21518,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       } else {
         return _bind$31;
       }
-      _de_id_88 = _tmp$2;
+      _de_id_182 = _tmp$2;
     }
     const _bind$31 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "title");
     if (_bind$31 === undefined) {
@@ -21526,7 +21526,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       const _Some = _bind$31;
       const __v = _Some;
       const _p$3 = "title";
-      const _bind$32 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_83, _p$3));
+      const _bind$32 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_177, _p$3));
       let _tmp$2;
       if (_bind$32.$tag === 1) {
         const _ok = _bind$32;
@@ -21534,7 +21534,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       } else {
         return _bind$32;
       }
-      _de_title_96 = _tmp$2;
+      _de_title_190 = _tmp$2;
     }
     const _bind$32 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "sector");
     if (_bind$32 === undefined) {
@@ -21542,7 +21542,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       const _Some = _bind$32;
       const __v = _Some;
       const _p$3 = "sector";
-      const _bind$33 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_83, _p$3));
+      const _bind$33 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_177, _p$3));
       let _tmp$2;
       if (_bind$33.$tag === 1) {
         const _ok = _bind$33;
@@ -21550,7 +21550,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       } else {
         return _bind$33;
       }
-      _de_sector_94 = _tmp$2;
+      _de_sector_188 = _tmp$2;
     }
     const _bind$33 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "supplier");
     if (_bind$33 === undefined) {
@@ -21558,7 +21558,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       const _Some = _bind$33;
       const __v = _Some;
       const _p$3 = "supplier";
-      const _bind$34 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_83, _p$3));
+      const _bind$34 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_177, _p$3));
       let _tmp$2;
       if (_bind$34.$tag === 1) {
         const _ok = _bind$34;
@@ -21566,7 +21566,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       } else {
         return _bind$34;
       }
-      _de_supplier_95 = _tmp$2;
+      _de_supplier_189 = _tmp$2;
     }
     const _bind$34 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "locality");
     if (_bind$34 === undefined) {
@@ -21574,7 +21574,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       const _Some = _bind$34;
       const __v = _Some;
       const _p$3 = "locality";
-      const _bind$35 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_83, _p$3));
+      const _bind$35 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_177, _p$3));
       let _tmp$2;
       if (_bind$35.$tag === 1) {
         const _ok = _bind$35;
@@ -21582,7 +21582,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       } else {
         return _bind$35;
       }
-      _de_locality_90 = _tmp$2;
+      _de_locality_184 = _tmp$2;
     }
     const _bind$35 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "area");
     if (_bind$35 === undefined) {
@@ -21590,7 +21590,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       const _Some = _bind$35;
       const __v = _Some;
       const _p$3 = "area";
-      const _bind$36 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_83, _p$3));
+      const _bind$36 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_177, _p$3));
       let _tmp$2;
       if (_bind$36.$tag === 1) {
         const _ok = _bind$36;
@@ -21598,7 +21598,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       } else {
         return _bind$36;
       }
-      _de_area_85 = _tmp$2;
+      _de_area_179 = _tmp$2;
     }
     const _bind$36 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "project");
     if (_bind$36 === undefined) {
@@ -21606,7 +21606,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       const _Some = _bind$36;
       const __v = _Some;
       const _p$3 = "project";
-      const _bind$37 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_83, _p$3));
+      const _bind$37 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_177, _p$3));
       let _tmp$2;
       if (_bind$37.$tag === 1) {
         const _ok = _bind$37;
@@ -21614,7 +21614,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       } else {
         return _bind$37;
       }
-      _de_project_91 = _tmp$2;
+      _de_project_185 = _tmp$2;
     }
     const _bind$37 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "amount");
     if (_bind$37 === undefined) {
@@ -21622,7 +21622,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       const _Some = _bind$37;
       const __v = _Some;
       const _p$3 = "amount";
-      const _bind$38 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_83, _p$3));
+      const _bind$38 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_177, _p$3));
       let _tmp$2;
       if (_bind$38.$tag === 1) {
         const _ok = _bind$38;
@@ -21630,7 +21630,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       } else {
         return _bind$38;
       }
-      _de_amount_84 = _tmp$2;
+      _de_amount_178 = _tmp$2;
     }
     const _bind$38 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "buyer");
     if (_bind$38 === undefined) {
@@ -21638,7 +21638,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       const _Some = _bind$38;
       const __v = _Some;
       const _p$3 = "buyer";
-      const _bind$39 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_83, _p$3));
+      const _bind$39 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_177, _p$3));
       let _tmp$2;
       if (_bind$39.$tag === 1) {
         const _ok = _bind$39;
@@ -21646,7 +21646,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       } else {
         return _bind$39;
       }
-      _de_buyer_86 = _tmp$2;
+      _de_buyer_180 = _tmp$2;
     }
     const _bind$39 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "region");
     if (_bind$39 === undefined) {
@@ -21654,7 +21654,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       const _Some = _bind$39;
       const __v = _Some;
       const _p$3 = "region";
-      const _bind$40 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_83, _p$3));
+      const _bind$40 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_177, _p$3));
       let _tmp$2;
       if (_bind$40.$tag === 1) {
         const _ok = _bind$40;
@@ -21662,7 +21662,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       } else {
         return _bind$40;
       }
-      _de_region_93 = _tmp$2;
+      _de_region_187 = _tmp$2;
     }
     const _bind$40 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "published");
     if (_bind$40 === undefined) {
@@ -21670,7 +21670,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       const _Some = _bind$40;
       const __v = _Some;
       const _p$3 = "published";
-      const _bind$41 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_83, _p$3));
+      const _bind$41 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_177, _p$3));
       let _tmp$2;
       if (_bind$41.$tag === 1) {
         const _ok = _bind$41;
@@ -21678,7 +21678,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       } else {
         return _bind$41;
       }
-      _de_published_92 = _tmp$2;
+      _de_published_186 = _tmp$2;
     }
     const _bind$41 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "url");
     if (_bind$41 === undefined) {
@@ -21686,7 +21686,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       const _Some = _bind$41;
       const __v = _Some;
       const _p$3 = "url";
-      const _bind$42 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_83, _p$3));
+      const _bind$42 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_177, _p$3));
       let _tmp$2;
       if (_bind$42.$tag === 1) {
         const _ok = _bind$42;
@@ -21694,7 +21694,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       } else {
         return _bind$42;
       }
-      _de_url_97 = _tmp$2;
+      _de_url_191 = _tmp$2;
     }
     const _bind$42 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "digest");
     if (_bind$42 === undefined) {
@@ -21702,7 +21702,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       const _Some = _bind$42;
       const __v = _Some;
       const _p$3 = "digest";
-      const _bind$43 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_83, _p$3));
+      const _bind$43 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_177, _p$3));
       let _tmp$2;
       if (_bind$43.$tag === 1) {
         const _ok = _bind$43;
@@ -21710,7 +21710,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       } else {
         return _bind$43;
       }
-      _de_digest_87 = _tmp$2;
+      _de_digest_181 = _tmp$2;
     }
     const _bind$43 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "kind");
     if (_bind$43 === undefined) {
@@ -21718,7 +21718,7 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       const _Some = _bind$43;
       const __v = _Some;
       const _p$3 = "kind";
-      const _bind$44 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_83, _p$3));
+      const _bind$44 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_177, _p$3));
       let _tmp$2;
       if (_bind$44.$tag === 1) {
         const _ok = _bind$44;
@@ -21726,190 +21726,190 @@ function _M0IP35local3app8industry4LeadPC14json8FromJson10from__json(_x_82, _x_8
       } else {
         return _bind$44;
       }
-      _de_kind_89 = _tmp$2;
+      _de_kind_183 = _tmp$2;
     }
   } else {
-    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_83, "Expected object to deserialize Lead"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_177, "Expected object to deserialize Lead"));
   }
-  const _bind$30 = _de_url_97;
-  let _de_url_97$2;
+  const _bind$30 = _de_url_191;
+  let _de_url_191$2;
   if (_bind$30 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_83, "Missing field url"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_177, "Missing field url"));
   } else {
     const _Some = _bind$30;
-    _de_url_97$2 = _Some;
+    _de_url_191$2 = _Some;
   }
-  const _bind$31 = _de_title_96;
-  let _de_title_96$2;
+  const _bind$31 = _de_title_190;
+  let _de_title_190$2;
   if (_bind$31 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_83, "Missing field title"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_177, "Missing field title"));
   } else {
     const _Some = _bind$31;
-    _de_title_96$2 = _Some;
+    _de_title_190$2 = _Some;
   }
-  const _bind$32 = _de_supplier_95;
-  let _de_supplier_95$2;
+  const _bind$32 = _de_supplier_189;
+  let _de_supplier_189$2;
   if (_bind$32 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_83, "Missing field supplier"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_177, "Missing field supplier"));
   } else {
     const _Some = _bind$32;
-    _de_supplier_95$2 = _Some;
+    _de_supplier_189$2 = _Some;
   }
-  const _bind$33 = _de_sector_94;
-  let _de_sector_94$2;
+  const _bind$33 = _de_sector_188;
+  let _de_sector_188$2;
   if (_bind$33 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_83, "Missing field sector"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_177, "Missing field sector"));
   } else {
     const _Some = _bind$33;
-    _de_sector_94$2 = _Some;
+    _de_sector_188$2 = _Some;
   }
-  const _bind$34 = _de_region_93;
-  let _de_region_93$2;
+  const _bind$34 = _de_region_187;
+  let _de_region_187$2;
   if (_bind$34 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_83, "Missing field region"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_177, "Missing field region"));
   } else {
     const _Some = _bind$34;
-    _de_region_93$2 = _Some;
+    _de_region_187$2 = _Some;
   }
-  const _bind$35 = _de_published_92;
-  let _de_published_92$2;
+  const _bind$35 = _de_published_186;
+  let _de_published_186$2;
   if (_bind$35 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_83, "Missing field published"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_177, "Missing field published"));
   } else {
     const _Some = _bind$35;
-    _de_published_92$2 = _Some;
+    _de_published_186$2 = _Some;
   }
-  const _bind$36 = _de_project_91;
-  let _de_project_91$2;
+  const _bind$36 = _de_project_185;
+  let _de_project_185$2;
   if (_bind$36 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_83, "Missing field project"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_177, "Missing field project"));
   } else {
     const _Some = _bind$36;
-    _de_project_91$2 = _Some;
+    _de_project_185$2 = _Some;
   }
-  const _bind$37 = _de_locality_90;
-  let _de_locality_90$2;
+  const _bind$37 = _de_locality_184;
+  let _de_locality_184$2;
   if (_bind$37 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_83, "Missing field locality"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_177, "Missing field locality"));
   } else {
     const _Some = _bind$37;
-    _de_locality_90$2 = _Some;
+    _de_locality_184$2 = _Some;
   }
-  const _bind$38 = _de_kind_89;
-  let _de_kind_89$2;
+  const _bind$38 = _de_kind_183;
+  let _de_kind_183$2;
   if (_bind$38 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_83, "Missing field kind"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_177, "Missing field kind"));
   } else {
     const _Some = _bind$38;
-    _de_kind_89$2 = _Some;
+    _de_kind_183$2 = _Some;
   }
-  const _bind$39 = _de_id_88;
-  let _de_id_88$2;
+  const _bind$39 = _de_id_182;
+  let _de_id_182$2;
   if (_bind$39 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_83, "Missing field id"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_177, "Missing field id"));
   } else {
     const _Some = _bind$39;
-    _de_id_88$2 = _Some;
+    _de_id_182$2 = _Some;
   }
-  const _bind$40 = _de_digest_87;
-  let _de_digest_87$2;
+  const _bind$40 = _de_digest_181;
+  let _de_digest_181$2;
   if (_bind$40 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_83, "Missing field digest"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_177, "Missing field digest"));
   } else {
     const _Some = _bind$40;
-    _de_digest_87$2 = _Some;
+    _de_digest_181$2 = _Some;
   }
-  const _bind$41 = _de_buyer_86;
-  let _de_buyer_86$2;
+  const _bind$41 = _de_buyer_180;
+  let _de_buyer_180$2;
   if (_bind$41 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_83, "Missing field buyer"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_177, "Missing field buyer"));
   } else {
     const _Some = _bind$41;
-    _de_buyer_86$2 = _Some;
+    _de_buyer_180$2 = _Some;
   }
-  const _bind$42 = _de_area_85;
-  let _de_area_85$2;
+  const _bind$42 = _de_area_179;
+  let _de_area_179$2;
   if (_bind$42 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_83, "Missing field area"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_177, "Missing field area"));
   } else {
     const _Some = _bind$42;
-    _de_area_85$2 = _Some;
+    _de_area_179$2 = _Some;
   }
-  const _bind$43 = _de_amount_84;
-  let _de_amount_84$2;
+  const _bind$43 = _de_amount_178;
+  let _de_amount_178$2;
   if (_bind$43 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_83, "Missing field amount"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_177, "Missing field amount"));
   } else {
     const _Some = _bind$43;
-    _de_amount_84$2 = _Some;
+    _de_amount_178$2 = _Some;
   }
-  return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE2Ok(new _M0TP35local3app8industry4Lead(_de_id_88$2, _de_title_96$2, _de_sector_94$2, _de_supplier_95$2, _de_locality_90$2, _de_area_85$2, _de_project_91$2, _de_amount_84$2, _de_buyer_86$2, _de_region_93$2, _de_published_92$2, _de_url_97$2, _de_digest_87$2, _de_kind_89$2));
+  return new _M0DTPC16result6ResultGRP35local3app8industry4LeadRPC14json15JsonDecodeErrorE2Ok(new _M0TP35local3app8industry4Lead(_de_id_182$2, _de_title_190$2, _de_sector_188$2, _de_supplier_189$2, _de_locality_184$2, _de_area_179$2, _de_project_185$2, _de_amount_178$2, _de_buyer_180$2, _de_region_187$2, _de_published_186$2, _de_url_191$2, _de_digest_181$2, _de_kind_183$2));
 }
-function _M0IP35local3app8industry4LeadPC14json6ToJson8to__json(_x_79) {
+function _M0IP35local3app8industry4LeadPC14json6ToJson8to__json(_x_173) {
   const _bind$30 = [];
   const $36$map = _M0MPB3Map3MapGsRPC14json4JsonE(new _M0TPB9ArrayViewGUsRPC14json4JsonEE(_bind$30, 0, 0), undefined);
-  const _p$3 = _x_79.id;
+  const _p$3 = _x_173.id;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "id", new _M0DTPC14json4Json6String(_p$3));
-  const _p$4 = _x_79.title;
+  const _p$4 = _x_173.title;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "title", new _M0DTPC14json4Json6String(_p$4));
-  const _p$5 = _x_79.sector;
+  const _p$5 = _x_173.sector;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "sector", new _M0DTPC14json4Json6String(_p$5));
-  const _p$6 = _x_79.supplier;
+  const _p$6 = _x_173.supplier;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "supplier", new _M0DTPC14json4Json6String(_p$6));
-  const _p$7 = _x_79.locality;
+  const _p$7 = _x_173.locality;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "locality", new _M0DTPC14json4Json6String(_p$7));
-  const _p$8 = _x_79.area;
+  const _p$8 = _x_173.area;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "area", new _M0DTPC14json4Json6String(_p$8));
-  const _p$9 = _x_79.project;
+  const _p$9 = _x_173.project;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "project", new _M0DTPC14json4Json6String(_p$9));
-  const _p$10 = _x_79.amount;
+  const _p$10 = _x_173.amount;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "amount", new _M0DTPC14json4Json6String(_p$10));
-  const _p$11 = _x_79.buyer;
+  const _p$11 = _x_173.buyer;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "buyer", new _M0DTPC14json4Json6String(_p$11));
-  const _p$12 = _x_79.region;
+  const _p$12 = _x_173.region;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "region", new _M0DTPC14json4Json6String(_p$12));
-  const _p$13 = _x_79.published;
+  const _p$13 = _x_173.published;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "published", new _M0DTPC14json4Json6String(_p$13));
-  const _p$14 = _x_79.url;
+  const _p$14 = _x_173.url;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "url", new _M0DTPC14json4Json6String(_p$14));
-  const _p$15 = _x_79.digest;
+  const _p$15 = _x_173.digest;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "digest", new _M0DTPC14json4Json6String(_p$15));
-  const _p$16 = _x_79.kind;
+  const _p$16 = _x_173.kind;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "kind", new _M0DTPC14json4Json6String(_p$16));
   return new _M0DTPC14json4Json6Object($36$map);
 }
-function _M0IP35local3app8industry5TrialPC14json6ToJson8to__json(_x_76) {
+function _M0IP35local3app8industry5TrialPC14json6ToJson8to__json(_x_127) {
   const _bind$30 = [];
   const $36$map = _M0MPB3Map3MapGsRPC14json4JsonE(new _M0TPB9ArrayViewGUsRPC14json4JsonEE(_bind$30, 0, 0), undefined);
-  const _p$3 = _x_76.entry;
+  const _p$3 = _x_127.entry;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "entry", new _M0DTPC14json4Json6String(_p$3));
-  const _p$4 = _x_76.source;
+  const _p$4 = _x_127.source;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "source", new _M0DTPC14json4Json6String(_p$4));
-  const _p$5 = _x_76.offer;
+  const _p$5 = _x_127.offer;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "offer", new _M0DTPC14json4Json6String(_p$5));
-  const _p$6 = _x_76.alternative;
+  const _p$6 = _x_127.alternative;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "alternative", new _M0DTPC14json4Json6String(_p$6));
-  const _p$7 = _x_76.next_question;
+  const _p$7 = _x_127.next_question;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "next_question", new _M0DTPC14json4Json6String(_p$7));
-  _M0MPB3Map3setGsRPC14json4JsonE($36$map, "hours", _M0IPC13int3IntPC14json6ToJson8to__json(_x_76.hours));
-  _M0MPB3Map3setGsRPC14json4JsonE($36$map, "price_cny", _M0IPC13int3IntPC14json6ToJson8to__json(_x_76.price_cny));
-  _M0MPB3Map3setGsRPC14json4JsonE($36$map, "stress_cny", _M0IPC13int3IntPC14json6ToJson8to__json(_x_76.stress_cny));
-  const _p$8 = _x_76.decision;
+  _M0MPB3Map3setGsRPC14json4JsonE($36$map, "hours", _M0IPC13int3IntPC14json6ToJson8to__json(_x_127.hours));
+  _M0MPB3Map3setGsRPC14json4JsonE($36$map, "price_cny", _M0IPC13int3IntPC14json6ToJson8to__json(_x_127.price_cny));
+  _M0MPB3Map3setGsRPC14json4JsonE($36$map, "stress_cny", _M0IPC13int3IntPC14json6ToJson8to__json(_x_127.stress_cny));
+  const _p$8 = _x_127.decision;
   _M0MPB3Map3setGsRPC14json4JsonE($36$map, "decision", new _M0DTPC14json4Json6String(_p$8));
   return new _M0DTPC14json4Json6Object($36$map);
 }
-function _M0IP35local3app8industry5TrialPC14json8FromJson10from__json(_x_26, _x_27) {
-  let _de_stress_cny_36 = undefined;
-  let _de_source_35 = undefined;
-  let _de_price_cny_34 = undefined;
-  let _de_offer_33 = undefined;
-  let _de_next_question_32 = undefined;
-  let _de_hours_31 = undefined;
-  let _de_entry_30 = undefined;
-  let _de_decision_29 = undefined;
-  let _de_alternative_28 = undefined;
-  if (_x_26.$tag === 6) {
-    const _Object = _x_26;
+function _M0IP35local3app8industry5TrialPC14json8FromJson10from__json(_x_77, _x_78) {
+  let _de_stress_cny_87 = undefined;
+  let _de_source_86 = undefined;
+  let _de_price_cny_85 = undefined;
+  let _de_offer_84 = undefined;
+  let _de_next_question_83 = undefined;
+  let _de_hours_82 = undefined;
+  let _de_entry_81 = undefined;
+  let _de_decision_80 = undefined;
+  let _de_alternative_79 = undefined;
+  if (_x_77.$tag === 6) {
+    const _Object = _x_77;
     const __map = _Object._0;
     const _bind$30 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "entry");
     if (_bind$30 === undefined) {
@@ -21917,7 +21917,7 @@ function _M0IP35local3app8industry5TrialPC14json8FromJson10from__json(_x_26, _x_
       const _Some = _bind$30;
       const __v = _Some;
       const _p$3 = "entry";
-      const _bind$31 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_27, _p$3));
+      const _bind$31 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_78, _p$3));
       let _tmp$2;
       if (_bind$31.$tag === 1) {
         const _ok = _bind$31;
@@ -21925,7 +21925,7 @@ function _M0IP35local3app8industry5TrialPC14json8FromJson10from__json(_x_26, _x_
       } else {
         return _bind$31;
       }
-      _de_entry_30 = _tmp$2;
+      _de_entry_81 = _tmp$2;
     }
     const _bind$31 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "source");
     if (_bind$31 === undefined) {
@@ -21933,7 +21933,7 @@ function _M0IP35local3app8industry5TrialPC14json8FromJson10from__json(_x_26, _x_
       const _Some = _bind$31;
       const __v = _Some;
       const _p$3 = "source";
-      const _bind$32 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_27, _p$3));
+      const _bind$32 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_78, _p$3));
       let _tmp$2;
       if (_bind$32.$tag === 1) {
         const _ok = _bind$32;
@@ -21941,7 +21941,7 @@ function _M0IP35local3app8industry5TrialPC14json8FromJson10from__json(_x_26, _x_
       } else {
         return _bind$32;
       }
-      _de_source_35 = _tmp$2;
+      _de_source_86 = _tmp$2;
     }
     const _bind$32 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "offer");
     if (_bind$32 === undefined) {
@@ -21949,7 +21949,7 @@ function _M0IP35local3app8industry5TrialPC14json8FromJson10from__json(_x_26, _x_
       const _Some = _bind$32;
       const __v = _Some;
       const _p$3 = "offer";
-      const _bind$33 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_27, _p$3));
+      const _bind$33 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_78, _p$3));
       let _tmp$2;
       if (_bind$33.$tag === 1) {
         const _ok = _bind$33;
@@ -21957,7 +21957,7 @@ function _M0IP35local3app8industry5TrialPC14json8FromJson10from__json(_x_26, _x_
       } else {
         return _bind$33;
       }
-      _de_offer_33 = _tmp$2;
+      _de_offer_84 = _tmp$2;
     }
     const _bind$33 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "alternative");
     if (_bind$33 === undefined) {
@@ -21965,7 +21965,7 @@ function _M0IP35local3app8industry5TrialPC14json8FromJson10from__json(_x_26, _x_
       const _Some = _bind$33;
       const __v = _Some;
       const _p$3 = "alternative";
-      const _bind$34 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_27, _p$3));
+      const _bind$34 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_78, _p$3));
       let _tmp$2;
       if (_bind$34.$tag === 1) {
         const _ok = _bind$34;
@@ -21973,7 +21973,7 @@ function _M0IP35local3app8industry5TrialPC14json8FromJson10from__json(_x_26, _x_
       } else {
         return _bind$34;
       }
-      _de_alternative_28 = _tmp$2;
+      _de_alternative_79 = _tmp$2;
     }
     const _bind$34 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "next_question");
     if (_bind$34 === undefined) {
@@ -21981,7 +21981,7 @@ function _M0IP35local3app8industry5TrialPC14json8FromJson10from__json(_x_26, _x_
       const _Some = _bind$34;
       const __v = _Some;
       const _p$3 = "next_question";
-      const _bind$35 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_27, _p$3));
+      const _bind$35 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_78, _p$3));
       let _tmp$2;
       if (_bind$35.$tag === 1) {
         const _ok = _bind$35;
@@ -21989,7 +21989,7 @@ function _M0IP35local3app8industry5TrialPC14json8FromJson10from__json(_x_26, _x_
       } else {
         return _bind$35;
       }
-      _de_next_question_32 = _tmp$2;
+      _de_next_question_83 = _tmp$2;
     }
     const _bind$35 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "hours");
     if (_bind$35 === undefined) {
@@ -21997,7 +21997,7 @@ function _M0IP35local3app8industry5TrialPC14json8FromJson10from__json(_x_26, _x_
       const _Some = _bind$35;
       const __v = _Some;
       const _p$3 = "hours";
-      const _bind$36 = _M0IPC13int3IntPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_27, _p$3));
+      const _bind$36 = _M0IPC13int3IntPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_78, _p$3));
       let _tmp$2;
       if (_bind$36.$tag === 1) {
         const _ok = _bind$36;
@@ -22005,7 +22005,7 @@ function _M0IP35local3app8industry5TrialPC14json8FromJson10from__json(_x_26, _x_
       } else {
         return _bind$36;
       }
-      _de_hours_31 = _tmp$2;
+      _de_hours_82 = _tmp$2;
     }
     const _bind$36 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "price_cny");
     if (_bind$36 === undefined) {
@@ -22013,7 +22013,7 @@ function _M0IP35local3app8industry5TrialPC14json8FromJson10from__json(_x_26, _x_
       const _Some = _bind$36;
       const __v = _Some;
       const _p$3 = "price_cny";
-      const _bind$37 = _M0IPC13int3IntPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_27, _p$3));
+      const _bind$37 = _M0IPC13int3IntPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_78, _p$3));
       let _tmp$2;
       if (_bind$37.$tag === 1) {
         const _ok = _bind$37;
@@ -22021,7 +22021,7 @@ function _M0IP35local3app8industry5TrialPC14json8FromJson10from__json(_x_26, _x_
       } else {
         return _bind$37;
       }
-      _de_price_cny_34 = _tmp$2;
+      _de_price_cny_85 = _tmp$2;
     }
     const _bind$37 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "stress_cny");
     if (_bind$37 === undefined) {
@@ -22029,7 +22029,7 @@ function _M0IP35local3app8industry5TrialPC14json8FromJson10from__json(_x_26, _x_
       const _Some = _bind$37;
       const __v = _Some;
       const _p$3 = "stress_cny";
-      const _bind$38 = _M0IPC13int3IntPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_27, _p$3));
+      const _bind$38 = _M0IPC13int3IntPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_78, _p$3));
       let _tmp$2;
       if (_bind$38.$tag === 1) {
         const _ok = _bind$38;
@@ -22037,7 +22037,7 @@ function _M0IP35local3app8industry5TrialPC14json8FromJson10from__json(_x_26, _x_
       } else {
         return _bind$38;
       }
-      _de_stress_cny_36 = _tmp$2;
+      _de_stress_cny_87 = _tmp$2;
     }
     const _bind$38 = _M0MPB3Map3getGsRPC14json4JsonE(__map, "decision");
     if (_bind$38 === undefined) {
@@ -22045,7 +22045,7 @@ function _M0IP35local3app8industry5TrialPC14json8FromJson10from__json(_x_26, _x_
       const _Some = _bind$38;
       const __v = _Some;
       const _p$3 = "decision";
-      const _bind$39 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_27, _p$3));
+      const _bind$39 = _M0IPC16string6StringPC14json8FromJson10from__json(__v, new _M0DTPC14json13DecodeContext3Key(_x_78, _p$3));
       let _tmp$2;
       if (_bind$39.$tag === 1) {
         const _ok = _bind$39;
@@ -22053,84 +22053,84 @@ function _M0IP35local3app8industry5TrialPC14json8FromJson10from__json(_x_26, _x_
       } else {
         return _bind$39;
       }
-      _de_decision_29 = _tmp$2;
+      _de_decision_80 = _tmp$2;
     }
   } else {
-    return new _M0DTPC16result6ResultGRP35local3app8industry5TrialRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_27, "Expected object to deserialize Trial"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry5TrialRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_78, "Expected object to deserialize Trial"));
   }
-  const _bind$30 = _de_stress_cny_36;
-  let _de_stress_cny_36$2;
+  const _bind$30 = _de_stress_cny_87;
+  let _de_stress_cny_87$2;
   if (_bind$30 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry5TrialRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_27, "Missing field stress_cny"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry5TrialRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_78, "Missing field stress_cny"));
   } else {
     const _Some = _bind$30;
-    _de_stress_cny_36$2 = _Some;
+    _de_stress_cny_87$2 = _Some;
   }
-  const _bind$31 = _de_source_35;
-  let _de_source_35$2;
+  const _bind$31 = _de_source_86;
+  let _de_source_86$2;
   if (_bind$31 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry5TrialRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_27, "Missing field source"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry5TrialRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_78, "Missing field source"));
   } else {
     const _Some = _bind$31;
-    _de_source_35$2 = _Some;
+    _de_source_86$2 = _Some;
   }
-  const _bind$32 = _de_price_cny_34;
-  let _de_price_cny_34$2;
+  const _bind$32 = _de_price_cny_85;
+  let _de_price_cny_85$2;
   if (_bind$32 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry5TrialRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_27, "Missing field price_cny"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry5TrialRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_78, "Missing field price_cny"));
   } else {
     const _Some = _bind$32;
-    _de_price_cny_34$2 = _Some;
+    _de_price_cny_85$2 = _Some;
   }
-  const _bind$33 = _de_offer_33;
-  let _de_offer_33$2;
+  const _bind$33 = _de_offer_84;
+  let _de_offer_84$2;
   if (_bind$33 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry5TrialRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_27, "Missing field offer"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry5TrialRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_78, "Missing field offer"));
   } else {
     const _Some = _bind$33;
-    _de_offer_33$2 = _Some;
+    _de_offer_84$2 = _Some;
   }
-  const _bind$34 = _de_next_question_32;
-  let _de_next_question_32$2;
+  const _bind$34 = _de_next_question_83;
+  let _de_next_question_83$2;
   if (_bind$34 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry5TrialRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_27, "Missing field next_question"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry5TrialRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_78, "Missing field next_question"));
   } else {
     const _Some = _bind$34;
-    _de_next_question_32$2 = _Some;
+    _de_next_question_83$2 = _Some;
   }
-  const _bind$35 = _de_hours_31;
-  let _de_hours_31$2;
+  const _bind$35 = _de_hours_82;
+  let _de_hours_82$2;
   if (_bind$35 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry5TrialRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_27, "Missing field hours"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry5TrialRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_78, "Missing field hours"));
   } else {
     const _Some = _bind$35;
-    _de_hours_31$2 = _Some;
+    _de_hours_82$2 = _Some;
   }
-  const _bind$36 = _de_entry_30;
-  let _de_entry_30$2;
+  const _bind$36 = _de_entry_81;
+  let _de_entry_81$2;
   if (_bind$36 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry5TrialRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_27, "Missing field entry"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry5TrialRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_78, "Missing field entry"));
   } else {
     const _Some = _bind$36;
-    _de_entry_30$2 = _Some;
+    _de_entry_81$2 = _Some;
   }
-  const _bind$37 = _de_decision_29;
-  let _de_decision_29$2;
+  const _bind$37 = _de_decision_80;
+  let _de_decision_80$2;
   if (_bind$37 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry5TrialRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_27, "Missing field decision"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry5TrialRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_78, "Missing field decision"));
   } else {
     const _Some = _bind$37;
-    _de_decision_29$2 = _Some;
+    _de_decision_80$2 = _Some;
   }
-  const _bind$38 = _de_alternative_28;
-  let _de_alternative_28$2;
+  const _bind$38 = _de_alternative_79;
+  let _de_alternative_79$2;
   if (_bind$38 === undefined) {
-    return new _M0DTPC16result6ResultGRP35local3app8industry5TrialRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_27, "Missing field alternative"));
+    return new _M0DTPC16result6ResultGRP35local3app8industry5TrialRPC14json15JsonDecodeErrorE3Err(_M0MPC14json13DecodeContext5error(_x_78, "Missing field alternative"));
   } else {
     const _Some = _bind$38;
-    _de_alternative_28$2 = _Some;
+    _de_alternative_79$2 = _Some;
   }
-  return new _M0DTPC16result6ResultGRP35local3app8industry5TrialRPC14json15JsonDecodeErrorE2Ok(new _M0TP35local3app8industry5Trial(_de_entry_30$2, _de_source_35$2, _de_offer_33$2, _de_alternative_28$2, _de_next_question_32$2, _de_hours_31$2, _de_price_cny_34$2, _de_stress_cny_36$2, _de_decision_29$2));
+  return new _M0DTPC16result6ResultGRP35local3app8industry5TrialRPC14json15JsonDecodeErrorE2Ok(new _M0TP35local3app8industry5Trial(_de_entry_81$2, _de_source_86$2, _de_offer_84$2, _de_alternative_79$2, _de_next_question_83$2, _de_hours_82$2, _de_price_cny_85$2, _de_stress_cny_87$2, _de_decision_80$2));
 }
 function _M0FP35local3app8industry6sector(title) {
   const _p$3 = new _M0TPB5ArrayGsE(["物业", "保洁", "办公家具", "食堂", "保安", "装修", "宣传", "更正", "废标", "终止", "撤销"], 11);
@@ -40935,7 +40935,7 @@ function _M0FP35local3app4main4view(emit, model) {
   const _tmp$14 = _M0FP319moonbit_2dcommunity7rabbita4html6buttonGsE(undefined, undefined, _tmp$13, undefined, -1, _M0FP35local3app4main4viewN6constrS15074, -1, undefined, undefined, -1, _func$3(_M0FP35local3app4main4viewN6constrS15075), _M0MP319moonbit_2dcommunity7rabbita4html5Attrs13aria__pressed(_M0MP319moonbit_2dcommunity7rabbita4html5Attrs5build(), is_resale ? "true" : "false"), "二手小区");
   const _tmp$15 = is_industry ? "mode-btn is-active" : "mode-btn";
   const _func$4 = emit;
-  return _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15060, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html5asideGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, _M0FP35local3app4main4viewN6constrS15061, _M0FP35local3app4main4viewN6constrS15062, undefined, -1, _tmp$2, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15063, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$3, _tmp$4, _tmp$5, _tmp$7, _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15069, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, _tmp$8, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$10, _tmp$12, _tmp$14, _M0FP319moonbit_2dcommunity7rabbita4html6buttonGsE(undefined, undefined, _tmp$15, undefined, -1, _M0FP35local3app4main4viewN6constrS15076, -1, undefined, undefined, -1, _func$4(_M0FP35local3app4main4viewN6constrS15077), _M0MP319moonbit_2dcommunity7rabbita4html5Attrs13aria__pressed(_M0MP319moonbit_2dcommunity7rabbita4html5Attrs5build(), is_industry ? "true" : "false"), "昌平产业"), _M0FP319moonbit_2dcommunity7rabbita4html1aGsE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15078, undefined, -1, "semiconductors/index.html", undefined, undefined, undefined, undefined, "全国半导体", _M0FP35local3app4main4viewN6constrS15079)], 5))], 5)), _M0FP319moonbit_2dcommunity7rabbita4html3divGsE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15080, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, ""), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15081, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, content), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15082, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15083, undefined, -1, undefined, is_water ? "范围限北京六环内及邻近衔接段。水系几何与来源描述仍含待审查、近似和示意记录；本图不是工程测绘或房产决策依据。" : is_property ? "楼盘数据是2026-08-08来源快照；价格、库存和朝向均需复核。中心点来自百度 POI，彩色范围不是宗地红线。" : is_industry ? "按公告供应商地址归区。标记仅示意片区，不代表厂址。中标金额不证明结算或另购服务的意愿。" : "二手小区是2026-08-09候选快照；道路/板块近似点不代表楼栋位置。混合年份小区必须继续核对具体楼栋。"), _M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15084, undefined, -1, undefined, is_industry ? "MoonFind 公开资料 · MoonTown 研究站" : "MoonBook 数据 · MoonBit / Rabbita 界面")], 2))], 4)), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, is_water ? "mapwrap" : is_property ? "mapwrap property-mode" : is_industry ? "mapwrap industry-mode" : "mapwrap resale-mode", undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGsE(undefined, _M0FP35local3app4main4viewN6constrS15085, _M0FP35local3app4main4viewN6constrS15086, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, _M0MP319moonbit_2dcommunity7rabbita4html5Attrs11aria__label(_M0MP319moonbit_2dcommunity7rabbita4html5Attrs4role(_M0MP319moonbit_2dcommunity7rabbita4html5Attrs5build(), "region"), is_water ? "北京六环水系交互地图；点击地图可选择最近水体" : is_property ? "北京新房候选地图；项目中心来自百度 POI，彩色范围为视觉示意" : is_industry ? "昌平供应商片区示意图，选择标记筛选公告" : "北京2016年及以后竣工二手小区候选地图；双环表示同小区含更早年份部分"), ""), _M0FP35local3app4main11map__status(phase, model.mode)], 2)), _M0FP35local3app4main23render__moonpet__button(emit, model), _M0FP35local3app4main22render__moonpet__panel(emit, model)], 4));
+  return _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15060, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html5asideGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, _M0FP35local3app4main4viewN6constrS15061, _M0FP35local3app4main4viewN6constrS15062, undefined, -1, _tmp$2, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15063, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$3, _tmp$4, _tmp$5, _tmp$7, _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15069, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, _tmp$8, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$10, _tmp$12, _tmp$14, _M0FP319moonbit_2dcommunity7rabbita4html6buttonGsE(undefined, undefined, _tmp$15, undefined, -1, _M0FP35local3app4main4viewN6constrS15076, -1, undefined, undefined, -1, _func$4(_M0FP35local3app4main4viewN6constrS15077), _M0MP319moonbit_2dcommunity7rabbita4html5Attrs13aria__pressed(_M0MP319moonbit_2dcommunity7rabbita4html5Attrs5build(), is_industry ? "true" : "false"), "昌平产业"), _M0FP319moonbit_2dcommunity7rabbita4html1aGsE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15078, undefined, -1, "index.html", undefined, undefined, undefined, undefined, "产业变迁", _M0FP35local3app4main4viewN6constrS15079)], 5))], 5)), _M0FP319moonbit_2dcommunity7rabbita4html3divGsE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15080, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, ""), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15081, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, content), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15082, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15083, undefined, -1, undefined, is_water ? "范围限北京六环内及邻近衔接段。水系几何与来源描述仍含待审查、近似和示意记录；本图不是工程测绘或房产决策依据。" : is_property ? "楼盘数据是2026-08-08来源快照；价格、库存和朝向均需复核。中心点来自百度 POI，彩色范围不是宗地红线。" : is_industry ? "按公告供应商地址归区。标记仅示意片区，不代表厂址。中标金额不证明结算或另购服务的意愿。" : "二手小区是2026-08-09候选快照；道路/板块近似点不代表楼栋位置。混合年份小区必须继续核对具体楼栋。"), _M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, _M0FP35local3app4main4viewN6constrS15084, undefined, -1, undefined, is_industry ? "MoonFind 公开资料 · MoonTown 研究站" : "MoonBook 数据 · MoonBit / Rabbita 界面")], 2))], 4)), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, is_water ? "mapwrap" : is_property ? "mapwrap property-mode" : is_industry ? "mapwrap industry-mode" : "mapwrap resale-mode", undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGsE(undefined, _M0FP35local3app4main4viewN6constrS15085, _M0FP35local3app4main4viewN6constrS15086, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, _M0MP319moonbit_2dcommunity7rabbita4html5Attrs11aria__label(_M0MP319moonbit_2dcommunity7rabbita4html5Attrs4role(_M0MP319moonbit_2dcommunity7rabbita4html5Attrs5build(), "region"), is_water ? "北京六环水系交互地图；点击地图可选择最近水体" : is_property ? "北京新房候选地图；项目中心来自百度 POI，彩色范围为视觉示意" : is_industry ? "昌平供应商片区示意图，选择标记筛选公告" : "北京2016年及以后竣工二手小区候选地图；双环表示同小区含更早年份部分"), ""), _M0FP35local3app4main11map__status(phase, model.mode)], 2)), _M0FP35local3app4main23render__moonpet__button(emit, model), _M0FP35local3app4main22render__moonpet__panel(emit, model)], 4));
 }
 function _M0FP35local3app4main12current__url() {
   return _M0MP319moonbit_2dcommunity7rabbita2js5Value17new__with__stringGRP319moonbit_2dcommunity7rabbita2js5ValueRP319moonbit_2dcommunity7rabbita2js5ValueE(_M0FP319moonbit_2dcommunity7rabbita2js10globalThis, "URL", [_M0FP35local3app4main4prop(_M0FP35local3app4main6global("location"), "href")]);

@@ -632,6 +632,9 @@ fn chip_action(args : Array[String]) -> Json raise {
     @rt.read(root + "research.js") == notes else {
     fail("Outdated chip projection")
   }
+  if args is (["sync-app"] | ["project", _]) {
+    ignore(chronology(["sync-app"]))
+  }
   {
     "valid": true,
     "waves": @rt.get(journal, "completed"),

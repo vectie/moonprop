@@ -1,0 +1,192 @@
+----
+import {
+  "moonbitlang/async@0.22.10/fs",
+  "moonbitlang/async@0.22.10/shell",
+  "moonbitlang/core/json",
+}
+----
+
+///|
+const CASE = "docs/project/semiconductor-history/"
+
+///|
+const OUT = ".tmp/semiconductor-history/"
+
+///|
+const LEDGER = "docs/project/industry-history.json"
+
+///|
+const VIEW = "public/history-data.js"
+
+///|
+async fn run_cli(args : Array[String], cwd~ : String = OUT) -> @shell.Output {
+  let cli = @fs.realpath("_build/js/debug/build/tools/datasets/datasets.js")
+  @shell.Cmd("node", [cli, "chronicle", ..args], cwd~).output()
+}
+
+///|
+async fn command(args : Array[String]) -> Json {
+  let result = run_cli(args)
+  result.check()
+  @json.parse(result.stdout())
+}
+
+///|
+/// Keep deliberately wrong claims out of the interactive replay, even on failure.
+async fn probe(batch : String, missing_anchor : Bool) -> Bool {
+  guard @json.parse(@fs.read_file(batch).text())
+    is { "materials": Array(ms), "events": Array(es), .. } else {
+    fail("Invalid case")
+  }
+  let materials = ms.filter(m => m is { "id": "m-hbm4", .. })
+  let events = es.filter(e => e is { "id": "hbm4", .. })
+  guard materials.length() == 1 && events is [Object(e)] else {
+    fail("Missing HBM4 case")
+  }
+  if missing_anchor {
+    e["anchor"] = "deliberately absent test quote"
+  } else {
+    e["title"] = "HBM4 已实现大规模交货"
+    e["note"] = "故意写错的测试判断，原文只证明完成量产准备。"
+  }
+  let dir = @fs.tmpdir(prefix="moonprop-probe-") + "/"
+  defer @fs.rmdir(dir, recursive=true)
+  let study = dir + "docs/project/cn-semiconductors/"
+  @fs.mkdir(study, recursive=true, allow_exist=true)
+  @fs.mkdir(dir + "public")
+  let atlas = "raw/domains/industry/cn-wafer-fabs/v1/"
+  @fs.mkdir(dir + atlas, recursive=true, allow_exist=true)
+  @fs.write_file(dir + atlas + "data.json", @fs.read_file(atlas + "data.json"))
+  @fs.write_file(study + "fab-research.json", "{\"waves\":[]}")
+  @fs.write_file(study + "research.json", "{\"notes\":[]}")
+  @fs.write_file(dir + LEDGER, "{\"materials\":[],\"events\":[]}")
+  let test_batch : Json = { "materials": materials, "events": events }
+  @fs.write_file(dir + "probe.json", test_batch.stringify())
+  let attempt = run_cli(["append", "probe.json"], cwd=dir)
+  if attempt.exit_code() != 0 {
+    guard attempt
+      .stderr()
+      .contains(
+        if missing_anchor {
+          "citation changed"
+        } else {
+          "Unsupported production or delivery stage"
+        },
+      ) else {
+      fail(attempt.stderr())
+    }
+    return false
+  }
+  run_cli(["validate"], cwd=dir).check()
+  true
+}
+
+///|
+async fn main {
+  // Run from MoonProp. Build the existing CLI only. Never publish the fixture.
+  let before = @fs.read_file(LEDGER).text()
+  let web = @fs.read_file(VIEW).text()
+  @shell.Cmd("moon", ["build", "tools/datasets", "--target", "js"]).run()
+  let study = OUT + "docs/project/cn-semiconductors/"
+  @fs.mkdir(study, recursive=true, allow_exist=true)
+  @fs.mkdir(OUT + "public", recursive=true, allow_exist=true)
+  @shell.Cmd("cp", ["-R", "dist/.", OUT + "public/"]).run()
+  // A read-only atlas lookup, with no domestic journal rows in the test cohort.
+  if !@fs.exists(OUT + "raw") {
+    @fs.symlink(target=@fs.realpath("raw"), OUT + "raw")
+  }
+  @fs.write_file(study + "fab-research.json", "{\"waves\":[]}")
+  @fs.write_file(study + "research.json", "{\"notes\":[]}")
+  @fs.write_file(OUT + LEDGER, "{\"materials\":[],\"events\":[]}")
+  let batch = @fs.realpath(CASE + "batch.json")
+  guard !probe(batch, true) else { fail("Missing quote accepted") }
+  guard !probe(batch, false) else { fail("Unsupported delivery accepted") }
+  println("Both missing quote and unsupported delivery rejected.")
+  guard command(["append", batch])
+    is { "added": 40, "events": 40, "readings": 40, .. } else {
+    fail("Unexpected import counts")
+  }
+  let ledger = @fs.read_file(OUT + LEDGER).text()
+  let view = @fs.read_file(OUT + VIEW).text()
+  let duplicate = run_cli(["append", batch])
+  guard duplicate.exit_code() != 0 &&
+    duplicate.stderr().contains("already archived") else {
+    fail("Expected a duplicate material error")
+  }
+  guard command(["sync-app"]) is { "added": 0, .. } &&
+    command(["validate"]) is { "events": 40, .. } &&
+    @fs.read_file(OUT + LEDGER).text() == ledger &&
+    @fs.read_file(OUT + VIEW).text() == view else {
+    fail("Replay or rejected import changed the fixture")
+  }
+  for
+    (day, expected) in [
+      ("2006-12-31", 3),
+      ("2010-12-31", 3),
+      ("2012-12-31", 4),
+      ("2015-12-31", 5),
+      ("2019-12-31", 8),
+    ] {
+    guard command(["as-of", day]) is { "sources": Array(sources), .. } &&
+      sources.length() == expected &&
+      sources
+      .iter()
+      .all(s => {
+        s is { "date": String(d), .. } &&
+        d != "" &&
+        d <= day &&
+        !(s is { "title": _, .. })
+      }) else {
+      fail("Invalid public evidence window " + day)
+    }
+  }
+  let prior = command(["changes", "1947-01-01", "2026-12-28"])
+  guard prior is { "materials": [], "events": [], .. } else {
+    fail("Backdated ingestion")
+  }
+  let delta = command(["changes", "2026-12-29", "2026-12-29"])
+  guard delta
+    is {
+      "counts": {
+        "backfilled": 28,
+        "undated": 12,
+        "materials": 40,
+        "events": 40,
+        ..
+      },
+      "events": Array(events),
+      ..
+    } else {
+    fail("Incorrect ingestion day or disclosure counts")
+  }
+  guard events.filter(e => e is { "year": String(_), .. }).length() == 36 &&
+    events.any(e => {
+      e is { "id": "point-contact", "year": "1947", "date": "", .. }
+    }) &&
+    events.any(e => {
+      e is { "id": "physrev", "year": "1948", "date": "1948-07-15", .. }
+    }) &&
+    events.any(e => {
+      e
+      is {
+        "id": "az-volume",
+        "year": "2024",
+        "date": "2025-01-16",
+        "checks": "az-delay",
+        ..
+      }
+    }) &&
+    events.any(e => e is { "id": "az-repeat", "kind": "补证", .. }) &&
+    !events.any(e => e is { "kind": "计划" | "补证", "year": _, .. }) else {
+    fail("Dates or evidence roles were conflated")
+  }
+  guard @fs.read_file(LEDGER).text() == before &&
+    @fs.read_file(VIEW).text() == web else {
+    fail("Primary data changed during replay")
+  }
+  @fs.write_file(OUT + "delta.json", delta.stringify(indent=2) + "\n")
+  println(
+    "40 readings, 40 entries, 36 attributed years, 28 backfills, 12 undated. Duplicate rejected. Primary data unchanged.",
+  )
+  println(@fs.realpath(OUT + "public/index.html") + "#clock=year")
+}
